@@ -1,4 +1,12 @@
-# SCRIPT — Reel n°11 « Le match » (quel outil vidéo IA prendre) — v3
+# SCRIPT — Reel n°11 « Le match » (quel outil vidéo IA prendre) — v5
+
+## v5 (retours de Hari, 28/11/2026) : premiers fonds Reflex IA, sans 3D ni contour, ouverture sur la couverture
+- **Ouverture** : la couverture plein écran 2 s (léger zoom), puis le hook ; le bandeau REFLEX·IA n'apparaît qu'après la transition. Durée totale 47,2 s.
+- **Fonds** : ceux des premiers reels (n°1 à 7) : teintes pastel unies (lavande `#F1EFFD`, bleu `#E8F3FB`, pêche `#FBF1ED`, menthe `#EAF7F1`, fin bleu nuit `#0B1433`), bande blanche en haut, **deux ronds par scène un peu plus foncés qu'à l'origine, qui dérivent lentement** pendant toute la vidéo. Ni dégradé, ni reflet, ni taches floues (essais v4 abandonnés).
+- **Cases** : blanches, **sans contour ni relief 3D**, ombre douce ; logos réels (InVideo, Pictory, Lumen5 en initiale) ; colonne : logo + nom dessous.
+- **Couverture** : fond lavande plus soutenu (`#D8D2F4`) et ronds plus marqués pour faire ressortir les images.
+- Aucun texte recouvert (le logo qui vole n'apparaît qu'une fois sorti de la colonne et passe sous les cases jusqu'à la sienne), aucun texte hors de sa case ; `qa.cjs` vert ; 0 chevauchement ; 47,2 s ; −14,1 LUFS ; 0 image figée ; transcription 0,985. Voix inchangée (0 requête).
+- Essais conservés dans le moteur : `?fond=blanc|noir|lavande|jaune|violet&carte=blanc|verre|rouge` (v4), planches `out/maquettes-*.jpg`.
 
 ## v3 (retour de Hari, 28/11/2026) : fond clair + reflet verre lent
 « Fais-moi la version avec le fond clair, et toujours reflet façon verre qui se déplace lentement » (portée choisie : le n°11 et sa couverture).
