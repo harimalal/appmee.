@@ -144,3 +144,9 @@ Le `<dossier_de_travail>` (voix rognées `trim/`, `sfx.wav`, `bed.wav`) va dans 
 - **Quotas voix** : 100 requêtes/jour par modèle (`gemini-3.8-flash-tts`, `gemini-3.8-flash-lite-tts`). Si les deux sont épuisés, générer **toute** la vidéo avec un même autre modèle (`gemini-3.1-flash-tts-preview`, qui renvoie du PCM brut `audio/l16` : `tts.py` ajoute l'en-tête WAV) plutôt que mélanger deux voix ; le dire à l'utilisateur.
 - **Couverture « limite 3D »** : mur de vrais rendus en perspective CSS (`perspective`, `rotateX/Y`, `translateZ`), titre en haut sur fond net, bandeau sombre ; contrôler les recadrages 3:4 et 1:1.
 
+
+## Pièges vus sur le reel n°11
+- Classes CSS du moteur déjà prises (`.cl`, `.cn`, `.cr`…) : un nouveau texte avec une de ces classes hérite d'un fond blanc → texte invisible. Préfixer les nouvelles classes (`mlab`, `mname`, `mtool`).
+- Un nom de marque avec chiffre (Lumen5) : l'écrire en lettres pour la voix (« Lumen cinq ») et autoriser le chiffre à l'écran (`nombres_autorises`).
+- Logos : sites des éditeurs et favicons Google bloqués depuis le bac à sable ; passer par ElevenLabs (`creative_attach_reference_file`, demande une autorisation) ou, à défaut, pastilles à l'initiale signalées dans SCRIPT.md.
+- Animation d'entrée par la gauche : un texte qui part de x < 84 échoue au contrôle des zones sûres ; faire entrer par le bas.
