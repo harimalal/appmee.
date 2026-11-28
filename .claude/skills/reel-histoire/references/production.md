@@ -150,3 +150,5 @@ Le `<dossier_de_travail>` (voix rognées `trim/`, `sfx.wav`, `bed.wav`) va dans 
 - Un nom de marque avec chiffre (Lumen5) : l'écrire en lettres pour la voix (« Lumen cinq ») et autoriser le chiffre à l'écran (`nombres_autorises`).
 - Logos : sites des éditeurs et favicons Google bloqués depuis le bac à sable ; passer par ElevenLabs (`creative_attach_reference_file`, demande une autorisation) ou, à défaut, pastilles à l'initiale signalées dans SCRIPT.md.
 - Animation d'entrée par la gauche : un texte qui part de x < 84 échoue au contrôle des zones sûres ; faire entrer par le bas.
+- Logos sans réseau : `npm pack @lobehub/icons-static-svg` et `@iconify-json/logos` (registre npm accessible) contiennent beaucoup de logos d'outils (CapCut, Runway, Descript…) ; rendu SVG → PNG avec Chromium. `raw.githubusercontent.com` passe, `github.com` et les favicons non.
+- Ne jamais poser la classe `scene` sur `body` : le moteur masque tout ce qui la porte (`.scene{display:none}`) → page noire.

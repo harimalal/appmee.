@@ -1,4 +1,14 @@
-# SCRIPT — Reel n°11 « Le match » (quel outil vidéo IA prendre)
+# SCRIPT — Reel n°11 « Le match » (quel outil vidéo IA prendre) — v2
+
+## v2 (retour de Hari, 28/11/2026)
+« Utilise vraiment les logos des outils, évite les chevauchements de texte et les encarts, mets un contraste blanc sur les cases, teste ces fonds (2 maquettes) — ou dis-moi ce qui rend le mieux. »
+- **Logos réels** : CapCut (paquet npm `@lobehub/icons-static-svg`), Descript et Runway (`@iconify-json/logos`), Synthesia et HeyGen (logos déjà au dépôt, HeyGen en 48 px donc un peu doux). **InVideo, Pictory, Lumen5 : initiale en couleur dans un carré blanc** (aucune source accessible : sites, favicons Google et GitHub bloqués depuis le bac à sable ; l'outil ElevenLabs qui les récupère est refusé automatiquement). À remplacer dès qu'on a les fichiers.
+- **Cases blanches** à ombre nette (intitulé encre, nom de l'outil vert, ou rouge pour les pièges), **colonne sans encart** : nom à gauche, carré blanc du logo à droite.
+- **Aucun texte recouvert** : le logo vole sous les cases et ne passe au premier plan qu'en entrant dans la sienne, à l'horizontale (contrôle image par image : 0 recouvrement) ; aucun texte hors de sa case (contrôle : 0).
+- **Fonds testés** : `story.html?bg=scene` (sombre doré : panneaux courbes, sol en grille, lueur dorée) et `?bg=creme` (beige pêche) — maquettes `out/maquette-*.png`, planche `out/maquettes-fonds.jpg`. **Retenu : scène sombre dorée** (les cases blanches y ressortent le plus) ; la version crème se rend en changeant `REEL_BG`/`?bg=creme`.
+- Voix inchangée (0 requête). 45,2 s · −14,1 LUFS · 0 image figée · `qa.cjs` vert · 0 chevauchement.
+
+
 Concept demandé par Hari (28/11/2026) : partir d'un comparatif, sans les notes, en format « si tu veux ça → prends ça », sans explication ; outils à gauche (logo + nom), grille de besoins à droite, le logo vole dans sa case ; puis par métier, puis les red flags.
 Fichier : `out/reel-match.mp4` → `CONTENT/REELS_INSTAGRAM/reel-instagram-reflexia-11.mp4` · couverture « Le match » / « Si tu veux ça → prends ça » · sans musique, bruitages bas · 1080×1920 · 30 i/s · **45,2 s** · −14,1 LUFS · fond bleu-noir reflet.
 Voix : Gemini TTS, Charon, `gemini-3.1-flash-tts-preview`, tempo 1,16 (8 appels facturés : 7 phrases + reprise de la phrase des pièges, « Lumen5 » écrit « Lumen cinq » pour la voix).
@@ -25,7 +35,7 @@ Notes /20, prix et étoiles du comparatif : volontairement non montrés.
 Colonne des 8 outils à gauche (pastille + nom ; ceux de la partie en cours à pleine opacité, la ligne de l'outil nommé s'allume en jaune). Grille de cases à droite : la case apparaît à la question, la pastille de l'outil vole en arc depuis la colonne **au moment où son nom est dit** (instants relevés sur les silences de la voix, `ffmpeg silencedetect`), la case passe au vert et le nom s'inscrit. Pièges : 4 cases à bord rouge, le logo arrive, la case tremble, croix rouge. CTA « match ».
 
 ## Limites
-- **Logos : pastilles à l'initiale aux couleurs choisies par nous, pas les vrais logos.** Les sites des éditeurs et le service d'icônes de Google sont bloqués depuis le bac à sable ; la récupération via ElevenLabs demande une autorisation que je n'ai pas pu obtenir pendant la production. Dès l'autorisation donnée, je remplace les pastilles par les vrais logos (aucune nouvelle voix).
+- (v1) Logos en pastilles : remplacés en v2 par 5 vrais logos ; 3 restent en initiale (voir v2).
 - Simplification : chaque besoin garde le 1er outil cité ; le 2e est listé ci-dessus.
 - Les red flags sont résumés en deux ou trois mots.
 - Transcription du mixage : 0,974 (« InVideo » parfois entendu « une vidéo » par la transcription automatique).

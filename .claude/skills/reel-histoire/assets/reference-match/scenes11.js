@@ -1,45 +1,49 @@
-/* ===== reel n°11 — Le match : quel outil vidéo IA selon ce que tu veux faire, ton métier, et les pièges
+/* ===== reel n°11 v2 — Le match : quel outil vidéo IA selon ce que tu veux faire, ton métier, et les pièges
    Source unique : src/content/blog/compare_2026-08-07_video-ia-generation-montage-2026.md (blocs « 6 usages », « Recommandations par profil », « Red flags »).
+   v2 (retour de Hari) : vrais logos dans des carrés blancs, cases blanches contrastées, plus d'encarts, aucun texte hors de sa case ; fond « scene » (sombre doré) ou « creme ».
    Instants des questions (Q) et des noms d'outils (T) relevés sur les silences de la voix (ffmpeg silencedetect, en s depuis le début de la phrase). ===== */
 const PEND = []; window.__wait = () => Promise.all(PEND.splice(0));
-const TOOLS = { synthesia: ['Synthesia', '#5B4BF5'], runway: ['Runway', '#111318'], capcut: ['CapCut', '#00C2B8'], descript: ['Descript', '#2E6BFF'], heygen: ['HeyGen', '#7C3AED'], pictory: ['Pictory', '#F2994A'], invideo: ['InVideo', '#E84393'], lumen5: ['Lumen5', '#19A974'] };
+/* logo réel (assets/logos/<k>.png) ou, à défaut, initiale dans la couleur indiquée (InVideo, Pictory, Lumen5 : logos non récupérables depuis le bac à sable) */
+const TOOLS = { synthesia: ['Synthesia', 'logo'], runway: ['Runway', 'logo'], capcut: ['CapCut', 'logo'], descript: ['Descript', 'logo'], heygen: ['HeyGen', 'logo'], pictory: ['Pictory', '#F2994A'], invideo: ['InVideo', '#E84393'], lumen5: ['Lumen5', '#19A974'] };
 const ORDER = ['synthesia', 'runway', 'capcut', 'descript', 'heygen', 'pictory', 'invideo', 'lumen5'];
-const ROW_Y = i => 640 + i * 108, BADGE = 84;
-/* pastille d'outil (initiale) — les vrais logos remplaceront ces pastilles (voir SCRIPT.md) */
+const ROW_Y = i => 636 + i * 110, BADGE = 92;
+const INK = getComputedStyle(document.body).getPropertyValue('--fg').trim() || '#fff';
 function badge(parent, k, x, y, d = BADGE) {
-  const [n, c] = TOOLS[k]; const e = mk(parent, 'abs', `<span>${n[0]}</span>`); e.dataset.deco = ''; place(e, x, y, d, d);
-  e.style.cssText += `;border-radius:${d * .26}px;background:${c};display:flex;align-items:center;justify-content:center;font:900 ${d * .52}px/1 var(--font);color:#fff;box-shadow:0 10px 26px rgba(0,0,0,.4),inset 0 0 0 3px rgba(255,255,255,.18)`;
+  const [n, c] = TOOLS[k]; const e = mk(parent, 'abs', null); e.dataset.deco = ''; place(e, x, y, d, d);
+  e.style.cssText += `;border-radius:${d * .26}px;background:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 14px 30px rgba(0,0,0,.28),0 2px 6px rgba(0,0,0,.12)`;
+  if (c === 'logo') { const i = img(e, `assets/logos/${k}.png`); i.style.cssText += `;width:${d * .66}px;height:${d * .66}px;object-fit:contain`; }
+  else { const s = mk(e, null, n[0]); s.style.cssText = `font:900 ${d * .56}px/1 var(--font);color:${c};letter-spacing:-.04em`; }
   return e;
 }
-/* colonne des outils, à gauche */
+/* colonne des outils, à gauche : carré blanc + nom, sans encart */
 function toolCol(root, tIn, used = ORDER) {
-  const rows = ORDER.map((k, i) => { const r = mk(root, 'abs', null); r.dataset.deco = ''; place(r, 60, ROW_Y(i) - 8, 316, 100); r.style.cssText += ';border-radius:24px;background:rgba(255,255,255,.05)';
-    const b = badge(root, k, 70, ROW_Y(i)); const t = txt(root, 'mtool', TOOLS[k][0], 172, ROW_Y(i), 200, BADGE); t.style.cssText += ';display:flex;align-items:center;font:800 34px/1 var(--font);color:#fff;letter-spacing:-.02em';
-    return { k, r, b, t, on: used.includes(k) }; });
-  return (t, hot) => rows.forEach(({ k, r, b, t: tx, on }, i) => { const p = P(t, tIn + i * .06, .4), h = hot === k ? 1 : 0;
-    [r, b, tx].forEach(e => put(e, { y: (1 - eoBack(p)) * 90, s: e === b ? 1 + .12 * h : 1, op: cl(p * 3) * (on ? 1 : .35) }));
-    r.style.background = h ? 'rgba(255,217,59,.22)' : 'rgba(255,255,255,.05)'; r.style.outline = h ? '3px solid var(--yellow)' : 'none'; });
+  const rows = ORDER.map((k, i) => { const b = badge(root, k, 280, ROW_Y(i)); const t = txt(root, 'mtool', TOOLS[k][0], 84, ROW_Y(i), 180, BADGE);
+    t.style.cssText += `;display:flex;align-items:center;justify-content:flex-end;font:800 32px/1 var(--font);color:var(--fg);letter-spacing:-.02em`; return { k, b, t, on: used.includes(k) }; });
+  return (t, hot) => rows.forEach(({ k, b, t: tx, on }, i) => { const p = P(t, tIn + i * .06, .4), h = hot === k ? 1 : 0;
+    put(b, { y: (1 - eoBack(p)) * 90, s: 1 + .14 * h, op: cl(p * 3) * (on ? 1 : .3) }); put(tx, { y: (1 - eoBack(p)) * 90, x: -10 * h, op: cl(p * 3) * (on ? 1 : .3) });
+    b.style.outline = h ? '6px solid var(--yellow)' : 'none'; b.style.outlineOffset = '3px'; });
 }
-/* grille de cases, à droite : chaque case = un besoin + un emplacement pour le logo */
+/* grille de cases blanches, à droite : intitulé en haut, emplacement du logo, nom de l'outil sous le logo (tout dans la case) */
 function matchGrid(root, items, opt = {}) {
-  const W = 255, H = opt.h || 260, G = 20, X0 = 400, Y0 = 640, red = !!opt.red;
+  const red = !!opt.red, W = 255, H = red ? 404 : 288, G = 16, X0 = 402, Y0 = 636;
   return items.map((it, i) => { const x = X0 + (i % 2) * (W + G), y = Y0 + Math.floor(i / 2) * (H + G);
-    const c = mk(root, 'abs', null); c.dataset.deco = ''; place(c, x, y, W, H); c.style.cssText += `;border-radius:26px;background:rgba(255,255,255,.07);border:3px solid ${red ? 'rgba(229,56,59,.65)' : 'rgba(255,255,255,.16)'}`;
-    const lb = txt(root, 'mlab', it.label, x + 16, y + 18, W - 32, 84); lb.style.cssText += `;display:flex;align-items:flex-start;justify-content:center;text-align:center;font:800 ${it.fs || 34}px/1.08 var(--font);color:#fff;letter-spacing:-.02em`;
-    const slot = mk(root, 'abs', null); slot.dataset.deco = ''; const sx = x + W / 2 - 52, sy = y + (red ? 150 : 112); place(slot, sx, sy, 104, 104); slot.style.cssText += ';border-radius:28px;border:4px dashed rgba(255,255,255,.28)';
-    const nm = txt(root, 'mname', TOOLS[it.tool][0], x + 10, sy + 116, W - 20, 36); nm.style.cssText += `;display:flex;justify-content:center;font:800 28px/36px var(--font);color:${red ? '#FF8A8C' : 'var(--yellow)'}`;
-    const fly = badge(root, it.tool, 0, 0, 104); fly.style.zIndex = 30;
-    const x0 = 70 + BADGE / 2 - 52, y0 = ROW_Y(ORDER.indexOf(it.tool)) + BADGE / 2 - 52;
-    let flag = null; if (red) { flag = mk(root, 'abs', '<svg viewBox="0 0 48 48" width="100%" height="100%"><path d="M14 14l20 20M34 14L14 34" stroke="#fff" stroke-width="7" stroke-linecap="round"/></svg>'); flag.dataset.deco = ''; place(flag, sx + 74, sy - 22, 52, 52); flag.style.cssText += ';border-radius:50%;background:var(--red);padding:8px;z-index:31'; }
-    return { c, lb, slot, nm, fly, flag, x0, y0, sx, sy, it,
-      upd(t, out = 0) { const pin = P(t, it.tq, .4), pf = P(t, it.tt, .5), land = pf >= 1;
+    const c = mk(root, 'abs', null); c.dataset.deco = ''; c.dataset.box = ''; place(c, x, y, W, H);
+    c.style.cssText += `;border-radius:28px;background:#fff;box-shadow:0 18px 40px rgba(0,0,0,.30),0 3px 8px rgba(0,0,0,.12);border:5px solid ${red ? 'var(--red)' : '#fff'}`;
+    const lb = txt(root, 'mlab', it.label, x + 18, y + 18, W - 36, 74); lb.style.cssText += `;display:flex;align-items:center;justify-content:center;text-align:center;font:900 ${it.fs || 32}px/1.06 var(--font);color:#0F1020;letter-spacing:-.02em`;
+    const D = 100, sx = x + W / 2 - D / 2, sy = y + (red ? 150 : 100);
+    const slot = mk(root, 'abs', null); slot.dataset.deco = ''; place(slot, sx, sy, D, D); slot.style.cssText += ';border-radius:26px;border:4px dashed #CFCDE0';
+    const nm = txt(root, 'mname', TOOLS[it.tool][0], x + 14, sy + D + 14, W - 28, 36); nm.style.cssText += `;display:flex;justify-content:center;align-items:center;font:900 28px/36px var(--font);color:${red ? 'var(--red)' : '#0E8F5F'}`;
+    const fly = badge(root, it.tool, 0, 0, D); fly.style.zIndex = 5; [c, lb, slot, nm].forEach(e => e.style.zIndex = 10);
+    const x0 = 280 + BADGE / 2 - D / 2, y0 = ROW_Y(ORDER.indexOf(it.tool)) + BADGE / 2 - D / 2;
+    let flag = null; if (red) { flag = mk(root, 'abs', '<svg viewBox="0 0 48 48" width="100%" height="100%"><path d="M14 14l20 20M34 14L14 34" stroke="#fff" stroke-width="7" stroke-linecap="round"/></svg>'); flag.dataset.deco = ''; place(flag, sx + D - 18, sy - 22, 48, 48); flag.style.cssText += ';border-radius:50%;background:var(--red);padding:8px;z-index:31;box-shadow:0 6px 14px rgba(0,0,0,.25)'; }
+    return { it, upd(t, out = 0) { const pin = P(t, it.tq, .4), pf = P(t, it.tt, .5), land = pf >= 1;
         [c, lb, slot].forEach(e => put(e, { y: (1 - eoBack(pin)) * 140 + Math.sin(t * 1.4 + i) * 3 * pin, s: .85 + .15 * eoBack(pin), op: cl(pin * 3) * (1 - out) }));
-        const k = io(pf), fx = lerp(x0, sx, k), fy = lerp(y0, sy, k) - Math.sin(Math.PI * pf) * 160, s = 1 + .35 * Math.sin(Math.PI * pf) + (land ? .08 * Math.sin(P(t, it.tt + .5, .3) * Math.PI) : 0);
+        const k = io(pf), fx = lerp(x0, sx, k), fy = lerp(y0, sy, eo(cl(pf * 1.7))), s = 1 + .12 * Math.sin(Math.PI * pf) + (land ? .08 * Math.sin(P(t, it.tt + .5, .3) * Math.PI) : 0);
         const shake = red && land ? Math.sin(t * 60) * 8 * (1 - P(t, it.tt + .5, .5)) : 0;
-        fly.style.transform = `translate(${fx + shake}px,${fy}px) scale(${s}) rotate(${(1 - k) * -14 * (pf > 0 && pf < 1 ? 1 : 0)}deg)`; fly.style.opacity = pf > 0 ? 1 - out : 0;
-        slot.style.borderColor = land ? 'transparent' : 'rgba(255,255,255,.28)';
-        c.style.borderColor = land ? (red ? 'var(--red)' : 'var(--green)') : (red ? 'rgba(229,56,59,.65)' : 'rgba(255,255,255,.16)'); c.style.background = land ? (red ? 'rgba(229,56,59,.16)' : 'rgba(25,169,116,.16)') : 'rgba(255,255,255,.07)';
-        put(nm, { y: (1 - eoBack(P(t, it.tt + .4, .35))) * 30, op: cl(P(t, it.tt + .4, .35) * 3) * (1 - out) });
+        fly.style.transform = `translate(${fx + shake}px,${fy + Math.sin(t * 1.4 + i) * 3 * pin}px) scale(${s})`; fly.style.opacity = pf > 0 ? 1 - out : 0; fly.style.zIndex = fx > x - 24 ? 30 : 5;
+        slot.style.opacity = land ? 0 : cl(pin * 3);
+        c.style.borderColor = red ? 'var(--red)' : (land ? 'var(--green)' : '#fff');
+        put(nm, { y: (1 - eoBack(P(t, it.tt + .4, .35))) * 24 + Math.sin(t * 1.4 + i) * 3 * pin, op: cl(P(t, it.tt + .4, .35) * 3) * (1 - out) });
         if (flag) put(flag, { s: .3 + .7 * eoBack(P(t, it.tt + .55, .35)), op: cl(P(t, it.tt + .55, .3) * 3) * (1 - out) });
       } };
   });
@@ -51,8 +55,8 @@ scene('hook', ['Quel outil prendre ?', 'Voilà le match', ...ORDER.map(k => TOOL
   const s1 = S(m, 's1'), D = dv(s1), tM = s1.start + D * .76;
   const lab = swap(root, 'lbl', [{ html: 'Quel outil prendre ?', a: s1.start + .05 }, { html: 'Voilà le <span class="hl" style="margin:0 .1em">match</span>', a: tM, upd: (e, t) => hlSet(e, P(t, tM + .3, .4)) }], 84, 304, 846, 150);
   const col = toolCol(root, s1.start + .15);
-  const qs = Array.from({ length: 6 }, (_, i) => { const e = mk(root, 'abs', '<span>?</span>'); e.dataset.deco = ''; place(e, 400 + (i % 2) * 275, 640 + Math.floor(i / 2) * 280, 255, 260);
-    e.style.cssText += ';border-radius:26px;background:rgba(255,255,255,.07);border:3px dashed rgba(255,255,255,.22);display:flex;align-items:center;justify-content:center;font:900 120px/1 var(--font);color:rgba(255,255,255,.35)'; return e; });
+  const qs = Array.from({ length: 6 }, (_, i) => { const e = mk(root, 'abs', '<span>?</span>'); e.dataset.deco = ''; place(e, 402 + (i % 2) * 271, 636 + Math.floor(i / 2) * 304, 255, 288);
+    e.style.cssText += ';border-radius:28px;background:#fff;box-shadow:0 18px 40px rgba(0,0,0,.30);display:flex;align-items:center;justify-content:center;font:900 120px/1 var(--font);color:#D9D6EC'; return e; });
   scrim(root, 'mid');
   ev('whoosh', m.start + .15, { dur: .5, up: true }); ORDER.forEach((_, i) => ev('tick', s1.start + .15 + i * .06, { f: 1500 + i * 90 })); qs.forEach((_, i) => ev('pop', s1.start + D * .35 + i * .1)); ev('ding', tM + .2, { f: 1568 });
   return t => { lab(t); col(t, ORDER[Math.floor(t * 3) % 8]);
