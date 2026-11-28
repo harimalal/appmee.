@@ -4,8 +4,8 @@
 <style>
 :root{--ink:#0F1020;--muted:#6A6B80;--yellow:#FFD93B;--violet:#6C5CE7;--red:#E5383B;--font:'Inter Display','Inter','Helvetica Neue',Arial,sans-serif;--mono:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace}
 *{box-sizing:border-box;margin:0;padding:0}
-html,body{width:1080px;height:1920px;overflow:hidden;background:#0F0C09}
-#c{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:var(--font);color:var(--ink);background:radial-gradient(900px 520px at 50% 108%,rgba(214,165,72,.30),rgba(214,165,72,0) 70%),linear-gradient(180deg,#16120E 0%,#0F0C09 55%,#1A140C 100%)}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#EFE3D3}
+#c{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:var(--font);color:var(--ink);background:radial-gradient(700px 560px at 12% 30%,rgba(255,170,120,.30),rgba(255,170,120,0) 70%),radial-gradient(800px 600px at 95% 85%,rgba(255,196,150,.32),rgba(255,196,150,0) 70%),linear-gradient(170deg,#F3EBDF 0%,#EFE3D3 55%,#EADCC8 100%)}
 .circ,.circ2{display:none}
 .abs{position:absolute}
 .circ{left:470px;top:-230px;width:980px;height:980px;border-radius:50%;background:rgba(108,92,231,.16)}
@@ -18,17 +18,20 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#0F0C09}
 .sl{position:absolute;width:400px;height:408px;border-radius:22px;overflow:hidden;background:#fff;box-shadow:0 28px 60px rgba(30,20,80,.38),0 6px 14px rgba(30,20,80,.22);transform-style:preserve-3d}
 .sl img{display:block;width:100%;height:100%;object-fit:cover}
 .sl.hero{box-shadow:0 60px 110px rgba(30,20,80,.55),0 10px 24px rgba(30,20,80,.3);border:6px solid #fff}
-.ttl{left:30px;top:262px;width:1020px;text-align:center;font:900 168px/.98 var(--font);letter-spacing:-.045em;z-index:7;color:#fff;text-shadow:0 12px 44px rgba(0,0,0,.6)}
-.hl{color:var(--yellow);text-shadow:0 0 50px rgba(255,217,59,.35),0 12px 44px rgba(0,0,0,.6)}
-.pill{left:50%;top:1556px;transform:translateX(-50%);height:104px;padding:0 44px;border-radius:999px;background:#fff;color:var(--ink);display:flex;align-items:center;gap:16px;font:900 44px/1 var(--font);letter-spacing:-.02em;z-index:7;white-space:nowrap;box-shadow:0 18px 40px rgba(15,16,32,.4)}
+.ttl{left:30px;top:262px;width:1020px;text-align:center;font:900 168px/.98 var(--font);letter-spacing:-.045em;z-index:7;color:#141413;text-shadow:none}
+.hl{color:#141413;text-shadow:none;background-image:linear-gradient(var(--yellow),var(--yellow));background-repeat:no-repeat;background-position:0 88%;background-size:100% .42em;padding:0 .06em}
+.pill{left:50%;top:1556px;transform:translateX(-50%);height:104px;padding:0 44px;border-radius:999px;background:#141413;color:#fff;display:flex;align-items:center;gap:16px;font:900 44px/1 var(--font);letter-spacing:-.02em;z-index:7;white-space:nowrap;box-shadow:0 18px 40px rgba(15,16,32,.4)}
 .pill b{color:var(--yellow);font-weight:900}
-.topfade{left:0;top:560px;width:1080px;height:220px;background:linear-gradient(#100D0A,rgba(16,13,10,0));z-index:3;pointer-events:none}
-.fade{left:0;top:1380px;width:1080px;height:300px;background:linear-gradient(rgba(16,13,10,0),rgba(16,13,10,.85) 70%);z-index:5;pointer-events:none}
+.topfade{left:0;top:560px;width:1080px;height:220px;background:linear-gradient(#F0E5D7,rgba(240,229,215,0));z-index:3;pointer-events:none}
+.fade{left:0;top:1380px;width:1080px;height:300px;background:linear-gradient(rgba(236,224,208,0),rgba(236,224,208,.85) 70%);z-index:5;pointer-events:none}
 .dbg{position:absolute;border:3px dashed rgba(255,0,120,.8);pointer-events:none;z-index:9}
+.gl{left:-200px;top:-300px;width:900px;height:2600px;transform:rotate(18deg);background:linear-gradient(90deg,rgba(255,255,255,0) 0%,rgba(255,255,255,.25) 30%,rgba(255,255,255,.85) 48%,rgba(255,255,255,.85) 50%,rgba(150,115,80,.12) 52%,rgba(255,255,255,.22) 62%,rgba(255,255,255,0) 100%);z-index:1;pointer-events:none}
+.sl{box-shadow:0 28px 60px rgba(80,50,20,.28),0 6px 14px rgba(80,50,20,.16)!important}
+.topfade{display:none}
 </style></head><body>
 <div id="c">
   <div class="abs circ"></div><div class="abs circ2"></div>
-  <div class="abs brand">REFLEX<i class="dot"></i>IA</div>
+  <div class="abs gl"></div><div class="abs brand">REFLEX<i class="dot"></i>IA</div>
   <div class="clip3d"><div class="stage3d"><div class="wall" id="wall"></div></div></div>
   <div class="abs topfade"></div>
   <div class="abs fade"></div>

@@ -28,7 +28,7 @@ function matchGrid(root, items, opt = {}) {
   const red = !!opt.red, W = 255, H = red ? 404 : 288, G = 16, X0 = 402, Y0 = 636;
   return items.map((it, i) => { const x = X0 + (i % 2) * (W + G), y = Y0 + Math.floor(i / 2) * (H + G);
     const c = mk(root, 'abs', null); c.dataset.deco = ''; c.dataset.box = ''; place(c, x, y, W, H);
-    c.style.cssText += `;border-radius:28px;background:#fff;box-shadow:0 18px 40px rgba(0,0,0,.30),0 3px 8px rgba(0,0,0,.12);border:5px solid ${red ? 'var(--red)' : '#fff'}`;
+    c.style.cssText += `;border-radius:28px;background:#fff;box-shadow:0 18px 40px rgba(60,35,15,.22),0 3px 8px rgba(60,35,15,.10),0 0 0 2px rgba(120,90,60,.14);border:5px solid ${red ? 'var(--red)' : '#fff'}`;
     const lb = txt(root, 'mlab', it.label, x + 18, y + 18, W - 36, 74); lb.style.cssText += `;display:flex;align-items:center;justify-content:center;text-align:center;font:900 ${it.fs || 32}px/1.06 var(--font);color:#0F1020;letter-spacing:-.02em`;
     const D = 100, sx = x + W / 2 - D / 2, sy = y + (red ? 150 : 100);
     const slot = mk(root, 'abs', null); slot.dataset.deco = ''; place(slot, sx, sy, D, D); slot.style.cssText += ';border-radius:26px;border:4px dashed #CFCDE0';
@@ -56,7 +56,7 @@ scene('hook', ['Quel outil prendre ?', 'Voilà le match', ...ORDER.map(k => TOOL
   const lab = swap(root, 'lbl', [{ html: 'Quel outil prendre ?', a: s1.start + .05 }, { html: 'Voilà le <span class="hl" style="margin:0 .1em">match</span>', a: tM, upd: (e, t) => hlSet(e, P(t, tM + .3, .4)) }], 84, 304, 846, 150);
   const col = toolCol(root, s1.start + .15);
   const qs = Array.from({ length: 6 }, (_, i) => { const e = mk(root, 'abs', '<span>?</span>'); e.dataset.deco = ''; place(e, 402 + (i % 2) * 271, 636 + Math.floor(i / 2) * 304, 255, 288);
-    e.style.cssText += ';border-radius:28px;background:#fff;box-shadow:0 18px 40px rgba(0,0,0,.30);display:flex;align-items:center;justify-content:center;font:900 120px/1 var(--font);color:#D9D6EC'; return e; });
+    e.style.cssText += ';border-radius:28px;background:#fff;box-shadow:0 18px 40px rgba(60,35,15,.22),0 0 0 2px rgba(120,90,60,.14);display:flex;align-items:center;justify-content:center;font:900 120px/1 var(--font);color:#D9D6EC'; return e; });
   scrim(root, 'mid');
   ev('whoosh', m.start + .15, { dur: .5, up: true }); ORDER.forEach((_, i) => ev('tick', s1.start + .15 + i * .06, { f: 1500 + i * 90 })); qs.forEach((_, i) => ev('pop', s1.start + D * .35 + i * .1)); ev('ding', tM + .2, { f: 1568 });
   return t => { lab(t); col(t, ORDER[Math.floor(t * 3) % 8]);

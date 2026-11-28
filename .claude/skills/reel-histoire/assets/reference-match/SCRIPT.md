@@ -1,6 +1,15 @@
-# SCRIPT — Reel n°11 « Le match » (quel outil vidéo IA prendre) — v2
+# SCRIPT — Reel n°11 « Le match » (quel outil vidéo IA prendre) — v3
 
-## v2 (retour de Hari, 28/11/2026)
+## v3 (retour de Hari, 28/11/2026) : fond clair + reflet verre lent
+« Fais-moi la version avec le fond clair, et toujours reflet façon verre qui se déplace lentement » (portée choisie : le n°11 et sa couverture).
+- Fond par défaut `creme` (beige pêche, halos orangés) ; reflet verre : bande large douce + filet brillant + liseré légèrement plus sombre, **un passage toutes les 12 s sur le temps global** (continu d'une scène à l'autre), derrière les cases et les textes.
+- Cases blanches avec ombre chaude + fin liseré beige pour ressortir sur le clair.
+- Couverture claire : « Le » en encre, « match » en encre sur bande jaune, mur 3D des images du rendu clair, reflet verre figé, pastille encre.
+- Voix inchangée (0 requête). 45,2 s · −14,1 LUFS · 0 image figée · `qa.cjs` vert · 0 chevauchement · 0 texte hors case.
+- La version sombre dorée (v2) se rend avec `?bg=scene` / `REEL_BG = 'scene'`.
+
+
+## v2 (retour de Hari, 28/11/2026) — fond sombre doré, remplacé en v3 par le clair
 « Utilise vraiment les logos des outils, évite les chevauchements de texte et les encarts, mets un contraste blanc sur les cases, teste ces fonds (2 maquettes) — ou dis-moi ce qui rend le mieux. »
 - **Logos réels** : CapCut (paquet npm `@lobehub/icons-static-svg`), Descript et Runway (`@iconify-json/logos`), Synthesia et HeyGen (logos déjà au dépôt, HeyGen en 48 px donc un peu doux). **InVideo, Pictory, Lumen5 : initiale en couleur dans un carré blanc** (aucune source accessible : sites, favicons Google et GitHub bloqués depuis le bac à sable ; l'outil ElevenLabs qui les récupère est refusé automatiquement). À remplacer dès qu'on a les fichiers.
 - **Cases blanches** à ombre nette (intitulé encre, nom de l'outil vert, ou rouge pour les pièges), **colonne sans encart** : nom à gauche, carré blanc du logo à droite.
