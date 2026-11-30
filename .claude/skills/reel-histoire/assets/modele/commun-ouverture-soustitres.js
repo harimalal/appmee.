@@ -44,6 +44,7 @@ const subAccent = id => { const o = ORIG[id] || ORIG.intro; const m = /rgba?\((\
 /* --- ouverture : la couverture découpée en calques (image 0 = la couverture), puis tout bouge : zoom avant (fond plus lent),
        logos ou bulles qui rebondissent l'un après l'autre et flottent, la pastille monte au centre, le bloc du bas se lève pour laisser
        la place aux sous-titres, et zoom « punch » vers la scène suivante --- */
+const fblur = (e, b) => { e.style.filter = b > .05 ? `blur(${b.toFixed(2)}px)` : 'none'; };
 function introCover(root, m) {
   const t0 = m.start, E = m.end - m.start;
   const lay = (parent, L) => { const d = mk(parent, 'abs', null); d.dataset.deco = ''; d.dataset.bleed = ''; place(d, L.x, L.y, L.w, L.h); const i = img(d, `assets/layers/${L.k}.png`); i.style.cssText += ';display:block;width:100%;height:100%';
@@ -64,11 +65,14 @@ function introCover(root, m) {
     const kk = OUV.kick * Math.sin(Math.PI * P(t, tL, .35));   /* à-coup de zoom au départ */
     bg.style.transform = `scale(${1 + OUV.bgZoom * z + kk + OUV.punchBg * punch})`;
     fg.style.transform = `scale(${(1 + OUV.fgZoom * z + kk * 1.4) * (1 + OUV.punchFg * punch)})`; fg.style.opacity = 1 - punch;
-    TT.forEach(e => { const p = P(t, t0 + .22, .5); e.style.transform = `scale(${1 + .07 * Math.sin(Math.PI * p)}) translateY(${Math.sin(t * 1.6) * 5 * cl((t - t0) * 2)}px)`; });
+    /* flou de mouvement (retour de Hari, 30/11) : les textes et les éléments se floutent pendant qu'ils bougent vite, comme les images */
+    const kb = 2.4 * Math.abs(Math.sin(Math.PI * P(t, tL, .35)));
+    fblur(bg, kb * .6 + 7 * punch); fblur(fg, kb + 12 * punch); BR.forEach(e => fblur(e, 12 * punch));
+    TT.forEach(e => { const p = P(t, t0 + .22, .5); e.style.transform = `scale(${1 + .07 * Math.sin(Math.PI * p)}) translateY(${Math.sin(t * 1.6) * 5 * cl((t - t0) * 2)}px)`; fblur(e, 4 * Math.sin(Math.PI * p)); });
     const lift = -LIFT * eo(P(t, tL, .6)), fl = cl((t - tL) * 2);
     IT.forEach(({ e }, i) => { const p = P(t, tIt[i], .45);
-      e.style.transform = `translate(${Math.cos(t * 1.7 + i * 1.3) * 6 * fl}px,${lift + Math.sin(t * 2.1 + i * 1.1) * 10 * fl}px) rotate(${OUV.popRot * Math.sin(Math.PI * p) * (i % 2 ? -1 : 1) + Math.sin(t * 1.4 + i) * 1.5 * fl}deg) scale(${1 + OUV.pop * Math.sin(Math.PI * p)})`; });
-    TG.forEach(({ e }) => { const p = P(t, tTg, .6); e.style.transform = `translateY(${lift}px) rotate(${8 * Math.sin(Math.PI * 2 * p) * (1 - p)}deg) scale(${1 + .1 * Math.sin(Math.PI * p)})`; });
-    PL.forEach(({ L, e }) => { const p = eoBack(P(t, tPl, .55)), dy = (OUV.pillY - (L.cy || OUV.pillY)) * p; e.style.transform = `translateY(${dy + Math.sin(t * 1.9) * 6 * cl((t - tPl - .5) * 2)}px) scale(${1 + .08 * Math.sin(Math.PI * P(t, tPl + .4, .4))})`; });
+      e.style.transform = `translate(${Math.cos(t * 1.7 + i * 1.3) * 6 * fl}px,${lift + Math.sin(t * 2.1 + i * 1.1) * 10 * fl}px) rotate(${OUV.popRot * Math.sin(Math.PI * p) * (i % 2 ? -1 : 1) + Math.sin(t * 1.4 + i) * 1.5 * fl}deg) scale(${1 + OUV.pop * Math.sin(Math.PI * p)})`; fblur(e, 3.5 * Math.sin(Math.PI * p)); });
+    TG.forEach(({ e }) => { const p = P(t, tTg, .6); e.style.transform = `translateY(${lift}px) rotate(${8 * Math.sin(Math.PI * 2 * p) * (1 - p)}deg) scale(${1 + .1 * Math.sin(Math.PI * p)})`; fblur(e, 3 * Math.sin(Math.PI * p)); });
+    PL.forEach(({ L, e }) => { const p = eoBack(P(t, tPl, .55)), dy = (OUV.pillY - (L.cy || OUV.pillY)) * p; e.style.transform = `translateY(${dy + Math.sin(t * 1.9) * 6 * cl((t - tPl - .5) * 2)}px) scale(${1 + .08 * Math.sin(Math.PI * P(t, tPl + .4, .4))})`; fblur(e, 6 * Math.sin(Math.PI * P(t, tPl, .55))); });
   };
 }
