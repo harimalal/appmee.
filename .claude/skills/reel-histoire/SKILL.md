@@ -14,6 +14,26 @@ Trois verrous tiennent l'ensemble :
 - **Aucune donnée inventée** : chaque nombre vient d'une fiche de faits sourcée ; « objectif » n'est jamais écrit comme un « résultat » ; aucun gain non mesuré.
 - **Tout est calculé, rien n'est généré** : pas d'image ni de vidéo générée ; chaque scène est une page HTML qui redessine l'état exact à l'instant `t`, rendue image par image puis encodée avec ffmpeg. Un retour se corrige à l'image près et tout se rejoue.
 
+## Standard Reflex IA — obligatoire sur chaque reel, sans exception (validé par Hari le 30/11/2026)
+Référence : reels n°13 à 17 (« C'est excellent… pour toutes les prochaines, sans faute »). Chaque point est vérifié avant livraison ; `node standard.cjs .` doit être vert.
+
+| # | Point | Comment | Contrôle |
+|---|---|---|---|
+| 1 | **Couverture photo** | photo de fond (Unsplash, licence notée dans `SCRIPT.md`), gros titre au mot surligné jaune, logos réels ou vraies images, pastille. L'image 0 de la vidéo = la couverture | planche à t = 0 |
+| 2 | **Ouverture jamais figée** | `node layers.cjs .` découpe `cover.html` en calques → `scene('intro', [], introCover)`. Dès 0,15 s : zoom avant **incisif** (à-coup puis poussée, fond plus lent que l'avant-plan), logos ou bulles qui rebondissent puis flottent, pastille qui monte, bloc du bas qui se lève, zoom « punch » vers la suite. Réglages dans `OUV` | `standard.cjs` (≥ 5 éléments animés dans la 1re seconde) + `freezedetect=n=0.001:d=0.5` sur 3 s = 0 |
+| 3 | **Captures réelles sur quasiment chaque slide** | vraies pages (sites officiels, recherches, outils), vrais reels qui tournent, vraies couvertures : Playwright, 1280 × 2400, `fr-FR`. Écran recréé **seulement** si aucune capture n'est possible, marqué « Reconstitution » | `standard.cjs` (≥ 60 % des scènes ; viser 80 %) |
+| 4 | **Écrans qui travaillent** (niveau du n°17) | à la place des cartes de texte : défilement, zoom caméra sur la capture, curseur et clics, surlignage et coches, frappe en direct, barre d'état qui tourne puis coche, compteurs, progression, extraits qui tournent. **Jamais de code ni de terminal** ; les demandes en français | planche relue |
+| 5 | **Résultat réel au début ET à la fin** | plusieurs exemples réels (reels, pages, chiffres sourcés) | planche relue |
+| 6 | **Sous-titres** | bas de l'écran (bande y ≈ 1552–1656), **une ligne**, groupes de 2 à 4 mots qui défilent, **mot dit surligné de la couleur de la scène**, bande sombre ; masqués 0,4 s pendant la poussée entre scènes | `standard.cjs` (≥ 80 % des phrases) |
+| 7 | **Le reste des règles** | accroche-problème → contexte → solution → appel à l'action ; fond pastel jusqu'en haut ; un texte à la fois, aucun chevauchement ; ≤ 90 s ; tutoriel = ressource à copier-coller avec avant/après | `qa.cjs`, `overlap`, `fit` |
+
+Code prêt à l'emploi :
+- `assets/modele/commun-ouverture-soustitres.js` : sous-titres et `introCover` ;
+- `assets/modele/layers.cjs` ;
+- `assets/modele/standard.cjs` ;
+- `assets/modele/story.template.html` : `window.__subs(t)` est déjà branché ;
+- `assets/reference-ecrans-qui-operent/` : `briques.js` (`ccBar`, `win`, `shot`, `mark`, `tick`, `vid`…), le n°17 complet et son README.
+
 ## Prérequis
 - Node + Playwright (Chromium) et ffmpeg : vérifier au début (`NODE_PATH=$(npm root -g) node -e "require('playwright')"`, `ffmpeg -version`). Python 3.
 - Voix et transcription : API Google Gemini (`GOOGLE_API_KEY` en variable d'environnement, **jamais écrite ni affichée**). Sans clé : demander à l'utilisateur de l'ajouter à l'environnement ; ne rien simuler.
@@ -78,6 +98,7 @@ Format : `BRIEF.md` dans le dossier du reel (modèle : `<skill>/assets/brief-mod
 | Implémentation de référence 18 : tutoriel tendance « monter ses reels avec Claude Code » (reel n°17). **Retours de Hari (30/11)** : (1) **jamais de code ni de terminal à l'écran** — tout se demande en langage naturel, chaque étape = la demande tapée en français ; (2) **montrer l'outil en train d'opérer** (« ce qu'on attend ») : des écrans qui travaillent, pas des bulles de chat (jugées « vraiment basiques ») — vraies captures Playwright (recherche YouTube qui défile avec curseur, clic et surlignages ; page officielle zoomée et surlignée avec coches) + écrans reconstitués marqués « Reconstitution » (document qui s'écrit avec curseur, timeline de montage dont les pistes se remplissent, rendu en %), barre « Claude Code » avec état qui tourne puis coche verte ; (3) **toujours montrer le résultat réel au début ET à la fin, avec plusieurs exemples** (vrais reels qui tournent, mur des couvertures) ; (4) ne pas obliger à nommer l'outil de veille (dire « tendances, concurrents, vidéos qui surperforment ») ; (5) outils listés après les étapes, avec coûts vérifiés ; (6) textes plus gros ; (7) reel « système » → CTA « Commente « système » » + protocole à copier-coller (étape 0 « poser le système » + une demande par étape + avant/après) | `reflex-ia/CONTENT/2026-11-30_reel-claude-code-montage/` |
 | **Règle de Hari (30/11) : l'ouverture n'est jamais une image fixe.** L'image 0 = la couverture (miniature), reconstruite en calques HTML dans la scène `intro` (pas une PNG plate). Dès 0,15 s : zoom avant continu (fond plus lent que l'avant-plan), logos qui jaillissent du logo principal et se placent en orbite, cartes de reels qui se mettent à jouer, titre et pastille qui rebondissent ; vers 1,9 s, zoom « punch » vers la scène suivante. Contrôle : `freezedetect=n=0.001:d=0.5` sur les 3 premières secondes = 0 | `reflex-ia/CONTENT/2026-11-30_reel-claude-code-montage/` (scène `intro` de `scenes17.js`) |
 | **Règle de Hari (30/11) : sous-titres sur tous les reels.** En bas, au tiers inférieur (bande y ≈ 1552–1656, sous la zone sûre du contenu), sur **une seule ligne** : groupes de 2 à 4 mots qui défilent (coupés à la ponctuation, au changement de phrase ou au-delà de 780 px), sur une bande sombre arrondie ; **le mot dit est surligné de la couleur de la scène** (couleur d'accent `ORIG[scène][1]`). Calés sur les mots de la voix (`TL.scenes[].sent[].words`). Module commun `/* ===== commun (30/11` (sous-titres + `introCover`, l'ouverture en calques découpés depuis `cover.html` par `layers.cjs`), appelé par `window.__subs(t)` à la fin de `__setTime`. Sur la couverture, la pastille et le bloc du bas s'écartent pour laisser la place aux sous-titres | `reflex-ia/CONTENT/2026-11-30_reel-*/scenes13-17.js` |
+| **Standard validé par Hari le 30/11/2026 : reels n°13 à 17** (« C'est excellent ») : couverture photo, ouverture animée en calques, écrans qui travaillent, captures réelles, sous-titres. Voir la section « Standard Reflex IA — obligatoire » en tête | `reflex-ia/CONTENT/REELS_INSTAGRAM/reel-instagram-reflexia-13…17.mp4` |
 | Capturer des éléments réels d'une page (tableau large, grille de cartes) | `<skill>/assets/capture-elements.cjs` |
 | Capturer de vraies pages d'un site construit en local pour un défilé (script paramétré) | `<skill>/assets/capture-pages.cjs` |
 
@@ -85,7 +106,7 @@ Format : `BRIEF.md` dans le dossier du reel (modèle : `<skill>/assets/brief-mod
 1. Lire **toute** la source du travail (artefact, playbook, journal, étude) → fiche de faits sourcée, puis tri « établi par la source / apporté par l'utilisateur » et ossature de l'histoire (`references/source-vers-storyline.md`).
 2. **Porte de validation** : `BRIEF.md` + `couverture.png` montrés à l'utilisateur ; attendre son accord.
 3. Écrire `story.json` (récit, voix, légendes) → voix → plan de montage → scènes `story.html`.
-4. Contrôle (`qa.cjs` vert) → son → rendu → mixage → vérifications finales.
+4. **Captures réelles d'abord** (Playwright) → couverture → `node layers.cjs .` → scènes (module commun + briques). Contrôle : `qa.cjs` vert **et `standard.cjs` vert** → son → rendu → mixage → vérifications finales (−14 LUFS, `freezedetect` d = 1,5 s sur tout le reel, d = 0,5 s sur les 3 premières secondes).
 5. `SCRIPT.md` (texte lu, source de chaque nombre, limites) → livraison → cockpit (skill `cockpit`) ; commit seulement si demandé.
 
 Ce que ce skill ne fait pas : écouter le son, voir l'app Instagram, publier, commiter sans demande, générer des images ou des vidéos. Détails et pièges dans `references/production.md`.

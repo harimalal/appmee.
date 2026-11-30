@@ -1,0 +1,181 @@
+{
+ "_note": "Reel n°17 v2 « Mes reels, montés par Claude Code » : tendance n°1 de novembre 2026. Retour de Hari : pas de code à l'écran ; tout se fait en langage naturel (recherche des sujets via vidIQ, recherche web pour le fond, script problème → contexte → solution → appel à l'action, montage, retouche). Résultats réels montrés au début et à la fin.",
+ "model": "gemini-3.1-flash-tts-preview",
+ "voice": "Charon",
+ "asr_model": "gemini-3.5-flash",
+ "gap_sentence": 0.08,
+ "gap_scene": 0.5,
+ "lead": 0.2,
+ "tail": 0.35,
+ "nombres_autorises": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "16",
+  "20"
+ ],
+ "cta_contient": "Commente",
+ "max_mots_visibles": 60,
+ "tempo": 1.16,
+ "scenes": [
+  {
+   "id": "intro",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s1",
+     "voice": "Ce reel, c'est Claude Code qui l'a monté. Et je ne lui ai parlé qu'en français.",
+     "cap": "Ce reel, c'est Claude Code qui l'a monté. Et je ne lui ai parlé qu'en français."
+    }
+   ]
+  },
+  {
+   "id": "probleme",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s2",
+     "voice": "Un reel qui marche, c'est un bon sujet, des faits justes, un script qui accroche, et un montage propre. Seul, ça prend des heures.",
+     "cap": "Un reel qui marche, c'est un bon sujet, des faits justes, un script qui accroche, et un montage propre. Seul, ça prend des heures."
+    },
+    {
+     "id": "s3",
+     "voice": "Avec Claude Code, tu demandes chaque étape, avec tes mots.",
+     "cap": "Avec Claude Code, tu demandes chaque étape, avec tes mots.",
+     "hold": 0.4
+    }
+   ]
+  },
+  {
+   "id": "sujet",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s4",
+     "voice": "Étape un : le sujet. « Cherche les tendances, ce que font les concurrents, et les vidéos qui surperforment. » Il te ramène celles qui font bien plus de vues que d'habitude.",
+     "cap": "Étape un : le sujet. « Cherche les tendances, ce que font les concurrents, et les vidéos qui surperforment. » Il te ramène celles qui font bien plus de vues que d'habitude.",
+     "hold": 0.5
+    }
+   ]
+  },
+  {
+   "id": "fond",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s5",
+     "voice": "Étape deux : le fond. « Vérifie chaque fait sur les sites officiels. » Il lit les pages, et écarte ce qui n'est pas sûr.",
+     "cap": "Étape deux : le fond. « Vérifie chaque fait sur les sites officiels. » Il lit les pages, et écarte ce qui n'est pas sûr.",
+     "hold": 0.5
+    }
+   ]
+  },
+  {
+   "id": "script",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s6",
+     "voice": "Étape trois : le script. « Écris-le en quatre temps : problème, contexte, solution, appel à l'action. »",
+     "cap": "Étape trois : le script. « Écris-le en quatre temps : problème, contexte, solution, appel à l'action. »",
+     "hold": 0.6
+    }
+   ]
+  },
+  {
+   "id": "montage",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s7",
+     "voice": "Étape quatre : le montage. « Monte la vidéo, avec la voix, les animations et les sons. » Et le reel sort.",
+     "cap": "Étape quatre : le montage. « Monte la vidéo, avec la voix, les animations et les sons. » Et le reel sort.",
+     "hold": 0.6
+    }
+   ]
+  },
+  {
+   "id": "retouche",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s8",
+     "voice": "Étape cinq : la retouche. Tu regardes le résultat, et tu corriges en une seule phrase.",
+     "cap": "Étape cinq : la retouche. Tu regardes le résultat, et tu corriges en une seule phrase.",
+     "hold": 1.2
+    }
+   ]
+  },
+  {
+   "id": "outils",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s11",
+     "voice": "Côté outils, presque tout est gratuit. Claude Code est inclus dès l'abonnement Pro, à vingt dollars par mois. La voix passe par l'API de Google, payée à l'usage. Pour l'animation, le texte et les transitions : une simple page web. Les images : des photos libres et des logos open source. Et FFmpeg assemble le son et la vidéo.",
+     "cap": "Côté outils, presque tout est gratuit. Claude Code est inclus dès l'abonnement Pro, à vingt dollars par mois. La voix passe par l'API de Google, payée à l'usage. Pour l'animation, le texte et les transitions : une simple page web. Les images : des photos libres et des logos open source. Et FFmpeg assemble le son et la vidéo.",
+     "hold": 0.6
+    }
+   ]
+  },
+  {
+   "id": "resultat",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s9",
+     "voice": "Résultat : seize reels en cinq jours, tous faits comme ça.",
+     "cap": "Résultat : seize reels en cinq jours, tous faits comme ça.",
+     "hold": 0.8
+    }
+   ]
+  },
+  {
+   "id": "ressource",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s10",
+     "voice": "Tu l'as vu : ce n'est pas une astuce, c'est un vrai système, réglé une fois.",
+     "cap": "Tu l'as vu : ce n'est pas une astuce, c'est un vrai système, réglé une fois.",
+     "hold": 0.6
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "min": 6.0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "k1",
+     "voice": "Commente « système », et je t'envoie le protocole complet !",
+     "cap": "Commente « système », et je t'envoie le protocole complet !"
+    }
+   ]
+  }
+ ]
+}

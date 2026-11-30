@@ -152,3 +152,12 @@ Le `<dossier_de_travail>` (voix rognées `trim/`, `sfx.wav`, `bed.wav`) va dans 
 - Animation d'entrée par la gauche : un texte qui part de x < 84 échoue au contrôle des zones sûres ; faire entrer par le bas.
 - Logos sans réseau : `npm pack @lobehub/icons-static-svg` et `@iconify-json/logos` (registre npm accessible) contiennent beaucoup de logos d'outils (CapCut, Runway, Descript…) ; rendu SVG → PNG avec Chromium. `raw.githubusercontent.com` passe, `github.com` et les favicons non.
 - Ne jamais poser la classe `scene` sur `body` : le moteur masque tout ce qui la porte (`.scene{display:none}`) → page noire.
+
+
+## Pièges du standard Reflex IA (30/11/2026)
+- **Sous-titres et transitions** : pendant la poussée verticale entre deux scènes (0,45 s), le contenu qui monte traverse la bande des sous-titres. Le module les masque de `sc.start` à `sc.start + 0,47` : ne pas l'enlever, sinon `overlap` signale un chevauchement.
+- **Couverture et sous-titres** : la pastille et le bloc du bas de la couverture (souvent sous y = 1540) gênent les sous-titres. `introCover` monte la pastille (`OUV.pillY`) et lève le bloc du bas d'une hauteur calculée avec le zoom maximal (`SMAX`). Si on augmente `OUV.fgZoom`, vérifier la planche à 2,5 s et à 3,5 s.
+- **Guillemets** : dans une bulle tapée, `»` passe seul à la ligne. Remplacer « ` »` » par « `\u00a0»` » et « `« ` » par « `«\u00a0` » (fait dans `ccBar`).
+- **Parallaxe** : le fond zoome plus fort que l'avant-plan (`bgZoom` > `fgZoom`). C'est ce qui donne la profondeur. Un seul calque qui zoome lentement paraît figé, et `standard.cjs` le refuse.
+- **Image 0** : la couverture reconstruite en calques doit être identique à `couverture.png`. Les extraits vidéo démarrent à l'image de la couverture (`vid.set` avec un décalage de −0,01 s pour éviter l'image d'écart).
+- **Captures** : Playwright avec `viewport 1280 × 2400`, `locale: 'fr-FR'`, `waitUntil: 'networkidle'` puis 2 à 4 s d'attente. Les sites bloqués par le réseau de la session ne se capturent pas : le dire, et marquer l'écran recréé « Reconstitution ».
