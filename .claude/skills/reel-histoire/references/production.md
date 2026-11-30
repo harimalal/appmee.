@@ -161,3 +161,8 @@ Le `<dossier_de_travail>` (voix rognées `trim/`, `sfx.wav`, `bed.wav`) va dans 
 - **Parallaxe** : le fond zoome plus fort que l'avant-plan (`bgZoom` > `fgZoom`). C'est ce qui donne la profondeur. Un seul calque qui zoome lentement paraît figé, et `standard.cjs` le refuse.
 - **Image 0** : la couverture reconstruite en calques doit être identique à `couverture.png`. Les extraits vidéo démarrent à l'image de la couverture (`vid.set` avec un décalage de −0,01 s pour éviter l'image d'écart).
 - **Captures** : Playwright avec `viewport 1280 × 2400`, `locale: 'fr-FR'`, `waitUntil: 'networkidle'` puis 2 à 4 s d'attente. Les sites bloqués par le réseau de la session ne se capturent pas : le dire, et marquer l'écran recréé « Reconstitution ».
+
+## Couverture dans la grille du profil Instagram (30/11/2026)
+- La grille affiche le centre de la couverture 1080 × 1920 : 3:4 = y 240 → 1680 (ancienne grille 4:5 = y 285 → 1635). Tout ce qui est au-delà est coupé : la marque REFLEX·IA à y = 150 et les pastilles du bas (jusqu'à y = 1744 ou 1824) l'étaient sur les couvertures n°7 à 18, corrigées le 30/11.
+- Zone sûre : y 300 → 1620, x 40 → 1040. Marque en haut à y ≥ 300, pastille du bas finissant avant y = 1620. Les calques de l'ouverture animée (`layers.cjs`) viennent de `cover.html` : une couverture conçue dans la zone sûre garde l'image 0 de la vidéo identique à la couverture publiée.
+- Couvertures à mosaïque (.clip3d) : en descendant le titre sans la mosaïque, il passe dessus. `cover-safe.cjs` descend aussi la mosaïque (`translate`) et garde l'ordre d'empilement du bloc déplacé (`z-index`).
