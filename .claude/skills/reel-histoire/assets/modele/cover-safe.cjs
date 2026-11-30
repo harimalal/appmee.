@@ -12,7 +12,7 @@
  *  Pour les NOUVELLES couvertures : concevoir directement dans la zone sûre (marque à y ≥ 300, pastille du bas finissant avant y = 1620). */
 const { chromium } = require('playwright'); const path = require('path'); const fs = require('fs');
 const SAFE = { x0: 40, x1: 1040, y0: 300, y1: 1620 };
-const DECOR = '.ph,.voile,.scrim,.circ,.circ2,.clip3d,.topfade,.fade';
+const DECOR = '.ph,.voile,.scrim,.circ,.circ2,.clip3d,.topfade,.fade,.kw';   /* .kw : bandes de mots-clés qui défilent, coupées sur les côtés exprès */
 (async () => {
   const dir = path.resolve(process.argv[2] || '.'); const checkOnly = process.argv.includes('--check');
   const b = await chromium.launch(); const p = await b.newPage({ viewport: { width: 1080, height: 1920 }, deviceScaleFactor: 1 });
