@@ -4,7 +4,7 @@
    OUV : réglages de l'ouverture. Retour de Hari : « le zoom est pas mal, mais encore plus incisif » → valeurs par défaut renforcées. */
 const OUV = { bgZoom: .32, fgZoom: .10, kick: .05, punchFg: 1.8, punchBg: .5, pop: .28, popRot: 12, pillY: 720, subTop: 1536 };
 /* --- sous-titres : groupes de mots (une ligne), qui défilent ; le mot dit est surligné de la couleur de la scène --- */
-const SUB_Y = 1552, SUB_H = 104, SUB_FS = 62, SUB_W = 780;
+const SUB_Y = 1552, SUB_H = 104, SUB_FS = 58, SUB_W = 940;
 const subAccent = id => { const o = ORIG[id] || ORIG.intro; const m = /rgba?\((\d+),\s*(\d+),\s*(\d+)/.exec(o[1]); return m ? `rgb(${m[1]},${m[2]},${m[3]})` : '#6C5CE7'; };
 (function subsInit() {
   const raw = []; TL.scenes.forEach(sc => sc.sent.forEach(s => (s.words || []).forEach(w => raw.push({ w: w.w, t0: w.t0, t1: w.t1, sc: sc.id, se: s.id }))));
@@ -16,16 +16,29 @@ const subAccent = id => { const o = ORIG[id] || ORIG.intro; const m = /rgba?\((\
   });
   const cv = document.createElement('canvas').getContext('2d'); cv.font = `900 ${SUB_FS}px 'Inter Display','Inter','Helvetica Neue',Arial,sans-serif`;
   const width = ws => cv.measureText(ws.map(x => x.w).join(' ')).width + ws.length * 12;
+  /* groupes de sens (retour de Hari, 30/11) : on coupe d'abord à la ponctuation ; un groupe trop long se coupe AVANT un mot de liaison,
+     jamais juste après un article, un déterminant, une préposition ou un pronom sujet (« ton | brief », « il | fait » interdits) */
+  const low = w => w.toLowerCase().replace(/^[«“(]+\s*/, '').replace(/[»”),.;:!?…\s]+$/, '');
+  const GLUE = new Set(['le', 'la', 'les', 'un', 'une', 'des', 'du', 'de', 'à', 'au', 'aux', 'en', 'ton', 'ta', 'tes', 'mon', 'ma', 'mes', 'son', 'sa', 'ses', 'notre', 'votre', 'leur', 'leurs', 'ce', 'cet', 'cette', 'ces', 'il', 'elle', 'ils', 'elles', 'tu', 'je', 'on', 'nous', 'vous', 'te', 'me', 'se', 'lui', 'ne', 'pas', 'très', 'plus', 'tous', 'tout', 'toute', 'toutes', 'par', 'pour', 'avec', 'dans', 'sur', 'sans', 'et', 'ou', 'qui', 'que', 'quel', 'quelle', 'n\'importe']);
+  const LIAI = new Set(['et', 'ou', 'mais', 'pour', 'avec', 'dans', 'sur', 'qui', 'que', 'quand', 'puis', 'sans', 'en', 'à', 'au', 'par', 'comme', 'si']);
+  const glued = w => GLUE.has(low(w)) || /['’]$/.test(w);
+  const MAXW = 7;
+  const fits = ws => ws.length <= MAXW && width(ws) <= SUB_W;
+  const split = ws => { if (fits(ws)) return [ws]; let best = -1, bs = -1e9;
+    for (let k = 1; k < ws.length; k++) { if (glued(ws[k - 1].w)) continue;
+      const sc = (LIAI.has(low(ws[k].w)) ? 3 : 0) - Math.abs(k - ws.length / 2) * .35 + (fits(ws.slice(0, k)) ? 1 : 0) + (fits(ws.slice(k)) ? 1 : 0);
+      if (sc > bs) { bs = sc; best = k; } }
+    if (best < 0) best = Math.ceil(ws.length / 2);
+    return [...split(ws.slice(0, best)), ...split(ws.slice(best))]; };
   const G = []; let cur = [];
-  W.forEach((x, i) => {
-    const prev = cur[cur.length - 1];
-    if (cur.length && (cur.length >= 4 || prev.se !== x.se || x.t0 - prev.t1 > .45 || width([...cur, x]) > SUB_W)) { G.push(cur); cur = []; }
-    cur.push(x); if (/[.,:;!?»…]$/.test(x.w) && cur.length >= 2) { G.push(cur); cur = []; }
-  });
-  if (cur.length) G.push(cur);
+  const flush = () => { if (cur.length) G.push(...split(cur)); cur = []; };
+  W.forEach(x => { const prev = cur[cur.length - 1];
+    if (prev && (prev.se !== x.se || x.t0 - prev.t1 > .45)) flush();
+    cur.push(x); if (/[.,:;!?»…]$/.test(x.w)) flush(); });
+  flush();
   const grp = G.map((ws, i) => { const nx = G[i + 1]; const t0 = ws[0].t0 - .06, last = ws[ws.length - 1]; return { ws, t0, end: nx ? Math.min(nx[0].t0 - .06, last.t1 + .6) : last.t1 + .8 }; });
   const layer = mk(stage, 'abs', null); layer.style.cssText += ';left:0;top:0;width:1080px;height:1920px;z-index:102;pointer-events:none';
-  const box = txt(layer, 'sub', '', (1080 - 900) / 2, SUB_Y, 900, SUB_H); box.dataset.deco = ''; box.dataset.bleed = '';
+  const box = txt(layer, 'sub', '', 30, SUB_Y, 1020, SUB_H); box.dataset.deco = ''; box.dataset.bleed = '';
   box.style.cssText += `;display:flex;align-items:center;justify-content:center;white-space:nowrap;font:900 ${SUB_FS}px/1 var(--font);letter-spacing:-.02em;color:#fff`;
   const bar = document.createElement('div'); bar.style.cssText = 'display:flex;align-items:center;gap:0 .14em;padding:14px 20px;border-radius:30px;background:rgba(15,16,32,.86);box-shadow:0 14px 34px rgba(15,16,32,.30)'; box.appendChild(bar);
   let shown = -1, spans = [];
