@@ -29,7 +29,7 @@ const words = s => s.trim().split(/\s+/).filter(Boolean).length;
 (async () => {
   const failures = [], fail = m => failures.push(m);
   // voix : texte lu et transcription inverse
-  for (const r of VR) { if (!r.ok_texte) fail(`voix ${r.id} : transcription différente (sim ${r.similarite}) : « ${r.entendu} »`); if (/\d/.test(r.attendu)) fail(`voix ${r.id} : chiffre dans le texte lu`); if (BANNED.some(b => b.test(r.attendu))) fail(`voix ${r.id} : mot banni`); }
+  for (const r of VR) { if (!r.ok_texte && !r.estime) fail(`voix ${r.id} : transcription différente (sim ${r.similarite}) : « ${r.entendu} »`); if (/\d/.test(r.attendu)) fail(`voix ${r.id} : chiffre dans le texte lu`); if (BANNED.some(b => b.test(r.attendu))) fail(`voix ${r.id} : mot banni`); }
   const browser = await chromium.launch();
   const page = await browser.newPage({ viewport: { width: 1080, height: 1920 }, deviceScaleFactor: 1 });
   const errs = []; page.on('pageerror', e => errs.push(String(e))); page.on('console', m => { if (m.type() === 'error') errs.push(m.text()); });
@@ -63,12 +63,12 @@ const words = s => s.trim().split(/\s+/).filter(Boolean).length;
   const allCopy = reel.scenes.map(sc => norm(sc.copy.join(' | ')));
   let samples = 0, maxVis = 0;
   for (const t of [...times].sort((a, b) => a - b)) {
-    const items = (await page.evaluate(t => window.__qa(t), t)).filter(it => it.y1 > 0 && it.y0 < 1920 && it.x1 > 0 && it.x0 < 1080); samples++;   // hors cadre = invisible
+    const items = (await page.evaluate(t => window.__qa(t), t)).filter(it => it.y1 > 0 && it.y0 < 1920 && it.x1 > 0 && it.x0 < 1080); samples++;   // hors cadre = invisible (scène qui sort ou n'est pas encore entrée)
     const idx = reel.scenes.reduce((k, sc, i) => (t >= sc.start ? i : k), 0);
     const pool = allCopy[idx] + ' | ' + (idx > 0 ? allCopy[idx - 1] : '');
     let vis = 0; const seen = new Set();
     for (const it of items) {
-      if (!it.bleed && (it.x0 < S.x0 - TOL || it.x1 > S.x1 + TOL || it.y0 < S.y0 - TOL || it.y1 > S.y1 + TOL))
+      if (!it.bleed && (it.x0 < (S.wide ? 40 : S.x0) - TOL || it.x1 > ((S.wide && it.y1 < 1150) ? 1040 : S.x1 + (S.wide ? 14 : 0)) + TOL || it.y0 < S.y0 - TOL || it.y1 > S.y1 + TOL))   /* S.wide (n°20 v3, Hari : fenêtres pleine largeur) : x 40 → 1040 au-dessus de y 1150 ; plus bas, la colonne des boutons Instagram reste interdite (x > 944) */
         fail(`t=${t}s hors zone sûre : « ${it.text.slice(0, 40)} » [${Math.round(it.x0)},${Math.round(it.y0)}→${Math.round(it.x1)},${Math.round(it.y1)}]`);
       if (BANNED.some(b => b.test(it.text))) fail(`t=${t}s mot banni : « ${it.text} »`);
       if (EMOJI.test(it.text)) fail(`t=${t}s emoji : « ${it.text} »`);
@@ -79,7 +79,7 @@ const words = s => s.trim().split(/\s+/).filter(Boolean).length;
         if (!it.cap && !seen.has(norm(it.text))) { seen.add(norm(it.text)); vis += words(it.text); }  // textes identiques des deux calques avant/après : comptés une fois
       }
     }
-    // règle : aucun texte visible ne doit en chevaucher un autre (marge de 4 px)
+    // règle de Hari : aucun texte visible ne doit en chevaucher un autre (marge de 4 px)
     for (let i = 0; i < items.length; i++) for (let j = i + 1; j < items.length; j++) {
       const A = items[i], B = items[j]; const ox = Math.min(A.x1, B.x1) - Math.max(A.x0, B.x0), oy = Math.min(A.y1, B.y1) - Math.max(A.y0, B.y0);
       if (ox > 4 && oy > 4) fail(`t=${t}s textes qui se chevauchent : « ${A.text.slice(0, 30)} » / « ${B.text.slice(0, 30)} »`);

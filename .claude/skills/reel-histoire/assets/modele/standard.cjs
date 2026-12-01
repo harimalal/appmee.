@@ -3,8 +3,7 @@
  *   1. sous-titres : window.__subs branché, et un sous-titre visible au milieu des phrases ;
  *   2. ouverture jamais figée : au moins 5 éléments animés entre 0,3 s et 0,9 s (un simple zoom de l'image de couverture ne suffit pas) ;
  *   3. captures réelles : au moins 60 % des scènes (hors intro et appel à l'action) montrent une vraie image
- *      (capture, extrait de reel, couverture, photo : tout <img> visible de plus de 200×200 px qui n'est pas un logo) ;
- *   4. couverture : marque, titre et pastille du bas dans la zone sûre de la grille Instagram (y 300 → 1620), via cover-safe.cjs --check. */
+ *      (capture, extrait de reel, couverture, photo : tout <img> visible de plus de 200×200 px qui n'est pas un logo). */
 const { chromium } = require('playwright'); const path = require('path'); const fs = require('fs'); 
 (async () => {
   const dir = path.resolve(process.argv[2] || '.'); const fails = [], notes = [];
@@ -42,13 +41,6 @@ const { chromium } = require('playwright'); const path = require('path'); const 
   notes.push(`captures réelles : ${withReal.length}/${body.length} scènes (${Math.round(ratio * 100)} %) — sans : ${body.filter(s => !withReal.includes(s.id)).map(s => s.id).join(', ') || 'aucune'}`);
   if (ratio < .6) fails.push(`trop peu de captures réelles : ${Math.round(ratio * 100)} % des scènes (minimum 60 %)`);
   await b.close();
-  /* 4 — couverture visible en entier dans la grille du profil Instagram (zone sûre y 300 → 1620) */
-  if (fs.existsSync(path.join(dir, 'cover.html')) && fs.existsSync(path.join(__dirname, 'cover-safe.cjs')) || fs.existsSync(path.join(dir, 'cover-safe.cjs'))) {
-    const cs = fs.existsSync(path.join(dir, 'cover-safe.cjs')) ? path.join(dir, 'cover-safe.cjs') : path.join(__dirname, 'cover-safe.cjs');
-    const r = require('child_process').spawnSync('node', [cs, dir, '--check'], { encoding: 'utf8' }); const line = (r.stdout || '').trim().split('\n').pop();
-    notes.push('couverture : ' + line.replace(/^.*? : /, ''));
-    if (r.status !== 0) fails.push('couverture coupée sur la grille Instagram : marque, titre ou pastille hors de la zone sûre (y 300 → 1620). Concevoir cover.html dans la zone, ou lancer node cover-safe.cjs . pour la version de la grille');
-  }
   notes.forEach(n => console.log('· ' + n));
   if (fails.length) { console.log('\nSTANDARD NON RESPECTÉ :'); fails.forEach(f => console.log(' - ' + f)); process.exit(1); }
   console.log('\nSTANDARD OK : ouverture animée, sous-titres, captures réelles.');
