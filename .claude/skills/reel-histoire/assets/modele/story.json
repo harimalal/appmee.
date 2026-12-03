@@ -1,7 +1,7 @@
 {
   "_note": "Récit du reel. voice = texte lu (nombres en toutes lettres, rien d'impossible à prononcer), cap = légende affichée (chiffres). La voix pilote le montage : plan.py calcule les instants de chaque scène à partir de la durée réelle de chaque phrase. tempo (0,8-0,95, optionnel) ralentit une phrase que la synthèse lit trop vite (> 4,5 mots/s).",
   "model": "gemini-3.8-flash-tts",
-  "voice": "Charon",
+  "voice": "Zubenelgenubi",
   "asr_model": "gemini-3.5-flash",
   "gap_sentence": 0.22,
   "gap_scene": 0.5,

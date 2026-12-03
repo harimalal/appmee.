@@ -42,7 +42,7 @@ En une phrase : ce que le spectateur comprendra ou gagnera, et pourquoi c'est po
 
 ## 8. Durée, coût, ton
 - Durée cible : … s · phrases de voix facturées : … · services externes payants : …
-- Voix : Google (Gemini TTS, voix Charon) · « tu » au spectateur, « je » pour le travail.
+- Voix : Google (Gemini TTS, voix Zubenelgenubi) · « tu » au spectateur, « je » pour le travail.
 - À écouter par l'utilisateur : prononciations (…).
 
 ## Décisions à trancher
