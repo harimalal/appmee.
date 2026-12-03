@@ -1,0 +1,156 @@
+{
+  "client": "coach-endo",
+  "template": "clair-vecu",
+  "fruit": "vert",
+  "titre_interne": "Et si on reprenait la main ? (accompagnement, photos légendées)",
+  "legende": "Et si vous repreniez la main sur votre carrière, à votre rythme ? Trois étapes : mesurer sa jauge d'énergie, faire l'audit de ses compétences, choisir un format qui convient. Pas d'assistanat : une démarche pour activer votre potentiel. Coaching, pas thérapie. Recevez le kit gratuit « Carrière en cycles » : [[lien à mettre en bio]]. [[À compléter : parcours de Claire, tarifs, témoignages.]] Informations d'ordre général, ni avis médical, ni avis juridique. #endométriose #carrière #reconversion #coaching",
+  "slides": [
+    {
+      "layout": "clair",
+      "haut": true,
+      "grand": true,
+      "eyebrow": "Votre carrière, votre rythme",
+      "titre": "Et si on *reprenait la main* ?",
+      "texte": "Une démarche pour avancer au rythme de votre corps.",
+      "etroit": true,
+      "blocs": [
+        {
+          "type": "photo",
+          "fichier": "rm-bureau-lumiere.jpg",
+          "pos": "50% 50%",
+          "hauteur": 520
+        }
+      ]
+    },
+    {
+      "layout": "clair",
+      "eyebrow": "Le point de départ",
+      "titre": "Un rythme *qui vous ressemble*",
+      "bande": {
+        "fichier": "rm-soleil.jpg",
+        "pos": "50% 45%",
+        "hauteur": 600,
+        "cote": "haut"
+      },
+      "legende_photo": "Un matin calme : on prend le temps de regarder dehors.",
+      "texte": "Votre carrière peut avancer au rythme de votre corps, sans le forcer."
+    },
+    {
+      "layout": "clair-photo",
+      "pos": "centre",
+      "eyebrow": "L'esprit",
+      "titre": "Pas d'assistanat, *une démarche*",
+      "texte": "Une démarche pour activer votre potentiel, à votre rythme.",
+      "legende_photo": "On plante, on soigne, on regarde pousser.",
+      "image": {
+        "fichier": "rm-plante.jpg",
+        "pos": "50% 45%"
+      }
+    },
+    {
+      "layout": "clair",
+      "eyebrow": "La méthode",
+      "titre": "Trois *étapes*",
+      "blocs": [
+        {
+          "type": "liste",
+          "mode": "num",
+          "items": [
+            {
+              "t": "Mesurer votre jauge d'énergie",
+              "d": "Repérer vos hauts et vos bas."
+            },
+            {
+              "t": "Faire l'audit de vos compétences",
+              "d": "Ce que vous savez déjà faire."
+            },
+            {
+              "t": "Choisir un format qui convient",
+              "d": "Un cadre qui respecte votre rythme."
+            }
+          ]
+        }
+      ],
+      "source": "Méthode d'EndoReconversion. [[À compléter : détail et durée.]]"
+    },
+    {
+      "layout": "clair",
+      "eyebrow": "Étape 1",
+      "titre": "Mesurer sa *jauge d'énergie*",
+      "bande": {
+        "fichier": "rm-planner.jpg",
+        "pos": "50% 40%",
+        "hauteur": 600,
+        "cote": "haut"
+      },
+      "legende_photo": "Un carnet pour noter ses journées, jour après jour.",
+      "texte": "Noter son énergie au fil des jours, pour repérer ce qui revient."
+    },
+    {
+      "layout": "clair-photo",
+      "pos": "haut",
+      "eyebrow": "Étape 2",
+      "titre": "L'audit *de vos compétences*",
+      "texte": "Faire le point sur ce que vous savez faire, au-delà d'un poste ou d'un intitulé.",
+      "legende_photo": "Un bureau, un CV : on remet ses compétences à plat.",
+      "image": {
+        "fichier": "rm-bureau.jpg",
+        "pos": "50% 50%"
+      }
+    },
+    {
+      "layout": "clair",
+      "eyebrow": "Étape 3",
+      "titre": "Choisir *un format* qui convient",
+      "bande": {
+        "fichier": "rm-panneau.jpg",
+        "pos": "50% 55%",
+        "hauteur": 540,
+        "cote": "bas"
+      },
+      "legende_photo": "Plusieurs chemins : à vous de choisir le vôtre.",
+      "texte": "Un cadre de travail qui vous va. [[À compléter : formats proposés.]]"
+    },
+    {
+      "layout": "clair",
+      "eyebrow": "Le cadre",
+      "titre": "Du coaching, *pas une thérapie*",
+      "blocs": [
+        {
+          "type": "carte",
+          "fond": "band",
+          "texte": "Un accompagnement pour votre carrière : ni avis médical, ni avis juridique. [[À compléter : parcours de Claire, tarifs, témoignages.]]"
+        }
+      ],
+      "source": "Informations générales. [[À valider par Claire.]]"
+    },
+    {
+      "layout": "clair-photo",
+      "pos": "bas",
+      "eyebrow": "Et maintenant ?",
+      "titre": "Reprendre *la main*, à votre façon",
+      "texte": "Le kit gratuit « Carrière en cycles » est la première étape. [[Lien à mettre en bio.]]",
+      "legende_photo": "Un coin de cuisine, un moment pour soi : on commence ici.",
+      "image": {
+        "fichier": "rm-cuisine.jpg",
+        "pos": "50% 50%"
+      },
+      "blocs": [
+        {
+          "type": "bouton",
+          "texte": "Recevoir mon kit gratuit"
+        },
+        {
+          "type": "garanties",
+          "items": [
+            "Gratuit",
+            "Sans carte bancaire",
+            "Confidentiel",
+            "Désinscription en 1 clic"
+          ]
+        }
+      ],
+      "mention": "Informations d'ordre général : elles ne remplacent pas un avis médical ou juridique."
+    }
+  ]
+}

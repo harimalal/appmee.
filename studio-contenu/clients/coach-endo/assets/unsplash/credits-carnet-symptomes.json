@@ -1,0 +1,38 @@
+{
+  "source": "Photos d'illustration Unsplash, ne représentent pas la coach",
+  "statut": "photos d'illustration à remplacer par celles de la coach",
+  "photos": {
+    "cs-carnet-ouvert.jpg": {
+      "auteur": "Ryunosuke Kikuno",
+      "id": "viEzuL1ouDs"
+    },
+    "cs-agenda.jpg": {
+      "auteur": "Eric Rothermel",
+      "id": "FoKO4DpXamQ"
+    },
+    "cs-main-ecrit.jpg": {
+      "auteur": "Carter Hightower",
+      "id": "uW2BOR6kZWk"
+    },
+    "cs-tasse-carnet.jpg": {
+      "auteur": "Brandon Cormier",
+      "id": "Hy4eZgKCcXI"
+    },
+    "cs-bureau-carnet.jpg": {
+      "auteur": "Covene",
+      "id": "58xnMEFv0Zs"
+    },
+    "cs-notes-colorees.jpg": {
+      "auteur": "Akinyemi Gbadamosi",
+      "id": "OBOoohXBrD8"
+    },
+    "cs-calendrier.jpg": {
+      "auteur": "Marissa Grootes",
+      "id": "Fj1aWk4LcNg"
+    },
+    "cs-fenetre.jpg": {
+      "auteur": "Inka Kapturewska",
+      "id": "YcbkFEPdOJ0"
+    }
+  }
+}

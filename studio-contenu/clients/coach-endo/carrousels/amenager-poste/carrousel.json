@@ -1,0 +1,164 @@
+{
+  "client": "coach-endo",
+  "template": "clair-droits",
+  "fruit": "vert",
+  "marque": "couleur",
+  "titre_interne": "Aménager son poste (pilier Droits, photos légendées)",
+  "legende": "Horaires, pauses, télétravail, siège, matériel : ce qu'une salariée peut demander pour adapter son poste, selon sa situation. Rien n'est automatique, chaque demande est étudiée. Recevez le kit gratuit « Carrière en cycles » : [[lien à mettre en bio]]. Informations d'ordre général sur le droit français, ni avis médical, ni avis juridique. [[Contenu à faire valider par un juriste en droit du travail.]] #aménagementdeposte #télétravail #endométriose",
+  "slides": [
+    {
+      "layout": "clair-photo",
+      "pos": "bas",
+      "grand": true,
+      "eyebrow": "Vos droits en entreprise",
+      "titre": "Aménager *son poste*",
+      "texte": "Horaires, pauses, télétravail, siège : ce qui peut se demander, selon votre situation.",
+      "legende_photo": "Un poste adapté commence par une demande.",
+      "image": {
+        "fichier": "ap-fauteuil.jpg",
+        "pos": "50% 45%"
+      }
+    },
+    {
+      "layout": "clair",
+      "eyebrow": "Horaires",
+      "titre": "Des horaires *ajustés*",
+      "bande": {
+        "fichier": "ap-horloge.jpg",
+        "pos": "50% 50%",
+        "hauteur": 470,
+        "cote": "bas"
+      },
+      "legende_photo": "Arriver plus tard, finir plus tôt : une piste à discuter.",
+      "texte": "Décaler ou alléger ses horaires peut se demander à son employeur, selon sa situation.",
+      "source": "Droit français, informations générales, selon votre situation. [[À faire valider par un juriste en droit du travail.]]"
+    },
+    {
+      "layout": "clair-photo",
+      "pos": "haut",
+      "eyebrow": "Pauses",
+      "titre": "Des pauses *pour souffler*",
+      "texte": "Quelques minutes loin de l'écran, à des moments choisis : une demande possible, selon votre poste.",
+      "legende_photo": "Un café près de la fenêtre, le temps de souffler.",
+      "image": {
+        "fichier": "ap-pause.jpg",
+        "pos": "50% 45%"
+      }
+    },
+    {
+      "layout": "clair",
+      "eyebrow": "Télétravail",
+      "titre": "Le télétravail, *une piste*",
+      "texte": "Quelques jours à domicile aident certaines personnes. [[À compléter : cadre applicable.]]",
+      "arche": {
+        "fichier": "ap-teletravail.jpg",
+        "pos": "50% 45%"
+      },
+      "etroit": true
+    },
+    {
+      "layout": "clair-photo",
+      "pos": "centre",
+      "eyebrow": "Position de travail",
+      "titre": "Debout *ou assis*",
+      "texte": "Alterner les positions peut se demander, selon les postes et le matériel disponible.",
+      "legende_photo": "Un bureau réglable pour changer de position.",
+      "image": {
+        "fichier": "ap-debout.jpg",
+        "pos": "50% 45%"
+      }
+    },
+    {
+      "layout": "clair",
+      "eyebrow": "Matériel",
+      "titre": "Un poste *bien réglé*",
+      "texte": "Siège, écran, clavier : la médecine du travail peut donner un avis sur ce qui s'ajuste.",
+      "blocs": [
+        {
+          "type": "photos",
+          "hauteur": 420,
+          "items": [
+            {
+              "fichier": "ap-clavier.jpg",
+              "pos": "40% 50%",
+              "legende": "Clavier"
+            },
+            {
+              "fichier": "ap-bureau-clair.jpg",
+              "pos": "50% 50%",
+              "legende": "Lumière"
+            }
+          ]
+        }
+      ],
+      "source": "Droit français, informations générales, selon votre situation. [[À faire valider par un juriste en droit du travail.]]"
+    },
+    {
+      "layout": "clair",
+      "eyebrow": "La demande",
+      "titre": "La faire *par écrit*",
+      "bande": {
+        "fichier": "ap-demande.jpg",
+        "pos": "50% 50%",
+        "hauteur": 460,
+        "cote": "haut"
+      },
+      "legende_photo": "Un courrier ou un mail garde une trace de la demande.",
+      "texte": "Dire ce dont vous avez besoin, sans nommer la maladie si vous ne le souhaitez pas.",
+      "source": "Droit français, informations générales, selon votre situation. [[À faire valider par un juriste en droit du travail.]]"
+    },
+    {
+      "layout": "clair",
+      "eyebrow": "Chaque situation",
+      "titre": "Rien n'est *automatique*",
+      "blocs": [
+        {
+          "type": "liste",
+          "mode": "num",
+          "items": [
+            {
+              "t": "L'employeur étudie la demande",
+              "d": "Selon votre situation et l'organisation."
+            },
+            {
+              "t": "La médecine du travail peut donner un avis",
+              "d": "Une visite se demande à tout moment."
+            },
+            {
+              "t": "Une décision défavorable liée à votre santé",
+              "d": "En principe interdite (Code du travail)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "clair-photo",
+      "pos": "bas",
+      "eyebrow": "Et maintenant ?",
+      "titre": "Un poste *à votre rythme*",
+      "legende_photo": "Un coin de travail où l'on se sent bien.",
+      "image": {
+        "fichier": "ap-table.jpg",
+        "pos": "50% 60%"
+      },
+      "blocs": [
+        {
+          "type": "bouton",
+          "texte": "Recevoir mon kit gratuit"
+        },
+        {
+          "type": "garanties",
+          "items": [
+            "Gratuit",
+            "Sans carte bancaire",
+            "Confidentiel",
+            "Désinscription en 1 clic"
+          ]
+        }
+      ],
+      "mention": "Les informations de ce contenu sont d'ordre général. Elles ne constituent ni un avis médical, ni un avis juridique.",
+      "texte": "Le kit gratuit « Carrière en cycles » vous aide à repérer vos cycles d'énergie. [[Lien à mettre en bio.]]"
+    }
+  ]
+}

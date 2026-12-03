@@ -1,0 +1,158 @@
+{
+  "client": "coach-endo",
+  "template": "clair-signes",
+  "fruit": "vert",
+  "titre_interne": "Chez qui consulter ? Médecin traitant, gynécologue, centres spécialisés",
+  "legende": "Médecin traitant, gynécologue, centres spécialisés : quelques repères pour savoir vers qui se tourner, préparer ses questions, venir accompagnée et garder une trace. Recevez le kit gratuit « Carrière en cycles » : [[lien à mettre en bio]]. Informations d'ordre général, ni avis médical, ni avis juridique. [[Contenu à faire relire par un professionnel de santé ; liste des centres et filières à compléter.]] #endométriose #santé #consultation",
+  "slides": [
+    {
+      "layout": "clair-photo",
+      "grand": true,
+      "pos": "bas",
+      "eyebrow": "Santé et suivi",
+      "titre": "Chez qui *consulter* ?",
+      "texte": "Quelques repères sur les professionnels et les lieux que l'on peut rencontrer.",
+      "legende_photo": "Plusieurs directions : on ne sait pas toujours par où commencer.",
+      "image": {
+        "fichier": "cq-panneaux.jpg",
+        "pos": "50% 40%"
+      }
+    },
+    {
+      "layout": "clair",
+      "eyebrow": "Le premier pas",
+      "titre": "Le médecin *traitant*",
+      "texte": "Souvent le premier rendez-vous : il écoute, examine, et peut vous orienter.",
+      "source": "Informations générales. [[À sourcer : Assurance maladie.]]",
+      "legende_photo": "Il note, examine et peut orienter vers un spécialiste.",
+      "bande": {
+        "fichier": "cq-stetho-ordi.jpg",
+        "pos": "50% 50%",
+        "hauteur": 500,
+        "cote": "haut"
+      }
+    },
+    {
+      "layout": "clair",
+      "eyebrow": "Un avis spécialisé",
+      "titre": "La *gynécologue*",
+      "texte": "Elle examine et suit les douleurs pelviennes. [[À valider.]]",
+      "arche": {
+        "fichier": "cq-porte-cabinet.jpg",
+        "pos": "50% 50%"
+      },
+      "source": "Cabinet de consultation. [[À relire.]]",
+      "etroit": true
+    },
+    {
+      "layout": "clair",
+      "eyebrow": "Selon les régions",
+      "titre": "Les centres *spécialisés*",
+      "texte": "Certains établissements proposent un parcours dédié. [[Liste des centres à compléter.]]",
+      "blocs": [
+        {
+          "type": "photos",
+          "hauteur": 430,
+          "items": [
+            {
+              "fichier": "cq-batiment.jpg",
+              "pos": "50% 50%",
+              "legende": "Un établissement de santé : certains ont une filière dédiée."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "clair",
+      "eyebrow": "Avant d'y aller",
+      "titre": "Préparez *vos questions*",
+      "texte": "Écrivez-les à l'avance : on les oublie vite en rendez-vous.",
+      "blocs": [
+        {
+          "type": "liste",
+          "mode": "coche",
+          "items": [
+            {
+              "t": "Quels examens sont utiles ?"
+            },
+            {
+              "t": "Que dois-je surveiller ?"
+            },
+            {
+              "t": "Quand reprendre rendez-vous ?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "clair-photo",
+      "pos": "centre",
+      "eyebrow": "Le jour J",
+      "titre": "Venez *accompagnée*",
+      "texte": "Une amie, un proche : une personne de confiance peut venir et prendre des notes.",
+      "legende_photo": "À deux, le chemin vers le rendez-vous est plus léger.",
+      "image": {
+        "fichier": "cq-amies.jpg",
+        "pos": "50% 60%"
+      }
+    },
+    {
+      "layout": "clair",
+      "eyebrow": "Après le rendez-vous",
+      "titre": "Gardez *une trace*",
+      "texte": "Comptes rendus, ordonnances, examens : un dossier à vous, qui vous suit chez chaque professionnel.",
+      "blocs": [
+        {
+          "type": "photo",
+          "fichier": "cq-dossier.jpg",
+          "pos": "50% 50%",
+          "hauteur": 420
+        }
+      ],
+      "source": "Photo : des feuilles rangées : tout est au même endroit."
+    },
+    {
+      "layout": "clair",
+      "eyebrow": "Si le doute reste",
+      "titre": "Un *second avis* est possible",
+      "texte": "Vous pouvez demander l'avis d'un autre professionnel. [[À sourcer : conditions et prise en charge.]]",
+      "legende_photo": "Une autre porte, un autre regard.",
+      "bande": {
+        "fichier": "cq-cabinet-outils.jpg",
+        "pos": "50% 45%",
+        "hauteur": 500,
+        "cote": "bas"
+      }
+    },
+    {
+      "layout": "clair-photo",
+      "pos": "bas",
+      "eyebrow": "Et maintenant ?",
+      "titre": "Avancer *à votre rythme*",
+      "texte": "Le kit gratuit « Carrière en cycles » vous aide à repérer vos cycles d'énergie. [[Lien à mettre en bio.]]",
+      "legende_photo": "Un chemin, un pas après l'autre.",
+      "blocs": [
+        {
+          "type": "bouton",
+          "texte": "Recevoir mon kit gratuit"
+        },
+        {
+          "type": "garanties",
+          "items": [
+            "Gratuit",
+            "Sans carte bancaire",
+            "Confidentiel",
+            "Désinscription en 1 clic"
+          ]
+        }
+      ],
+      "mention": "Informations générales, elles ne remplacent pas un avis médical ou juridique.",
+      "image": {
+        "fichier": "cq-chemin.jpg",
+        "pos": "50% 55%"
+      }
+    }
+  ]
+}

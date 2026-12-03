@@ -1,6 +1,5 @@
-diff --git a/dev/fd/63 b/studio-contenu/moteur/carrousel/lib.mjs
-index 0000000..60e67b9 100644
---- a/dev/fd/63
+diff --git a/studio-contenu/moteur/carrousel/lib.mjs b/studio-contenu/moteur/carrousel/lib.mjs
+--- a/studio-contenu/moteur/carrousel/lib.mjs
 +++ b/studio-contenu/moteur/carrousel/lib.mjs
 @@ -91,6 +91,10 @@ function clairCss(design, T) {
  .cl-photo::after{content:"";position:absolute;right:-20px;top:-14px;left:36px;bottom:30px;background:var(--cc-sun);border-radius:34px 64px 34px 34px;z-index:0}

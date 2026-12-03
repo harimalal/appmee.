@@ -1,0 +1,38 @@
+{
+  "source": "Photos d'illustration Unsplash, ne représentent pas la coach",
+  "statut": "photos d'illustration à remplacer par celles de la coach",
+  "photos": {
+    "cq-panneaux.jpg": {
+      "auteur": "Bit Cloud",
+      "id": "wKhsnBy1DXc"
+    },
+    "cq-stetho-ordi.jpg": {
+      "auteur": "National Cancer Institute",
+      "id": "NFvdKIhxYlU"
+    },
+    "cq-porte-cabinet.jpg": {
+      "auteur": "Maria Lin Kim",
+      "id": "ulcjNJu1hUo"
+    },
+    "cq-batiment.jpg": {
+      "auteur": "LEDC",
+      "id": "JtHwupBN3to"
+    },
+    "cq-amies.jpg": {
+      "auteur": "Clarisse Meyer",
+      "id": "UISgcA0yLrA"
+    },
+    "cq-dossier.jpg": {
+      "auteur": "2H Media",
+      "id": "FYDavsWY_wY"
+    },
+    "cq-cabinet-outils.jpg": {
+      "auteur": "Brian Wangenheim",
+      "id": "K7Qh7RFtUuo"
+    },
+    "cq-chemin.jpg": {
+      "auteur": "Phill D",
+      "id": "OLRN3X43chs"
+    }
+  }
+}

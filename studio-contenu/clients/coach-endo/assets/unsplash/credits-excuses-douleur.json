@@ -1,0 +1,50 @@
+{
+  "statut": "photos d'illustration libres de droits, ne représentent pas la coach, à remplacer par ses photos",
+  "photos": {
+    "ex-notes.jpg": {
+      "auteur": "Jessica G.",
+      "id": "c8Ig9Xka5iM",
+      "url": "https://unsplash.com/photos/c8Ig9Xka5iM"
+    },
+    "ex-tasse-ordi.jpg": {
+      "auteur": "Paulina Chmolowska",
+      "id": "m4yIOmyHfPI",
+      "url": "https://unsplash.com/photos/m4yIOmyHfPI"
+    },
+    "ex-horloge.jpg": {
+      "auteur": "Monty Allen",
+      "id": "aLzlhl9_jAc",
+      "url": "https://unsplash.com/photos/aLzlhl9_jAc"
+    },
+    "ex-plante.jpg": {
+      "auteur": "Rishi Nair",
+      "id": "ftS8LDs1waQ",
+      "url": "https://unsplash.com/photos/ftS8LDs1waQ"
+    },
+    "ex-ordi-ferme.jpg": {
+      "auteur": "Ales Nesetril",
+      "id": "Im7lZjxeLhg",
+      "url": "https://unsplash.com/photos/Im7lZjxeLhg"
+    },
+    "ex-agenda.jpg": {
+      "auteur": "Eco Warrior Princess",
+      "id": "lUShu7PHIGA",
+      "url": "https://unsplash.com/photos/lUShu7PHIGA"
+    },
+    "ex-salon.jpg": {
+      "auteur": "Annie Spratt",
+      "id": "2pia6OAe5rA",
+      "url": "https://unsplash.com/photos/2pia6OAe5rA"
+    },
+    "ex-rideaux.jpg": {
+      "auteur": "Niklas König",
+      "id": "DnN1u9IJcW4",
+      "url": "https://unsplash.com/photos/DnN1u9IJcW4"
+    },
+    "ex-tasse-soleil.jpg": {
+      "auteur": "Aimee Giles",
+      "id": "u1QfqxhsrXQ",
+      "url": "https://unsplash.com/photos/u1QfqxhsrXQ"
+    }
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "client": "coach-endo",
+  "template": "clair-signes",
+  "fruit": "vert",
+  "titre_interne": "Le carnet de symptômes : noter ses crises pour préparer un rendez-vous",
+  "legende": "Un carnet de symptômes, c'est quelques lignes par jour qui vous aident à expliquer ce que vous vivez et à préparer un rendez-vous avec un professionnel de santé. Quand, où, à quelle intensité, ce qui déclenche, ce qui soulage, l'effet sur votre journée. Recevez le kit gratuit « Carrière en cycles » : [[lien à mettre en bio]]. Informations d'ordre général, ni avis médical, ni avis juridique. [[Contenu à faire relire par un professionnel de santé.]] #endométriose #carnetdesymptômes #santé",
+  "slides": [
+    {
+      "layout": "clair",
+      "eyebrow": "Préparer un rendez-vous",
+      "titre": "Le carnet *de symptômes*",
+      "texte": "Quelques lignes par jour pour mettre des mots, des dates et des chiffres sur ce que vous vivez.",
+      "blocs": [
+        {
+          "type": "photos",
+          "hauteur": 520,
+          "items": [
+            {
+              "fichier": "cs-carnet-ouvert.jpg",
+              "pos": "50% 50%",
+              "legende": "Un carnet, un stylo : tout ce qu'il faut pour commencer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "clair",
+      "eyebrow": "Pourquoi noter",
+      "titre": "Une crise *se raconte mieux* avec des dates",
+      "bande": {
+        "fichier": "cs-agenda.jpg",
+        "pos": "50% 50%",
+        "hauteur": 500,
+        "cote": "haut"
+      },
+      "legende_photo": "Un agenda ouvert : on repère enfin quand les crises reviennent.",
+      "texte": "En rendez-vous, on oublie vite. Vos notes donnent des repères concrets à partager.",
+      "source": "Informations générales. [[À faire relire par un professionnel de santé.]]"
+    },
+    {
+      "layout": "clair",
+      "eyebrow": "Étape 1",
+      "titre": "Notez *le jour et l'heure*",
+      "texte": "La date, le moment de la journée, la durée de la crise : trois lignes suffisent.",
+      "legende_photo": "Une main qui date la page : le geste le plus simple.",
+      "bande": {
+        "fichier": "cs-main-ecrit.jpg",
+        "pos": "50% 55%",
+        "hauteur": 520,
+        "cote": "bas"
+      }
+    },
+    {
+      "layout": "clair",
+      "eyebrow": "Étape 2",
+      "titre": "Où, et *comment* ?",
+      "texte": "Avec vos mots, sans terme médical.",
+      "blocs": [
+        {
+          "type": "liste",
+          "mode": "coche",
+          "items": [
+            {
+              "t": "Où ça fait mal",
+              "d": "Ventre, dos, tête, articulations."
+            },
+            {
+              "t": "Comment",
+              "d": "Brûlure, crampe, pression, fatigue."
+            },
+            {
+              "t": "Combien de temps",
+              "d": "Quelques minutes, des heures."
+            }
+          ]
+        }
+      ],
+      "source": "Aucun signe ne suffit à poser un diagnostic."
+    },
+    {
+      "layout": "clair",
+      "eyebrow": "Étape 3",
+      "titre": "Une intensité *de 0 à 10*",
+      "texte": "Choisissez une note, toujours la même échelle. Elle montre l'évolution, pas un diagnostic.",
+      "blocs": [
+        {
+          "type": "photos",
+          "hauteur": 440,
+          "items": [
+            {
+              "fichier": "cs-notes-colorees.jpg",
+              "pos": "50% 50%",
+              "legende": "Un repère chiffré, simple à noter chaque jour."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "clair-photo",
+      "pos": "centre",
+      "eyebrow": "Étape 4",
+      "titre": "Ce qui *déclenche*, ce qui *soulage*",
+      "texte": "Un repas, une nuit courte, un moment de stress, une pause : notez ce que vous remarquez.",
+      "legende_photo": "Une pause thé et quelques lignes : ce qui aide, ça se note aussi.",
+      "image": {
+        "fichier": "cs-tasse-carnet.jpg",
+        "pos": "50% 50%"
+      }
+    },
+    {
+      "layout": "clair-photo",
+      "pos": "haut",
+      "eyebrow": "Étape 5",
+      "titre": "L'effet *sur votre journée*",
+      "texte": "Travail, déplacements, sommeil : notez ce que vous avez dû annuler, décaler ou rattraper.",
+      "legende_photo": "Un bureau, un carnet : la journée de travail laisse sa trace.",
+      "image": {
+        "fichier": "cs-bureau-carnet.jpg",
+        "pos": "50% 60%"
+      }
+    },
+    {
+      "layout": "clair-photo",
+      "eyebrow": "Avant le rendez-vous",
+      "titre": "Relisez, *puis apportez-le*",
+      "texte": "Repérez deux ou trois points marquants, et apportez le carnet au professionnel de santé.",
+      "legende_photo": "Le rendez-vous est fixé : le carnet y vient avec vous.",
+      "pos": "bas",
+      "image": {
+        "fichier": "cs-calendrier.jpg",
+        "pos": "50% 50%"
+      }
+    },
+    {
+      "layout": "clair-photo",
+      "pos": "bas",
+      "eyebrow": "Et maintenant ?",
+      "titre": "Reprendre *la main*",
+      "texte": "Le kit gratuit « Carrière en cycles » contient un carnet de bord « Jauge d'énergie ». [[Lien à mettre en bio.]]",
+      "legende_photo": "Un moment calme, à vous.",
+      "blocs": [
+        {
+          "type": "bouton",
+          "texte": "Recevoir mon kit gratuit"
+        },
+        {
+          "type": "garanties",
+          "items": [
+            "Gratuit",
+            "Sans carte bancaire",
+            "Confidentiel",
+            "Désinscription en 1 clic"
+          ]
+        }
+      ],
+      "mention": "Informations générales, elles ne remplacent pas un avis médical ou juridique.",
+      "image": {
+        "fichier": "cs-fenetre.jpg",
+        "pos": "50% 45%"
+      }
+    }
+  ]
+}

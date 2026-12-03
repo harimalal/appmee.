@@ -1,0 +1,171 @@
+{
+  "client": "coach-endo",
+  "template": "clair-vecu",
+  "fruit": "vert",
+  "titre_interne": "Dire ou ne pas dire à son manager (pilier Vécu)",
+  "legende": "Dire ou ne pas dire sa maladie à son manager ? Vous choisissez ce que vous partagez : secret médical, trois façons de faire, aménagements possibles, médecine du travail. Recevez le kit gratuit « Carrière en cycles » : [[lien à mettre en bio]]. Informations d'ordre général, ni avis médical, ni avis juridique. [[Contenu à faire valider par un juriste en droit du travail.]] #endométriose #travail #maladieinvisible",
+  "slides": [
+    {
+      "layout": "clair-photo",
+      "pos": "bas",
+      "eyebrow": "Au travail",
+      "titre": "Dire ou *ne pas dire* à son manager ?",
+      "texte": "Vous choisissez ce que vous partagez. Voici de quoi décider sereinement.",
+      "legende_photo": "Un entretien à deux : vous choisissez ce que vous y dites.",
+      "image": {
+        "fichier": "dt-reunion.jpg",
+        "pos": "50% 55%"
+      },
+      "grand": true
+    },
+    {
+      "layout": "clair-photo",
+      "pos": "haut",
+      "eyebrow": "Votre droit",
+      "titre": "Pas obligée de *nommer la maladie*",
+      "texte": "Vous n'êtes pas obligée de dire le nom de votre maladie : le secret médical s'applique.",
+      "source": "Droit français, informations générales, selon votre situation. [[À faire valider par un juriste en droit du travail.]]",
+      "legende_photo": "Ce qui relève de votre santé reste confidentiel.",
+      "image": {
+        "fichier": "dt-enveloppe.jpg",
+        "pos": "50% 50%"
+      }
+    },
+    {
+      "layout": "clair",
+      "eyebrow": "Trois façons de faire",
+      "titre": "Un choix *qui vous appartient*",
+      "texte": "Aucune n'est meilleure : cela dépend de votre situation et de votre confiance.",
+      "blocs": [
+        {
+          "type": "photos",
+          "hauteur": 380,
+          "items": [
+            {
+              "fichier": "dt-porte-fermee.jpg",
+              "pos": "50% 50%",
+              "legende": "Garder pour soi"
+            },
+            {
+              "fichier": "dt-porte-entrouverte.jpg",
+              "pos": "82% 50%",
+              "legende": "Dire l'essentiel"
+            },
+            {
+              "fichier": "dt-porte-ouverte.jpg",
+              "pos": "50% 50%",
+              "legende": "Tout dire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "clair-photo",
+      "pos": "centre",
+      "eyebrow": "Se préparer",
+      "titre": "Savoir *quoi dire*",
+      "texte": "Notez en trois lignes ce dont vous avez besoin, sans détail médical. Une demande claire se discute plus facilement.",
+      "legende_photo": "Trois lignes suffisent pour préparer l'échange.",
+      "image": {
+        "fichier": "dt-carnet.jpg",
+        "pos": "50% 50%"
+      }
+    },
+    {
+      "layout": "clair",
+      "eyebrow": "Ce que vous pouvez demander",
+      "titre": "Des ajustements *concrets*",
+      "blocs": [
+        {
+          "type": "liste",
+          "mode": "num",
+          "items": [
+            {
+              "t": "Les horaires",
+              "d": "Des horaires adaptés selon la situation."
+            },
+            {
+              "t": "Les pauses",
+              "d": "Des pauses plus fréquentes."
+            },
+            {
+              "t": "Le télétravail",
+              "d": "Quelques jours à distance."
+            }
+          ]
+        }
+      ],
+      "source": "Selon votre situation, tout n'est pas possible partout. Droit français, informations générales, selon votre situation. [[À faire valider par un juriste en droit du travail.]]"
+    },
+    {
+      "layout": "clair",
+      "eyebrow": "Aménagement de poste",
+      "titre": "Un poste *qui vous convient*",
+      "bande": {
+        "fichier": "dt-bureau-maison.jpg",
+        "pos": "50% 55%",
+        "hauteur": 520,
+        "cote": "bas"
+      },
+      "legende_photo": "Travailler depuis chez soi : une piste parmi d'autres.",
+      "texte": "Un aménagement de poste peut être demandé selon la situation. Cela se discute, ce n'est pas automatique."
+    },
+    {
+      "layout": "clair",
+      "eyebrow": "Un autre interlocuteur",
+      "titre": "La médecine *du travail*",
+      "blocs": [
+        {
+          "type": "carte",
+          "texte": "Vous pouvez demander une visite avec la médecine du travail à tout moment."
+        },
+        {
+          "type": "carte",
+          "fond": "band",
+          "texte": "Le secret médical s'applique aussi à cet échange."
+        }
+      ],
+      "source": "Droit français, informations générales, selon votre situation. [[À faire valider par un juriste en droit du travail.]]"
+    },
+    {
+      "layout": "clair-photo",
+      "pos": "haut",
+      "eyebrow": "Le bon moment",
+      "titre": "Choisir *son moment*",
+      "texte": "Demandez un rendez-vous dédié plutôt qu'un échange rapide dans un couloir : la conversation sera plus sereine.",
+      "legende_photo": "Un créneau calme pour en parler.",
+      "image": {
+        "fichier": "dt-cafe-ordi.jpg",
+        "pos": "50% 50%"
+      }
+    },
+    {
+      "layout": "clair-photo",
+      "pos": "haut",
+      "eyebrow": "Et maintenant ?",
+      "titre": "Avancer *à votre rythme*",
+      "texte": "Le kit gratuit « Carrière en cycles » contient des trames de messages pour vous aider à en parler. [[Lien à mettre en bio.]]",
+      "image": {
+        "fichier": "dt-tasse-matin.jpg",
+        "pos": "50% 45%"
+      },
+      "blocs": [
+        {
+          "type": "bouton",
+          "texte": "Recevoir mon kit gratuit"
+        },
+        {
+          "type": "garanties",
+          "items": [
+            "Gratuit",
+            "Sans carte bancaire",
+            "Confidentiel",
+            "Désinscription en 1 clic"
+          ]
+        }
+      ],
+      "mention": "Informations générales : elles ne remplacent pas un avis médical ou juridique."
+    }
+  ]
+}

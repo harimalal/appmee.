@@ -1,0 +1,171 @@
+{
+  "client": "coach-endo",
+  "template": "clair-vecu",
+  "fruit": "vert",
+  "titre_interne": "Les excuses qu'on s'invente pour cacher la douleur (pilier Vécu)",
+  "legende": "« Je vais chercher un café », « j'ai un rendez-vous », « je finis chez moi » : les petites phrases qui cachent la douleur au bureau, et pourquoi on les dit. Vous n'avez pas à vous justifier. Recevez le kit gratuit « Carrière en cycles » : [[lien à mettre en bio]]. Informations d'ordre général, ni avis médical, ni avis juridique. [[Contenu à faire relire par un professionnel de santé et un juriste.]] #endométriose #douleur #travail",
+  "slides": [
+    {
+      "layout": "clair",
+      "eyebrow": "Au bureau",
+      "titre": "Les excuses *qu'on s'invente*",
+      "bande": {
+        "fichier": "ex-notes.jpg",
+        "pos": "50% 50%",
+        "hauteur": 560,
+        "cote": "bas"
+      },
+      "legende_photo": "Des listes, des notes, et des phrases toutes prêtes.",
+      "texte": "Cacher la douleur demande de l'énergie. Voici les petites phrases que beaucoup connaissent."
+    },
+    {
+      "layout": "clair-photo",
+      "pos": "bas",
+      "eyebrow": "Excuse n° 1",
+      "titre": "« Je vais chercher *un café* »",
+      "texte": "Quelques minutes loin du bureau pour reprendre son souffle, sans avoir à s'expliquer.",
+      "legende_photo": "Un café : le prétexte pour souffler.",
+      "image": {
+        "fichier": "ex-tasse-ordi.jpg",
+        "pos": "50% 45%"
+      }
+    },
+    {
+      "layout": "clair",
+      "eyebrow": "Trois autres phrases",
+      "titre": "Des phrases *qui cachent beaucoup*",
+      "texte": "Chacune dit « tout va bien » quand ce n'est pas tout à fait le cas.",
+      "blocs": [
+        {
+          "type": "photos",
+          "hauteur": 380,
+          "items": [
+            {
+              "fichier": "ex-horloge.jpg",
+              "pos": "50% 50%",
+              "legende": "« Je finis dans l'heure »"
+            },
+            {
+              "fichier": "ex-plante.jpg",
+              "pos": "50% 50%",
+              "legende": "« Ça va passer »"
+            },
+            {
+              "fichier": "ex-ordi-ferme.jpg",
+              "pos": "50% 50%",
+              "legende": "« Je rattrape ce soir »"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "clair-photo",
+      "pos": "haut",
+      "eyebrow": "Excuse n° 2",
+      "titre": "« J'ai *un rendez-vous* »",
+      "texte": "Un rendez-vous médical glissé dans l'agenda, sans dire lequel : votre santé relève du secret médical.",
+      "legende_photo": "Un agenda où certains rendez-vous restent sans nom.",
+      "image": {
+        "fichier": "ex-agenda.jpg",
+        "pos": "50% 50%"
+      }
+    },
+    {
+      "layout": "clair",
+      "eyebrow": "Excuse n° 3",
+      "titre": "« Je finis *chez moi* »",
+      "bande": {
+        "fichier": "ex-salon.jpg",
+        "pos": "50% 55%",
+        "hauteur": 560,
+        "cote": "haut"
+      },
+      "legende_photo": "Le canapé, un bureau de secours.",
+      "texte": "Travailler depuis le canapé pour ménager son corps, sans dire pourquoi."
+    },
+    {
+      "layout": "clair",
+      "eyebrow": "Ce qui peut peser",
+      "titre": "Pourquoi *on se cache*",
+      "blocs": [
+        {
+          "type": "liste",
+          "mode": "num",
+          "items": [
+            {
+              "t": "La peur du regard",
+              "d": "Être vue comme moins disponible."
+            },
+            {
+              "t": "La crainte de l'étiquette",
+              "d": "Ne plus être que « la malade »."
+            },
+            {
+              "t": "L'envie de rester pro",
+              "d": "Ne pas laisser la douleur passer en premier."
+            }
+          ]
+        }
+      ],
+      "source": "Ressenti fréquent, pas une généralité. [[À illustrer par des paroles réelles, avec accord écrit de la coach.]]"
+    },
+    {
+      "layout": "clair-photo",
+      "pos": "centre",
+      "eyebrow": "Se ménager",
+      "titre": "Une pause *qui vous appartient*",
+      "texte": "Faire une pause n'a pas besoin d'excuse : un moment au calme, une boisson chaude, quelques minutes pour vous.",
+      "legende_photo": "Quelques minutes au calme.",
+      "image": {
+        "fichier": "ex-tasse-soleil.jpg",
+        "pos": "50% 50%"
+      }
+    },
+    {
+      "layout": "clair",
+      "eyebrow": "À retenir",
+      "titre": "Vous n'avez pas à *vous justifier*",
+      "blocs": [
+        {
+          "type": "carte",
+          "texte": "Le secret médical s'applique : vous choisissez ce que vous dites."
+        },
+        {
+          "type": "carte",
+          "fond": "band",
+          "texte": "Dire un peu plus, ou rien du tout : les deux sont légitimes."
+        }
+      ],
+      "source": "Droit français, informations générales, selon votre situation. [[À faire valider par un juriste en droit du travail.]]"
+    },
+    {
+      "layout": "clair-photo",
+      "pos": "bas",
+      "eyebrow": "Et maintenant ?",
+      "titre": "Moins de *faux-semblants*",
+      "texte": "Le kit gratuit « Carrière en cycles » propose des trames de messages pour en parler à votre rythme. [[Lien à mettre en bio.]]",
+      "legende_photo": "Un matin plus doux, à votre rythme.",
+      "image": {
+        "fichier": "ex-rideaux.jpg",
+        "pos": "50% 50%"
+      },
+      "blocs": [
+        {
+          "type": "bouton",
+          "texte": "Recevoir mon kit gratuit"
+        },
+        {
+          "type": "garanties",
+          "items": [
+            "Gratuit",
+            "Sans carte bancaire",
+            "Confidentiel",
+            "Désinscription en 1 clic"
+          ]
+        }
+      ],
+      "mention": "Informations générales : elles ne remplacent pas un avis médical ou juridique."
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "client": "coach-endo",
+  "template": "clair-signes",
+  "fruit": "vert",
+  "marque": "double",
+  "titre_interne": "Signes : règles douloureuses, normal ou pas ? (photos légendées)",
+  "legende": "Règles douloureuses : normal ou pas ? Quelques repères pour savoir quand en parler à un professionnel de santé. Aucun signe ne suffit à poser un diagnostic. Recevez le kit gratuit « Carrière en cycles » : [[lien à mettre en bio]]. Informations d'ordre général, ni avis médical, ni avis juridique. [[Contenu à faire relire par un professionnel de santé.]] #endométriose #règlesdouloureuses #santé",
+  "slides": [
+    {
+      "eyebrow": "Signes à repérer",
+      "titre": "Règles douloureuses : *normal ou pas ?*",
+      "texte": "Quelques repères pour ne pas rester seule avec la question.",
+      "legende_photo": "Chaque mois, les mêmes dates cochées.",
+      "layout": "clair-photo",
+      "image": {
+        "fichier": "rd-calendrier-epingles.jpg",
+        "pos": "50% 50%"
+      },
+      "grand": true,
+      "pos": "centre"
+    },
+    {
+      "eyebrow": "Ce qu'on entend",
+      "titre": "« C'est *normal* »",
+      "texte": "On entend souvent que les règles font mal et que ça passe. Une douleur qui revient mérite pourtant d'être écoutée.",
+      "legende_photo": "La question qu'on se pose longtemps seule.",
+      "layout": "clair",
+      "bande": {
+        "fichier": "rd-question.jpg",
+        "pos": "50% 50%",
+        "hauteur": 520,
+        "cote": "haut"
+      }
+    },
+    {
+      "eyebrow": "Un premier repère",
+      "titre": "Quand on ne *peut plus se lever*",
+      "texte": "Des règles très douloureuses peuvent bloquer le quotidien : le lit, le travail, les sorties.",
+      "legende_photo": "Un lit défait, un matin où se lever est trop difficile.",
+      "layout": "clair-photo",
+      "image": {
+        "fichier": "rd-lit.jpg",
+        "pos": "50% 55%"
+      },
+      "pos": "haut"
+    },
+    {
+      "eyebrow": "Un deuxième repère",
+      "titre": "Des journées *qui sautent*",
+      "texte": "Absences, retards, projets annulés : quand la douleur désorganise le mois, c'est un signal à noter.",
+      "legende_photo": "Le réveil sonne ; le corps dit non.",
+      "layout": "clair",
+      "bande": {
+        "fichier": "rd-reveil.jpg",
+        "pos": "50% 50%",
+        "hauteur": 520,
+        "cote": "bas"
+      },
+      "legende_pos": "haut"
+    },
+    {
+      "titre": "Des signes *qui reviennent*",
+      "blocs": [
+        {
+          "type": "liste",
+          "mode": "coche",
+          "items": [
+            {
+              "t": "Douleurs pendant les rapports"
+            },
+            {
+              "t": "Douleurs pelviennes hors des règles"
+            },
+            {
+              "t": "Troubles digestifs ou urinaires cycliques"
+            },
+            {
+              "t": "Fatigue persistante"
+            }
+          ]
+        }
+      ],
+      "source": "Signes fréquents, non exhaustifs. [[À faire relire par un professionnel de santé.]]",
+      "layout": "clair"
+    },
+    {
+      "eyebrow": "La fatigue",
+      "titre": "Une fatigue *qui s'installe*",
+      "texte": "Nuits courtes, énergie en baisse : le corps parle aussi par l'épuisement.",
+      "legende_photo": "La lampe de chevet reste allumée, le sommeil ne vient pas.",
+      "layout": "clair",
+      "bande": {
+        "fichier": "rd-chevet.jpg",
+        "pos": "50% 55%",
+        "hauteur": 520,
+        "cote": "haut"
+      }
+    },
+    {
+      "eyebrow": "Se préparer",
+      "titre": "Noter *les dates*",
+      "texte": "Dates, intensité, effet sur votre travail : ces repères aident à décrire ce que vous vivez.",
+      "legende_photo": "Un calendrier pour repérer quand la douleur revient.",
+      "layout": "clair",
+      "bande": {
+        "fichier": "rd-calendrier.jpg",
+        "pos": "50% 40%",
+        "hauteur": 520,
+        "cote": "bas"
+      },
+      "legende_pos": "haut"
+    },
+    {
+      "eyebrow": "Consulter",
+      "titre": "Un seul signe *ne suffit pas*",
+      "texte": "Aucun signe ne permet de poser un diagnostic. Seul un professionnel de santé le peut : consultez-en un.",
+      "legende_photo": "Écrire ce qu'on ressent, pour mieux l'expliquer.",
+      "layout": "clair",
+      "bande": {
+        "fichier": "rd-stylo.jpg",
+        "pos": "50% 50%",
+        "hauteur": 520,
+        "cote": "haut"
+      }
+    },
+    {
+      "eyebrow": "Et maintenant ?",
+      "titre": "Avancer *à votre rythme*",
+      "texte": "Le kit gratuit « Carrière en cycles » vous aide à repérer vos cycles d'énergie. [[Lien à mettre en bio.]]",
+      "legende_photo": "Un matin calme, la lumière par la fenêtre.",
+      "blocs": [
+        {
+          "type": "bouton",
+          "texte": "Recevoir mon kit gratuit"
+        },
+        {
+          "type": "garanties",
+          "items": [
+            "Gratuit",
+            "Sans carte bancaire",
+            "Confidentiel",
+            "Désinscription en 1 clic"
+          ]
+        }
+      ],
+      "mention": "Informations générales : elles ne remplacent pas un avis médical ou juridique.",
+      "layout": "clair-photo",
+      "image": {
+        "fichier": "rd-fenetre.jpg",
+        "pos": "50% 50%"
+      },
+      "pos": "bas"
+    }
+  ]
+}
