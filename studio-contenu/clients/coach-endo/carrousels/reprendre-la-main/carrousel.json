@@ -6,21 +6,25 @@
   "legende": "Et si vous repreniez la main sur votre carrière, à votre rythme ? Trois étapes : mesurer sa jauge d'énergie, faire l'audit de ses compétences, choisir un format qui convient. Pas d'assistanat : une démarche pour activer votre potentiel. Coaching, pas thérapie. Recevez le kit gratuit « Carrière en cycles » : [[lien à mettre en bio]]. [[À compléter : parcours de Claire, tarifs, témoignages.]] Informations d'ordre général, ni avis médical, ni avis juridique. #endométriose #carrière #reconversion #coaching",
   "slides": [
     {
-      "layout": "clair",
-      "haut": true,
+      "layout": "clair-photo",
+      "pos": "bas",
       "grand": true,
-      "eyebrow": "Votre carrière, votre rythme",
+      "eyebrow": "Personne ne vous le dit",
       "titre": "Et si on *reprenait la main* ?",
       "texte": "Une démarche pour avancer au rythme de votre corps.",
-      "etroit": true,
-      "blocs": [
-        {
-          "type": "photo",
-          "fichier": "rm-bureau-lumiere.jpg",
-          "pos": "50% 50%",
-          "hauteur": 400
-        }
-      ],
+      "legende_photo": "Un pas après l'autre, à votre rythme.",
+      "image": {
+        "fichier": "rm-champ-soleil.jpg",
+        "pos": "50% 50%"
+      },
+      "manuscrit": "nothing"
+    },
+    {
+      "layout": "typo",
+      "fond": "encre",
+      "kicker": "Vous l'avez déjà entendu",
+      "titre": "« Il faut juste *te reprendre* »",
+      "texte": "Reprendre la main, ce n'est pas se forcer : c'est avancer à votre rythme.",
       "manuscrit": "nothing"
     },
     {
@@ -83,9 +87,9 @@
       "eyebrow": "Étape 2",
       "titre": "L'audit *de vos compétences*",
       "texte": "Faire le point sur ce que vous savez faire, au-delà d'un poste ou d'un intitulé.",
-      "legende_photo": "Un bureau, un CV : on remet ses compétences à plat.",
+      "legende_photo": "On remet ses compétences à plat, noir sur blanc.",
       "image": {
-        "fichier": "rm-bureau.jpg",
+        "fichier": "rm-carnet-bois.jpg",
         "pos": "50% 50%"
       },
       "manuscrit": "nothing"
@@ -119,10 +123,34 @@
       "manuscrit": "nothing"
     },
     {
+      "layout": "clair",
+      "eyebrow": "À garder sous la main",
+      "titre": "Vos *trois repères*",
+      "texte": "Enregistrez ce carrousel : il vous servira de repère pour avancer.",
+      "blocs": [
+        {
+          "type": "liste",
+          "mode": "coche",
+          "items": [
+            {
+              "t": "Mesurer sa jauge d'énergie"
+            },
+            {
+              "t": "Faire l'audit de ses compétences"
+            },
+            {
+              "t": "Choisir un format qui convient"
+            }
+          ]
+        }
+      ],
+      "manuscrit": "nothing"
+    },
+    {
       "layout": "clair-photo",
       "pos": "bas",
       "eyebrow": "Et maintenant ?",
-      "titre": "Reprendre *la main*, à votre façon",
+      "titre": "Un kit pour *reprendre la main*",
       "texte": "Le kit gratuit « Carrière en cycles » est la première étape. [[Lien à mettre en bio.]]",
       "image": {
         "fichier": "rm-cuisine.jpg",

@@ -8,16 +8,24 @@
   "slides": [
     {
       "layout": "clair-photo",
-      "pos": "centre",
+      "pos": "bas",
       "grand": true,
-      "eyebrow": "Vos droits en entreprise",
+      "eyebrow": "Personne ne vous le propose",
       "titre": "Aménager *son poste*",
       "texte": "Horaires, pauses, télétravail, siège : ce qui peut se demander, selon votre situation.",
       "legende_photo": "Un poste adapté commence par une demande.",
       "image": {
-        "fichier": "ap-fauteuil.jpg",
-        "pos": "50% 45%"
+        "fichier": "ap-lampe-plante.jpg",
+        "pos": "50% 50%"
       },
+      "manuscrit": "nothing"
+    },
+    {
+      "layout": "typo",
+      "fond": "encre",
+      "kicker": "Vous l'avez déjà entendu",
+      "titre": "« On a *toujours* fait comme ça. »",
+      "texte": "Un poste peut pourtant s'adapter, selon votre situation.",
       "manuscrit": "nothing"
     },
     {
@@ -44,7 +52,7 @@
         "fichier": "ap-pause.jpg",
         "pos": "50% 45%",
         "hauteur": 520,
-        "cote": "bas"
+        "cote": "haut"
       }
     },
     {
@@ -61,42 +69,18 @@
       ]
     },
     {
-      "layout": "clair-photo",
-      "pos": "haut",
+      "layout": "clair",
       "eyebrow": "Position de travail",
       "titre": "Debout *ou assis*",
       "texte": "Alterner les positions peut se demander, selon les postes et le matériel disponible.",
-      "legende_photo": "Un bureau réglable pour changer de position.",
-      "image": {
-        "fichier": "ap-debout.jpg",
-        "pos": "50% 45%"
-      },
-      "manuscrit": "nothing"
-    },
-    {
-      "layout": "clair",
-      "eyebrow": "Matériel",
-      "titre": "Un poste *bien réglé*",
-      "texte": "Siège, écran, clavier : la médecine du travail peut donner un avis sur ce qui s'ajuste.",
-      "blocs": [
-        {
-          "type": "photos",
-          "hauteur": 420,
-          "items": [
-            {
-              "fichier": "ap-clavier.jpg",
-              "pos": "40% 50%",
-              "legende": "Clavier"
-            },
-            {
-              "fichier": "ap-bureau-clair.jpg",
-              "pos": "50% 50%",
-              "legende": "Lumière"
-            }
-          ]
-        }
-      ],
-      "manuscrit": "nothing"
+      "legende_photo": "Un espace lumineux pour changer de position.",
+      "manuscrit": "nothing",
+      "bande": {
+        "fichier": "ap-bureau-clair.jpg",
+        "pos": "50% 50%",
+        "hauteur": 520,
+        "cote": "bas"
+      }
     },
     {
       "layout": "clair",
@@ -137,10 +121,36 @@
       ]
     },
     {
+      "layout": "clair",
+      "eyebrow": "À garder sous la main",
+      "titre": "Avant de *faire la demande*",
+      "blocs": [
+        {
+          "type": "liste",
+          "mode": "coche",
+          "items": [
+            {
+              "t": "Ce dont j'ai besoin",
+              "d": "Un ajustement précis."
+            },
+            {
+              "t": "Ma demande par écrit",
+              "d": "Un mail ou un courrier."
+            },
+            {
+              "t": "Un échange daté",
+              "d": "Pour garder une trace."
+            }
+          ]
+        }
+      ],
+      "manuscrit": "nothing"
+    },
+    {
       "layout": "clair-photo",
       "pos": "centre",
       "eyebrow": "Et maintenant ?",
-      "titre": "Un poste *à votre rythme*",
+      "titre": "Un kit pour *oser la demande*",
       "image": {
         "fichier": "ap-table.jpg",
         "pos": "50% 60%"

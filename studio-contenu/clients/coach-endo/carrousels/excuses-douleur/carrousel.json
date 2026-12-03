@@ -6,17 +6,24 @@
   "legende": "« Je vais chercher un café », « j'ai un rendez-vous », « je finis chez moi » : les petites phrases qui cachent la douleur au bureau, et pourquoi on les dit. Vous n'avez pas à vous justifier. Recevez le kit gratuit « Carrière en cycles » : [[lien à mettre en bio]]. Informations d'ordre général, ni avis médical, ni avis juridique. [[Contenu à faire relire par un professionnel de santé et un juriste.]] #endométriose #douleur #travail",
   "slides": [
     {
-      "layout": "clair",
-      "eyebrow": "Au bureau",
+      "layout": "clair-photo",
+      "eyebrow": "Vous les avez toutes dites",
       "titre": "Les excuses *qu'on s'invente*",
-      "bande": {
-        "fichier": "ex-carnet-stylo.jpg",
-        "pos": "50% 50%",
-        "hauteur": 560,
-        "cote": "bas"
-      },
-      "legende_photo": "Des listes, des notes, et des phrases toutes prêtes.",
       "texte": "Cacher la douleur demande de l'énergie. Voici les petites phrases que beaucoup connaissent.",
+      "manuscrit": "nothing",
+      "pos": "bas",
+      "grand": true,
+      "image": {
+        "fichier": "ex-tasse-soleil.jpg",
+        "pos": "50% 55%"
+      }
+    },
+    {
+      "layout": "typo",
+      "fond": "encre",
+      "kicker": "Vous l'avez déjà dit",
+      "titre": "« Ça va, *je gère* »",
+      "texte": "Derrière, il y a souvent de la fatigue. Vous n'avez pas à tout cacher.",
       "manuscrit": "nothing"
     },
     {
@@ -88,19 +95,6 @@
       "manuscrit": "nothing"
     },
     {
-      "layout": "clair-photo",
-      "pos": "centre",
-      "eyebrow": "Se ménager",
-      "titre": "Une pause *qui vous appartient*",
-      "texte": "Faire une pause n'a pas besoin d'excuse : un moment au calme, une boisson chaude, quelques minutes pour vous.",
-      "legende_photo": "Quelques minutes au calme.",
-      "image": {
-        "fichier": "ex-tasse-soleil.jpg",
-        "pos": "50% 50%"
-      },
-      "manuscrit": "nothing"
-    },
-    {
       "layout": "clair",
       "eyebrow": "À retenir",
       "titre": "Vous n'avez pas à *vous justifier*",
@@ -118,15 +112,39 @@
       "manuscrit": "nothing"
     },
     {
+      "layout": "clair",
+      "eyebrow": "À garder sous la main",
+      "titre": "Une phrase *prête*",
+      "texte": "Enregistrez ce carrousel : vous le relirez quand on vous interroge.",
+      "blocs": [
+        {
+          "type": "liste",
+          "mode": "coche",
+          "items": [
+            {
+              "t": "Je choisis ce que je dis"
+            },
+            {
+              "t": "Le secret médical s'applique"
+            },
+            {
+              "t": "Une pause n'a pas besoin d'excuse"
+            }
+          ]
+        }
+      ],
+      "manuscrit": "nothing"
+    },
+    {
       "layout": "clair-photo",
       "pos": "bas",
       "eyebrow": "Et maintenant ?",
-      "titre": "Moins de *faux-semblants*",
+      "titre": "Un kit pour *en parler à votre rythme*",
       "texte": "Le kit gratuit « Carrière en cycles » propose des trames de messages pour en parler à votre rythme. [[Lien à mettre en bio.]]",
       "legende_photo": "Un matin plus doux, à votre rythme.",
       "image": {
-        "fichier": "ex-rideaux.jpg",
-        "pos": "50% 50%"
+        "fichier": "ex-chambre-matin.jpg",
+        "pos": "50% 55%"
       },
       "blocs": [
         {

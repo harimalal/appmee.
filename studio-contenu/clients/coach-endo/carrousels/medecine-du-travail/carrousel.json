@@ -6,16 +6,26 @@
   "legende": "Une salariée peut demander une visite avec la médecine du travail à tout moment. Ce qu'on peut y dire, ce qui reste confidentiel, comment préparer l'échange. Recevez le kit gratuit « Carrière en cycles » : [[lien à mettre en bio]]. Informations d'ordre général sur le droit français, ni avis médical, ni avis juridique. [[Contenu à faire relire par un juriste en droit du travail et un professionnel de santé.]] #médecinedutravail #endométriose #droitsdessalariés",
   "slides": [
     {
-      "layout": "clair",
-      "eyebrow": "Vos droits en entreprise",
+      "layout": "clair-photo",
+      "pos": "bas",
+      "grand": true,
+      "eyebrow": "Vous avez cette possibilité",
       "titre": "La médecine du travail, *mode d'emploi*",
       "texte": "Quand la contacter, ce qui reste confidentiel, comment préparer la visite.",
-      "manuscrit": "nothing",
-      "arche": {
-        "fichier": "mt-cabinet.jpg",
-        "pos": "50% 55%"
+      "legende_photo": "Un coin calme pour préparer la visite.",
+      "image": {
+        "fichier": "mt-nook.jpg",
+        "pos": "50% 60%"
       },
-      "etroit": true
+      "manuscrit": "nothing"
+    },
+    {
+      "layout": "typo",
+      "fond": "encre",
+      "kicker": "Vous l'avez déjà entendu",
+      "titre": "« Encore un *rendez-vous* ? »",
+      "texte": "Demander une visite, c'est possible, à tout moment.",
+      "manuscrit": "nothing"
     },
     {
       "layout": "clair-photo",
@@ -97,7 +107,7 @@
     },
     {
       "layout": "clair",
-      "eyebrow": "À retenir",
+      "eyebrow": "À garder sous la main",
       "titre": "Trois *repères*",
       "blocs": [
         {
@@ -119,17 +129,18 @@
           ]
         }
       ],
-      "manuscrit": "nothing"
+      "manuscrit": "nothing",
+      "texte": "Enregistrez ce carrousel : vous le relirez avant votre visite."
     },
     {
       "layout": "clair-photo",
       "pos": "centre",
       "eyebrow": "Et maintenant ?",
-      "titre": "Avancer *à votre rythme*",
+      "titre": "Un kit pour *avancer à votre rythme*",
       "legende_photo": "Un coin calme pour préparer la suite.",
       "image": {
-        "fichier": "mt-nook.jpg",
-        "pos": "50% 60%"
+        "fichier": "m-carnet-stylo.jpg",
+        "pos": "50% 50%"
       },
       "blocs": [
         {

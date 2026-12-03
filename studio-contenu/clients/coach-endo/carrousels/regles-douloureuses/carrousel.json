@@ -7,42 +7,36 @@
   "legende": "Règles douloureuses : normal ou pas ? Quelques repères pour savoir quand en parler à un professionnel de santé. Aucun signe ne suffit à poser un diagnostic. Recevez le kit gratuit « Carrière en cycles » : [[lien à mettre en bio]]. Informations d'ordre général, ni avis médical, ni avis juridique. [[Contenu à faire relire par un professionnel de santé.]] #endométriose #règlesdouloureuses #santé",
   "slides": [
     {
-      "eyebrow": "Signes à repérer",
+      "eyebrow": "Vous vous posez la question ?",
       "titre": "Règles douloureuses : *normal ou pas ?*",
       "texte": "Quelques repères pour ne pas rester seule avec la question.",
-      "legende_photo": "Un calendrier, et des dates qui reviennent.",
+      "legende_photo": "Une lumière de matin, et la question qui revient.",
       "layout": "clair-photo",
       "image": {
-        "fichier": "rd-calendrier-blanc.jpg",
+        "fichier": "rd-mur-lumiere.jpg",
         "pos": "50% 50%"
       },
       "grand": true,
-      "pos": "centre",
+      "pos": "bas",
       "manuscrit": "nothing"
     },
     {
-      "eyebrow": "Ce qu'on entend",
-      "titre": "« C'est *normal* »",
-      "texte": "On entend souvent que les règles font mal et que ça passe. Une douleur qui revient mérite pourtant d'être écoutée.",
-      "legende_photo": "La question qu'on se pose longtemps seule.",
-      "layout": "clair",
-      "bande": {
-        "fichier": "rd-point-interrogation.jpg",
-        "pos": "50% 50%",
-        "hauteur": 520,
-        "cote": "haut"
-      },
+      "layout": "typo",
+      "fond": "encre",
+      "kicker": "Vous l'avez déjà entendu",
+      "titre": "« C'est *normal*, ça passe »",
+      "texte": "Une douleur qui revient mérite pourtant d'être écoutée.",
       "manuscrit": "nothing"
     },
     {
       "eyebrow": "Un premier repère",
       "titre": "Quand on ne *peut plus se lever*",
       "texte": "Des règles très douloureuses peuvent bloquer le quotidien : le lit, le travail, les sorties.",
-      "legende_photo": "Un lit défait, un matin où se lever est trop difficile.",
+      "legende_photo": "Un matin où se lever est trop difficile.",
       "layout": "clair-photo",
       "image": {
-        "fichier": "rd-lit.jpg",
-        "pos": "50% 55%"
+        "fichier": "rd-lit-clair.jpg",
+        "pos": "50% 50%"
       },
       "pos": "haut",
       "manuscrit": "nothing"
@@ -89,17 +83,20 @@
       "manuscrit": "nothing"
     },
     {
+      "layout": "clair",
       "eyebrow": "La fatigue",
       "titre": "Une fatigue *qui s'installe*",
-      "texte": "Nuits courtes, énergie en baisse : le corps parle aussi par l'épuisement.",
-      "legende_photo": "La lampe de chevet reste allumée, le sommeil ne vient pas.",
-      "layout": "clair",
-      "bande": {
-        "fichier": "rd-chevet.jpg",
-        "pos": "50% 55%",
-        "hauteur": 520,
-        "cote": "haut"
-      },
+      "blocs": [
+        {
+          "type": "carte",
+          "texte": "Nuits courtes, énergie en baisse."
+        },
+        {
+          "type": "carte",
+          "fond": "band",
+          "texte": "Le corps parle aussi par l'épuisement."
+        }
+      ],
       "manuscrit": "nothing"
     },
     {
@@ -132,10 +129,33 @@
       "manuscrit": "nothing"
     },
     {
+      "layout": "clair",
+      "eyebrow": "À garder sous la main",
+      "titre": "Les trois *repères*",
+      "texte": "Enregistrez ce carrousel : vous le relirez avant d'en parler.",
+      "blocs": [
+        {
+          "type": "liste",
+          "mode": "coche",
+          "items": [
+            {
+              "t": "Un signe qui revient"
+            },
+            {
+              "t": "Des journées qui sautent"
+            },
+            {
+              "t": "Des dates notées"
+            }
+          ]
+        }
+      ],
+      "manuscrit": "nothing"
+    },
+    {
       "eyebrow": "Et maintenant ?",
-      "titre": "Avancer *à votre rythme*",
+      "titre": "Un kit pour *repérer vos cycles*",
       "texte": "Le kit gratuit « Carrière en cycles » vous aide à repérer vos cycles d'énergie. [[Lien à mettre en bio.]]",
-      "legende_photo": "Un matin calme, la lumière par la fenêtre.",
       "blocs": [
         {
           "type": "bouton",

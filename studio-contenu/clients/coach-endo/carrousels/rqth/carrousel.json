@@ -9,14 +9,22 @@
       "layout": "clair-photo",
       "grand": true,
       "pos": "bas",
-      "eyebrow": "Vos droits en entreprise",
+      "eyebrow": "Une démarche qu'on remet à plus tard",
       "titre": "RQTH : *ce qu'il faut savoir*",
       "texte": "Une démarche administrative, souvent mal connue. Quelques repères généraux.",
-      "legende_photo": "Un dossier, un stylo : tout commence par des papiers.",
+      "legende_photo": "Prendre le temps de comprendre avant de décider.",
       "image": {
-        "fichier": "rq-papiers-stylo.jpg",
-        "pos": "50% 50%"
+        "fichier": "rq-fenetre.jpg",
+        "pos": "50% 40%"
       },
+      "manuscrit": "nothing"
+    },
+    {
+      "layout": "typo",
+      "fond": "encre",
+      "kicker": "Vous l'avez déjà entendu",
+      "titre": "« Tu n'as pas *l'air* malade. »",
+      "texte": "Une démarche administrative ne dit rien de votre valeur.",
       "manuscrit": "nothing"
     },
     {
@@ -108,25 +116,23 @@
       "layout": "clair",
       "eyebrow": "Du temps",
       "titre": "Prévoir *un délai*",
-      "bande": {
-        "fichier": "rq-calendrier.jpg",
-        "pos": "50% 45%",
-        "hauteur": 520,
-        "cote": "bas"
-      },
-      "legende_photo": "Cocher les dates : mieux vaut s'y prendre tôt.",
       "texte": "L'étude d'un dossier prend du temps. [[À compléter : délai moyen, à sourcer.]]",
       "source": "[[À sourcer.]]",
-      "manuscrit": "nothing"
+      "manuscrit": "nothing",
+      "arche": {
+        "fichier": "rq-calendrier.jpg",
+        "pos": "50% 45%"
+      },
+      "etroit": true
     },
     {
       "layout": "clair",
-      "eyebrow": "Avant de vous lancer",
+      "eyebrow": "À garder sous la main",
       "titre": "Trois *réflexes*",
       "blocs": [
         {
           "type": "liste",
-          "mode": "num",
+          "mode": "coche",
           "items": [
             {
               "t": "Se renseigner",
@@ -150,7 +156,7 @@
       "layout": "clair-photo",
       "pos": "bas",
       "eyebrow": "Et maintenant ?",
-      "titre": "Avancer *à votre rythme*",
+      "titre": "Un kit pour *avancer sereinement*",
       "texte": "Le kit gratuit « Carrière en cycles » vous aide à repérer vos cycles d'énergie. [[Lien à mettre en bio.]]",
       "legende_photo": "Noter, prévoir, avancer pas à pas.",
       "image": {

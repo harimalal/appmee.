@@ -6,19 +6,26 @@
   "legende": "Médecin traitant, gynécologue, centres spécialisés : quelques repères pour savoir vers qui se tourner, préparer ses questions, venir accompagnée et garder une trace. Recevez le kit gratuit « Carrière en cycles » : [[lien à mettre en bio]]. Informations d'ordre général, ni avis médical, ni avis juridique. [[Contenu à faire relire par un professionnel de santé ; liste des centres et filières à compléter.]] #endométriose #santé #consultation",
   "slides": [
     {
-      "layout": "clair",
-      "eyebrow": "Santé et suivi",
+      "layout": "clair-photo",
+      "pos": "bas",
+      "grand": true,
+      "eyebrow": "Vous ne savez pas par où commencer ?",
       "titre": "Chez qui *consulter* ?",
       "texte": "Quelques repères sur les professionnels et les lieux que l'on peut rencontrer.",
-      "manuscrit": "nothing",
-      "blocs": [
-        {
-          "type": "photo",
-          "fichier": "cq-panneaux.jpg",
-          "pos": "50% 40%",
-          "hauteur": 520
-        }
-      ]
+      "legende_photo": "Un chemin, un pas après l'autre.",
+      "image": {
+        "fichier": "cq-chemin.jpg",
+        "pos": "50% 55%"
+      },
+      "manuscrit": "nothing"
+    },
+    {
+      "layout": "typo",
+      "fond": "encre",
+      "kicker": "Vous l'avez déjà entendu",
+      "titre": "« Ça va *passer* »",
+      "texte": "Une douleur qui revient mérite pourtant d'être écoutée.",
+      "manuscrit": "nothing"
     },
     {
       "layout": "clair",
@@ -26,10 +33,10 @@
       "titre": "Le médecin *traitant*",
       "texte": "Souvent le premier rendez-vous : il écoute, examine, et peut vous orienter.",
       "source": "[[À sourcer : Assurance maladie.]]",
-      "legende_photo": "Il note, examine et peut orienter vers un spécialiste.",
+      "legende_photo": "Il écoute, examine et peut orienter.",
       "bande": {
-        "fichier": "cq-stetho-ordi.jpg",
-        "pos": "50% 50%",
+        "fichier": "mi-stetho.jpg",
+        "pos": "50% 60%",
         "hauteur": 500,
         "cote": "bas"
       },
@@ -114,24 +121,36 @@
     },
     {
       "layout": "clair",
-      "eyebrow": "Si le doute reste",
-      "titre": "Un *second avis* est possible",
-      "texte": "Vous pouvez demander l'avis d'un autre professionnel. [[À sourcer : conditions et prise en charge.]]",
-      "manuscrit": "nothing",
+      "eyebrow": "À garder sous la main",
+      "titre": "Avant de *consulter*",
+      "texte": "Enregistrez ce carrousel.",
       "blocs": [
         {
-          "type": "photo",
-          "fichier": "cq-cabinet-outils.jpg",
-          "pos": "50% 45%",
-          "hauteur": 420
+          "type": "liste",
+          "mode": "coche",
+          "items": [
+            {
+              "t": "Mes questions écrites",
+              "d": "Faciles à oublier."
+            },
+            {
+              "t": "Un proche à mes côtés",
+              "d": "Il prend des notes."
+            },
+            {
+              "t": "Mon dossier à jour",
+              "d": "Examens, ordonnances."
+            }
+          ]
         }
-      ]
+      ],
+      "manuscrit": "nothing"
     },
     {
       "layout": "clair-photo",
       "pos": "bas",
       "eyebrow": "Et maintenant ?",
-      "titre": "Avancer *à votre rythme*",
+      "titre": "Un kit pour *avancer à votre rythme*",
       "texte": "Le kit gratuit « Carrière en cycles » vous aide à repérer vos cycles d'énergie. [[Lien à mettre en bio.]]",
       "blocs": [
         {
@@ -150,8 +169,8 @@
       ],
       "mention": "Informations générales, elles ne remplacent pas un avis médical ou juridique.",
       "image": {
-        "fichier": "cq-chemin.jpg",
-        "pos": "50% 55%"
+        "fichier": "journal-bougie.jpg",
+        "pos": "50% 50%"
       },
       "manuscrit": "nothing"
     }

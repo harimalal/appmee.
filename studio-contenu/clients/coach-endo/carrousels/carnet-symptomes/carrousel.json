@@ -6,36 +6,24 @@
   "legende": "Un carnet de symptômes, c'est quelques lignes par jour qui vous aident à expliquer ce que vous vivez et à préparer un rendez-vous avec un professionnel de santé. Quand, où, à quelle intensité, ce qui déclenche, ce qui soulage, l'effet sur votre journée. Recevez le kit gratuit « Carrière en cycles » : [[lien à mettre en bio]]. Informations d'ordre général, ni avis médical, ni avis juridique. [[Contenu à faire relire par un professionnel de santé.]] #endométriose #carnetdesymptômes #santé",
   "slides": [
     {
-      "layout": "clair",
-      "eyebrow": "Préparer un rendez-vous",
+      "layout": "clair-photo",
+      "pos": "bas",
+      "grand": true,
+      "eyebrow": "Pour être mieux entendue",
       "titre": "Le carnet *de symptômes*",
       "texte": "Quelques lignes par jour pour mettre des mots, des dates et des chiffres sur ce que vous vivez.",
-      "blocs": [
-        {
-          "type": "photos",
-          "hauteur": 520,
-          "items": [
-            {
-              "fichier": "cs-carnet-ouvert.jpg",
-              "pos": "50% 50%",
-              "legende": "Un carnet, un stylo : tout ce qu'il faut pour commencer."
-            }
-          ]
-        }
-      ],
+      "legende_photo": "Quelques lignes chaque jour, au calme.",
+      "image": {
+        "fichier": "cs-journal-matin.jpg",
+        "pos": "50% 50%"
+      },
       "manuscrit": "nothing"
     },
     {
-      "layout": "clair",
-      "eyebrow": "Pourquoi noter",
-      "titre": "Une crise *se raconte mieux* avec des dates",
-      "bande": {
-        "fichier": "cs-agenda.jpg",
-        "pos": "50% 50%",
-        "hauteur": 500,
-        "cote": "bas"
-      },
-      "legende_photo": "Un agenda ouvert : on repère enfin quand les crises reviennent.",
+      "layout": "typo",
+      "fond": "encre",
+      "kicker": "Vous l'avez déjà entendu",
+      "titre": "« Ça fait *combien de temps* déjà ? »",
       "texte": "En rendez-vous, on oublie vite. Vos notes donnent des repères concrets à partager.",
       "manuscrit": "nothing"
     },
@@ -123,8 +111,8 @@
       "blocs": [
         {
           "type": "photo",
-          "fichier": "cs-bureau-carnet.jpg",
-          "pos": "50% 60%",
+          "fichier": "cs-carnet-ouvert.jpg",
+          "pos": "50% 50%",
           "hauteur": 420
         }
       ]
@@ -134,21 +122,44 @@
       "eyebrow": "Avant le rendez-vous",
       "titre": "Relisez, *puis apportez-le*",
       "texte": "Repérez deux ou trois points marquants, et apportez le carnet au professionnel de santé.",
-      "legende_photo": "Le rendez-vous est fixé : le carnet y vient avec vous.",
+      "legende_photo": "Un moment calme avant le rendez-vous.",
       "pos": "bas",
       "image": {
-        "fichier": "cs-calendrier.jpg",
+        "fichier": "cs-mug-fenetre.jpg",
         "pos": "50% 50%"
       },
+      "manuscrit": "nothing"
+    },
+    {
+      "layout": "clair",
+      "eyebrow": "À garder sous la main",
+      "titre": "Votre carnet *en trois repères*",
+      "texte": "Enregistrez ce carrousel : vous le relirez avant d'écrire.",
+      "blocs": [
+        {
+          "type": "liste",
+          "mode": "coche",
+          "items": [
+            {
+              "t": "Le jour et l'heure"
+            },
+            {
+              "t": "Une intensité de 0 à 10"
+            },
+            {
+              "t": "Ce qui déclenche, ce qui soulage"
+            }
+          ]
+        }
+      ],
       "manuscrit": "nothing"
     },
     {
       "layout": "clair-photo",
       "pos": "bas",
       "eyebrow": "Et maintenant ?",
-      "titre": "Reprendre *la main*",
+      "titre": "Un carnet de bord *pour reprendre la main*",
       "texte": "Le kit gratuit « Carrière en cycles » contient un carnet de bord « Jauge d'énergie ». [[Lien à mettre en bio.]]",
-      "legende_photo": "Un moment calme, à vous.",
       "blocs": [
         {
           "type": "bouton",
@@ -166,7 +177,7 @@
       ],
       "mention": "Informations générales, elles ne remplacent pas un avis médical ou juridique.",
       "image": {
-        "fichier": "cs-fenetre.jpg",
+        "fichier": "cs-aube-tasse.jpg",
         "pos": "50% 45%"
       },
       "manuscrit": "nothing"

@@ -7,17 +7,25 @@
   "legende": "Une crise en pleine journée de travail : tenir, s'isoler cinq minutes, prévenir sans se justifier, rentrer, se poser. Et ce que vous pouvez demander en entreprise. Recevez le kit gratuit « Carrière en cycles » : [[lien à mettre en bio]]. Informations d'ordre général, ni avis médical, ni avis juridique. [[Contenu à faire relire par un professionnel de santé et par un juriste en droit du travail.]] #endométriose #maladiesinvisibles #travail",
   "slides": [
     {
-      "eyebrow": "Vécu au travail",
+      "eyebrow": "Ça arrive en pleine journée",
       "titre": "Le jour où *on n'y arrive plus*",
       "texte": "Une crise en pleine journée de travail : ce que beaucoup vivent, sans toujours le dire.",
-      "legende_photo": "Fin de journée : le bureau se vide, la douleur reste.",
+      "legende_photo": "Fin de journée : on rentre, la douleur reste.",
       "layout": "clair-photo",
       "image": {
-        "fichier": "js-bureau-soir.jpg",
-        "pos": "50% 55%"
+        "fichier": "js-marche-soir.jpg",
+        "pos": "50% 40%"
       },
       "grand": true,
-      "pos": "haut",
+      "pos": "bas",
+      "manuscrit": "nothing"
+    },
+    {
+      "layout": "typo",
+      "fond": "encre",
+      "kicker": "Vous l'avez déjà entendu",
+      "titre": "« Tu as *mauvaise mine*, non ? »",
+      "texte": "Vous tenez, et ça ne se voit pas toujours. Vous n'avez pas à tout expliquer.",
       "manuscrit": "nothing"
     },
     {
@@ -33,19 +41,6 @@
           "largeur": 100
         }
       ],
-      "manuscrit": "nothing"
-    },
-    {
-      "eyebrow": "Tenir",
-      "titre": "Faire comme si *tout allait bien*",
-      "texte": "Sourire, répondre, avancer : on s'adapte en silence, parfois pendant des heures.",
-      "legende_photo": "Un café, un écran : la journée continue comme si de rien n'était.",
-      "layout": "clair-photo",
-      "image": {
-        "fichier": "js-clavier.jpg",
-        "pos": "50% 55%"
-      },
-      "pos": "bas",
       "manuscrit": "nothing"
     },
     {
@@ -68,18 +63,16 @@
       "texte": "Un message court suffit. Vous n'avez pas à nommer la maladie : le secret médical s'applique.",
       "blocs": [
         {
-          "type": "photos",
-          "hauteur": 380,
+          "type": "liste",
+          "mode": "num",
           "items": [
             {
-              "fichier": "js-telephone.jpg",
-              "pos": "50% 45%",
-              "legende": "Un message court"
+              "t": "Un message court",
+              "d": "Quelques mots suffisent."
             },
             {
-              "fichier": "js-carnet.jpg",
-              "pos": "50% 50%",
-              "legende": "Noter ce qui s'est passé"
+              "t": "Noter ce qui s'est passé",
+              "d": "Pour vous en souvenir ensuite."
             }
           ]
         }
@@ -91,11 +84,11 @@
       "eyebrow": "Le retour",
       "titre": "Rentrer, *enfin*",
       "texte": "Dans le train, la fatigue arrive d'un coup, après des heures à tenir.",
-      "legende_photo": "Le trajet du retour : la journée pèse d'un coup.",
+      "legende_photo": "Le soir : la journée pèse d'un coup.",
       "layout": "clair",
       "bande": {
-        "fichier": "js-train.jpg",
-        "pos": "50% 50%",
+        "fichier": "js-silhouette-soleil.jpg",
+        "pos": "50% 40%",
         "hauteur": 520,
         "cote": "haut"
       },
@@ -143,10 +136,34 @@
       "manuscrit": "nothing"
     },
     {
+      "layout": "clair",
+      "eyebrow": "À garder sous la main",
+      "titre": "Pour *le prochain jour sans*",
+      "texte": "Enregistrez ce carrousel : il sera là le jour où vous en aurez besoin.",
+      "blocs": [
+        {
+          "type": "liste",
+          "mode": "coche",
+          "items": [
+            {
+              "t": "Un message court, prêt"
+            },
+            {
+              "t": "Cinq minutes pour souffler"
+            },
+            {
+              "t": "Ce que je peux demander"
+            }
+          ]
+        }
+      ],
+      "manuscrit": "nothing"
+    },
+    {
       "eyebrow": "Et maintenant ?",
-      "titre": "Prévoir *vos jours plus difficiles*",
+      "titre": "Un kit pour *prévoir vos jours difficiles*",
       "texte": "Le kit gratuit « Carrière en cycles » vous aide à repérer vos cycles d'énergie. [[Lien à mettre en bio.]]",
-      "legende_photo": "Une tisane au lever, avant de décider du rythme de la journée.",
+      "legende_photo": "Un café, un moment pour décider du rythme de la journée.",
       "blocs": [
         {
           "type": "bouton",
@@ -165,7 +182,7 @@
       "mention": "Informations générales : elles ne remplacent pas un avis médical ou juridique.",
       "layout": "clair-photo",
       "image": {
-        "fichier": "js-tisane.jpg",
+        "fichier": "js-clavier.jpg",
         "pos": "50% 50%"
       },
       "pos": "bas",
