@@ -10,7 +10,6 @@
       "eyebrow": "Vos droits en entreprise",
       "titre": "La médecine du travail, *mode d'emploi*",
       "texte": "Quand la contacter, ce qui reste confidentiel, comment préparer la visite.",
-      "source": "Droit français, informations générales. [[À valider par un juriste.]]",
       "blocs": [
         {
           "type": "photo",
@@ -18,7 +17,8 @@
           "pos": "50% 55%",
           "hauteur": 330
         }
-      ]
+      ],
+      "manuscrit": "nothing"
     },
     {
       "layout": "clair-photo",
@@ -31,7 +31,7 @@
         "fichier": "mt-calendrier.jpg",
         "pos": "50% 35%"
       },
-      "source": "Droit français, informations générales, selon votre situation. [[À faire valider par un juriste en droit du travail.]]"
+      "manuscrit": "nothing"
     },
     {
       "layout": "clair",
@@ -44,7 +44,8 @@
         "cote": "bas"
       },
       "legende_photo": "Examen, questions, échange : le médecin regarde votre situation de travail.",
-      "texte": "[[À compléter : déroulé d'une visite, avec la source du service de santé au travail.]]"
+      "texte": "[[À compléter : déroulé d'une visite, avec la source du service de santé au travail.]]",
+      "manuscrit": "nothing"
     },
     {
       "layout": "clair-photo",
@@ -57,7 +58,7 @@
         "fichier": "mt-cadenas.jpg",
         "pos": "50% 40%"
       },
-      "source": "Droit français, informations générales, selon votre situation. [[À faire valider par un juriste en droit du travail.]]"
+      "manuscrit": "nothing"
     },
     {
       "layout": "clair",
@@ -69,7 +70,8 @@
         "fichier": "mt-avis.jpg",
         "pos": "45% 50%"
       },
-      "etroit": true
+      "etroit": true,
+      "manuscrit": "nothing"
     },
     {
       "layout": "clair-photo",
@@ -81,7 +83,8 @@
       "image": {
         "fichier": "mt-carnet.jpg",
         "pos": "50% 50%"
-      }
+      },
+      "manuscrit": "nothing"
     },
     {
       "layout": "clair",
@@ -89,13 +92,13 @@
       "titre": "Et ensuite, *côté entreprise*",
       "texte": "Un aménagement de poste peut être demandé, selon votre situation : horaires, pauses, télétravail.",
       "legende_photo": "Le couloir qui mène au bureau : on peut en parler sans nommer la maladie.",
-      "source": "Droit français, informations générales, selon votre situation. [[À faire valider par un juriste en droit du travail.]]",
       "bande": {
         "fichier": "mt-couloir.jpg",
         "pos": "50% 50%",
         "hauteur": 520,
         "cote": "haut"
-      }
+      },
+      "manuscrit": "nothing"
     },
     {
       "layout": "clair",
@@ -120,7 +123,8 @@
             }
           ]
         }
-      ]
+      ],
+      "manuscrit": "nothing"
     },
     {
       "layout": "clair-photo",
@@ -148,7 +152,8 @@
         }
       ],
       "mention": "Les informations de ce contenu sont d'ordre général. Elles ne constituent ni un avis médical, ni un avis juridique.",
-      "texte": "Le kit gratuit « Carrière en cycles » vous aide à repérer vos cycles d'énergie. [[Lien à mettre en bio.]]"
+      "texte": "Le kit gratuit « Carrière en cycles » vous aide à repérer vos cycles d'énergie. [[Lien à mettre en bio.]]",
+      "manuscrit": "nothing"
     }
   ]
 }
