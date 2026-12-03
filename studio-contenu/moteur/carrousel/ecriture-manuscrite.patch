@@ -1,16 +1,15 @@
 --- a/studio-contenu/moteur/carrousel/lib.mjs
 +++ b/studio-contenu/moteur/carrousel/lib.mjs
-@@ -37,11 +37,20 @@
+@@ -37,11 +37,19 @@
    'DM Sans': [['400 700', 'dmsans-var.woff2']],
    Figtree: [['400 700', 'figtree-var.woff2']]
  };
 +const MANU = [
-+  ['trad', 'Playwrite FR Trad', 'playwrite-frtrad.ttf', 40],
-+  ['sacramento', 'Sacramento', 'sacramento.ttf', 58],
-+  ['cedarville', 'Cedarville Cursive', 'cedarville-cursive.ttf', 46],
-+  ['king', 'Loved by the King', 'loved-by-the-king.ttf', 46],
-+  ['zeyada', 'Zeyada', 'zeyada.ttf', 52],
-+  ['rainbow', 'Over the Rainbow', 'over-the-rainbow.ttf', 46]
++  ['caveat', 'Caveat', 'caveat.ttf', 54],
++  ['courgette', 'Courgette', 'courgette.ttf', 42],
++  ['marck', 'Marck Script', 'marck-script.ttf', 46],
++  ['nothing', 'Nothing You Could Do', 'nothing-you-could-do.ttf', 44],
++  ['apple', 'Homemade Apple', 'homemade-apple.ttf', 36]
 +];
  function fontFace(design) {
    const b64 = (f) => readFileSync(join(here, 'fonts', f)).toString('base64');
@@ -21,7 +20,7 @@
      .join('\n');
  }
  
-@@ -91,6 +100,10 @@
+@@ -91,6 +99,10 @@
  .cl-photo::after{content:"";position:absolute;right:-20px;top:-14px;left:36px;bottom:30px;background:var(--cc-sun);border-radius:34px 64px 34px 34px;z-index:0}
  .cl-photo-in{position:absolute;inset:0;border-radius:34px;overflow:hidden;z-index:1;box-shadow:0 26px 50px -28px rgba(18,48,31,.55)}
  .cl-photo-in img{width:100%;height:100%;object-fit:cover}
@@ -32,22 +31,21 @@
  .cl-head{display:flex;align-items:center;gap:18px;flex:none}
  .cl-logo{width:68px;height:68px;flex:none}
  .cl-head b{display:block;font-family:${T};font-weight:800;font-size:38px;letter-spacing:-.01em;line-height:1.05}
-@@ -103,6 +116,14 @@
+@@ -103,6 +115,13 @@
  .l-clair mark,.l-clair-photo mark{background:linear-gradient(transparent 52%,var(--cc-mark) 52%,var(--cc-mark) 94%,transparent 94%);color:inherit;padding:0 .12em;margin:0 -.04em;border-radius:6px 3px 8px 3px}
  .cl-texte{font-size:52px;line-height:1.32;color:var(--cc-ink2);margin:0;max-width:900px}
  .cl-texte.etroit{max-width:340px;font-size:42px}
 +.cl-texte.manu{font-weight:400;line-height:1.7;letter-spacing:-.015em;color:var(--cc-ink2)}
 +.l-clair-photo .cl-texte.manu{color:#fff}
-+.cl-texte.manu-trad{font-family:"Playwrite FR Trad",cursive;font-size:40px}
-+.cl-texte.manu-sacramento{font-family:"Sacramento",cursive;font-size:58px}
-+.cl-texte.manu-cedarville{font-family:"Cedarville Cursive",cursive;font-size:46px}
-+.cl-texte.manu-king{font-family:"Loved by the King",cursive;font-size:46px}
-+.cl-texte.manu-zeyada{font-family:"Zeyada",cursive;font-size:52px}
-+.cl-texte.manu-rainbow{font-family:"Over the Rainbow",cursive;font-size:46px}
++.cl-texte.manu-caveat{font-family:"Caveat",cursive;font-size:64px}
++.cl-texte.manu-courgette{font-family:"Courgette",cursive;font-size:42px}
++.cl-texte.manu-marck{font-family:"Marck Script",cursive;font-size:46px}
++.cl-texte.manu-nothing{font-family:"Nothing You Could Do",cursive;font-size:44px}
++.cl-texte.manu-apple{font-family:"Homemade Apple",cursive;font-size:36px}
  .cl-card{background:var(--cc-card);border-radius:30px;padding:36px 40px;box-shadow:0 22px 46px -30px rgba(18,48,31,.35),0 2px 0 rgba(18,48,31,.04)}
  .cl-card.band{background:var(--cc-band);box-shadow:0 22px 46px -30px rgba(18,48,31,.28)}
  .cl-card h3{font-family:${T};font-weight:800;font-size:60px;letter-spacing:-.02em;line-height:1.05;margin:0 0 14px}
-@@ -449,11 +470,12 @@
+@@ -449,11 +468,12 @@
        const bodyCls = air + (cp ? (s.pos === 'haut' ? ' haut' : s.pos === 'centre' ? ' centre' : ' bas') : s.haut ? ' haut' : '');
        const bd = s.bande;
        const bh = bd?.hauteur ?? 560;
@@ -58,7 +56,7 @@
        const bg = cp ? `${imgTag(s, root)}<div class="scrim"></div>` : bande;
        const badge = s.badge ? `<div class="cl-badge"><b>${rich(s.badge.valeur)}</b><span>${rich(s.badge.texte)}</span></div>` : '';
 -      return `${bg}${head}<div class="cl-body${bodyCls}"${bodyStyle}>${badge}${s.eyebrow ? `<span class="cl-eyebrow">${rich(s.eyebrow)}</span>` : ''}${titre}${s.texte ? `<p class="cl-texte${s.etroit ? ' etroit' : ''}">${rich(s.texte)}</p>` : ''}${blocs}${s.source ? `<p class="cl-src">${rich(s.source)}</p>` : ''}${s.mention ? `<p class="cl-mention">${rich(s.mention)}</p>` : ''}</div>${arche}${i < n - 1 ? '<div class="cl-next">→</div>' : ''}`;
-+      return `${bg}${cp ? capTxt : ''}${head}<div class="cl-body${bodyCls}"${bodyStyle}>${badge}${s.eyebrow ? `<span class="cl-eyebrow">${rich(s.eyebrow)}</span>` : ''}${titre}${s.texte ? `<p class="cl-texte${s.etroit ? ' etroit' : ''}${s.manuscrit ? ' manu manu-' + (s.manuscrit === true ? 'trad' : s.manuscrit) : ''}">${rich(s.texte)}</p>` : ''}${blocs}${s.source ? `<p class="cl-src">${rich(s.source)}</p>` : ''}${s.mention ? `<p class="cl-mention">${rich(s.mention)}</p>` : ''}</div>${arche}${i < n - 1 ? '<div class="cl-next">→</div>' : ''}`;
++      return `${bg}${cp ? capTxt : ''}${head}<div class="cl-body${bodyCls}"${bodyStyle}>${badge}${s.eyebrow ? `<span class="cl-eyebrow">${rich(s.eyebrow)}</span>` : ''}${titre}${s.texte ? `<p class="cl-texte${s.etroit ? ' etroit' : ''}${s.manuscrit ? ' manu manu-' + (s.manuscrit === true ? 'caveat' : s.manuscrit) : ''}">${rich(s.texte)}</p>` : ''}${blocs}${s.source ? `<p class="cl-src">${rich(s.source)}</p>` : ''}${s.mention ? `<p class="cl-mention">${rich(s.mention)}</p>` : ''}</div>${arche}${i < n - 1 ? '<div class="cl-next">→</div>' : ''}`;
      }
      case 'typo': {
        const lead = s.kicker ? `<div class="kick">${rich(s.kicker)}</div>` : '';
