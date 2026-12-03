@@ -26,7 +26,7 @@
       "legende_photo": "La question qu'on se pose longtemps seule.",
       "layout": "clair",
       "bande": {
-        "fichier": "rd-question.jpg",
+        "fichier": "rd-point-interrogation.jpg",
         "pos": "50% 50%",
         "hauteur": 520,
         "cote": "haut"
