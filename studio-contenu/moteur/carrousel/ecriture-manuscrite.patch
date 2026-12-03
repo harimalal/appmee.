@@ -1,0 +1,64 @@
+--- a/studio-contenu/moteur/carrousel/lib.mjs
++++ b/studio-contenu/moteur/carrousel/lib.mjs
+@@ -37,11 +37,20 @@
+   'DM Sans': [['400 700', 'dmsans-var.woff2']],
+   Figtree: [['400 700', 'figtree-var.woff2']]
+ };
++const MANU = [
++  ['trad', 'Playwrite FR Trad', 'playwrite-frtrad.ttf', 40],
++  ['sacramento', 'Sacramento', 'sacramento.ttf', 58],
++  ['cedarville', 'Cedarville Cursive', 'cedarville-cursive.ttf', 46],
++  ['king', 'Loved by the King', 'loved-by-the-king.ttf', 46],
++  ['zeyada', 'Zeyada', 'zeyada.ttf', 52],
++  ['rainbow', 'Over the Rainbow', 'over-the-rainbow.ttf', 46]
++];
+ function fontFace(design) {
+   const b64 = (f) => readFileSync(join(here, 'fonts', f)).toString('base64');
+   const names = [...new Set([design.polices.titre, design.polices.texte])];
+   return names
+     .flatMap((n) => (FONTS[n] ?? []).map(([w, f]) => `@font-face{font-family:"${n}";font-weight:${w};src:url(data:font/woff2;base64,${b64(f)}) format("woff2")}`))
++    .concat(MANU.map(([k, n, f]) => `@font-face{font-family:"${n}";font-weight:400;src:url(data:font/ttf;base64,${b64(f)}) format("truetype")}`))
+     .join('\n');
+ }
+ 
+@@ -91,6 +100,10 @@
+ .cl-photo::after{content:"";position:absolute;right:-20px;top:-14px;left:36px;bottom:30px;background:var(--cc-sun);border-radius:34px 64px 34px 34px;z-index:0}
+ .cl-photo-in{position:absolute;inset:0;border-radius:34px;overflow:hidden;z-index:1;box-shadow:0 26px 50px -28px rgba(18,48,31,.55)}
+ .cl-photo-in img{width:100%;height:100%;object-fit:cover}
++.cl-cap{position:absolute;z-index:3;left:72px;bottom:18px;max-width:700px;font:italic 500 25px/1.25 Figtree,sans-serif;color:#fff;background:rgba(18,48,31,.78);padding:8px 16px;border-radius:12px}
++.cl-cap.top{bottom:auto;top:18px}
++.l-clair-photo>.cl-cap{bottom:auto;top:150px}
++.l-clair-photo.p-haut>.cl-cap{top:auto;bottom:118px}
+ .cl-head{display:flex;align-items:center;gap:18px;flex:none}
+ .cl-logo{width:68px;height:68px;flex:none}
+ .cl-head b{display:block;font-family:${T};font-weight:800;font-size:38px;letter-spacing:-.01em;line-height:1.05}
+@@ -103,6 +116,14 @@
+ .l-clair mark,.l-clair-photo mark{background:linear-gradient(transparent 52%,var(--cc-mark) 52%,var(--cc-mark) 94%,transparent 94%);color:inherit;padding:0 .12em;margin:0 -.04em;border-radius:6px 3px 8px 3px}
+ .cl-texte{font-size:52px;line-height:1.32;color:var(--cc-ink2);margin:0;max-width:900px}
+ .cl-texte.etroit{max-width:340px;font-size:42px}
++.cl-texte.manu{font-weight:400;line-height:1.7;letter-spacing:-.015em;color:var(--cc-ink2)}
++.l-clair-photo .cl-texte.manu{color:#fff}
++.cl-texte.manu-trad{font-family:"Playwrite FR Trad",cursive;font-size:40px}
++.cl-texte.manu-sacramento{font-family:"Sacramento",cursive;font-size:58px}
++.cl-texte.manu-cedarville{font-family:"Cedarville Cursive",cursive;font-size:46px}
++.cl-texte.manu-king{font-family:"Loved by the King",cursive;font-size:46px}
++.cl-texte.manu-zeyada{font-family:"Zeyada",cursive;font-size:52px}
++.cl-texte.manu-rainbow{font-family:"Over the Rainbow",cursive;font-size:46px}
+ .cl-card{background:var(--cc-card);border-radius:30px;padding:36px 40px;box-shadow:0 22px 46px -30px rgba(18,48,31,.35),0 2px 0 rgba(18,48,31,.04)}
+ .cl-card.band{background:var(--cc-band);box-shadow:0 22px 46px -30px rgba(18,48,31,.28)}
+ .cl-card h3{font-family:${T};font-weight:800;font-size:60px;letter-spacing:-.02em;line-height:1.05;margin:0 0 14px}
+@@ -449,11 +470,12 @@
+       const bodyCls = air + (cp ? (s.pos === 'haut' ? ' haut' : s.pos === 'centre' ? ' centre' : ' bas') : s.haut ? ' haut' : '');
+       const bd = s.bande;
+       const bh = bd?.hauteur ?? 560;
+-      const bande = bd ? `<div class="cl-bande ${bd.cote === 'bas' ? 'bas' : 'haut'}" style="height:${bh}px">${imgTag({ image: { fichier: bd.fichier, pos: bd.pos } }, root, 'ph')}</div>` : '';
++      const capTxt = s.legende_photo ? `<div class="cl-cap${s.legende_pos === 'haut' ? ' top' : ''}">${rich(s.legende_photo)}</div>` : '';
++      const bande = bd ? `<div class="cl-bande ${bd.cote === 'bas' ? 'bas' : 'haut'}" style="height:${bh}px">${imgTag({ image: { fichier: bd.fichier, pos: bd.pos } }, root, 'ph')}${capTxt}</div>` : '';
+       const bodyStyle = bd ? (bd.cote === 'bas' ? ` style="padding-bottom:${bh + 36}px"` : ` style="padding-top:${bh - 92}px"`) : '';
+       const bg = cp ? `${imgTag(s, root)}<div class="scrim"></div>` : bande;
+       const badge = s.badge ? `<div class="cl-badge"><b>${rich(s.badge.valeur)}</b><span>${rich(s.badge.texte)}</span></div>` : '';
+-      return `${bg}${head}<div class="cl-body${bodyCls}"${bodyStyle}>${badge}${s.eyebrow ? `<span class="cl-eyebrow">${rich(s.eyebrow)}</span>` : ''}${titre}${s.texte ? `<p class="cl-texte${s.etroit ? ' etroit' : ''}">${rich(s.texte)}</p>` : ''}${blocs}${s.source ? `<p class="cl-src">${rich(s.source)}</p>` : ''}${s.mention ? `<p class="cl-mention">${rich(s.mention)}</p>` : ''}</div>${arche}${i < n - 1 ? '<div class="cl-next">→</div>' : ''}`;
++      return `${bg}${cp ? capTxt : ''}${head}<div class="cl-body${bodyCls}"${bodyStyle}>${badge}${s.eyebrow ? `<span class="cl-eyebrow">${rich(s.eyebrow)}</span>` : ''}${titre}${s.texte ? `<p class="cl-texte${s.etroit ? ' etroit' : ''}${s.manuscrit ? ' manu manu-' + (s.manuscrit === true ? 'trad' : s.manuscrit) : ''}">${rich(s.texte)}</p>` : ''}${blocs}${s.source ? `<p class="cl-src">${rich(s.source)}</p>` : ''}${s.mention ? `<p class="cl-mention">${rich(s.mention)}</p>` : ''}</div>${arche}${i < n - 1 ? '<div class="cl-next">→</div>' : ''}`;
+     }
+     case 'typo': {
+       const lead = s.kicker ? `<div class="kick">${rich(s.kicker)}</div>` : '';
