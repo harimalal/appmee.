@@ -31,12 +31,18 @@
  .cl-head{display:flex;align-items:center;gap:18px;flex:none}
  .cl-logo{width:68px;height:68px;flex:none}
  .cl-head b{display:block;font-family:${T};font-weight:800;font-size:38px;letter-spacing:-.01em;line-height:1.05}
-@@ -103,6 +115,13 @@
+@@ -103,6 +115,19 @@
  .l-clair mark,.l-clair-photo mark{background:linear-gradient(transparent 52%,var(--cc-mark) 52%,var(--cc-mark) 94%,transparent 94%);color:inherit;padding:0 .12em;margin:0 -.04em;border-radius:6px 3px 8px 3px}
  .cl-texte{font-size:52px;line-height:1.32;color:var(--cc-ink2);margin:0;max-width:900px}
  .cl-texte.etroit{max-width:340px;font-size:42px}
 +.cl-texte.manu{font-weight:400;line-height:1.7;letter-spacing:-.015em;color:var(--cc-ink2)}
 +.l-clair-photo .cl-texte.manu{color:#fff}
++.cl-body.m-caveat .cl-item p,.cl-body.m-caveat .cl-card p,.cl-body.m-caveat .cl-src,.cl-body.m-caveat .cl-texte{font-family:"Caveat",cursive;font-weight:400;letter-spacing:-.01em;line-height:1.55}
++.cl-body.m-courgette .cl-item p,.cl-body.m-courgette .cl-card p,.cl-body.m-courgette .cl-src,.cl-body.m-courgette .cl-texte{font-family:"Courgette",cursive;font-weight:400;letter-spacing:-.01em;line-height:1.55}
++.cl-body.m-marck .cl-item p,.cl-body.m-marck .cl-card p,.cl-body.m-marck .cl-src,.cl-body.m-marck .cl-texte{font-family:"Marck Script",cursive;font-weight:400;letter-spacing:-.01em;line-height:1.55}
++.cl-body.m-nothing .cl-item p,.cl-body.m-nothing .cl-card p,.cl-body.m-nothing .cl-src,.cl-body.m-nothing .cl-texte{font-family:"Nothing You Could Do",cursive;font-weight:400;letter-spacing:-.01em;line-height:1.55}
++.cl-body.m-apple .cl-item p,.cl-body.m-apple .cl-card p,.cl-body.m-apple .cl-src,.cl-body.m-apple .cl-texte{font-family:"Homemade Apple",cursive;font-weight:400;letter-spacing:-.01em;line-height:1.55}
++.cl-body.m-nothing .cl-item p{font-size:46px;margin-top:12px}.cl-body.m-nothing .cl-texte{font-size:50px}
 +.cl-texte.manu-caveat{font-family:"Caveat",cursive;font-size:64px}
 +.cl-texte.manu-courgette{font-family:"Courgette",cursive;font-size:42px}
 +.cl-texte.manu-marck{font-family:"Marck Script",cursive;font-size:46px}
@@ -45,8 +51,12 @@
  .cl-card{background:var(--cc-card);border-radius:30px;padding:36px 40px;box-shadow:0 22px 46px -30px rgba(18,48,31,.35),0 2px 0 rgba(18,48,31,.04)}
  .cl-card.band{background:var(--cc-band);box-shadow:0 22px 46px -30px rgba(18,48,31,.28)}
  .cl-card h3{font-family:${T};font-weight:800;font-size:60px;letter-spacing:-.02em;line-height:1.05;margin:0 0 14px}
-@@ -449,11 +468,12 @@
-       const bodyCls = air + (cp ? (s.pos === 'haut' ? ' haut' : s.pos === 'centre' ? ' centre' : ' bas') : s.haut ? ' haut' : '');
+@@ -446,14 +471,15 @@
+       const arche = a ? `<div class="cl-arche"><div class="cl-arche-in">${imgTag({ image: { fichier: a.fichier, pos: a.pos } }, root, 'ph')}</div>${a.badge ? `<div class="cl-badge"><b>${rich(a.badge.valeur)}</b><span>${rich(a.badge.texte)}</span></div>` : ''}</div>` : '';
+       const titre = s.titre ? (big ? `<h1 ${fit(124, 420)}>${rich(s.titre)}</h1>` : `<h2 ${fit(128, 330)}>${rich(s.titre)}</h2>`) : '';
+       const air = s.air ? ' air' : '';
+-      const bodyCls = air + (cp ? (s.pos === 'haut' ? ' haut' : s.pos === 'centre' ? ' centre' : ' bas') : s.haut ? ' haut' : '');
++      const bodyCls = (s.manuscrit ? ' m-' + (s.manuscrit === true ? 'caveat' : s.manuscrit) + ' ' : '') + air + (cp ? (s.pos === 'haut' ? ' haut' : s.pos === 'centre' ? ' centre' : ' bas') : s.haut ? ' haut' : '');
        const bd = s.bande;
        const bh = bd?.hauteur ?? 560;
 -      const bande = bd ? `<div class="cl-bande ${bd.cote === 'bas' ? 'bas' : 'haut'}" style="height:${bh}px">${imgTag({ image: { fichier: bd.fichier, pos: bd.pos } }, root, 'ph')}</div>` : '';
