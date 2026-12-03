@@ -2,10 +2,6 @@
   "source": "Unsplash",
   "statut": "photos d'illustration, ne représentent pas la coach",
   "photos": {
-    "rd-calendrier-epingles.jpg": {
-      "auteur": "Towfiqu barbhuiya",
-      "id": "bwOAixLG0uc"
-    },
     "rd-lit.jpg": {
       "auteur": "Christopher Stites",
       "id": "LSrTxayEhyg"
@@ -34,6 +30,11 @@
       "auteur": "Stephen Harlan",
       "id": "vZVeQt3yit0",
       "url": "https://unsplash.com/photos/white-question-mark-painted-on-concrete-pavement-vZVeQt3yit0"
+    },
+    "rd-calendrier-blanc.jpg": {
+      "auteur": "Nathan Dumlao",
+      "id": "SWAQvSH5tm4",
+      "url": "https://unsplash.com/photos/white-calendar-SWAQvSH5tm4"
     }
   }
 }

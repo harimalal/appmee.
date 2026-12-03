@@ -10,10 +10,10 @@
       "eyebrow": "Signes à repérer",
       "titre": "Règles douloureuses : *normal ou pas ?*",
       "texte": "Quelques repères pour ne pas rester seule avec la question.",
-      "legende_photo": "Chaque mois, les mêmes dates cochées.",
+      "legende_photo": "Un calendrier, et des dates qui reviennent.",
       "layout": "clair-photo",
       "image": {
-        "fichier": "rd-calendrier-epingles.jpg",
+        "fichier": "rd-calendrier-blanc.jpg",
         "pos": "50% 50%"
       },
       "grand": true,

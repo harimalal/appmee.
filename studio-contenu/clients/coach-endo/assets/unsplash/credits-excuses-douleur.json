@@ -1,11 +1,6 @@
 {
   "statut": "photos d'illustration libres de droits, ne représentent pas la coach, à remplacer par ses photos",
   "photos": {
-    "ex-notes.jpg": {
-      "auteur": "Jessica G.",
-      "id": "c8Ig9Xka5iM",
-      "url": "https://unsplash.com/photos/c8Ig9Xka5iM"
-    },
     "ex-tasse-ordi.jpg": {
       "auteur": "Paulina Chmolowska",
       "id": "m4yIOmyHfPI",
@@ -45,6 +40,11 @@
       "auteur": "Aimee Giles",
       "id": "u1QfqxhsrXQ",
       "url": "https://unsplash.com/photos/u1QfqxhsrXQ"
+    },
+    "ex-carnet-stylo.jpg": {
+      "auteur": "Gabriel Cox",
+      "id": "6e7F96dBlAA",
+      "url": "https://unsplash.com/photos/an-open-notebook-with-a-pen-on-a-wooden-desk-6e7F96dBlAA"
     }
   }
 }
