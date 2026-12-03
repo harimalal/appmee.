@@ -6,31 +6,34 @@
   "legende": "Médecin traitant, gynécologue, centres spécialisés : quelques repères pour savoir vers qui se tourner, préparer ses questions, venir accompagnée et garder une trace. Recevez le kit gratuit « Carrière en cycles » : [[lien à mettre en bio]]. Informations d'ordre général, ni avis médical, ni avis juridique. [[Contenu à faire relire par un professionnel de santé ; liste des centres et filières à compléter.]] #endométriose #santé #consultation",
   "slides": [
     {
-      "layout": "clair-photo",
-      "grand": true,
-      "pos": "bas",
+      "layout": "clair",
       "eyebrow": "Santé et suivi",
       "titre": "Chez qui *consulter* ?",
       "texte": "Quelques repères sur les professionnels et les lieux que l'on peut rencontrer.",
-      "legende_photo": "Plusieurs directions : on ne sait pas toujours par où commencer.",
-      "image": {
-        "fichier": "cq-panneaux.jpg",
-        "pos": "50% 40%"
-      }
+      "manuscrit": "nothing",
+      "blocs": [
+        {
+          "type": "photo",
+          "fichier": "cq-panneaux.jpg",
+          "pos": "50% 40%",
+          "hauteur": 520
+        }
+      ]
     },
     {
       "layout": "clair",
       "eyebrow": "Le premier pas",
       "titre": "Le médecin *traitant*",
       "texte": "Souvent le premier rendez-vous : il écoute, examine, et peut vous orienter.",
-      "source": "Informations générales. [[À sourcer : Assurance maladie.]]",
+      "source": "[[À sourcer : Assurance maladie.]]",
       "legende_photo": "Il note, examine et peut orienter vers un spécialiste.",
       "bande": {
         "fichier": "cq-stetho-ordi.jpg",
         "pos": "50% 50%",
         "hauteur": 500,
-        "cote": "haut"
-      }
+        "cote": "bas"
+      },
+      "manuscrit": "nothing"
     },
     {
       "layout": "clair",
@@ -41,8 +44,8 @@
         "fichier": "cq-porte-cabinet.jpg",
         "pos": "50% 50%"
       },
-      "source": "Cabinet de consultation. [[À relire.]]",
-      "etroit": true
+      "etroit": true,
+      "manuscrit": "nothing"
     },
     {
       "layout": "clair",
@@ -51,17 +54,12 @@
       "texte": "Certains établissements proposent un parcours dédié. [[Liste des centres à compléter.]]",
       "blocs": [
         {
-          "type": "photos",
-          "hauteur": 430,
-          "items": [
-            {
-              "fichier": "cq-batiment.jpg",
-              "pos": "50% 50%",
-              "legende": "Un établissement de santé : certains ont une filière dédiée."
-            }
-          ]
+          "type": "schema",
+          "fichier": "cq-carte.svg",
+          "largeur": 86
         }
-      ]
+      ],
+      "manuscrit": "nothing"
     },
     {
       "layout": "clair",
@@ -84,7 +82,8 @@
             }
           ]
         }
-      ]
+      ],
+      "manuscrit": "nothing"
     },
     {
       "layout": "clair-photo",
@@ -96,7 +95,8 @@
       "image": {
         "fichier": "cq-amies.jpg",
         "pos": "50% 60%"
-      }
+      },
+      "manuscrit": "nothing"
     },
     {
       "layout": "clair",
@@ -105,26 +105,27 @@
       "texte": "Comptes rendus, ordonnances, examens : un dossier à vous, qui vous suit chez chaque professionnel.",
       "blocs": [
         {
-          "type": "photo",
-          "fichier": "cq-dossier.jpg",
-          "pos": "50% 50%",
-          "hauteur": 420
+          "type": "schema",
+          "fichier": "cq-classeur.svg",
+          "largeur": 100
         }
       ],
-      "source": "Photo : des feuilles rangées : tout est au même endroit."
+      "manuscrit": "nothing"
     },
     {
       "layout": "clair",
       "eyebrow": "Si le doute reste",
       "titre": "Un *second avis* est possible",
       "texte": "Vous pouvez demander l'avis d'un autre professionnel. [[À sourcer : conditions et prise en charge.]]",
-      "legende_photo": "Une autre porte, un autre regard.",
-      "bande": {
-        "fichier": "cq-cabinet-outils.jpg",
-        "pos": "50% 45%",
-        "hauteur": 500,
-        "cote": "bas"
-      }
+      "manuscrit": "nothing",
+      "blocs": [
+        {
+          "type": "photo",
+          "fichier": "cq-cabinet-outils.jpg",
+          "pos": "50% 45%",
+          "hauteur": 420
+        }
+      ]
     },
     {
       "layout": "clair-photo",
@@ -132,7 +133,6 @@
       "eyebrow": "Et maintenant ?",
       "titre": "Avancer *à votre rythme*",
       "texte": "Le kit gratuit « Carrière en cycles » vous aide à repérer vos cycles d'énergie. [[Lien à mettre en bio.]]",
-      "legende_photo": "Un chemin, un pas après l'autre.",
       "blocs": [
         {
           "type": "bouton",
@@ -152,7 +152,8 @@
       "image": {
         "fichier": "cq-chemin.jpg",
         "pos": "50% 55%"
-      }
+      },
+      "manuscrit": "nothing"
     }
   ]
 }

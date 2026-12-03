@@ -22,7 +22,8 @@
             }
           ]
         }
-      ]
+      ],
+      "manuscrit": "nothing"
     },
     {
       "layout": "clair",
@@ -32,24 +33,25 @@
         "fichier": "cs-agenda.jpg",
         "pos": "50% 50%",
         "hauteur": 500,
-        "cote": "haut"
+        "cote": "bas"
       },
       "legende_photo": "Un agenda ouvert : on repère enfin quand les crises reviennent.",
       "texte": "En rendez-vous, on oublie vite. Vos notes donnent des repères concrets à partager.",
-      "source": "Informations générales. [[À faire relire par un professionnel de santé.]]"
+      "manuscrit": "nothing"
     },
     {
       "layout": "clair",
       "eyebrow": "Étape 1",
       "titre": "Notez *le jour et l'heure*",
       "texte": "La date, le moment de la journée, la durée de la crise : trois lignes suffisent.",
-      "legende_photo": "Une main qui date la page : le geste le plus simple.",
-      "bande": {
-        "fichier": "cs-main-ecrit.jpg",
-        "pos": "50% 55%",
-        "hauteur": 520,
-        "cote": "bas"
-      }
+      "manuscrit": "nothing",
+      "blocs": [
+        {
+          "type": "schema",
+          "fichier": "cs-fiche.svg",
+          "largeur": 100
+        }
+      ]
     },
     {
       "layout": "clair",
@@ -76,7 +78,7 @@
           ]
         }
       ],
-      "source": "Aucun signe ne suffit à poser un diagnostic."
+      "manuscrit": "nothing"
     },
     {
       "layout": "clair",
@@ -85,41 +87,47 @@
       "texte": "Choisissez une note, toujours la même échelle. Elle montre l'évolution, pas un diagnostic.",
       "blocs": [
         {
+          "type": "schema",
+          "fichier": "cs-echelle.svg",
+          "largeur": 100
+        }
+      ],
+      "manuscrit": "nothing"
+    },
+    {
+      "layout": "clair",
+      "eyebrow": "Étape 4",
+      "titre": "Ce qui *déclenche*, ce qui *soulage*",
+      "texte": "Un repas, une nuit courte, un moment de stress, une pause : notez ce que vous remarquez.",
+      "manuscrit": "nothing",
+      "blocs": [
+        {
           "type": "photos",
           "hauteur": 440,
           "items": [
             {
-              "fichier": "cs-bloc-stylo.jpg",
+              "fichier": "cs-tasse-carnet.jpg",
               "pos": "50% 50%",
-              "legende": "Un repère chiffré, simple à noter chaque jour."
+              "legende": "Une pause thé et quelques lignes : ce qui aide, ça se note aussi."
             }
           ]
         }
       ]
     },
     {
-      "layout": "clair-photo",
-      "pos": "centre",
-      "eyebrow": "Étape 4",
-      "titre": "Ce qui *déclenche*, ce qui *soulage*",
-      "texte": "Un repas, une nuit courte, un moment de stress, une pause : notez ce que vous remarquez.",
-      "legende_photo": "Une pause thé et quelques lignes : ce qui aide, ça se note aussi.",
-      "image": {
-        "fichier": "cs-tasse-carnet.jpg",
-        "pos": "50% 50%"
-      }
-    },
-    {
-      "layout": "clair-photo",
-      "pos": "haut",
+      "layout": "clair",
       "eyebrow": "Étape 5",
       "titre": "L'effet *sur votre journée*",
       "texte": "Travail, déplacements, sommeil : notez ce que vous avez dû annuler, décaler ou rattraper.",
-      "legende_photo": "Un bureau, un carnet : la journée de travail laisse sa trace.",
-      "image": {
-        "fichier": "cs-bureau-carnet.jpg",
-        "pos": "50% 60%"
-      }
+      "manuscrit": "nothing",
+      "blocs": [
+        {
+          "type": "photo",
+          "fichier": "cs-bureau-carnet.jpg",
+          "pos": "50% 60%",
+          "hauteur": 420
+        }
+      ]
     },
     {
       "layout": "clair-photo",
@@ -131,7 +139,8 @@
       "image": {
         "fichier": "cs-calendrier.jpg",
         "pos": "50% 50%"
-      }
+      },
+      "manuscrit": "nothing"
     },
     {
       "layout": "clair-photo",
@@ -159,7 +168,8 @@
       "image": {
         "fichier": "cs-fenetre.jpg",
         "pos": "50% 45%"
-      }
+      },
+      "manuscrit": "nothing"
     }
   ]
 }

@@ -8,7 +8,7 @@
   "slides": [
     {
       "layout": "clair-photo",
-      "pos": "bas",
+      "pos": "centre",
       "grand": true,
       "eyebrow": "Vos droits en entreprise",
       "titre": "Aménager *son poste*",
@@ -17,32 +17,34 @@
       "image": {
         "fichier": "ap-fauteuil.jpg",
         "pos": "50% 45%"
-      }
+      },
+      "manuscrit": "nothing"
     },
     {
       "layout": "clair",
       "eyebrow": "Horaires",
       "titre": "Des horaires *ajustés*",
-      "bande": {
-        "fichier": "ap-horloge.jpg",
-        "pos": "50% 50%",
-        "hauteur": 470,
-        "cote": "bas"
-      },
-      "legende_photo": "Arriver plus tard, finir plus tôt : une piste à discuter.",
       "texte": "Décaler ou alléger ses horaires peut se demander à son employeur, selon sa situation.",
-      "source": "Droit français, informations générales, selon votre situation. [[À faire valider par un juriste en droit du travail.]]"
+      "manuscrit": "nothing",
+      "blocs": [
+        {
+          "type": "schema",
+          "fichier": "ap-horaires.svg"
+        }
+      ]
     },
     {
-      "layout": "clair-photo",
-      "pos": "haut",
+      "layout": "clair",
       "eyebrow": "Pauses",
       "titre": "Des pauses *pour souffler*",
       "texte": "Quelques minutes loin de l'écran, à des moments choisis : une demande possible, selon votre poste.",
       "legende_photo": "Un café près de la fenêtre, le temps de souffler.",
-      "image": {
+      "manuscrit": "nothing",
+      "bande": {
         "fichier": "ap-pause.jpg",
-        "pos": "50% 45%"
+        "pos": "50% 45%",
+        "hauteur": 520,
+        "cote": "bas"
       }
     },
     {
@@ -50,15 +52,17 @@
       "eyebrow": "Télétravail",
       "titre": "Le télétravail, *une piste*",
       "texte": "Quelques jours à domicile aident certaines personnes. [[À compléter : cadre applicable.]]",
-      "arche": {
-        "fichier": "ap-teletravail.jpg",
-        "pos": "50% 45%"
-      },
-      "etroit": true
+      "manuscrit": "nothing",
+      "blocs": [
+        {
+          "type": "schema",
+          "fichier": "ap-jauge-teletravail.svg"
+        }
+      ]
     },
     {
       "layout": "clair-photo",
-      "pos": "centre",
+      "pos": "haut",
       "eyebrow": "Position de travail",
       "titre": "Debout *ou assis*",
       "texte": "Alterner les positions peut se demander, selon les postes et le matériel disponible.",
@@ -66,7 +70,8 @@
       "image": {
         "fichier": "ap-debout.jpg",
         "pos": "50% 45%"
-      }
+      },
+      "manuscrit": "nothing"
     },
     {
       "layout": "clair",
@@ -91,21 +96,20 @@
           ]
         }
       ],
-      "source": "Droit français, informations générales, selon votre situation. [[À faire valider par un juriste en droit du travail.]]"
+      "manuscrit": "nothing"
     },
     {
       "layout": "clair",
       "eyebrow": "La demande",
       "titre": "La faire *par écrit*",
-      "bande": {
-        "fichier": "ap-demande.jpg",
-        "pos": "50% 50%",
-        "hauteur": 460,
-        "cote": "haut"
-      },
       "legende_photo": "Un courrier ou un mail garde une trace de la demande.",
       "texte": "Dire ce dont vous avez besoin, sans nommer la maladie si vous ne le souhaitez pas.",
-      "source": "Droit français, informations générales, selon votre situation. [[À faire valider par un juriste en droit du travail.]]"
+      "manuscrit": "nothing",
+      "arche": {
+        "fichier": "ap-demande.jpg",
+        "pos": "50% 50%"
+      },
+      "etroit": true
     },
     {
       "layout": "clair",
@@ -134,10 +138,9 @@
     },
     {
       "layout": "clair-photo",
-      "pos": "bas",
+      "pos": "centre",
       "eyebrow": "Et maintenant ?",
       "titre": "Un poste *à votre rythme*",
-      "legende_photo": "Un coin de travail où l'on se sent bien.",
       "image": {
         "fichier": "ap-table.jpg",
         "pos": "50% 60%"
@@ -158,7 +161,8 @@
         }
       ],
       "mention": "Les informations de ce contenu sont d'ordre général. Elles ne constituent ni un avis médical, ni un avis juridique.",
-      "texte": "Le kit gratuit « Carrière en cycles » vous aide à repérer vos cycles d'énergie. [[Lien à mettre en bio.]]"
+      "texte": "Le kit gratuit « Carrière en cycles » vous aide à repérer vos cycles d'énergie. [[Lien à mettre en bio.]]",
+      "manuscrit": "nothing"
     }
   ]
 }

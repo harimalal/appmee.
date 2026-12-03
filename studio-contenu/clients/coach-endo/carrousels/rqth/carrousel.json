@@ -16,7 +16,8 @@
       "image": {
         "fichier": "rq-papiers-stylo.jpg",
         "pos": "50% 50%"
-      }
+      },
+      "manuscrit": "nothing"
     },
     {
       "layout": "clair",
@@ -29,7 +30,8 @@
           "texte": "RQTH : reconnaissance de la qualité de travailleur handicapé. Une décision administrative, qui ne dit rien de votre valeur ni de vos compétences."
         }
       ],
-      "source": "Informations générales. [[À sourcer : service-public.fr.]]"
+      "source": "[[À sourcer : service-public.fr.]]",
+      "manuscrit": "nothing"
     },
     {
       "layout": "clair",
@@ -38,24 +40,25 @@
       "bande": {
         "fichier": "rq-accueil.jpg",
         "pos": "50% 50%",
-        "hauteur": 600,
+        "hauteur": 520,
         "cote": "haut"
       },
-      "legende_photo": "Une salle d'attente : la MDPH de votre département reçoit les demandes.",
       "texte": "La maison départementale des personnes handicapées reçoit la demande et l'examine.",
-      "source": "Informations générales. [[À sourcer : service-public.fr.]]"
+      "source": "[[À sourcer : service-public.fr.]]",
+      "manuscrit": "nothing"
     },
     {
-      "layout": "clair-photo",
-      "pos": "haut",
+      "layout": "clair",
       "eyebrow": "Pas automatique",
       "titre": "Un dossier *examiné*",
       "texte": "La MDPH étudie chaque dossier. La RQTH n'est jamais automatique : tout dépend de chaque situation.",
-      "legende_photo": "Chaque dossier est étudié au cas par cas.",
-      "image": {
-        "fichier": "rq-dossier-papiers.jpg",
-        "pos": "50% 50%"
-      }
+      "manuscrit": "nothing",
+      "blocs": [
+        {
+          "type": "schema",
+          "fichier": "rq-ruban-dossier.svg"
+        }
+      ]
     },
     {
       "layout": "clair",
@@ -64,7 +67,7 @@
       "blocs": [
         {
           "type": "photos",
-          "hauteur": 400,
+          "hauteur": 330,
           "items": [
             {
               "fichier": "rq-dossiers.jpg",
@@ -85,19 +88,21 @@
         }
       ],
       "texte": "Formulaire, certificat médical, justificatifs : [[à compléter : liste officielle des pièces]].",
-      "source": "Informations générales. [[À sourcer : MDPH.]]"
+      "source": "[[À sourcer : MDPH.]]",
+      "manuscrit": "nothing"
     },
     {
-      "layout": "clair-photo",
-      "pos": "centre",
+      "layout": "clair",
       "eyebrow": "Votre choix",
       "titre": "Vous *décidez* de la communiquer",
       "texte": "La RQTH vous appartient : vous choisissez de la communiquer, ou non, à votre employeur.",
-      "legende_photo": "Une information qui reste la vôtre, tant que vous le décidez.",
-      "image": {
-        "fichier": "rq-porte-chaine.jpg",
-        "pos": "50% 50%"
-      }
+      "manuscrit": "nothing",
+      "blocs": [
+        {
+          "type": "schema",
+          "fichier": "rq-choix-bifurcation.svg"
+        }
+      ]
     },
     {
       "layout": "clair",
@@ -111,7 +116,8 @@
       },
       "legende_photo": "Cocher les dates : mieux vaut s'y prendre tôt.",
       "texte": "L'étude d'un dossier prend du temps. [[À compléter : délai moyen, à sourcer.]]",
-      "source": "Informations générales. [[À sourcer.]]"
+      "source": "[[À sourcer.]]",
+      "manuscrit": "nothing"
     },
     {
       "layout": "clair",
@@ -124,11 +130,11 @@
           "items": [
             {
               "t": "Se renseigner",
-              "d": "Auprès de la MDPH ou de la médecine du travail."
+              "d": "MDPH, médecine du travail."
             },
             {
               "t": "Faire relire son dossier",
-              "d": "Par votre médecin ou une association de patientes."
+              "d": "Médecin, association de patientes."
             },
             {
               "t": "Rester libre de décider",
@@ -137,7 +143,8 @@
           ]
         }
       ],
-      "source": "Droit français, informations générales, selon votre situation. [[À faire valider par un juriste en droit du travail.]]"
+      "source": "[[À faire valider par un juriste en droit du travail.]]",
+      "manuscrit": "nothing"
     },
     {
       "layout": "clair-photo",
@@ -165,7 +172,8 @@
           ]
         }
       ],
-      "mention": "Informations d'ordre général : elles ne remplacent pas un avis médical ou juridique."
+      "mention": "Informations d'ordre général : elles ne remplacent pas un avis médical ou juridique.",
+      "manuscrit": "nothing"
     }
   ]
 }

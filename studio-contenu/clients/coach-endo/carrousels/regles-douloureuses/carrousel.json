@@ -17,7 +17,8 @@
         "pos": "50% 50%"
       },
       "grand": true,
-      "pos": "centre"
+      "pos": "centre",
+      "manuscrit": "nothing"
     },
     {
       "eyebrow": "Ce qu'on entend",
@@ -30,7 +31,8 @@
         "pos": "50% 50%",
         "hauteur": 520,
         "cote": "haut"
-      }
+      },
+      "manuscrit": "nothing"
     },
     {
       "eyebrow": "Un premier repère",
@@ -42,21 +44,23 @@
         "fichier": "rd-lit.jpg",
         "pos": "50% 55%"
       },
-      "pos": "haut"
+      "pos": "haut",
+      "manuscrit": "nothing"
     },
     {
       "eyebrow": "Un deuxième repère",
       "titre": "Des journées *qui sautent*",
       "texte": "Absences, retards, projets annulés : quand la douleur désorganise le mois, c'est un signal à noter.",
-      "legende_photo": "Le réveil sonne ; le corps dit non.",
       "layout": "clair",
-      "bande": {
-        "fichier": "rd-reveil.jpg",
-        "pos": "50% 50%",
-        "hauteur": 520,
-        "cote": "bas"
-      },
-      "legende_pos": "haut"
+      "legende_pos": "haut",
+      "blocs": [
+        {
+          "type": "schema",
+          "fichier": "rd-mois-semaines.svg",
+          "largeur": 100
+        }
+      ],
+      "manuscrit": "nothing"
     },
     {
       "titre": "Des signes *qui reviennent*",
@@ -81,7 +85,8 @@
         }
       ],
       "source": "Signes fréquents, non exhaustifs. [[À faire relire par un professionnel de santé.]]",
-      "layout": "clair"
+      "layout": "clair",
+      "manuscrit": "nothing"
     },
     {
       "eyebrow": "La fatigue",
@@ -94,21 +99,23 @@
         "pos": "50% 55%",
         "hauteur": 520,
         "cote": "haut"
-      }
+      },
+      "manuscrit": "nothing"
     },
     {
       "eyebrow": "Se préparer",
       "titre": "Noter *les dates*",
       "texte": "Dates, intensité, effet sur votre travail : ces repères aident à décrire ce que vous vivez.",
-      "legende_photo": "Un calendrier pour repérer quand la douleur revient.",
       "layout": "clair",
-      "bande": {
-        "fichier": "rd-calendrier.jpg",
-        "pos": "50% 40%",
-        "hauteur": 520,
-        "cote": "bas"
-      },
-      "legende_pos": "haut"
+      "legende_pos": "haut",
+      "blocs": [
+        {
+          "type": "schema",
+          "fichier": "rd-carnet.svg",
+          "largeur": 100
+        }
+      ],
+      "manuscrit": "nothing"
     },
     {
       "eyebrow": "Consulter",
@@ -121,7 +128,8 @@
         "pos": "50% 50%",
         "hauteur": 520,
         "cote": "haut"
-      }
+      },
+      "manuscrit": "nothing"
     },
     {
       "eyebrow": "Et maintenant ?",
@@ -149,7 +157,8 @@
         "fichier": "rd-fenetre.jpg",
         "pos": "50% 50%"
       },
-      "pos": "bas"
+      "pos": "bas",
+      "manuscrit": "nothing"
     }
   ]
 }

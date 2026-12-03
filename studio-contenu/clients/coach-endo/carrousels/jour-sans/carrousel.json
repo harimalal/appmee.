@@ -17,21 +17,23 @@
         "pos": "50% 55%"
       },
       "grand": true,
-      "pos": "haut"
+      "pos": "haut",
+      "manuscrit": "nothing"
     },
     {
       "eyebrow": "Midi",
       "titre": "La douleur *monte*",
       "texte": "Une réunion à 14 h, un mail à finir, et ce signal du corps qui dit stop.",
-      "legende_photo": "Midi approche : la douleur aussi.",
       "layout": "clair",
-      "bande": {
-        "fichier": "js-horloge.jpg",
-        "pos": "50% 50%",
-        "hauteur": 520,
-        "cote": "bas"
-      },
-      "legende_pos": "haut"
+      "legende_pos": "haut",
+      "blocs": [
+        {
+          "type": "schema",
+          "fichier": "js-courbe.svg",
+          "largeur": 100
+        }
+      ],
+      "manuscrit": "nothing"
     },
     {
       "eyebrow": "Tenir",
@@ -43,19 +45,22 @@
         "fichier": "js-clavier.jpg",
         "pos": "50% 55%"
       },
-      "pos": "bas"
+      "pos": "bas",
+      "manuscrit": "nothing"
     },
     {
       "eyebrow": "Une pause",
       "titre": "S'isoler *cinq minutes*",
       "texte": "Quitter la pièce, respirer, revenir quand c'est possible : ce n'est pas de la faiblesse.",
-      "legende_photo": "Un couloir calme, le temps de reprendre son souffle.",
-      "layout": "clair-photo",
-      "image": {
-        "fichier": "js-couloir.jpg",
-        "pos": "50% 55%"
-      },
-      "pos": "centre"
+      "layout": "clair",
+      "blocs": [
+        {
+          "type": "schema",
+          "fichier": "js-minuteur.svg",
+          "largeur": 100
+        }
+      ],
+      "manuscrit": "nothing"
     },
     {
       "eyebrow": "Prévenir",
@@ -79,8 +84,8 @@
           ]
         }
       ],
-      "source": "Droit français, informations générales. [[À faire valider par un juriste en droit du travail.]]",
-      "layout": "clair"
+      "layout": "clair",
+      "manuscrit": "nothing"
     },
     {
       "eyebrow": "Le retour",
@@ -93,7 +98,8 @@
         "pos": "50% 50%",
         "hauteur": 520,
         "cote": "haut"
-      }
+      },
+      "manuscrit": "nothing"
     },
     {
       "eyebrow": "Vos droits en entreprise",
@@ -118,8 +124,8 @@
           ]
         }
       ],
-      "source": "Droit français, informations générales, selon votre situation. [[À faire valider par un juriste en droit du travail.]]",
-      "layout": "clair"
+      "layout": "clair",
+      "manuscrit": "nothing"
     },
     {
       "eyebrow": "Ce soir",
@@ -133,7 +139,8 @@
         "hauteur": 520,
         "cote": "bas"
       },
-      "legende_pos": "haut"
+      "legende_pos": "haut",
+      "manuscrit": "nothing"
     },
     {
       "eyebrow": "Et maintenant ?",
@@ -161,7 +168,8 @@
         "fichier": "js-tisane.jpg",
         "pos": "50% 50%"
       },
-      "pos": "bas"
+      "pos": "bas",
+      "manuscrit": "nothing"
     }
   ]
 }

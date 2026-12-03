@@ -18,9 +18,10 @@
           "type": "photo",
           "fichier": "rm-bureau-lumiere.jpg",
           "pos": "50% 50%",
-          "hauteur": 520
+          "hauteur": 400
         }
-      ]
+      ],
+      "manuscrit": "nothing"
     },
     {
       "layout": "clair",
@@ -33,7 +34,8 @@
         "cote": "haut"
       },
       "legende_photo": "Un matin calme : on prend le temps de regarder dehors.",
-      "texte": "Votre carrière peut avancer au rythme de votre corps, sans le forcer."
+      "texte": "Votre carrière peut avancer au rythme de votre corps, sans le forcer.",
+      "manuscrit": "nothing"
     },
     {
       "layout": "clair-photo",
@@ -45,7 +47,8 @@
       "image": {
         "fichier": "rm-plante.jpg",
         "pos": "50% 45%"
-      }
+      },
+      "manuscrit": "nothing"
     },
     {
       "layout": "clair",
@@ -53,38 +56,26 @@
       "titre": "Trois *étapes*",
       "blocs": [
         {
-          "type": "liste",
-          "mode": "num",
-          "items": [
-            {
-              "t": "Mesurer votre jauge d'énergie",
-              "d": "Repérer vos hauts et vos bas."
-            },
-            {
-              "t": "Faire l'audit de vos compétences",
-              "d": "Ce que vous savez déjà faire."
-            },
-            {
-              "t": "Choisir un format qui convient",
-              "d": "Un cadre qui respecte votre rythme."
-            }
-          ]
+          "type": "schema",
+          "fichier": "rm-escalier.svg"
         }
       ],
-      "source": "Méthode d'EndoReconversion. [[À compléter : détail et durée.]]"
+      "source": "[[À compléter : détail et durée.]]",
+      "manuscrit": "nothing",
+      "texte": "Mesurer sa jauge d'énergie, faire l'audit de ses compétences, choisir un format qui convient."
     },
     {
       "layout": "clair",
       "eyebrow": "Étape 1",
       "titre": "Mesurer sa *jauge d'énergie*",
-      "bande": {
-        "fichier": "rm-planner.jpg",
-        "pos": "50% 40%",
-        "hauteur": 600,
-        "cote": "haut"
-      },
-      "legende_photo": "Un carnet pour noter ses journées, jour après jour.",
-      "texte": "Noter son énergie au fil des jours, pour repérer ce qui revient."
+      "texte": "Noter son énergie au fil des jours, pour repérer ce qui revient.",
+      "manuscrit": "nothing",
+      "blocs": [
+        {
+          "type": "schema",
+          "fichier": "rm-barres-energie.svg"
+        }
+      ]
     },
     {
       "layout": "clair-photo",
@@ -96,7 +87,8 @@
       "image": {
         "fichier": "rm-bureau.jpg",
         "pos": "50% 50%"
-      }
+      },
+      "manuscrit": "nothing"
     },
     {
       "layout": "clair",
@@ -109,7 +101,8 @@
         "cote": "bas"
       },
       "legende_photo": "Plusieurs chemins : à vous de choisir le vôtre.",
-      "texte": "Un cadre de travail qui vous va. [[À compléter : formats proposés.]]"
+      "texte": "Un cadre de travail qui vous va. [[À compléter : formats proposés.]]",
+      "manuscrit": "nothing"
     },
     {
       "layout": "clair",
@@ -122,7 +115,8 @@
           "texte": "Un accompagnement pour votre carrière : ni avis médical, ni avis juridique. [[À compléter : parcours de Claire, tarifs, témoignages.]]"
         }
       ],
-      "source": "Informations générales. [[À valider par Claire.]]"
+      "source": "[[À valider par Claire.]]",
+      "manuscrit": "nothing"
     },
     {
       "layout": "clair-photo",
@@ -130,7 +124,6 @@
       "eyebrow": "Et maintenant ?",
       "titre": "Reprendre *la main*, à votre façon",
       "texte": "Le kit gratuit « Carrière en cycles » est la première étape. [[Lien à mettre en bio.]]",
-      "legende_photo": "Un coin de cuisine, un moment pour soi : on commence ici.",
       "image": {
         "fichier": "rm-cuisine.jpg",
         "pos": "50% 50%"
@@ -150,7 +143,8 @@
           ]
         }
       ],
-      "mention": "Informations d'ordre général : elles ne remplacent pas un avis médical ou juridique."
+      "mention": "Informations d'ordre général : elles ne remplacent pas un avis médical ou juridique.",
+      "manuscrit": "nothing"
     }
   ]
 }

@@ -10,15 +10,12 @@
       "eyebrow": "Vos droits en entreprise",
       "titre": "La médecine du travail, *mode d'emploi*",
       "texte": "Quand la contacter, ce qui reste confidentiel, comment préparer la visite.",
-      "blocs": [
-        {
-          "type": "photo",
-          "fichier": "mt-cabinet.jpg",
-          "pos": "50% 55%",
-          "hauteur": 330
-        }
-      ],
-      "manuscrit": "nothing"
+      "manuscrit": "nothing",
+      "arche": {
+        "fichier": "mt-cabinet.jpg",
+        "pos": "50% 55%"
+      },
+      "etroit": true
     },
     {
       "layout": "clair-photo",
@@ -37,28 +34,27 @@
       "layout": "clair",
       "eyebrow": "La visite",
       "titre": "Un échange *sur votre poste*",
-      "bande": {
-        "fichier": "mt-tension.jpg",
-        "pos": "50% 40%",
-        "hauteur": 520,
-        "cote": "bas"
-      },
-      "legende_photo": "Examen, questions, échange : le médecin regarde votre situation de travail.",
       "texte": "[[À compléter : déroulé d'une visite, avec la source du service de santé au travail.]]",
-      "manuscrit": "nothing"
+      "manuscrit": "nothing",
+      "blocs": [
+        {
+          "type": "schema",
+          "fichier": "mt-frise-visite.svg"
+        }
+      ]
     },
     {
-      "layout": "clair-photo",
-      "pos": "centre",
+      "layout": "clair",
       "eyebrow": "Confidentialité",
       "titre": "Le secret *médical* s'applique",
       "texte": "Vous n'êtes pas obligée de nommer votre maladie à votre employeur.",
-      "legende_photo": "Ce qui se dit en consultation reste en consultation.",
-      "image": {
-        "fichier": "mt-cadenas.jpg",
-        "pos": "50% 40%"
-      },
-      "manuscrit": "nothing"
+      "manuscrit": "nothing",
+      "blocs": [
+        {
+          "type": "schema",
+          "fichier": "mt-secret.svg"
+        }
+      ]
     },
     {
       "layout": "clair",
@@ -79,7 +75,7 @@
       "titre": "Noter *avant d'y aller*",
       "legende_photo": "Un carnet : vos horaires difficiles, ce qui vous aiderait.",
       "texte": "Quelques lignes suffisent : les moments de la journée difficiles, ce qui vous aiderait au poste.",
-      "pos": "bas",
+      "pos": "haut",
       "image": {
         "fichier": "mt-carnet.jpg",
         "pos": "50% 50%"
@@ -92,13 +88,12 @@
       "titre": "Et ensuite, *côté entreprise*",
       "texte": "Un aménagement de poste peut être demandé, selon votre situation : horaires, pauses, télétravail.",
       "legende_photo": "Le couloir qui mène au bureau : on peut en parler sans nommer la maladie.",
-      "bande": {
+      "manuscrit": "nothing",
+      "arche": {
         "fichier": "mt-couloir.jpg",
-        "pos": "50% 50%",
-        "hauteur": 520,
-        "cote": "haut"
+        "pos": "50% 50%"
       },
-      "manuscrit": "nothing"
+      "etroit": true
     },
     {
       "layout": "clair",

@@ -1,0 +1,14 @@
+<svg viewBox="0 0 936 430" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Courbe d'énergie sur une journée de travail : elle baisse après midi, quand la douleur monte">
+<rect x="0" y="0" width="936" height="430" fill="none"/>
+<text x="20" y="46" font-family="Bricolage Grotesque,Figtree,sans-serif" font-weight="800" font-size="40" fill="#12301F">Énergie</text>
+<path d="M60,130 C200,110 330,120 430,172 S640,282 880,312 L880,350 L60,350 Z" fill="#CFE8D6"/>
+<path d="M60,130 C200,110 330,120 430,172 S640,282 880,312" fill="none" stroke="#1F7A4F" stroke-width="10" stroke-linecap="round"/>
+<line x1="40" y1="350" x2="900" y2="350" stroke="#12301F" stroke-width="4" stroke-linecap="round"/>
+<line x1="430" y1="112" x2="430" y2="350" stroke="#12301F" stroke-width="3" stroke-dasharray="3 12" stroke-linecap="round"/>
+<circle cx="430" cy="172" r="17" fill="#FFD84A" stroke="#12301F" stroke-width="5"/>
+<rect x="266" y="62" width="328" height="58" rx="29" fill="#FFD84A"/>
+<text x="430" y="102" text-anchor="middle" font-family="Figtree,sans-serif" font-weight="800" font-size="34" fill="#12301F">La douleur monte</text>
+<text x="110" y="402" text-anchor="middle" font-family="Figtree,sans-serif" font-weight="700" font-size="34" fill="#12301F">Matin</text>
+<text x="430" y="402" text-anchor="middle" font-family="Figtree,sans-serif" font-weight="700" font-size="34" fill="#12301F">Midi</text>
+<text x="800" y="402" text-anchor="middle" font-family="Figtree,sans-serif" font-weight="700" font-size="34" fill="#12301F">Fin de journée</text>
+</svg>

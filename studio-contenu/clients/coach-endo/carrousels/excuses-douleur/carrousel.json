@@ -16,7 +16,8 @@
         "cote": "bas"
       },
       "legende_photo": "Des listes, des notes, et des phrases toutes prêtes.",
-      "texte": "Cacher la douleur demande de l'énergie. Voici les petites phrases que beaucoup connaissent."
+      "texte": "Cacher la douleur demande de l'énergie. Voici les petites phrases que beaucoup connaissent.",
+      "manuscrit": "nothing"
     },
     {
       "layout": "clair-photo",
@@ -28,7 +29,8 @@
       "image": {
         "fichier": "ex-tasse-ordi.jpg",
         "pos": "50% 45%"
-      }
+      },
+      "manuscrit": "nothing"
     },
     {
       "layout": "clair",
@@ -37,27 +39,12 @@
       "texte": "Chacune dit « tout va bien » quand ce n'est pas tout à fait le cas.",
       "blocs": [
         {
-          "type": "photos",
-          "hauteur": 380,
-          "items": [
-            {
-              "fichier": "ex-horloge.jpg",
-              "pos": "50% 50%",
-              "legende": "« Je finis dans l'heure »"
-            },
-            {
-              "fichier": "ex-plante.jpg",
-              "pos": "50% 50%",
-              "legende": "« Ça va passer »"
-            },
-            {
-              "fichier": "ex-ordi-ferme.jpg",
-              "pos": "50% 50%",
-              "legende": "« Je rattrape ce soir »"
-            }
-          ]
+          "type": "schema",
+          "fichier": "ex-bulles.svg",
+          "largeur": 100
         }
-      ]
+      ],
+      "manuscrit": "nothing"
     },
     {
       "layout": "clair-photo",
@@ -69,7 +56,8 @@
       "image": {
         "fichier": "ex-agenda.jpg",
         "pos": "50% 50%"
-      }
+      },
+      "manuscrit": "nothing"
     },
     {
       "layout": "clair",
@@ -82,7 +70,8 @@
         "cote": "haut"
       },
       "legende_photo": "Le canapé, un bureau de secours.",
-      "texte": "Travailler depuis le canapé pour ménager son corps, sans dire pourquoi."
+      "texte": "Travailler depuis le canapé pour ménager son corps, sans dire pourquoi.",
+      "manuscrit": "nothing"
     },
     {
       "layout": "clair",
@@ -90,25 +79,13 @@
       "titre": "Pourquoi *on se cache*",
       "blocs": [
         {
-          "type": "liste",
-          "mode": "num",
-          "items": [
-            {
-              "t": "La peur du regard",
-              "d": "Être vue comme moins disponible."
-            },
-            {
-              "t": "La crainte de l'étiquette",
-              "d": "Ne plus être que « la malade »."
-            },
-            {
-              "t": "L'envie de rester pro",
-              "d": "Ne pas laisser la douleur passer en premier."
-            }
-          ]
+          "type": "schema",
+          "fichier": "ex-cairn.svg",
+          "largeur": 100
         }
       ],
-      "source": "Ressenti fréquent, pas une généralité. [[À illustrer par des paroles réelles, avec accord écrit de la coach.]]"
+      "source": "Ressenti fréquent, pas une généralité. [[À illustrer par des paroles réelles, avec accord écrit de la coach.]]",
+      "manuscrit": "nothing"
     },
     {
       "layout": "clair-photo",
@@ -120,7 +97,8 @@
       "image": {
         "fichier": "ex-tasse-soleil.jpg",
         "pos": "50% 50%"
-      }
+      },
+      "manuscrit": "nothing"
     },
     {
       "layout": "clair",
@@ -137,7 +115,7 @@
           "texte": "Dire un peu plus, ou rien du tout : les deux sont légitimes."
         }
       ],
-      "source": "Droit français, informations générales, selon votre situation. [[À faire valider par un juriste en droit du travail.]]"
+      "manuscrit": "nothing"
     },
     {
       "layout": "clair-photo",
@@ -165,7 +143,8 @@
           ]
         }
       ],
-      "mention": "Informations générales : elles ne remplacent pas un avis médical ou juridique."
+      "mention": "Informations générales : elles ne remplacent pas un avis médical ou juridique.",
+      "manuscrit": "nothing"
     }
   ]
 }

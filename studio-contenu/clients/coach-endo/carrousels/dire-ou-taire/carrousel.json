@@ -16,7 +16,8 @@
         "fichier": "dt-reunion.jpg",
         "pos": "50% 55%"
       },
-      "grand": true
+      "grand": true,
+      "manuscrit": "nothing"
     },
     {
       "layout": "clair-photo",
@@ -24,12 +25,12 @@
       "eyebrow": "Votre droit",
       "titre": "Pas obligée de *nommer la maladie*",
       "texte": "Vous n'êtes pas obligée de dire le nom de votre maladie : le secret médical s'applique.",
-      "source": "Droit français, informations générales, selon votre situation. [[À faire valider par un juriste en droit du travail.]]",
       "legende_photo": "Ce qui relève de votre santé reste confidentiel.",
       "image": {
         "fichier": "dt-enveloppe.jpg",
         "pos": "50% 50%"
-      }
+      },
+      "manuscrit": "nothing"
     },
     {
       "layout": "clair",
@@ -38,39 +39,26 @@
       "texte": "Aucune n'est meilleure : cela dépend de votre situation et de votre confiance.",
       "blocs": [
         {
-          "type": "photos",
-          "hauteur": 380,
-          "items": [
-            {
-              "fichier": "dt-porte-fermee.jpg",
-              "pos": "50% 50%",
-              "legende": "Garder pour soi"
-            },
-            {
-              "fichier": "dt-porte-entrouverte.jpg",
-              "pos": "82% 50%",
-              "legende": "Dire l'essentiel"
-            },
-            {
-              "fichier": "dt-porte-ouverte.jpg",
-              "pos": "50% 50%",
-              "legende": "Tout dire"
-            }
-          ]
+          "type": "schema",
+          "fichier": "dt-arbre.svg",
+          "largeur": 100
         }
-      ]
+      ],
+      "manuscrit": "nothing"
     },
     {
-      "layout": "clair-photo",
-      "pos": "centre",
+      "layout": "clair",
       "eyebrow": "Se préparer",
       "titre": "Savoir *quoi dire*",
       "texte": "Notez en trois lignes ce dont vous avez besoin, sans détail médical. Une demande claire se discute plus facilement.",
-      "legende_photo": "Trois lignes suffisent pour préparer l'échange.",
-      "image": {
-        "fichier": "dt-carnet.jpg",
-        "pos": "50% 50%"
-      }
+      "manuscrit": "nothing",
+      "blocs": [
+        {
+          "type": "schema",
+          "fichier": "dt-carnet.svg",
+          "largeur": 72
+        }
+      ]
     },
     {
       "layout": "clair",
@@ -96,7 +84,7 @@
           ]
         }
       ],
-      "source": "Selon votre situation, tout n'est pas possible partout. Droit français, informations générales, selon votre situation. [[À faire valider par un juriste en droit du travail.]]"
+      "manuscrit": "nothing"
     },
     {
       "layout": "clair",
@@ -109,7 +97,8 @@
         "cote": "bas"
       },
       "legende_photo": "Travailler depuis chez soi : une piste parmi d'autres.",
-      "texte": "Un aménagement de poste peut être demandé selon la situation. Cela se discute, ce n'est pas automatique."
+      "texte": "Un aménagement de poste peut être demandé selon la situation. Cela se discute, ce n'est pas automatique.",
+      "manuscrit": "nothing"
     },
     {
       "layout": "clair",
@@ -126,7 +115,7 @@
           "texte": "Le secret médical s'applique aussi à cet échange."
         }
       ],
-      "source": "Droit français, informations générales, selon votre situation. [[À faire valider par un juriste en droit du travail.]]"
+      "manuscrit": "nothing"
     },
     {
       "layout": "clair-photo",
@@ -138,7 +127,8 @@
       "image": {
         "fichier": "dt-cafe-ordi.jpg",
         "pos": "50% 50%"
-      }
+      },
+      "manuscrit": "nothing"
     },
     {
       "layout": "clair-photo",
@@ -165,7 +155,8 @@
           ]
         }
       ],
-      "mention": "Informations générales : elles ne remplacent pas un avis médical ou juridique."
+      "mention": "Informations générales : elles ne remplacent pas un avis médical ou juridique.",
+      "manuscrit": "nothing"
     }
   ]
 }

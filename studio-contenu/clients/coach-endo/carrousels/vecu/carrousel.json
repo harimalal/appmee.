@@ -1,0 +1,140 @@
+{
+  "client": "coach-endo",
+  "template": "clair-vecu",
+  "fruit": "vert",
+  "titre_interne": "Ce que vivent ces femmes",
+  "legende": "Ce n'est pas un manque de motivation. C'est un rythme qui ne vous correspond pas. Les chiffres : 1 femme sur 10 concernée, 49 % estiment que l'endométriose a freiné leur carrière, 7 à 9 ans pour obtenir un diagnostic. Sources : sante.fr ; enquête CEET / EndoFrance 2020. Recevez le kit gratuit « Carrière en cycles » : [[lien à mettre en bio]]. Informations d'ordre général, ni avis médical, ni avis juridique. #endométriose #carrière #reconversion",
+  "slides": [
+    {
+      "layout": "clair-photo",
+      "eyebrow": "Endométriose et vie professionnelle",
+      "titre": "Ce n'est pas un *manque de motivation*",
+      "texte": "C'est un rythme qui ne vous correspond pas.",
+      "pos": "bas",
+      "grand": true,
+      "image": {
+        "fichier": "f-jeune-balcon.jpg",
+        "pos": "50% 22%"
+      }
+    },
+    {
+      "layout": "clair",
+      "eyebrow": "Ce que vous vivez est documenté",
+      "titre": "Une femme sur dix *est concernée*",
+      "blocs": [
+        {
+          "type": "photos",
+          "hauteur": 440,
+          "items": [
+            {
+              "fichier": "f-jeune-lunettes.jpg",
+              "pos": "50% 30%"
+            },
+            {
+              "fichier": "f-terrasse-ecriture.jpg",
+              "pos": "62% 45%"
+            },
+            {
+              "fichier": "f-ainee-sourire.jpg",
+              "pos": "50% 25%"
+            }
+          ]
+        }
+      ],
+      "texte": "Autour d'une table de dix femmes, l'une d'elles l'est.",
+      "source": "¹ Ministère de la Santé, sante.fr, « Endométriose »."
+    },
+    {
+      "layout": "clair",
+      "eyebrow": "En chiffres",
+      "titre": "Un impact *réel* sur la carrière",
+      "bande": {
+        "fichier": "f-bureau-ecriture.jpg",
+        "pos": "50% 33%",
+        "hauteur": 340,
+        "cote": "bas"
+      },
+      "blocs": [
+        {
+          "type": "stats",
+          "items": [
+            {
+              "valeur": "49 %",
+              "texte": "estiment que la maladie a freiné leur carrière",
+              "sup": "2"
+            },
+            {
+              "valeur": "+25 %",
+              "texte": "ont dû changer de métier ou de statut",
+              "sup": "2"
+            }
+          ]
+        }
+      ],
+      "source": "² Enquête CEET / EndoFrance, 2020, sur l'impact de l'endométriose dans la vie professionnelle."
+    },
+    {
+      "layout": "clair-photo",
+      "eyebrow": "Au quotidien",
+      "titre": "S'adapter en permanence, *jusqu'à s'épuiser*",
+      "texte": "Beaucoup de femmes finissent par renoncer à leurs ambitions.",
+      "pos": "bas",
+      "image": {
+        "fichier": "bureau-maison.jpg",
+        "pos": "50% 55%"
+      }
+    },
+    {
+      "layout": "clair",
+      "eyebrow": "Deux rythmes",
+      "titre": "Un seul est *évalué*",
+      "blocs": [
+        {
+          "type": "carte",
+          "fond": "band",
+          "texte": "Quand l'organisation du travail suppose une énergie constante, tout écart devient une faiblesse apparente.",
+          "svg": "rythmes.svg"
+        }
+      ]
+    },
+    {
+      "layout": "clair",
+      "haut": true,
+      "grand": false,
+      "eyebrow": "Le vrai sujet",
+      "titre": "Le problème, c'est *le cadre*",
+      "texte": "Pas votre valeur.",
+      "arche": {
+        "fichier": "f-soixantaine-sourire.jpg",
+        "pos": "50% 28%"
+      }
+    },
+    {
+      "layout": "clair-photo",
+      "eyebrow": "Première étape",
+      "titre": "Reprenez la main sur votre carrière, *à votre rythme*",
+      "texte": "Le kit gratuit « Carrière en cycles » : un guide, un carnet de bord et 5 leçons par e-mail. [[Lien à mettre en bio.]]",
+      "blocs": [
+        {
+          "type": "bouton",
+          "texte": "Recevoir mon kit gratuit"
+        },
+        {
+          "type": "garanties",
+          "items": [
+            "Gratuit",
+            "Sans carte bancaire",
+            "Confidentiel",
+            "Désinscription en 1 clic"
+          ]
+        }
+      ],
+      "mention": "Les informations de ce contenu sont d'ordre général. Elles ne constituent ni un avis médical, ni un avis juridique.",
+      "pos": "bas",
+      "image": {
+        "fichier": "hero-hd.jpg",
+        "pos": "50% 18%"
+      }
+    }
+  ]
+}

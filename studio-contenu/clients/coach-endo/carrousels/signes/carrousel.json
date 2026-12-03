@@ -1,0 +1,138 @@
+{
+  "client": "coach-endo",
+  "template": "clair-signes",
+  "fruit": "vert",
+  "titre_interne": "Les signes",
+  "legende": "Une maladie invisible, des signes bien réels. Les signes qui doivent conduire à consulter un professionnel de santé : ils ne suffisent pas à poser un diagnostic. Le kit gratuit « Carrière en cycles » : [[lien à mettre en bio]]. Informations d'ordre général, ni avis médical, ni avis juridique. #endométriose #signes #santédesfemmes",
+  "slides": [
+    {
+      "layout": "clair-photo",
+      "eyebrow": "Maladie invisible",
+      "titre": "Endométriose : les *signes* à ne pas ignorer",
+      "texte": "Des signes bien réels.",
+      "pos": "bas",
+      "grand": true,
+      "image": {
+        "fichier": "f-jeune-lunettes.jpg",
+        "pos": "50% 28%"
+      }
+    },
+    {
+      "layout": "clair",
+      "eyebrow": "Les douleurs",
+      "titre": "Quand le corps *alerte*",
+      "bande": {
+        "fichier": "f-bureau-ecriture.jpg",
+        "pos": "50% 34%",
+        "hauteur": 400,
+        "cote": "haut"
+      },
+      "blocs": [
+        {
+          "type": "liste",
+          "mode": "coche",
+          "items": [
+            {
+              "t": "Règles très douloureuses",
+              "d": "Au point de gêner le quotidien."
+            },
+            {
+              "t": "Douleurs pendant les rapports",
+              "d": "Qui reviennent, ou s'installent."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "clair-photo",
+      "eyebrow": "Aussi",
+      "titre": "Des douleurs au bas du ventre, *même hors règles*",
+      "pos": "bas",
+      "image": {
+        "fichier": "f-jeune-balcon.jpg",
+        "pos": "50% 18%"
+      }
+    },
+    {
+      "layout": "clair",
+      "eyebrow": "Au-delà des douleurs",
+      "titre": "Et *aussi*",
+      "blocs": [
+        {
+          "type": "liste",
+          "mode": "coche",
+          "items": [
+            {
+              "t": "Troubles digestifs ou urinaires",
+              "d": "Souvent plus marqués autour des règles."
+            },
+            {
+              "t": "Fatigue persistante",
+              "d": "Qui ne passe pas avec le repos."
+            },
+            {
+              "t": "Difficultés à concevoir",
+              "d": "Parfois découvertes à cette occasion."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "clair-photo",
+      "eyebrow": "Important",
+      "titre": "Ce n'est *pas un diagnostic*",
+      "blocs": [
+        {
+          "type": "carte",
+          "fond": "card",
+          "texte": "Ces signes peuvent avoir d'autres causes. Seul un professionnel de santé peut poser un diagnostic."
+        }
+      ],
+      "pos": "bas",
+      "image": {
+        "fichier": "hero-hd.jpg",
+        "pos": "50% 8%"
+      }
+    },
+    {
+      "layout": "clair",
+      "haut": true,
+      "eyebrow": "Et ensuite ?",
+      "titre": "Vous vous *reconnaissez* ?",
+      "texte": "Parlez-en à votre médecin ou à votre gynécologue.",
+      "arche": {
+        "fichier": "f-ainee-sourire.jpg",
+        "pos": "50% 25%"
+      }
+    },
+    {
+      "layout": "clair-photo",
+      "eyebrow": "Et au travail ?",
+      "titre": "Ces signes pèsent aussi sur *votre carrière* ?",
+      "texte": "Le kit « Carrière en cycles » vous aide à repérer vos cycles et à reprendre la main. [[Lien à mettre en bio.]]",
+      "blocs": [
+        {
+          "type": "bouton",
+          "texte": "Recevoir mon kit gratuit"
+        },
+        {
+          "type": "garanties",
+          "items": [
+            "Gratuit",
+            "Sans carte bancaire",
+            "Confidentiel",
+            "Désinscription en 1 clic"
+          ]
+        }
+      ],
+      "mention": "Les informations de ce contenu sont d'ordre général. Elles ne constituent ni un avis médical, ni un avis juridique.",
+      "pos": "bas",
+      "image": {
+        "fichier": "ordinateur-parc.jpg",
+        "pos": "50% 60%"
+      }
+    }
+  ]
+}
