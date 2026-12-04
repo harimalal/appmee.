@@ -2,6 +2,8 @@
 
 Règles communes à tous les projets : @os-ia/CLAUDE-general.md
 
+Où ranger, où lire, quelle version : lire `INDEX.md` d'abord, puis seulement le dossier utile.
+
 ## Cockpit Projets — le tenir à jour
 
 Le tableau de bord de Hari est en ligne sur Cloudflare Pages, à l'adresse `/cockpit/` du site de ce dépôt.
