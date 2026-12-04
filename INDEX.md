@@ -18,10 +18,11 @@ Dépôt hub `harimalal/appmee.` (public : rien de privé ni de secret ici). Mis 
 ## 2. Dossiers de ce dépôt
 | Dossier | Contenu | Projet cockpit | Où est la version de référence |
 |---|---|---|---|
-| `.claude/skills/` | cadrage-projet, cockpit, maestro, reprise-livrable, studio-lancement-app, turf-*, video-playbook | tous | `main` |
+| `.claude/skills/` | cadrage-projet, cockpit, demo-video-youtube, maestro, reel-histoire, reprise-livrable, script-video, studio-lancement-app, turf-*, veille-youtube, video-playbook, voix-off-slides | tous | `main` |
 | `os-ia/` | Règles communes à tous les projets | tous | `main` |
 | `cockpit/`, `functions/`, `index.html`, `_redirects`, `wrangler.toml` | Site du cockpit (Cloudflare Pages) et son API | appmee | `main` (chaque fusion redéploie) |
 | `jette/` | App to-do « Jette » | masterai | `main` |
+| `master-ia/` | Bibliothèque de ressources IA notées /10 (projet Pages dédié, voir son README) | masterai | `main` |
 | `turf/` | Analyse des courses de trot (README = point d'entrée) | turf | `main` |
 | `missions/2026-11-06-prosens-site-vente/` | Mission PROSENS, livrée | noj-novolens | `main` (liens du cockpit sur des commits figés) |
 | `Notes/` | 6 copies d'artefacts de veille (voir `Notes/README.md`) | masterai | `main` |
@@ -48,11 +49,12 @@ Dépôt hub `harimalal/appmee.` (public : rien de privé ni de secret ici). Mis 
 ## 5. Travaux qui ne sont pas encore dans `main` (au 2026-12-04)
 | Branche | Contenu | État |
 |---|---|---|
-| `claude/hello-gqfwpd` | `studio-contenu/` (carrousels Les Confits et coach endométriose) | 24 commits non fusionnés ; des liens du cockpit pointent dessus |
+| `claude/hello-gqfwpd` | `studio-contenu/` (carrousels Les Confits et coach endométriose), vidéo ArtEasy chocolatier | Non fusionné ; des liens du cockpit pointent dessus |
 | `ccr-994cb2a3-v460hw` | Skill `contenu-carrousel`, recette v2, 30 sujets | À fusionner sur `claude/hello-gqfwpd` d'abord |
 | `ccr-39932af4-esxjs2` | Site NOVOLENS V4 (`missions/2026-11-16-site-novolens-agence/`) | Non publié |
-| `claude/skill-reel-histoire` | Skill reel-histoire | PR ouverte (#12) |
-| PR ouvertes #3, #5, #6, #7, #8, #11 | Maquettes, skills, bibliothèque Master IA, renommage CosmeticsAI | Anciennes (14 oct. au 2 nov.), à fusionner ou fermer |
+| PR #5 `claude/adoring-allen-wn41p3` | Renomme `studio-lancement-app` en `studio-asset` + hook de démarrage HyperFrames | Volontairement non fusionnée (voir ci-dessous) |
+
+PR #5 retenue : elle renomme un skill en usage et ajoute un hook qui installe 7 skills tiers à chaque session cloud, ce qui alourdit le contexte.
 
 ## 6. Tenir l'index à jour
 - Après chaque fusion ou nouveau dossier : modifier la ligne concernée (section 2 ou 5).
