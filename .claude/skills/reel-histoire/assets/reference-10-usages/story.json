@@ -1,0 +1,225 @@
+{
+ "_note": "Reel n°20 v2 « 10 choses que Claude fait à ta place » : accroche bénéfice d'abord (brief des mails), interface claude.ai reconstituée. Liste de Hari (30/11). Sources dans SCRIPT.md.",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Charon",
+ "asr_model": "gemini-3.5-flash",
+ "gap_sentence": 0.08,
+ "gap_scene": 0.5,
+ "lead": 0.2,
+ "tail": 0.35,
+ "nombres_autorises": [
+  "0",
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "00",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24",
+  "25",
+  "26",
+  "27",
+  "28",
+  "29",
+  "30",
+  "34",
+  "40",
+  "46",
+  "50",
+  "56",
+  "62",
+  "88",
+  "90",
+  "99",
+  "150",
+  "216",
+  "217",
+  "320",
+  "480",
+  "5.5",
+  "562",
+  "720",
+  "800",
+  "2025",
+  "2026"
+ ],
+ "cta_contient": "Commente",
+ "max_mots_visibles": 60,
+ "tempo": 1.16,
+ "scenes": [
+  {
+   "id": "intro",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s0",
+     "voice": "Voici dix choses que Claude peut faire pour toi : gagner du temps, alléger ta charge mentale, et gagner de l'argent.",
+     "cap": "Voici dix choses que Claude peut faire pour toi : gagner du temps, alléger ta charge mentale, et gagner de l'argent."
+    }
+   ]
+  },
+  {
+   "id": "u1",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s1",
+     "voice": "Numéro un : zéro mail important raté. Chaque matin, Claude te prépare ton brief : les urgences, tes rendez-vous, et ce qui peut attendre.",
+     "cap": "Numéro un : zéro mail important raté. Chaque matin, Claude te prépare ton brief : les urgences, tes rendez-vous, et ce qui peut attendre."
+    }
+   ]
+  },
+  {
+   "id": "u2",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s2",
+     "voice": "Numéro deux : gagne des heures de rédaction. Un long document technique à écrire ? Donne à Claude tes éléments bruts et le type de document voulu : il rédige un PDF ou un Word en bonne et due forme, avec le style qui te plaît.",
+     "cap": "Numéro deux : gagne des heures de rédaction. Un long document technique à écrire ? Donne à Claude tes éléments bruts et le type de document voulu : il rédige un PDF ou un Word en bonne et due forme, avec le style qui te plaît."
+    }
+   ]
+  },
+  {
+   "id": "u3",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s3",
+     "voice": "Trois : gagne de l'argent. Claude repère tous tes abonnements non résiliés, chiffre ce qu'ils te coûtent, et prépare les mails pour résilier.",
+     "cap": "Trois : gagne de l'argent. Claude repère tous tes abonnements non résiliés, chiffre ce qu'ils te coûtent, et prépare les mails pour résilier."
+    }
+   ]
+  },
+  {
+   "id": "u4",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s4",
+     "voice": "Quatre : fais valoir tes droits. Ton colis arrive abîmé ? Envoie la photo, il rédige la réclamation avec la loi en ta faveur.",
+     "cap": "Quatre : fais valoir tes droits. Ton colis arrive abîmé ? Envoie la photo, il rédige la réclamation avec la loi en ta faveur."
+    }
+   ]
+  },
+  {
+   "id": "u5",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s5",
+     "voice": "Cinq : achète au meilleur prix. Il épluche les offres, les prix, les garanties, les avis, et te dit laquelle prendre.",
+     "cap": "Cinq : achète au meilleur prix. Il épluche les offres, les prix, les garanties, les avis, et te dit laquelle prendre."
+    }
+   ]
+  },
+  {
+   "id": "u6",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s6",
+     "voice": "Six : un mois de contenu en une soirée. Tes posts et tes carrousels, sans aucun logiciel de montage.",
+     "cap": "Six : un mois de contenu en une soirée. Tes posts et tes carrousels, sans aucun logiciel de montage."
+    }
+   ]
+  },
+  {
+   "id": "u7",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s7",
+     "voice": "Sept. Ton site pro, sans agence. Décris ton activité, il le construit. Ce site est fait avec Claude.",
+     "cap": "Sept. Ton site pro, sans agence. Décris ton activité, il le construit. Ce site est fait avec Claude."
+    }
+   ]
+  },
+  {
+   "id": "u8",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s8",
+     "voice": "Numéro huit : ton outil sur mesure. Décris l'appli dont tu as besoin, il la code devant toi, et tu la partages en un lien.",
+     "cap": "Numéro huit : ton outil sur mesure. Décris l'appli dont tu as besoin, il la code devant toi, et tu la partages en un lien."
+    }
+   ]
+  },
+  {
+   "id": "u9",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s9",
+     "voice": "Neuf : un voyage sans prise de tête. Billets, hôtel, visites et budget, dans une appli que tu modifies en lui parlant.",
+     "cap": "Neuf : un voyage sans prise de tête. Billets, hôtel, visites et budget, dans une appli que tu modifies en lui parlant."
+    }
+   ]
+  },
+  {
+   "id": "u10",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s10",
+     "voice": "Dix. Un vrai assistant. Branche tes mails, ton Drive et ton agenda. Il retrouve n'importe quel document, et prépare même tes achats : tu n'as plus qu'à valider.",
+     "cap": "Dix. Un vrai assistant. Branche tes mails, ton Drive et ton agenda. Il retrouve n'importe quel document, et prépare même tes achats : tu n'as plus qu'à valider."
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "k1",
+     "voice": "Commente « dix », et je t'envoie les dix prompts !",
+     "cap": "Commente « dix », et je t'envoie les dix prompts !"
+    }
+   ]
+  }
+ ]
+}
