@@ -47,6 +47,11 @@ Puis il attend un seul « go » ou des corrections. Une tâche petite et révers
 - Résumer au lieu de recopier ; ne pas relire un fichier déjà lu dans la conversation.
 - Un skill ne se charge que s'il est utile à la tâche.
 
+## Fiche de reprise (livrables longs)
+- Tout livrable long (vidéos, site, kit de contenus, dossier, app) a une fiche `reprise/<slug>.md` dans le dépôt du projet : décisions validées, paramètres techniques, avancement, prochaines étapes, skills nécessaires. Skill : `reprise-livrable`.
+- La tenir à jour à chaque validation de Hari et en fin de session, puis commit et push de la branche (pas de PR sans demande).
+- Pour reprendre après `/compact`, `/clear` ou une nouvelle session : lire la fiche seule, charger seulement les skills listés, ne pas relire l'historique.
+
 ## Fin de tâche
 - Mettre à jour le cockpit (étape faite, livrable ajouté).
 - Dire en une ou deux phrases ce qui a été fait et ce qui reste à valider.
