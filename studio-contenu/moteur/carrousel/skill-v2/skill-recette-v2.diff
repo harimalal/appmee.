@@ -1,0 +1,23 @@
+--- /tmp/old.md	2026-12-04 13:11:16.239870707 +0000
++++ .claude/skills/contenu-carrousel/SKILL.md	2026-12-04 13:10:55.411480360 +0000
+@@ -21,6 +21,20 @@
+ 4. **Contrôle avant de livrer** : `node studio-contenu/moteur/carrousel/variete.mjs studio-contenu/clients/<client> <slug>` ne doit rien signaler (photos communes, infographies communes, structure identique à 50 % ou plus) ; `render.mjs` ne doit signaler aucun débordement. Corriger avant de livrer.
+ 5. **Un aperçu par carrousel** (`apercu.mjs <client> <sortie.html> <slug>`), à cause de la limite de 16 Mo.
+ 
++## Recette v2 « carrousel éducatif » (validée sur les 10 carrousels coach-endo, à appliquer par défaut)
++Pilote de référence : `studio-contenu/clients/coach-endo/carrousels/dire-ou-taire-v2/`. 10 slides, layout `clair` / `clair-photo`, `"manuscrit": "nothing"` sur chaque slide qui a un sous-texte (police « Nothing You Could Do », option du moteur : patch `ecriture-manuscrite.patch`).
++1. **Couverture-accroche** : photo chaude, lumière douce, émotion lisible, sans visage identifiable pour illustrer la maladie (dos, profil, mains, fenêtre) ; surtitre qui interpelle (« Personne ne vous le dit »), titre en tension avec un mot surligné. Jamais de bureau vide, de carton, de souris ou de scène sombre.
++2. **Slide 2 « miroir »** : `layout: "typo"`, `fond: "encre"`, kicker « Vous l'avez déjà entendu » (ou « dit »), une phrase entendue en grand entre guillemets avec un mot surligné, une ligne de soutien. Texte nouveau = à faire valider, jamais un fait médical ou juridique.
++3. **Corps** : 5 à 6 slides en alternant les gabarits (cartes sur crème, infographie pleine largeur, liste cochée ou numérotée, photo en bande, arche, plein sombre). Pas deux slides de suite avec la même structure. 1 à 3 infographies SVG par carrousel, seulement quand elles illustrent le sujet de la slide, un type nouveau à chaque fois.
++4. **Encarts : garder les titres** (règle du client) : toute carte, liste ou infographie qui a un titre garde ce titre et sa courte description ; ne jamais les supprimer pour gagner de la place (réduire la taille ou découper la slide à la place).
++5. **Avant-dernière slide « À garder sous la main »** : rappel d'enregistrer le carrousel + liste cochée de 3 repères adaptés au sujet.
++6. **Dernière slide** : titre bénéfice (« Un kit pour en parler sereinement »), bouton, garanties, mention « informations générales » séparée en pied, `[[lien à mettre en bio]]`.
++7. **Allègement** : pas de ligne `source` générique (« droit français », « à valider par un juriste ») sur les slides : elle va dans la légende ; on garde les `source` portant un `[[à compléter]]`. Une idée par slide, moins de texte.
++8. **Charte stricte** : crème #FAF4E8, encre #12301F, vert #1F7A4F, menthe #CFE8D6, jaune #FFD84A. Zéro rose, rouge, saumon, ongles rouges, dégradé transparent. Contrôle : balayage de pixels roses sur toutes les slides.
++9. **PDF** : toujours en images (une page JPEG par slide, `pdf-images.py <dossier> [sortie.pdf]`), car le PDF Chromium rend les dégradés transparents en rose sur certains lecteurs mobiles.
++10. **Avant de livrer** : `render.mjs` sans débordement, `variete.mjs` relu (photos et infographies jamais communes ; la ressemblance de structure due à la slide miroir et à « À garder sous la main » est acceptée), regarder chaque slide en image, lister les textes nouveaux à valider.
++11. **Choix des sujets** : un sujet mélange deux piliers (ex. droits + vécu), vérifié contre `thematiques.md` ; la liste courante est dans `sujets-a-venir.md` du pack.
++
+ ## Flow
+ 1. **Charger** le pack du client : `marque.md`, `design.json`, `thematiques.md`, `verrous.md`, `templates/`. Ne rien lire d'un autre client.
+ 2. **Partir d'un template** (`templates/<nom>.json`) qui correspond au pilier du sujet : il fixe la suite des slides et leur layout. Si aucun ne convient, en proposer un nouveau à valider.
