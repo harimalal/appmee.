@@ -1,5 +1,7 @@
 # Cockpit Projets
 
+> **Master IA** (bibliothèque de ressources d'apprentissage IA avec notes /10) : voir [`master-ia/README.md`](master-ia/README.md) (projet Cloudflare Pages dédié, déployé séparément).
+
 Tableau de bord personnel de Hari, en ligne sur Cloudflare Pages (projet `cockpit-projets`).
 
 - Adresse : https://cockpit-projets.pages.dev/cockpit/ — la racine `/` y renvoie (`_redirects` + `index.html`).
