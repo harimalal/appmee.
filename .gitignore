@@ -6,3 +6,6 @@
 !.env.example
 
 node_modules/
+# Playbooks générés (dérivés de contenus tiers) : ne pas publier via Cloudflare Pages
+playbooks/
+__pycache__/
