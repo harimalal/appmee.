@@ -297,7 +297,7 @@
 <div class="shell"><div class="app">
   <nav class="ptabs" id="ptabs" role="tablist" aria-label="Projets"></nav>
   <div class="page">
-    <div class="topline"><div class="eyebrow">Cockpit personnel</div><button class="linkbtn" id="logout">Se déconnecter</button></div>
+    <div class="topline"><div class="eyebrow">Cockpit personnel</div></div>
     <h1>Cockpit Projets</h1>
     <div class="search" id="searchBox" role="search" hidden>
       <span class="ico" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="7" cy="7" r="4.6" stroke="currentColor" stroke-width="1.6"/><path d="M10.4 10.4 14 14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>
@@ -367,7 +367,7 @@
   function api(method, path, body){
     return fetch('/api/' + path, {
       method: method,
-      headers: Object.assign({ Authorization: 'Bearer ' + token }, body ? { 'content-type': 'application/json' } : {}),
+      headers: body ? { 'content-type': 'application/json' } : {},
       body: body ? JSON.stringify(body) : undefined
     }).then(function(res){
       return res.json().catch(function(){ return {}; }).then(function(data){
@@ -1007,13 +1007,11 @@
     });
     document.getElementById('tokenInput').focus();
   }
-  document.getElementById('logout').addEventListener('click', function(){ write(TOKEN_KEY, null); token = ''; D = null; showLogin(); });
 
-  setInterval(function(){ if (token && D && !document.hidden) load().catch(function(){}); }, 20000);
-  document.addEventListener('visibilitychange', function(){ if (token && D && !document.hidden) load().catch(function(){}); });
+  setInterval(function(){ if (D && !document.hidden) load().catch(function(){}); }, 20000);
+  document.addEventListener('visibilitychange', function(){ if (D && !document.hidden) load().catch(function(){}); });
 
-  if (token) load(true).then(render).catch(function(e){ if (e.message !== '401') showLogin(e.message); });
-  else showLogin();
+  load(true).then(render).catch(function(e){ root.innerHTML = '<div class="empty">Chargement impossible : ' + esc(e.message) + '</div>'; });
 })();
 </script>
 </body>
