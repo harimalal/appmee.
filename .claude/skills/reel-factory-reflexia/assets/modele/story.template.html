@@ -256,7 +256,7 @@ function pastelDeco(root) {
 const SC = [];
 const scene = (id, copy, fn) => {
   const m = TL.scenes.find(s => s.id === id);
-  const root = mk(stage, 'scene', null); if (FOND === 'origine') { const o = ORIG[id] || ORIG.hook; root.style.background = o[0]; if (id !== 'intro') { const c1 = circle(root, o[1], -300, 1180, 820), c2 = circle(root, o[2], 560, 300, 640); [c1, c2].forEach(c => { c.style.zIndex = 0; c.style.filter = 'blur(28px)'; }); root._circ = [c1, c2]; } if (id === 'cta') root.style.setProperty('--fg', '#fff'); } else root.style.background = 'var(--bgc)'; root.style.zIndex = SC.length + 1;
+  const root = mk(stage, 'scene', null); if (FOND === 'origine') { const o = ORIG[id] || ORIG.hook; root.style.background = o[0]; if (id !== 'intro') { const c1 = circle(root, o[1], -300, 1180, 820), c2 = circle(root, o[2], 560, 300, 640); [c1, c2].forEach(c => { c.style.zIndex = 0; c.style.filter = 'blur(64px)'; }); root._circ = [c1, c2]; } if (id === 'cta') root.style.setProperty('--fg', '#fff'); } else root.style.background = 'var(--bgc)'; root.style.zIndex = SC.length + 1;
   const sh = mk(root, 'sheen', null); sh.dataset.deco = ''; root._sheen = sh;
   SC.push({ id, m, root, upd: fn(root, m), copy });
 };
@@ -343,7 +343,11 @@ window.__qa = t => {
     const r = document.createRange(); r.selectNodeContents(e);
     const b = r.getBoundingClientRect();
     if (!b.width || !b.height) return;
-    out.push({ text: (e.innerText || e.textContent).replace(/\s+/g, ' ').trim(), x0: b.left, y0: b.top, x1: b.right, y1: b.bottom,
+    /* texte coupé par une fenêtre (overflow: hidden) : on ne compte que la partie visible (caméra qui zoome dans une fenêtre) */
+    let rr = { left: b.left, top: b.top, right: b.right, bottom: b.bottom };
+    for (let n2 = e.parentElement; n2 && n2 !== document.body; n2 = n2.parentElement) { const cs2 = getComputedStyle(n2); if (cs2.overflow === 'hidden' || cs2.overflowX === 'hidden' || cs2.overflowY === 'hidden') { const c = n2.getBoundingClientRect(); rr = { left: Math.max(rr.left, c.left), top: Math.max(rr.top, c.top), right: Math.min(rr.right, c.right), bottom: Math.min(rr.bottom, c.bottom) }; } }
+    if (rr.right - rr.left < 3 || rr.bottom - rr.top < 3) return;
+    out.push({ text: (e.innerText || e.textContent).replace(/\s+/g, ' ').trim(), x0: rr.left, y0: rr.top, x1: rr.right, y1: rr.bottom,
       deco: !!e.closest('[data-deco]'), count: !!e.closest('[data-count]'), bleed: !!e.closest('[data-bleed]') });
   });
   return out;

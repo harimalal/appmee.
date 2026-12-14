@@ -1,0 +1,148 @@
+{
+ "_note": "Reel n°25 « Pourquoi tes reels sont swipés en 3 s » (14/12/2026). Faits : les premiers reels de Hari font 500 à 1000 vues et décrochent vers la 3e-5e seconde (dit par Hari). Courbes dessinées = illustrations, pas les données réelles.",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadachbia",
+ "asr_model": "gemini-3.5-flash",
+ "gap_sentence": 0.2,
+ "gap_scene": 0.4,
+ "lead": 0.1,
+ "tail": 0.34,
+ "nombres_autorises": [
+  "25",
+  "1",
+  "2",
+  "3",
+  "5",
+  "0",
+  "00",
+  "01",
+  "02",
+  "03",
+  "04",
+  "05",
+  "35",
+  "50",
+  "100"
+ ],
+ "cta_contient": "Abonne-toi",
+ "max_mots_visibles": 40,
+ "scenes": [
+  {
+   "id": "intro",
+   "bg": "#F6F5FB",
+   "min": 0.72,
+   "caption": false,
+   "sentences": []
+  },
+  {
+   "id": "hook",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s0",
+     "voice": "Mes reels font mille vues… et presque personne ne passe la cinquième seconde.",
+     "cap": "Mes reels font mille vues… et presque personne ne passe la cinquième seconde."
+    }
+   ]
+  },
+  {
+   "id": "e1",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s1",
+     "voice": "Erreur numéro un : mon logo passait avant le hook.",
+     "cap": "Erreur numéro un : mon logo passait avant le hook."
+    },
+    {
+     "id": "s2",
+     "voice": "Trois secondes où il ne se passe rien.",
+     "cap": "Trois secondes où il ne se passe rien."
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s3",
+     "voice": "Erreur numéro deux : ma première phrase ne posait aucune question.",
+     "cap": "Erreur numéro deux : ma première phrase ne posait aucune question.",
+     "anchors": {
+      "deux": 0.95,
+      "ma": 1.38,
+      "aucune": 2.42
+     }
+    },
+    {
+     "id": "s4",
+     "voice": "Rien à attendre.",
+     "cap": "Rien à attendre."
+    }
+   ]
+  },
+  {
+   "id": "e3",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s5",
+     "voice": "Erreur numéro trois : je donnais la réponse au milieu.",
+     "cap": "Erreur numéro trois : je donnais la réponse au milieu.",
+     "anchors": {
+      "trois": 0.8,
+      "je": 1.27
+     }
+    },
+    {
+     "id": "s6",
+     "voice": "Après, plus aucune raison de rester.",
+     "cap": "Après, plus aucune raison de rester."
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s7",
+     "voice": "Maintenant, le hook tombe dès la première seconde.",
+     "cap": "Maintenant, le hook tombe dès la première seconde."
+    },
+    {
+     "id": "s8",
+     "voice": "Comme celui-ci.",
+     "cap": "Comme celui-ci."
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "bg": "#0B1433",
+   "min": 3.2,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s9",
+     "voice": "Abonne-toi, je te montre la courbe du prochain.",
+     "cap": "Abonne-toi, je te montre la courbe du prochain."
+    }
+   ]
+  }
+ ],
+ "une_prise": true,
+ "style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix et un rythme vif : ",
+ "style_cut": 5.7
+}

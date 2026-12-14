@@ -1,0 +1,174 @@
+{
+ "_note": "Reel n°7b « Carousel Factory, le principe » (14/12/2026). Faits : SCRIPT.md du n°7 v1/v6/v7 et CONTENT_FACTORY/SKILL_CAROUSEL_FACTORY_V3.md (étape 6, contrôle slide par slide). Slides, palettes, logos, modèles réels ; commande et maquette de modèle = mise en scène/schéma.",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadachbia",
+ "asr_model": "gemini-3.5-flash",
+ "gap_sentence": 0.2,
+ "gap_scene": 0.4,
+ "lead": 0.1,
+ "tail": 0.34,
+ "nombres_autorises": [
+  "7",
+  "3",
+  "1",
+  "2",
+  "4",
+  "5"
+ ],
+ "cta_contient": "carrousel",
+ "max_mots_visibles": 40,
+ "scenes": [
+  {
+   "id": "intro",
+   "bg": "#F6F5FB",
+   "min": 0.72,
+   "caption": false,
+   "sentences": []
+  },
+  {
+   "id": "hook",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s0",
+     "voice": "Trois marques, un seul système.",
+     "cap": "Trois marques, un seul système."
+    },
+    {
+     "id": "s1",
+     "voice": "Je n'ai rien redessiné.",
+     "cap": "Je n'ai rien redessiné."
+    }
+   ]
+  },
+  {
+   "id": "principe",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s2",
+     "voice": "Le principe : séparer le fond et la forme.",
+     "cap": "Le principe, c'est séparer le fond et la forme.",
+     "voice_lu": "Le principe, c'est séparer le fond et la forme."
+    },
+    {
+     "id": "s2b",
+     "voice": "Le contenu d'un côté, le look de l'autre.",
+     "cap": "Le contenu d'un côté, le look de l'autre."
+    }
+   ]
+  },
+  {
+   "id": "systeme",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s3",
+     "voice": "Le fond, ce sont mes données : le texte, les photos, l'angle.",
+     "cap": "Le fond, ce sont mes données : le texte, les photos, l'angle."
+    },
+    {
+     "id": "s4",
+     "voice": "La forme, c'est d'abord la charte : les couleurs, la police, le logo.",
+     "cap": "La forme, c'est d'abord la charte : les couleurs, la police, le logo."
+    },
+    {
+     "id": "s5",
+     "voice": "Puis le modèle : une liste, une fabrication pas à pas, des coulisses, une pédagogie.",
+     "cap": "Puis le modèle : une liste, une fabrication pas à pas, des coulisses, une pédagogie."
+    }
+   ]
+  },
+  {
+   "id": "commande",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s6",
+     "voice": "Claude assemble les trois en une seule commande.",
+     "cap": "Claude assemble les trois en une seule commande."
+    },
+    {
+     "id": "s7",
+     "voice": "Et les slides sortent, à la bonne charte.",
+     "cap": "Et les slides sortent, à la bonne charte."
+    }
+   ]
+  },
+  {
+   "id": "bascule",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s8",
+     "voice": "Pour changer de marque, je ne touche qu'à la charte.",
+     "cap": "Pour changer de marque, je ne touche qu'à la charte."
+    },
+    {
+     "id": "s9",
+     "voice": "Le modèle reste le même : seule la forme change.",
+     "cap": "Le modèle reste le même : seule la forme change."
+    }
+   ]
+  },
+  {
+   "id": "controle",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s10",
+     "voice": "Avant de publier, je relis chaque slide, une par une.",
+     "cap": "Avant de publier, je relis chaque slide, une par une."
+    },
+    {
+     "id": "s10b",
+     "voice": "Le titre, les chiffres, le logo : rien ne part sans être vérifié.",
+     "cap": "Le titre, les chiffres, le logo : rien ne part sans être vérifié."
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s11",
+     "voice": "Tu changes la charte : le système fait le reste.",
+     "cap": "Tu changes la charte : le système fait le reste."
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "bg": "#0B1433",
+   "min": 3.0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s12",
+     "voice": "Commente « carrousel » si tu veux le même système.",
+     "cap": "Commente « carrousel » si tu veux le même système."
+    }
+   ]
+  }
+ ],
+ "une_prise": true,
+ "style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix et un rythme vif : ",
+ "garder_fin": [
+  "s3"
+ ]
+}

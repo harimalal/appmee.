@@ -1,0 +1,116 @@
+{
+ "_note": "Reel n°7 v7 « Carousel Factory » (14/12/2026). Faits : SCRIPT.md du n°7 v1 (2026-11-27_reel-carousel-factory) et v6. Slides, palettes, modèles réels ; commande à Claude = mise en scène.",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadachbia",
+ "asr_model": "gemini-3.5-flash",
+ "gap_sentence": 0.2,
+ "gap_scene": 0.4,
+ "lead": 0.1,
+ "tail": 0.34,
+ "nombres_autorises": [
+  "7",
+  "3",
+  "1",
+  "2",
+  "4",
+  "5"
+ ],
+ "cta_contient": "carrousel",
+ "max_mots_visibles": 40,
+ "scenes": [
+  {
+   "id": "intro",
+   "bg": "#F6F5FB",
+   "min": 0.72,
+   "caption": false,
+   "sentences": []
+  },
+  {
+   "id": "hook",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s0",
+     "voice": "Trois marques, un seul système.",
+     "cap": "Trois marques, un seul système."
+    },
+    {
+     "id": "s1",
+     "voice": "Je n'ai rien redessiné.",
+     "cap": "Je n'ai rien redessiné."
+    }
+   ]
+  },
+  {
+   "id": "systeme",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s2",
+     "voice": "Je donne trois choses à Claude.",
+     "cap": "Je donne trois choses à Claude."
+    },
+    {
+     "id": "s3",
+     "voice": "Mes données : le texte, les photos, l'angle.",
+     "cap": "Mes données : le texte, les photos, l'angle."
+    },
+    {
+     "id": "s4",
+     "voice": "Ma charte : les couleurs, la police, le logo.",
+     "cap": "Ma charte : les couleurs, la police, le logo."
+    },
+    {
+     "id": "s5",
+     "voice": "Et un modèle : une liste, des coulisses, une pédagogie.",
+     "cap": "Et un modèle : une liste, des coulisses, une pédagogie."
+    }
+   ]
+  },
+  {
+   "id": "commande",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s6",
+     "voice": "Une seule commande, et les slides sortent, à la bonne charte.",
+     "cap": "Une seule commande, et les slides sortent, à la bonne charte."
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s8",
+     "voice": "Tu changes la charte : le système fait le reste.",
+     "cap": "Tu changes la charte : le système fait le reste."
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "bg": "#0B1433",
+   "min": 3.0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s9",
+     "voice": "Commente « carrousel », je te l'envoie.",
+     "cap": "Commente « carrousel », je te l'envoie."
+    }
+   ]
+  }
+ ],
+ "une_prise": true,
+ "style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix et un rythme vif : "
+}

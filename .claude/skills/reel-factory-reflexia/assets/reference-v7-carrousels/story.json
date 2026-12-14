@@ -1,0 +1,123 @@
+{
+ "_note": "Reel n°3 v7 « Carrousels » (14/12/2026). Faits : carrousel n°5 (agents de code) = 11 slides, 0,82 € d'images (LOG_CARROUSELS_IA.md, ETUDE_MODELES_IMAGE.md §4) ; premier carrousel = 55 % des crédits partis en essais, 4 essais (ETUDE §4, SCRIPT du n°3).",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadachbia",
+ "asr_model": "gemini-3.5-flash",
+ "gap_sentence": 0.2,
+ "gap_scene": 0.4,
+ "lead": 0.1,
+ "tail": 0.34,
+ "nombres_autorises": [
+  "3",
+  "1",
+  "2",
+  "4",
+  "5",
+  "0",
+  "82",
+  "55",
+  "11",
+  "01",
+  "02",
+  "03",
+  "04",
+  "05",
+  "06",
+  "07",
+  "08",
+  "09",
+  "10",
+  "6",
+  "7",
+  "8",
+  "9"
+ ],
+ "cta_contient": "Commente",
+ "max_mots_visibles": 40,
+ "scenes": [
+  {
+   "id": "intro",
+   "bg": "#F6F5FB",
+   "min": 0.72,
+   "caption": false,
+   "sentences": []
+  },
+  {
+   "id": "hook",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s0",
+     "voice": "Ce carrousel m'a coûté moins d'un euro. Et je ne l'ai pas dessiné.",
+     "cap": "Ce carrousel m'a coûté moins d'un euro. Et je ne l'ai pas dessiné."
+    }
+   ]
+  },
+  {
+   "id": "avant",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s1",
+     "voice": "Mon premier carrousel ? Plus de la moitié de mes crédits partis en essais.",
+     "cap": "Mon premier carrousel ? Plus de la moitié de mes crédits partis en essais."
+    }
+   ]
+  },
+  {
+   "id": "systeme",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s2",
+     "voice": "Maintenant, je donne juste un article.",
+     "cap": "Maintenant, je donne juste un article."
+    },
+    {
+     "id": "s3",
+     "voice": "Claude trouve l'angle, écrit les onze slides et génère les images.",
+     "cap": "Claude trouve l'angle, écrit les onze slides et génère les images."
+    },
+    {
+     "id": "s4",
+     "voice": "Avec ma charte et mon modèle.",
+     "cap": "Avec ma charte et mon modèle."
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s5",
+     "voice": "Résultat : prêt à publier. Comme celui-ci.",
+     "cap": "Résultat : prêt à publier. Comme celui-ci."
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "bg": "#0B1433",
+   "min": 3.0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s6",
+     "voice": "Commente « carrousel », et je t'envoie le système.",
+     "cap": "Commente « carrousel », et je t'envoie le système."
+    }
+   ]
+  }
+ ],
+ "une_prise": true,
+ "style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix et un rythme vif : "
+}

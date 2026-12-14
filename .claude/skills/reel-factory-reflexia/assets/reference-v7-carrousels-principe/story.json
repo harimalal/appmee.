@@ -1,0 +1,154 @@
+{
+ "_note": "Reel n°3b « Le principe expliqué » (14/12/2026). Faits : carrousel n°5 = 11 slides, 16 générations, 0,82 € (LOG_CARROUSELS_IA.md l.5) ; slide entière générée par gpt-image-2.5-sunburst ≈ 0,051 € la slide, contrôle visuel slide par slide, vrais logos collés (SKILL_CAROUSEL_FACTORY_V3.md) ; 1er carrousel : 4 essais, 55 % des crédits en essais (ETUDE_MODELES_IMAGE.md §4).",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadachbia",
+ "asr_model": "gemini-3.5-flash",
+ "gap_sentence": 0.2,
+ "gap_scene": 0.4,
+ "lead": 0.1,
+ "tail": 0.34,
+ "nombres_autorises": [
+  "0",
+  "01",
+  "02",
+  "03",
+  "04",
+  "05",
+  "051",
+  "06",
+  "07",
+  "08",
+  "09",
+  "1",
+  "10",
+  "11",
+  "16",
+  "2",
+  "3",
+  "4",
+  "5",
+  "55",
+  "6",
+  "7",
+  "8",
+  "82",
+  "9"
+ ],
+ "cta_contient": "Commente",
+ "max_mots_visibles": 40,
+ "scenes": [
+  {
+   "id": "intro",
+   "bg": "#F6F5FB",
+   "min": 0.72,
+   "caption": false,
+   "sentences": []
+  },
+  {
+   "id": "hook",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s0",
+     "voice": "Ce carrousel m'a coûté moins d'un euro. Et je ne l'ai pas dessiné.",
+     "cap": "Ce carrousel m'a coûté moins d'un euro. Et je ne l'ai pas dessiné."
+    }
+   ]
+  },
+  {
+   "id": "avant",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s1",
+     "voice": "L'erreur : demander juste à Claude « fais-moi un carrousel ».",
+     "cap": "L'erreur : demander juste à Claude « fais-moi un carrousel »."
+    },
+    {
+     "id": "s2",
+     "voice": "Mon premier ? Quatre essais, et plus de la moitié de mes crédits partis en essais.",
+     "cap": "Mon premier ? Quatre essais, et plus de la moitié de mes crédits partis en essais."
+    }
+   ]
+  },
+  {
+   "id": "principe",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s3",
+     "voice": "Le principe : une chaîne, étape par étape.",
+     "cap": "Le principe : une chaîne, étape par étape."
+    },
+    {
+     "id": "s4",
+     "voice": "Un : un vrai article de mon blog. Chaque chiffre vient de là.",
+     "cap": "Un : un vrai article de mon blog. Chaque chiffre vient de là."
+    },
+    {
+     "id": "s5",
+     "voice": "Deux : Claude choisit un angle, et écrit les onze slides.",
+     "cap": "Deux : Claude choisit un angle, et écrit les onze slides."
+    },
+    {
+     "id": "s6",
+     "voice": "Trois : mes modèles donnent le style.",
+     "cap": "Trois : mes modèles donnent le style."
+    },
+    {
+     "id": "s7",
+     "voice": "Quatre : chaque slide sort en une seule image, environ cinq centimes.",
+     "cap": "Quatre : chaque slide sort en une seule image, environ cinq centimes."
+    },
+    {
+     "id": "s8",
+     "voice": "Cinq : chaque slide est relue. Une faute, et on la refait.",
+     "cap": "Cinq : chaque slide est relue. Une faute, et on la refait."
+    },
+    {
+     "id": "s9",
+     "voice": "Six : les vrais logos sont collés à la fin.",
+     "cap": "Six : les vrais logos sont collés à la fin."
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s10",
+     "voice": "Résultat : prêt à publier. Comme celui-ci.",
+     "cap": "Résultat : prêt à publier. Comme celui-ci."
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "bg": "#0B1433",
+   "min": 3.0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s11",
+     "voice": "Commente « carrousel », et abonne-toi pour la suite.",
+     "cap": "Commente « carrousel », et abonne-toi pour la suite."
+    }
+   ]
+  }
+ ],
+ "une_prise": true,
+ "style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix et un rythme vif : ",
+ "force_end": {
+  "s2": 11.78,
+  "s3": 14.84
+ }
+}

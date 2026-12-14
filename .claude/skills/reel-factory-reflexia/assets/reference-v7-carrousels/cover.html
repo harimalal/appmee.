@@ -1,0 +1,31 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Carrousel à moins d'1 €</title>
+<!-- Couverture n°3 v7 : vraie slide du carrousel n°5 en fond plein cadre (assombrie, floutée), texte du hook, éventail de 3 vraies slides. -->
+<style>
+:root{--ink:#0F1020;--yellow:#FFD93B;--red:#E5383B;--font:'Inter Display','Inter','Helvetica Neue',Arial,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#0B1020}
+#c{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:var(--font)}
+.abs{position:absolute}
+.ph{left:-60px;top:-60px;width:1200px;height:2040px;background:url(assets/slides/c5-01.jpg) center/cover no-repeat;filter:blur(18px) saturate(1.15)}
+.voile{left:0;top:0;width:1080px;height:1920px;background:linear-gradient(180deg,rgba(8,10,25,.84) 0%,rgba(8,10,25,.66) 45%,rgba(8,10,25,.86) 100%)}
+.brand{left:50%;top:300px;margin-left:-233px;display:flex;align-items:center;gap:9px;height:76px;padding:0 38px;background:#fff;border-radius:999px;font:900 38px/1 var(--font);letter-spacing:.02em;color:var(--ink);box-shadow:0 10px 30px rgba(0,0,0,.3)}
+.num{left:50%;top:300px;margin-left:93px;height:76px;padding:0 34px;display:flex;align-items:center;background:var(--yellow);border-radius:999px;font:900 40px/1 var(--font);color:var(--ink);box-shadow:0 10px 30px rgba(0,0,0,.3)}
+.brand .dot{width:17px;height:17px;border-radius:50%;background:var(--red)}
+.ttl{left:30px;top:410px;width:1020px;text-align:center;font:900 124px/1.0 var(--font);letter-spacing:-.045em;color:#fff;text-shadow:0 10px 40px rgba(0,0,0,.7)}
+.ttl small{display:block;font-size:84px;margin-top:14px}
+.hl{color:var(--ink);text-shadow:none;background-image:linear-gradient(var(--yellow),var(--yellow));background-repeat:no-repeat;background-size:100% .9em;background-position:0 70%;padding:0 .06em}
+.pill{left:50%;top:1500px;transform:translateX(-50%);height:104px;padding:0 44px;border-radius:999px;background:#fff;color:var(--ink);display:flex;align-items:center;gap:12px;font:900 44px/1 var(--font);letter-spacing:-.02em;white-space:nowrap;box-shadow:0 18px 40px rgba(0,0,0,.4)}
+.pill b{color:#6C5CE7}
+.sl{position:absolute;width:380px;height:475px;border-radius:18px;background-size:cover;box-shadow:0 30px 70px rgba(0,0,0,.6);border:4px solid #fff}
+</style></head><body><div id="c">
+<div class="abs ph"></div><div class="abs voile"></div>
+<div class="abs brand">REFLEX<i class="dot"></i>IA</div>
+<div class="abs brand num">N°3</div>
+<div class="abs ttl">Moins d'<span class="hl">1 €</span><small>et pas dessiné</small></div>
+<div id="logos">
+ <div class="sl" style="left:80px;top:860px;transform:rotate(-9deg);background-image:url(assets/slides/c5-04.jpg)"></div>
+ <div class="sl" style="left:620px;top:860px;transform:rotate(9deg);background-image:url(assets/slides/c5-11.jpg)"></div>
+ <div class="sl" style="left:350px;top:820px;width:400px;height:500px;background-image:url(assets/slides/c5-01.jpg)"></div>
+</div>
+<div class="abs pill">Un carrousel, <b>généré</b> par Claude</div>
+</div></body></html>
