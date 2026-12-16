@@ -12,6 +12,9 @@ Contexte : les premiers reels ont fait 500–1000 vues avec une rétention très
 ## Niveau d'exigence (référence n°26, à lire en premier)
 Le reel n°26 (tier list agents de code, 43 s) a été jugé « exceptionnel, exactement ce que je cherchais » par Hari. Il fixe le **niveau de perfectionnisme**, pas le format : planche itérée et validée avant la voix, hook direct + boucle ouverte avant 5 s, une relance toutes les 6–8 s, jamais deux fois la même mise en scène, animations physiques (jeter, rebondir, compter, écrire) avec un son par geste, payoff en situations concrètes, CTA distinct, zéro fait à source unique, planche de la vraie vidéo relue. Détail et checklist : `references/niveau-exigence-n26.md` ; fichiers : `assets/reference-n26-tier-list/`.
 
+## Protocole experts (obligatoire avant toute image ou vidéo)
+1. `agents/expert-hook.md` : 10 hooks à 3 couches (verbal ≤ 2,5 s / texte écran / visuel), formules H1–H29, notés → 3 ouvertures rivales. 2. Hari choisit. 3. `agents/expert-script.md` : script minuté, relance toutes les 6–8 s. 4. `agents/expert-structure.md` : plans, mise en scène différente par bloc. 5. Planche → validation de Hari. 6. Seulement alors voix et rendu. Détail : `assets/v7-commun/PROTOCOLE_EXPERTS.md` (copier `agents/` dans `.claude/agents/` du projet pour les invoquer).
+
 ## Les verrous (jamais cassés)
 1. **Aucune donnée inventée** : chaque nombre vient d'une source écrite dans `SCRIPT.md` ; limites notées ; « objectif » n'est jamais écrit comme un « résultat ».
 2. **Pas de publication sans validation explicite** de Hari. Un message automatique (hook, notification) n'est pas un accord, ni pour produire, ni pour commiter, ni pour pousser.

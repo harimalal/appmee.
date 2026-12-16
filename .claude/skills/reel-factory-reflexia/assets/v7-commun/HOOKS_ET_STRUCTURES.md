@@ -1,6 +1,7 @@
 # Hooks et structures de reel (v1, 14/12/2026)
 
 > **Niveau d'exigence de référence : `NIVEAU_EXIGENCE_N26.md`** (reel n°26, validé « exceptionnel » par Hari le 16/12/2026) : à relire avant chaque script.
+> **Procédure obligatoire avant toute image ou vidéo : `PROTOCOLE_EXPERTS.md`** (expert-hook → choix de Hari → expert-script → expert-structure → planche → validation). Hooks à 3 couches H16–H29 : section 7.
 
 Raison : les premiers reels postés font 500–1000 vues mais la rétention est très mauvaise (swipe à 3–5 s). Le hook et les 3 premières secondes sont à refaire. Ce fichier est lu AVANT d'écrire tout SCRIPT.md. Nouveaux reels uniquement (décision de Hari, 14/12).
 
@@ -62,3 +63,190 @@ Choix : H2/H7/H6 pour démo et système ; H1/H3/H10 pour opinion ; H4/H12 pour c
 
 ## 6. Test A/B
 Garder le corps, ne changer que les 3 premières secondes (voir les 3 variantes du SCRIPT.md) et comparer la rétention à 3 s sur les reels postés.
+
+## 7. Hooks à 3 couches (16/12) : document de Hari + recherche
+
+Source principale : document collé par Hari le 16/12 (10 formules, 3 couches, TikTok vs Reels). **Ses chiffres ne sont pas vérifiés** : « 7,4 % de breakout pour les listes numérotées contre 4,9 % », « étude sur 150 000 vidéos cross-postées », « au-delà de 50 % de skip, le Reel est cuit ». Aucune source primaire n'a été retrouvée le 16/12 ; ne jamais les citer dans un reel.
+
+**Un hook = 3 couches en même temps, dès la 1re image :**
+1. **Verbal** : la phrase dite, ≤ 2,5 s.
+2. **Texte écran** : 3 à 6 mots qui portent la promesse seuls, car beaucoup regardent sans le son.
+3. **Visuel d'ouverture** : quelque chose bouge ou change dès la frame 1 (résultat, objet inattendu, logos en vrac, chiffre géant).
+
+Plus le son : un bruitage sur le premier geste (pop, tampon, whoosh).
+
+**Règle d'adaptation (Reels d'abord, TikTok si on décline)**
+
+| | Instagram Reels | TikTok |
+|---|---|---|
+| Ton | clair, structuré, cadre soigné (notre charte V8) | plus brut, « sans filtre », clickbait mieux toléré |
+| Visuel d'ouverture | résultat ou problème visible, propre | mouvement immédiat, résultat en premier |
+| Texte écran | propre, lisible, 3–6 mots | doit porter la promesse seul |
+| Longueur du hook | 1–2 s visé, ≤ 2,5 s | 1–3 s, très serré |
+| Signal mesuré | *skip rate* (part des vues quittées avant 3 s) dans Insights | rétention à 2 s / 6 s dans les stats |
+
+Le tableau vient du document de Hari, non vérifié.
+
+### H16–H25 : les 10 formules du document
+
+Format de chaque fiche : principe · modèle FR · texte écran · visuel · son · TikTok / Reels · 3 déclinaisons Reflex IA. Les faits des déclinaisons viennent de nos fichiers, avec la source entre parenthèses ; sinon on écrit `[chiffre à sourcer]`.
+
+**H16 Résultat en cold-open** (= H2 renforcé). Ouvrir sur le résultat final, puis promettre le comment.
+- Modèle : « Ça m'a pris [N] essais. Voici celui qui a marché. »
+- Texte écran : « [N] essais »
+- Visuel : le résultat fini plein écran dès la frame 1.
+- Son : déclic + whoosh.
+- TikTok : résultat brut filmé. Reels : résultat propre en grand.
+- Déclinaisons :
+  1. « Ce carrousel m'a coûté 82 centimes. Voici comment. » (n°5 = 0,82 €, `LOG_CARROUSELS_IA.md`)
+  2. « 4 essais ratés. Le 5e est celui-là. » (1er carrousel : 4 essais, `ETUDE_MODELES_IMAGE.md`)
+  3. « Ce reel, je ne l'ai pas monté. Regarde comment. » (chaîne reel factory)
+
+**H17 Interruption de schéma** (≈ H3). Casser le cadre attendu dans la 1re seconde.
+- Modèle : « Arrête de faire ça. Tu le fais à l'envers. »
+- Texte écran : « Tu fais ça mal »
+- Visuel : objet inattendu hors contexte, ou geste barré.
+- Son : scratch ou buzzer doux.
+- TikTok : ton cash. Reels : croix pastel animée.
+- Déclinaisons :
+  1. « Arrête de demander "fais-moi un carrousel" à l'IA. » (55 % des crédits perdus en essais, `ETUDE_MODELES_IMAGE.md`)
+  2. « Arrête de coder ton outil. Il existe déjà. » (reel n°21)
+  3. « Arrête d'ouvrir Notion le matin. » (reel n°22)
+
+**H18 Révélation par chiffre précis** (≈ H6). Un nombre exact crée de la valeur avant le scroll.
+- Modèle : « J'ai testé [N] [outils] pendant [durée]. Voici ce qui s'est passé. »
+- Texte écran : le chiffre géant.
+- Visuel : compteur qui monte.
+- Son : tics du compteur.
+- TikTok : chiffre seul plein écran. Reels : chiffre + 1 mot de contexte.
+- Déclinaisons :
+  1. « 6 agents de code IA, notés sur 20. » (article `compare_2026-10-02…`)
+  2. « 285 pages non indexées pour 132 articles. » (reel indexation, SCRIPT.md)
+  3. « 5 centimes la slide. » (≈ 0,051 €, `SKILL_CAROUSEL_FACTORY_V3.md`)
+
+**H19 Boucle ouverte, en question** (= H1/H8). Poser une question dont la réponse est dans la vidéo.
+- Modèle : « Pourquoi personne ne te dit ça sur [sujet] ? »
+- Texte écran : la question.
+- Visuel : case vide ou « ? » qui pulse.
+- Son : suspense court.
+- TikTok : question directe face caméra / écran. Reels : question + case vide soignée.
+- Déclinaisons :
+  1. « Le meilleur agent de code IA a un piège. Lequel ? » (limite 5 h, article agents)
+  2. « Pourquoi mes reels sont swipés en 3 secondes ? » (n°25, nos stats)
+  3. « Pourquoi 285 de mes pages ne sont pas sur Google ? » (reel indexation)
+
+**H20 Call-out** (= H4/H13). Nommer la situation exacte du spectateur.
+- Modèle : « Si tes [résultats] stagnent à [N], ce n'est pas [fausse cause]. »
+- Texte écran : « Si tu [situation] »
+- Visuel : capture du problème (stats, écran).
+- Son : ding de notification.
+- TikTok : « toi qui… » très direct. Reels : pastille « Si tu… ».
+- Déclinaisons :
+  1. « Si tes reels plafonnent à 1000 vues, regarde les 3 premières secondes. » (nos premiers reels : 500–1000 vues)
+  2. « Si tu payes un agent de code sans l'avoir comparé… » (article agents)
+  3. « Si tu notes tout dans Notion mais ne relis rien… » (n°22)
+
+**H21 Affirmation sans hedge** (≈ H10). Une position claire, sans « peut-être ».
+- Modèle : « [Croyance] n'est pas la raison pour laquelle [problème]. »
+- Texte écran : l'affirmation, 4 mots.
+- Visuel : étiquette MYTHE qui se brise.
+- Son : verre / impact.
+- TikTok : affirmation crue. Reels : affirmation + preuve en 2 s.
+- Déclinaisons :
+  1. « L'agent de code le plus cher n'est pas le meilleur. » (Devin 12/20, Team 500 $/mois)
+  2. « Le modèle d'image n'est pas le problème. C'est ta méthode. » (55 % en essais)
+  3. « Tu n'as pas besoin d'être développeur pour Claude Code. » `[à sourcer dans un article]`
+
+**H22 Promesse de liste** (= H8/S1). Annoncer une liste numérotée.
+- Modèle : « [N] [choses] que j'aurais aimé savoir avant de [action]. »
+- Texte écran : « 1/N »
+- Visuel : liste 1→N, le dernier masqué.
+- Son : tics.
+- TikTok : liste rapide. Reels : compteur 01/0N + barre de progression.
+- Déclinaisons :
+  1. « 6 agents de code IA classés, le premier a un piège. » (n°26)
+  2. « 6 usages de Notion avec Claude. » (n°22)
+  3. « 3 erreurs qui font swiper ton reel. » (n°25)
+
+**H23 Récit in medias res** (≈ H12). Commencer au milieu de l'histoire.
+- Modèle : « Il y a [durée], j'avais [situation]. Voici ce qui a changé. »
+- Texte écran : « [date] : [situation] »
+- Visuel : capture « avant » réelle.
+- Son : rembobinage.
+- TikTok : récit parlé brut. Reels : avant/après en écran scindé.
+- Déclinaisons :
+  1. « Mon 1er carrousel IA : 4 essais, 55 % des crédits jetés. » (`ETUDE_MODELES_IMAGE.md`)
+  2. « Mes premiers reels : swipés en 3 secondes. » (n°25)
+  3. « 132 articles, et Google en ignorait une bonne partie. » (reel indexation)
+
+**H24 Tutoriel à froid** (≈ H9/S4/S6). Montrer immédiatement l'action ou l'outil.
+- Modèle : la question-promesse dite, le résultat montré.
+- Texte écran : le résultat, pas la question.
+- Visuel : commande tapée à Claude → résultat qui se construit.
+- Son : frappe clavier puis ding.
+- TikTok : capture d'écran brute. Reels : interface reconstituée nette.
+- Déclinaisons :
+  1. « Tu veux ton CRM dans Notion ? Regarde. » (n°22)
+  2. « Un carrousel en une commande. » (carousel factory)
+  3. « Une charte, et tout le site change. » (reel déploiement)
+
+**H25 Tendance avec twist** (≈ H3). Format ou son tendance, angle inverse.
+- Modèle : « Tout le monde fait [X]. Moi je fais l'inverse, et voilà pourquoi. »
+- Texte écran : « Tout le monde → moi »
+- Visuel : écran scindé « eux / moi ».
+- Son : le son tendance, si on a les droits.
+- TikTok : son trending réel. Reels : son libre de droits.
+- Déclinaisons :
+  1. « Tout le monde code son outil IA. Moi j'orchestre ceux qui existent. » (n°21)
+  2. « Tout le monde génère des images sans texte. Moi la slide entière. » (`SKILL_CAROUSEL_FACTORY_V3.md`)
+  3. « Tout le monde poste plus. Moi je refais les 3 premières secondes. » (n°25)
+
+### H26+ : formules trouvées en recherche (16/12)
+
+**H26 Hook empilé** (guides 2026 : socialync, capcut).
+- Principe : 4 strates synchronisées. Quelque chose change à l'écran, le texte nomme le point, la voix donne le contexte, et la coupe enlève tout ce qui ralentit.
+- Règle : si la phrase dite prend 1,5 s, le texte écran dit la même chose en 3–4 mots.
+
+**H27 Valeur en une phrase** (opus.pro, *Shorts hook formulas*).
+- Principe : dire dès la 1re phrase ce que le spectateur repart avec, de façon mesurable.
+- Exemple : « Le seul réglage qui a fait passer mes carrousels de 4 essais à 1. » `[1 essai à sourcer]`
+
+**H28 Attente piquée** (Fanpage Karma, ~700 Reels).
+- Principe : un hook qui crée une attente et pique la curiosité.
+- Chiffre annoncé : +55 % de portée, +50 % d'engagement. Source unique, non vérifié.
+- Forme : « Attends de voir le dernier. »
+
+**H29 Valeur d'enregistrement** (Mosseri, janvier 2025, couverture secondaire).
+- Principe : annoncer que le contenu se garde (« classement », « liste à garder »). Les envois et enregistrements comptent parmi les signaux de classement.
+- Forme : « Le classement à garder avant de payer un abonnement. »
+
+### Règle des 3 ouvertures rivales (à chaque reel)
+Écrire trois ouvertures pour le même corps. On ne change qu'une variable à la fois :
+1. **Ligne dite** : même visuel, phrase réécrite.
+2. **Cadre visuel** : même phrase, autre image d'atterrissage.
+3. **Moment de la récompense** : on avance ou recule l'instant où le résultat apparaît.
+
+Publier, puis comparer.
+
+### Métriques à suivre après publication
+- **Reels**
+  - *Skip rate* : part des vues quittées avant 3 s (Meta, métrique « estimée, en développement »).
+  - Courbe de rétention.
+  - Durée moyenne de visionnage.
+- **TikTok** : rétention à 2 s et à 6 s.
+- **Repères** :
+  - Pas de seuil universel : battre sa propre moyenne (Metricool, *Reel analytics*).
+  - « > 60 % de maintien à 3 s = 5–10× plus de portée » : blog créateur, anecdotique, non vérifié.
+  - Durée moyenne de visionnage d'un Reel : ≈ 4 s en 2025 → ≈ 8,5 s en 2026, selon un rapport secondaire qui cite l'étude Metricool 2026 (24 M de posts). Non vérifié sur l'étude complète.
+- **Signaux de classement Instagram** (Mosseri, janvier 2025, rapporté) : durée de visionnage, likes par portée, envois par portée.
+
+### Sources consultées (16/12)
+- Metricool, *Instagram Reel Analytics: Retention & Skip Rate Explained* : https://metricool.com/instagram-reel-analytics/
+- Metricool, *2026 Instagram Study* (communiqué) : https://metricool.com/press-release-instagram-study-2026/
+- OpusClip, *Instagram Reels Hook Formulas That Drive 3-Second Holds* : https://www.opus.pro/blog/instagram-reels-hook-formulas
+- OpusClip, *YouTube Shorts Hook Formulas* : https://www.opus.pro/blog/youtube-shorts-hook-formulas
+- Socialync, *15 Text Hook Formulas* : https://www.socialync.io/blog/text-hooks-stop-the-scroll-2026.md
+- CapCut, *Short-form video hooks* : https://www.capcut.com/create/short-form-video-hooks
+- Fanpage Karma, *Instagram Reels algorithm 2025* : https://www.fanpagekarma.com/insights/instagram-reels-algorithm/
+- Instagram Creators, *Helping creators of all sizes break through* : https://creators.instagram.com/blog/helping-creators-of-all-sizes-break-through
+- Recherche de la source des « 7,4 % » et des « 150 000 vidéos » : aucune trouvée.
