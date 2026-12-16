@@ -1,0 +1,452 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8">
+<!--
+  Reel n°26 v4 « Meilleur agent de code IA ? » — tier list, charte C (16/12/2026, retour de Hari sur la v3).
+  Page pilotée par le temps : window.__setTime(t). Minutage ESTIMÉ (timeline-v4.js, est.py, 2,6 mots/s) tant que la voix n'est pas générée.
+  v4 : logos en vrac en grand puis rangés dans le rail ; une mise en scène différente par rang (tampon, éclair, jauge, duel, suspense) ;
+  relance toutes les 6-10 s ; profils développés ; CTA doré (seule exception au « pas de jaune », demande de Hari).
+  Faits : src/content/blog/compare_2026-10-02_agents-code-ia-autonomes-claude-code-codex-devin-2026.md.
+-->
+<script src="timeline.js"></script>
+<style>
+:root{--hl:#CFE3FB;--hl2:#DCD3FB;--acc:#7FB2F5;--ink:#0E1220;--mut:#5A6275;--plus:#CDEFD9;--minus:#F8D3D0;--coral:#E9877A}
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1080px;height:1920px;overflow:hidden;font-family:Inter,sans-serif;color:var(--ink);position:relative;background:#F3F6FB}
+.abs{position:absolute}
+#bg{position:absolute;inset:-200px;pointer-events:none}
+.halo{position:absolute;border-radius:50%;filter:blur(90px)}
+#stage{position:absolute;left:0;top:0;width:1080px;height:1920px}
+#board{position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:540px 300px}
+.hl{background:var(--hl);padding:0 14px;border-radius:12px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.hl2{background:var(--minus);padding:0 12px;border-radius:12px}
+em.c{font-family:Caladea,Georgia,serif;font-style:italic;font-weight:700}
+.logo{background:#fff;border-radius:32px;display:flex;align-items:center;justify-content:center;
+ box-shadow:0 26px 36px -18px rgba(40,40,60,.35),0 8px 14px -6px rgba(40,40,60,.18)}
+.logo img{width:68%;height:68%;object-fit:contain}
+.badge{font-weight:900;font-size:30px;letter-spacing:.06em;background:#fffc;border:1.5px solid #fff;border-radius:40px;padding:14px 28px}
+.badge b{color:var(--acc)}
+h1{font-weight:900;letter-spacing:-.035em;line-height:1.04}
+#rail{position:absolute;left:858px;top:288px;width:204px;height:1160px;border-radius:40px;background:rgba(255,255,255,.5);border:3px solid rgba(255,255,255,.95);
+ box-shadow:0 40px 60px -30px rgba(40,40,60,.25)}
+.ri{position:absolute;left:870px;width:180px;text-align:center}
+.ri .ph{position:absolute;left:30px;top:0;width:120px;height:120px;border-radius:30px;border:4px dashed #B9C6DD}
+.ri .nm{position:absolute;left:0;right:0;top:128px;font-size:23px;font-weight:800;line-height:1.1;letter-spacing:-.01em}
+.row{position:absolute;left:40px;width:800px;height:168px;display:flex;align-items:center;gap:20px;border-radius:34px;padding:0 24px;
+ background:rgba(255,255,255,.55);border:3px solid rgba(255,255,255,.95)}
+.row .n{font-weight:900;font-size:64px;width:64px;text-align:center;color:var(--mut)}
+.row .slot{width:112px;height:112px;border-radius:28px;border:4px dashed #B9C6DD;flex:none;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:60px;color:var(--acc)}
+.row .tx{flex:1;min-width:0}
+.row .t1{font-size:38px;font-weight:900;letter-spacing:-.02em;white-space:nowrap}
+.row .t2{font-size:26px;font-weight:600;color:var(--mut);margin-top:4px;white-space:nowrap}
+.row .s{font-weight:900;font-size:56px;width:132px;text-align:right;white-space:nowrap}
+.row .s small{font-size:28px;color:var(--mut)}
+.fly{position:absolute;left:0;top:0;border-radius:30px}
+.ring{position:absolute;border-radius:36px;border:6px solid var(--acc);pointer-events:none}
+.card{position:absolute;background:rgba(255,255,255,.94);border:3px solid #fff;border-radius:40px;
+ box-shadow:0 50px 70px -30px rgba(40,40,60,.32),0 14px 24px -8px rgba(40,40,60,.16)}
+.lbl{font-weight:900;letter-spacing:-.03em}
+.sm{font-weight:700;color:var(--mut)}
+/* tampon Devin */
+#stamp{position:absolute;left:120px;top:900px;width:640px;padding:26px 30px;border:9px solid var(--coral);border-radius:26px;color:#B4473B;text-align:center;
+ font-weight:900;font-size:62px;letter-spacing:.02em;line-height:1;background:rgba(255,255,255,.82)}
+#stamp small{display:block;font-size:34px;letter-spacing:0;margin-top:12px;color:#8A2C24;font-weight:800}
+/* jauge Jules */
+.cell{position:absolute;width:112px;height:112px;border-radius:26px;background:#fff;border:4px solid #DCE4FA;box-shadow:0 14px 20px -12px rgba(40,40,60,.3)}
+/* étiquette prix Copilot */
+#tag{position:absolute;left:150px;top:930px;width:580px;height:230px;border-radius:40px 40px 40px 40px;background:#fff;border:3px solid #fff;
+ box-shadow:0 40px 60px -28px rgba(40,40,60,.35);text-align:center;padding-top:34px}
+#tag .pr{font-weight:900;font-size:110px;letter-spacing:-.04em;line-height:1}
+#tag .pr small{font-size:44px;color:var(--mut)}
+#tag .strike{position:absolute;left:70px;top:96px;height:12px;border-radius:6px;background:var(--coral)}
+#tag2{position:absolute;left:200px;top:1270px;width:480px;border-radius:30px;background:var(--minus);text-align:center;padding:20px;font-weight:900;font-size:46px;color:#8A2C24;
+ box-shadow:0 20px 30px -16px rgba(40,40,60,.3)}
+.speed{position:absolute;height:10px;border-radius:5px;background:linear-gradient(90deg,rgba(127,178,245,0),rgba(127,178,245,.9))}
+/* duel */
+#vs{position:absolute;left:375px;top:470px;width:130px;height:130px;border-radius:50%;background:var(--ink);color:#fff;font-weight:900;font-size:56px;display:flex;align-items:center;justify-content:center;
+ box-shadow:0 26px 36px -16px rgba(40,40,60,.45)}
+.dl{position:absolute;width:360px;text-align:center}
+.dl .nm{font-weight:900;font-size:46px;letter-spacing:-.03em}
+.dl .sc{font-weight:900;font-size:76px;letter-spacing:-.04em;margin-top:6px}
+.dl .sc small{font-size:36px;color:var(--mut)}
+.dl .ln{font-weight:700;font-size:30px;color:var(--mut);margin-top:6px;line-height:1.2}
+#beam{position:absolute;left:90px;top:1220px;width:700px;height:150px}
+/* piège Claude */
+.trap{position:absolute;left:90px;width:700px;height:150px;display:flex;align-items:center;gap:28px;padding:0 34px}
+.trap .ic{width:96px;height:96px;border-radius:28px;background:var(--minus);display:flex;align-items:center;justify-content:center;flex:none}
+.trap .tt{font-weight:900;font-size:44px;letter-spacing:-.02em;line-height:1.1}
+/* profils */
+.pf{position:absolute;left:40px;width:1000px;padding:34px 40px 34px;min-height:330px}
+.pf .q{font-weight:900;font-size:54px;letter-spacing:-.03em;line-height:1.08}
+.pf .a{display:flex;align-items:center;gap:26px;margin-top:26px}
+.pf .a .logo{width:110px;height:110px;flex:none;border-radius:28px}
+.pf .a .nm{font-weight:900;font-size:42px;letter-spacing:-.02em}
+.pf .a .why{font-weight:600;font-size:31px;color:var(--mut);line-height:1.25;margin-top:4px}
+/* CTA doré */
+#gold{position:absolute;left:110px;top:1290px;width:860px;height:200px;border-radius:100px;display:flex;align-items:center;justify-content:center;gap:30px;
+ background:linear-gradient(160deg,#FFF1B8 0%,#F2CF63 28%,#D9A92F 55%,#F6DC7E 72%,#B8862B 100%);border:4px solid #FFF6D6;
+ box-shadow:0 40px 60px -24px rgba(120,84,10,.55),0 10px 18px -6px rgba(90,60,5,.35),inset 0 4px 10px rgba(255,255,255,.7),inset 0 -8px 14px rgba(120,80,10,.35);
+ color:#3A2705;font-weight:900;font-size:66px;letter-spacing:-.02em;overflow:hidden}
+#gold .sh{position:absolute;top:-40px;width:120px;height:300px;background:linear-gradient(90deg,rgba(255,255,255,0),rgba(255,255,255,.75),rgba(255,255,255,0));transform:rotate(18deg)}
+.conf{position:absolute;width:22px;height:30px;border-radius:5px}
+#veil{position:absolute;inset:0;background:radial-gradient(ellipse at 45% 40%,rgba(14,18,32,0) 30%,rgba(14,18,32,.5) 100%);pointer-events:none}
+#sub{position:absolute;left:30px;top:1552px;width:1020px;height:104px;display:flex;align-items:center;justify-content:center;white-space:nowrap;
+ font:900 56px/1 Inter,sans-serif;letter-spacing:-.02em;color:#fff;z-index:50}
+#bar{display:flex;align-items:center;gap:0 .14em;padding:14px 20px;border-radius:30px;background:#1B1A18;box-shadow:0 14px 34px -8px rgba(40,38,34,.35)}
+#bar span{padding:.1em .16em;border-radius:16px}
+</style></head>
+<body>
+<div id="bg"></div>
+<div id="stage"><div id="board"></div></div>
+<div id="veil"></div>
+<div id="sub"><div id="bar"></div></div>
+<script>
+const TL = window.TIMELINE;
+const cl = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const P = (t, t0, d) => cl((t - t0) / d);
+const eo = x => 1 - Math.pow(1 - x, 3);
+const eio = x => x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2;
+const eob = x => { const c = 1.7; return 1 + (c + 1) * Math.pow(x - 1, 3) + c * Math.pow(x - 1, 2); };
+const lerp = (a, b, x) => a + (b - a) * x;
+const SC = {}, SE = {}; TL.scenes.forEach(s => { SC[s.id] = s; s.sent.forEach(x => SE[x.id] = x); });
+const norm = s => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]/g, '');
+const wt = (s, sub, n = 0) => { const w = s.words.filter(x => norm(x.w).includes(norm(sub)))[n]; return w ? w.t0 : s.start; };
+
+const L = { claude: '../img/claude.png', codex: '../img/openai.png', openhands: '../img/openhands.png', jules: '../img/jules.png', copilot: '../img/github.png', devin: '../img/devin.png' };
+const T = {
+  devin: { r: 6, n: 'Devin', s: 12, b: "Facturé à l'ACU" },
+  copilot: { r: 5, n: 'GitHub Copilot', s: 13, b: 'Le moins cher : 10 $' },
+  jules: { r: 4, n: 'Google Jules', s: 14, b: '15 tâches/jour gratuites' },
+  openhands: { r: 3, n: 'OpenHands', s: 15, b: 'Open source, auto-hébergé' },
+  codex: { r: 2, n: 'OpenAI Codex', s: 15, b: 'Inclus dans ChatGPT Plus' },
+  claude: { r: 1, n: 'Claude Code', s: 16, b: 'Le plus abouti' } };
+const RAIL = ['codex', 'jules', 'devin', 'openhands', 'copilot', 'claude'];
+const ORDER = ['devin', 'copilot', 'jules', 'openhands', 'codex', 'claude'];
+const railY = i => 310 + i * 188, rowY = r => 300 + (r - 1) * 184;
+const SCAT = { codex: [235, 1000, -10], jules: [540, 900, 8], devin: [835, 1010, 12], openhands: [250, 1310, 9], copilot: [560, 1250, -7], claude: [850, 1330, -12] };
+const COVSCAT = { codex: [210, 1090, -8], jules: [500, 1020, 6], devin: [810, 1100, 10], openhands: [250, 1380, 7], copilot: [560, 1330, -6], claude: [850, 1400, -10] };
+
+const $ = (p, cls, html = '', css = '') => { const d = document.createElement('div'); if (cls) d.className = cls; d.innerHTML = html; if (css) d.style.cssText = css; p.appendChild(d); return d; };
+const bg = document.getElementById('bg'), stage = document.getElementById('stage'), board = document.getElementById('board'), veil = document.getElementById('veil');
+const HALOS = [[180, 160, 900, '#DCE4FA'], [1150, 900, 1000, '#D3EAF5'], [300, 1900, 950, '#EEDFF0'], [900, 200, 600, '#E4E0FA']].map(([x, y, s, c]) =>
+  $(bg, 'halo', '', `left:${x - s / 2}px;top:${y - s / 2}px;width:${s}px;height:${s}px;background:${c}`));
+const badge = $(stage, 'abs', '<div class="badge">REFLEX<b>·</b>IA</div>', 'left:50px;top:110px');
+const cover = $(stage, 'abs', '<h1 style="font-size:104px">Le <span class="hl">meilleur</span><br>agent de<br>code IA&nbsp;?</h1><div class="sm" style="font-size:40px;margin-top:22px">6 outils classés <em class="c" style="color:var(--ink)">sur 20</em></div>', 'left:50px;top:300px;width:980px');
+const hook = $(stage, 'abs', '<h1 style="font-size:112px">Meilleur<br>agent de<br>code IA&nbsp;?</h1><h1 style="font-size:84px;margin-top:20px">Le <span class="hl" id="hkw">classement</span>.</h1>', 'left:50px;top:220px;width:980px;transform-origin:0 0');
+const head = $(board, 'abs', '<h1 style="font-size:84px">Le <span class="hl">classement</span> <em class="c" style="color:var(--mut)">/20</em></h1>', 'left:50px;top:128px;width:1000px');
+const headCta = $(stage, 'abs', '<h1 style="font-size:80px">Enregistre<br>le <span class="hl">classement</span></h1>', 'left:50px;top:96px;width:1000px;transform-origin:0 50%');
+const rail = $(board, ''); rail.id = 'rail';
+const RI = {}; RAIL.forEach((k, i) => RI[k] = $(board, 'ri', `<div class="ph"></div><div class="nm">${T[k].n}</div>`, `top:${railY(i)}px`));
+const ROWS = {}; [1, 2, 3, 4, 5, 6].forEach(r => {
+  const k = ORDER.find(x => T[x].r === r);
+  const d = $(board, 'row', `<div class="n">${r}</div><div class="slot"></div><div class="tx"><div class="t1">${T[k].n}</div><div class="t2">${T[k].b}</div></div><div class="s"><span class="v">0</span><small>/20</small></div>`, `top:${rowY(r)}px`);
+  ROWS[r] = { d, tx: d.querySelector('.tx'), s: d.querySelector('.s'), v: d.querySelector('.v'), slot: d.querySelector('.slot'), n: d.querySelector('.n') };
+});
+const RINGS = {}; [1, 2, 3, 4, 5, 6].forEach(r => RINGS[r] = $(board, 'ring'));
+const FLY = {}; RAIL.forEach(k => FLY[k] = $(board, 'logo fly', `<img src="${L[k]}">`));
+const rank = $(stage, 'abs', '', 'z-index:25;left:50px;width:780px;top:300px;text-align:center;font-weight:900;font-size:60px;letter-spacing:-.03em');
+const fname = $(stage, 'abs', '', 'z-index:25;left:50px;width:780px;top:712px;text-align:center;font-weight:900;font-size:58px;letter-spacing:-.03em');
+/* Devin : tampon + jauge circulaire 15 % */
+const stamp = $(stage, '', "FACTURÉ À L'ACU<small>2,25 $ l'unité de calcul</small>"); stamp.id = 'stamp';
+const pct = $(stage, 'card', `<svg width="300" height="300" viewBox="0 0 300 300" style="position:absolute;left:40px;top:40px"><circle cx="150" cy="150" r="120" fill="none" stroke="#EEF1F8" stroke-width="34"/>
+  <circle id="arc" cx="150" cy="150" r="120" fill="none" stroke="#E9877A" stroke-width="34" stroke-linecap="round" transform="rotate(-90 150 150)" stroke-dasharray="0 754"/></svg>
+  <div class="lbl" id="pctv" style="position:absolute;left:40px;top:150px;width:300px;text-align:center;font-size:92px;line-height:1">0 %</div>
+  <div style="position:absolute;left:380px;top:96px;width:360px"><div class="lbl" style="font-size:50px;line-height:1.05">de tâches <span class="hl2">complexes</span> réussies</div><div class="sm" style="font-size:28px;margin-top:14px">évaluations indépendantes citées</div></div>`,
+  'left:50px;top:880px;width:780px;height:380px;transform-origin:390px 0');
+/* Copilot : étiquette prix barrée + éclair */
+const tag = $(stage, '', '<div class="pr">10 $<small>/mois</small></div><div class="sm" style="font-size:34px;margin-top:10px">Pro, le moins cher</div><div class="strike"></div>'); tag.id = 'tag';
+const tagStrike = tag.querySelector('.strike');
+const tag2 = $(stage, '', 'Au jeton depuis juin'); tag2.id = 'tag2';
+const SPEED = [0, 1, 2, 3, 4].map(i => $(stage, 'speed'));
+/* Jules : 15 cases (tâches du jour) */
+const julesCard = $(stage, 'card', '<div class="lbl" style="position:absolute;left:40px;top:28px;font-size:44px">Gratuit : <span class="hl">15 tâches</span> / jour</div><div class="lbl" id="j3" style="position:absolute;left:40px;top:478px;font-size:44px">… mais <span class="hl2">3 à la fois</span>, max</div>', 'left:50px;top:850px;width:780px;height:560px;transform-origin:390px 0');
+const CELLS = []; for (let i = 0; i < 15; i++) CELLS.push($(julesCard, 'cell', '', `left:${40 + (i % 5) * 142}px;top:${108 + Math.floor(i / 5) * 122}px`));
+const j3 = julesCard.querySelector('#j3');
+/* Duel */
+const vs = $(stage, '', 'VS'); vs.id = 'vs';
+const DL = { openhands: $(stage, 'dl', `<div class="nm">OpenHands</div><div class="sc">15<small>/20</small></div><div class="ln">Open source,<br>chez toi</div>`, 'left:60px;top:690px'),
+             codex: $(stage, 'dl', `<div class="nm">OpenAI Codex</div><div class="sc">15<small>/20</small></div><div class="ln">Inclus dans<br>ChatGPT Plus</div>`, 'left:460px;top:690px') };
+const beam = $(stage, 'card', `<div class="lbl" style="position:absolute;left:0;width:700px;top:20px;text-align:center;font-size:40px">Critère n°1 : la <span class="hl">fiabilité</span></div>
+  <div style="position:absolute;left:60px;top:92px;width:580px;height:22px;border-radius:11px;background:#EEF1F8"></div>
+  <div id="bfill" style="position:absolute;left:350px;top:92px;width:0;height:22px;border-radius:11px;background:var(--acc)"></div>
+  <div id="bdot" style="position:absolute;left:330px;top:80px;width:46px;height:46px;border-radius:50%;background:#fff;border:6px solid var(--acc);box-shadow:0 10px 16px -8px rgba(40,40,60,.4)"></div>`, '');
+beam.id = 'beam'; const bfill = beam.querySelector('#bfill'), bdot = beam.querySelector('#bdot');
+/* Claude : badge + pièges */
+const abouti = $(stage, 'abs', '<div class="lbl" style="font-size:52px;background:#fff;border-radius:40px;padding:18px 38px;box-shadow:0 26px 40px -20px rgba(40,40,60,.35)">Le plus <span class="hl">abouti</span> · 16<small style="font-size:30px;color:var(--mut)">/20</small></div>', 'z-index:24;left:0;width:880px;top:940px;display:flex;justify-content:center');
+const clockSvg = '<svg width="60" height="60" viewBox="0 0 60 60"><circle cx="30" cy="30" r="24" fill="none" stroke="#8A2C24" stroke-width="6"/><path d="M30 16 V30 L40 36" stroke="#8A2C24" stroke-width="6" fill="none" stroke-linecap="round"/></svg>';
+const calSvg = '<svg width="60" height="60" viewBox="0 0 60 60"><rect x="7" y="12" width="46" height="40" rx="8" fill="none" stroke="#8A2C24" stroke-width="6"/><path d="M7 24 H53 M20 6 V16 M40 6 V16" stroke="#8A2C24" stroke-width="6" stroke-linecap="round"/></svg>';
+const TRAP = [$(stage, 'card trap', `<div class="ic">${clockSvg}</div><div class="tt">Une limite<br>toutes les <span class="hl2">5 heures</span></div>`, 'top:1090px'),
+              $(stage, 'card trap', `<div class="ic">${calSvg}</div><div class="tt">+ un plafond<br>par <span class="hl2">semaine</span></div>`, 'top:1270px')];
+const trapH = $(stage, 'abs', '<div class="lbl" style="font-size:56px">Le <span class="hl2">piège</span>&nbsp;:</div>', 'z-index:24;left:90px;top:990px');
+const CONF = []; for (let i = 0; i < 26; i++) CONF.push($(board, 'conf', '', `background:${['#CFE3FB', '#DCD3FB', '#F8D3D0', '#CDEFD9', '#7FB2F5'][i % 5]}`));
+/* profils (développés, faits de l'article) */
+const PF = [
+  { q: 'Tu débutes et tu ne<br>veux rien payer&nbsp;?', k: 'jules', why: '15 tâches gratuites par jour&nbsp;: tu testes avant de payer un abonnement.', s: 's11', y: 290 },
+  { q: 'Ton code et tes clés doivent<br>rester chez toi&nbsp;?', k: 'openhands', why: 'Open source (MIT), sur tes serveurs&nbsp;: tu paies le modèle, pas la plateforme.', s: 's12', y: 690 },
+  { q: 'Tu codes seul et tu veux<br>le meilleur agent&nbsp;?', k: 'claude', why: 'Le plus abouti, sous-agents en parallèle. Surveille la limite de 5 h et le plafond hebdo.', s: 's13', y: 1090 }]
+  .map(p => Object.assign(p, { d: $(stage, 'card pf', `<div class="q">${p.q}</div><div class="a"><div class="logo"><img src="${L[p.k]}"></div><div><div class="nm">${T[p.k].n}</div><div class="why">${p.why}</div></div></div>`, `top:${p.y}px`) }));
+const gold = $(stage, '', '<div class="sh"></div><svg width="70" height="90" viewBox="0 0 100 130"><path d="M10 8 Q10 0 18 0 H82 Q90 0 90 8 V126 L50 98 L10 126 Z" fill="#3A2705"/></svg>Enregistre-le'); gold.id = 'gold';
+const goldSh = gold.querySelector('.sh');
+
+/* ---------- instants ---------- */
+const hs = SC.hook.start, ps = SC.plan.start;
+const tFly = i => ps + .05 + i * .09;                     // logos vrac → rail
+const TIM = {};
+const mk = (k, out, drop, dropDur = .55) => TIM[k] = { out, drop, land: drop + dropDur, cnt: drop + dropDur + .07 };
+mk('devin', SE.s2.start - .1, SC.devin.end - .75);
+mk('copilot', SE.s4.start - .12, SC.copilot.end - .5, .3);
+mk('jules', SE.s5.start - .1, SC.jules.end - .75);
+mk('codex', SE.s6.start - .1, SC.duel.end - .95);
+mk('openhands', SE.s6.start - .1, SC.duel.end - .65);
+mk('claude', SE.s9.start - .1, SC.claude.end - .9, .7);
+const SUS = SC.suspense, PRO = SC.profils, CTA = SC.cta;
+
+window.EVENTS = []; const ev = (type, t, o = {}) => window.EVENTS.push(Object.assign({ type, t: +t.toFixed(3) }, o));
+window.REEL = { total: TL.total };
+/* ---------- bruitages (v4 vidéo) : une seule source de vérité pour l'image et le son ---------- */
+(() => {
+  ev('thump', .05, { amp: .5 });
+  ev('whoosh', hs - .12, { dur: .4 }); ev('thump', hs, { amp: .75, big: true });
+  RAIL.forEach((k, i) => ev('pop', hs - .1 + i * .06));
+  ev('whoosh', tFly(0), { dur: .55, up: true });
+  ev('beep', wt(SE.s1, 'piege') - .05, { f: 660 });
+  ORDER.forEach(k => { const m = TIM[k];
+    if (k !== 'openhands') ev('whoosh', m.out, { dur: k === 'copilot' ? .25 : .45 });
+    ev('whoosh', m.drop, { dur: .35, down: true });
+    ev('thump', m.land, { amp: k === 'claude' ? .95 : .7, big: k === 'claude' });
+    ev('ticks', m.cnt, { n: 12, dur: .45 });
+    ev('ding', m.cnt + .47, { f: k === 'claude' ? 1318 : 1046 }); });
+  ev('thunk', wt(SE.s2, 'devin') + .25, { amp: .9 });                 /* tampon */
+  ev('ticks', wt(SE.s3, '15'), { n: 15, dur: .8 });                    /* jauge */
+  ev('swipe', wt(SE.s4, 'mais'));                                      /* prix barré */
+  ev('thunk', wt(SE.s4, 'jeton') - .2, { amp: .7 });
+  ev('ticks', wt(SE.s5, 'gratuit'), { n: 15, dur: .9 });               /* 15 cases */
+  ev('beep', wt(SE.s5, 'mais') + .15, { f: 440 });
+  ev('thump', TIM.codex.out + .3, { amp: .8, big: true });             /* VS */
+  ev('riser', wt(SE.s7, 'tranche'), { dur: .8 });
+  ev('riser', SUS.start - .1, { dur: Math.max(.8, TIM.claude.out - SUS.start + .1) });
+  [0, 1, 2, 3, 4].forEach(i => ev('pop', TIM.claude.land + .05 + i * .07));   /* confettis */
+  ev('pop', wt(SE.s9, 'abouti') - .1);
+  ev('thunk', wt(SE.s10, 'limite') - .1, { amp: .7 }); ev('thunk', wt(SE.s10, 'heures') + .15, { amp: .7 });
+  PF.forEach(p => ev('swipe', SE[p.s].start - .15));
+  ev('whoosh', CTA.start, { dur: .4, up: true }); ev('thump', CTA.start + .35, { amp: .6 }); ev('ding', CTA.start + .5, { f: 1568 });
+})();
+
+
+/* ---------- sous-titres karaoké (repris de la v3) ---------- */
+const subBox = document.getElementById('sub'), bar = document.getElementById('bar');
+const GRP = (() => {
+  const W = []; TL.scenes.forEach(sc => sc.sent.forEach(s => s.words.forEach(w => W.push({ w: w.w, t0: w.t0, t1: w.t1, se: s.id }))));
+  const cv = document.createElement('canvas').getContext('2d'); cv.font = '900 56px Inter';
+  const width = ws => cv.measureText(ws.map(x => x.w).join(' ')).width + ws.length * 12;
+  const G = []; let cur = [];
+  const GLUE = new Set(['le', 'la', 'les', 'un', 'une', 'des', 'du', 'de', 'à', 'au', 'en', 'il', 'je', 'tu', 'ton', 'tes', 'avec', 'sur', 'par', 'avant', 'depuis', 'dans', 'et', 'ne']);
+  const flush = () => { while (cur.length) { let n = cur.length; while (n > 1 && (n > 6 || width(cur.slice(0, n)) > 940)) n--;
+      while (n > 1 && n < cur.length && GLUE.has(cur[n - 1].w.toLowerCase())) n--; G.push(cur.slice(0, n)); cur = cur.slice(n); } };
+  W.forEach(x => { const pv = cur[cur.length - 1]; if (pv && (pv.se !== x.se || x.t0 - pv.t1 > .45)) flush(); cur.push(x); if (/[.,:;!?…]$/.test(x.w)) flush(); });
+  flush();
+  return G.map((ws, i) => { const nx = G[i + 1]; const last = ws[ws.length - 1]; return { ws, t0: ws[0].t0 - .06, end: nx ? Math.min(nx[0].t0 - .06, last.t1 + .6) : last.t1 + .8 }; });
+})();
+let shown = -1, spans = [];
+function subs(t) {
+  const k = GRP.findIndex(g => t >= g.t0 && t < g.end);
+  if (k !== shown) { shown = k; bar.innerHTML = ''; spans = k < 0 ? [] : GRP[k].ws.map(x => { const s = document.createElement('span'); s.textContent = x.w.replace(/([^\s])([?:!])$/, '$1\u202F$2'); bar.appendChild(s); return s; }); }
+  if (k < 0) { subBox.style.opacity = 0; return; }
+  const g = GRP[k], p = P(t, g.t0, .14); subBox.style.opacity = cl(p * 2.5); subBox.style.transform = `translateY(${(1 - eo(p)) * 22}px)`;
+  g.ws.forEach((x, i) => { const nx = g.ws[i + 1]; const on = t >= x.t0 - .03 && (nx ? t < nx.t0 - .03 : t < g.end);
+    spans[i].style.background = on ? '#CFE3FB' : 'transparent'; spans[i].style.color = on ? '#1B1A18' : '#fff'; });
+}
+
+const op = (el, o) => { el.style.opacity = o; el.style.visibility = o <= .001 ? 'hidden' : 'visible'; };
+const win = (t, a, b, fi = .3, fo = .25) => P(t, a, fi) * (1 - P(t, b, fo));
+window.__setTime = t => {
+  HALOS.forEach((h, i) => h.style.transform = `translate(${Math.sin(t * .23 + i * 1.7) * 60}px,${Math.cos(t * .19 + i) * 50}px)`);
+  /* couverture → accroche */
+  op(badge, 1 - P(t, hs - .1, .2)); op(cover, 1 - P(t, hs - .08, .16));
+  const ph = P(t, hs - .08, .5);
+  op(hook, cl(ph * 3) * (1 - P(t, ps - .05, .3)));
+  hook.style.transform = `scale(${lerp(1.4, 1, eob(ph))}) translateY(${-160 * eio(P(t, ps - .05, .35))}px)`;
+  document.getElementById('hkw').style.background = t >= wt(SE.s0, 'classement') - .05 ? '#CFE3FB' : 'transparent';
+
+  /* qui est au centre ? */
+  const act = ['devin', 'copilot', 'jules', 'duel', 'claude'].find(k => { const a = k === 'duel' ? TIM.codex : TIM[k]; const e = k === 'duel' ? TIM.openhands.land : TIM[k].land; return t >= a.out && t < e + .05; });
+  const susp = win(t, SUS.start - .1, TIM.claude.out + .2, .3, .3);
+  const pro = win(t, PRO.start - .1, CTA.start - .1, .35, .3);
+  let dim = 0; if (act) { const a = act === 'duel' ? TIM.codex : TIM[act], d = act === 'duel' ? TIM.codex.drop : TIM[act].drop; dim = eo(P(t, a.out, .4)) * (1 - eo(P(t, d, .35))); }
+  dim = Math.max(dim, .85 * pro);
+  op(veil, .32 * susp);
+
+  /* tableau */
+  op(head, P(t, ps + .2, .3) * (1 - P(t, CTA.start - .1, .2)));
+  const pin0 = ps + .25;
+  const ctaP = eio(P(t, CTA.start, .5));
+  board.style.transform = `translateX(${lerp(0, 90, ctaP)}px) scale(${lerp(1, .78, ctaP)})`;
+  /* caméra : poussée pendant le suspense, zoom sur la ligne 1 après Claude */
+  const zc = eio(P(t, TIM.claude.land + .1, .5)) * (1 - eio(P(t, PRO.start - .2, .4)));
+  stage.style.transformOrigin = `${lerp(450, 300, zc)}px ${lerp(760, 380, zc)}px`;
+  stage.style.transform = `scale(${1 + .05 * susp + .08 * zc})`;
+  const RO = {};
+  [1, 2, 3, 4, 5, 6].forEach(r => {
+    const R = ROWS[r], k = ORDER.find(x => T[x].r === r), m = TIM[k];
+    const pin = P(t, pin0 + (6 - r) * .07, .4);
+    const o = cl(pin * 2) * (1 - .92 * dim);
+    op(R.d, o); RO[r] = { o, b: dim };
+    R.d.style.filter = dim > .01 ? `blur(${6 * dim}px)` : 'none';
+    R.d.style.transform = `translateY(${(1 - eob(pin)) * -90}px)`;
+    const landed = t >= m.land;
+    R.slot.style.visibility = landed ? 'hidden' : 'visible';
+    /* case 1 : « ? » dès « piège », puis pulse pendant le suspense */
+    const q = r === 1 && t >= wt(SE.s1, 'piege') - .05 && !landed;
+    R.slot.textContent = q ? '?' : '';
+    const pulse = r === 1 && t >= SUS.start - .1 && !landed ? .5 + .5 * Math.sin((t - SUS.start) * 9) : 0;
+    R.slot.style.borderColor = pulse ? `rgba(127,178,245,${.5 + .5 * pulse})` : (q ? '#7FB2F5' : '#B9C6DD');
+    R.slot.style.background = pulse ? `rgba(207,227,251,${.7 * pulse})` : 'transparent';
+    const tin = P(t, m.land, .3);
+    R.tx.style.opacity = eo(tin); R.tx.style.transform = `translateX(${(1 - eo(tin)) * 30}px)`;
+    R.s.style.opacity = P(t, m.cnt - .05, .1);
+    R.v.textContent = Math.round(T[k].s * eo(P(t, m.cnt, .45)));
+    const glow = landed ? Math.max(0, 1 - P(t, m.land + .5, .7)) : 0;
+    R.d.style.background = landed ? '#fff' : 'rgba(255,255,255,.55)';
+    R.d.style.boxShadow = glow > 0 ? `0 0 0 ${8 * glow}px rgba(207,227,251,.95),0 30px 50px -20px rgba(40,40,60,${.35 * glow})` : 'none';
+    R.n.style.color = landed ? 'var(--ink)' : 'var(--mut)';
+    const ri = P(t, m.land, .5), ring = RINGS[r], big = k === 'claude' ? 1.7 : 1;
+    if (ri > 0 && ri < 1) { const s = 112 + 150 * big * eo(ri); ring.style.cssText = `left:${202 - s / 2}px;top:${rowY(r) + 84 - s / 2}px;width:${s}px;height:${s}px;opacity:${1 - ri};display:block`; }
+    else ring.style.display = 'none';
+  });
+  /* confettis pastel sur la ligne 1 */
+  const cf = P(t, TIM.claude.land, 1.3);
+  CONF.forEach((c, i) => { if (cf <= 0 || cf >= 1 || t >= PRO.start - .15) { c.style.display = 'none'; return; }
+    const a = (i / CONF.length) * Math.PI * 2 + i, v = 260 + (i * 37) % 200;
+    c.style.display = 'block'; c.style.opacity = 1 - cf;
+    c.style.transform = `translate(${202 + Math.cos(a) * v * eo(cf) * 1.6}px,${rowY(1) + 84 + Math.sin(a) * v * eo(cf) * .8 + 300 * cf * cf}px) rotate(${i * 47 + cf * 400}deg)`; });
+
+  /* rail */
+  op(rail, P(t, tFly(0), .3) * (1 - P(t, PRO.start - .1, .3)) * (1 - .9 * dim * 0));
+  RAIL.forEach((k, i) => { const d = RI[k], m = TIM[k];
+    op(d, P(t, tFly(i) + .35, .25) * (1 - P(t, PRO.start - .1, .3)));
+    const gone = t >= m.out + .15;
+    d.querySelector('.nm').style.opacity = gone ? .28 : 1;
+    d.querySelector('.ph').style.opacity = gone ? .7 * P(t, m.out + .1, .3) : 0; });
+
+  /* logos */
+  RAIL.forEach((k, i) => {
+    const m = TIM[k], f = FLY[k];
+    const rx = 960, ry = railY(i) + 60 + Math.sin(t * 2.2 + i) * 4;
+    const sx = 202, sy = rowY(T[k].r) + 84;
+    let x, y, s, rot = 0, sqx = 1, sqy = 1, zi = 5, sh = 0, o = 1;
+    const fy = tFly(i);
+    if (t < fy) {                      /* en vrac, en grand */
+      const [cx, cy, cr] = COVSCAT[k], [hx, hy, hr] = SCAT[k];
+      const g = eob(P(t, hs - .1 + i * .06, .45));
+      x = lerp(cx, hx, g) + Math.sin(t * 1.7 + i * 2) * 14; y = lerp(cy, hy, g) + Math.cos(t * 1.3 + i) * 16;
+      s = lerp(180, 230, g); rot = lerp(cr, hr, g) + Math.sin(t * 2 + i) * 4; zi = 8;
+    } else if (t < fy + .55) {         /* filent vers le rail */
+      const q = eio(P(t, fy, .55)), [hx, hy, hr] = SCAT[k];
+      x = lerp(hx, rx, q); y = lerp(hy, ry, q) - 120 * Math.sin(Math.PI * q); s = lerp(230, 120, q); rot = hr * (1 - q); zi = 9;
+    } else if (t < m.out) { x = rx; y = ry; s = 120;
+      if (k === 'claude' && t >= SUS.start - .1) { s = 120 * (1 + .08 * Math.sin((t - SUS.start) * 9)); sh = 1; x += Math.sin(t * 60) * 3; } }
+    else if (t < m.drop) {
+      let fx = 440, fy2 = 545, fs = 300;
+      if (k === 'codex') { fx = 640; fy2 = 540; fs = 230; } if (k === 'openhands') { fx = 240; fy2 = 540; fs = 230; }
+      if (k === 'claude') { fx = 440; fy2 = 560; fs = 360; }
+      const dur = k === 'copilot' ? .3 : (k === 'claude' ? .8 : .6);
+      const q = eo(P(t, m.out, dur));
+      x = lerp(rx, fx, q); y = lerp(ry, fy2, q) - 120 * Math.sin(Math.PI * P(t, m.out, dur)); s = lerp(120, fs, eob(P(t, m.out, dur))); zi = 20;
+      rot = -8 * Math.sin(Math.PI * P(t, m.out, dur));
+      if (k === 'codex') { const w = P(t, SE.s7.start + .2, 1); s *= 1 + .18 * eob(w); }          /* la fiabilité tranche */
+      if (k === 'openhands') { const w = P(t, SE.s7.start + .2, 1); s *= 1 - .12 * eo(w); }
+      const tn = P(t, m.drop - .55, .55); if (tn > 0) { s *= 1 + .06 * eio(tn); x += Math.sin(t * 70) * 5 * tn; rot += Math.sin(t * 55) * 2 * tn; }
+      else s *= 1 + .015 * Math.sin(t * 3);
+    } else if (t < m.land) {
+      const q = P(t, m.drop, m.land - m.drop);
+      let fx = 440, fy2 = 545, fs = 300; if (k === 'codex') { fx = 640; fs = 270; } if (k === 'openhands') { fx = 240; fs = 200; } if (k === 'claude') { fs = 360; fy2 = 560; }
+      x = lerp(fx, sx, q); y = lerp(fy2, sy, q * q) - 240 * Math.sin(Math.PI * q) * (1 - q); s = lerp(fs * 1.06, 112, eio(q)); zi = 20; rot = 18 * Math.sin(Math.PI * q);
+    } else {
+      x = sx; y = sy; s = 112; zi = 6;
+      const b = P(t, m.land, .32); if (b < 1) { const w = Math.sin(b * Math.PI * 2.2) * Math.exp(-b * 4); sqx = 1 + .22 * w; sqy = 1 - .22 * w; }
+      o = RO[T[k].r].o;
+    }
+    f.style.width = f.style.height = s + 'px'; f.style.borderRadius = s * .25 + 'px';
+    f.style.transform = `translate(${x - s / 2}px,${y - s / 2}px) rotate(${rot}deg) scale(${sqx},${sqy})`;
+    f.style.zIndex = zi;
+    f.style.boxShadow = sh ? `0 0 0 ${6 + 6 * Math.sin((t - SUS.start) * 9)}px rgba(207,227,251,.95),0 26px 36px -18px rgba(40,40,60,.35)` : (zi >= 8 ? '0 50px 60px -24px rgba(40,40,60,.40),0 12px 20px -8px rgba(40,40,60,.2)' : '');
+    const ro = t >= m.land ? RO[T[k].r] : null;
+    op(f, ro ? ro.o * (1 - .0) : o); f.style.filter = ro && ro.b > .01 ? `blur(${6 * ro.b}px)` : 'none';
+  });
+
+  /* rang + nom (outils seuls) */
+  const solo = ['devin', 'copilot', 'jules', 'claude'].find(k => t >= TIM[k].out && t < TIM[k].drop + .1);
+  if (solo) { const m = TIM[solo], d = T[solo];
+    const o = P(t, m.out + .2, .25) * (1 - P(t, m.drop - .05, .15));
+    rank.innerHTML = `<span class="hl">#${d.r}</span> <span style="color:var(--mut);font-size:.6em">sur 6</span>`; fname.textContent = d.n;
+    fname.style.top = solo === 'claude' ? '760px' : '712px'; rank.style.top = solo === 'claude' ? '270px' : '300px';
+    op(rank, o); op(fname, o); } else { op(rank, 0); op(fname, 0); }
+
+  /* #6 Devin : tampon puis 15 % */
+  const md = TIM.devin;
+  const st = P(t, wt(SE.s2, 'devin') + .25, .22);
+  op(stamp, cl(st * 3) * (1 - P(t, SE.s3.start - .15, .2)));
+  stamp.style.transform = `rotate(-7deg) scale(${lerp(2.2, 1, eo(st))})`;
+  const pc = win(t, SE.s3.start - .1, md.drop - .1, .3, .2);
+  op(pct, pc); pct.style.transform = `translateY(${(1 - eob(P(t, SE.s3.start - .1, .4))) * 80}px) scale(1.12)`;
+  const pv = 15 * eo(P(t, wt(SE.s3, '15'), .8));
+  document.getElementById('pctv').textContent = Math.round(pv) + ' %';
+  document.getElementById('arc').setAttribute('stroke-dasharray', `${7.54 * pv} 754`);
+
+  /* #5 Copilot : éclair + étiquette barrée */
+  const mc = TIM.copilot;
+  SPEED.forEach((l, i) => { const a = P(t, mc.out, .35), b = P(t, mc.drop, .3);
+    const on = (a > 0 && a < 1) ? a : ((b > 0 && b < 1) ? b : 0);
+    if (!on) { l.style.display = 'none'; return; } l.style.display = 'block';
+    const going = a > 0 && a < 1; l.style.width = 260 + i * 40 + 'px';
+    l.style.left = (going ? lerp(900, 420, on) : lerp(400, 120, on)) + 'px'; l.style.top = (going ? 420 : 900) + i * 36 + 'px'; l.style.opacity = 1 - on;
+    l.style.transform = going ? 'scaleX(-1)' : ''; });
+  const tg = win(t, mc.out + .2, mc.drop - .3, .25, .2);
+  op(tag, tg); tag.style.transform = `rotate(${-3 + 3 * eob(P(t, mc.out + .2, .4))}deg) scale(${1.25 * lerp(.7, 1, eob(P(t, mc.out + .2, .35)))})`;
+  const sk = P(t, wt(SE.s4, 'mais'), .3); tagStrike.style.width = 440 * eo(sk) + 'px';
+  op(tag2, win(t, wt(SE.s4, 'jeton') - .25, mc.drop - .3, .2, .2)); tag2.style.transform = `scale(${1.2 * lerp(1.4, 1, eob(P(t, wt(SE.s4, 'jeton') - .25, .35)))}) rotate(3deg)`;
+
+  /* #4 Jules : 15 cases qui se remplissent, puis 3 à la fois */
+  const mj = TIM.jules;
+  op(julesCard, win(t, mj.out + .3, mj.drop - .25, .3, .2)); julesCard.style.transform = 'scale(1.1)';
+  const t15 = wt(SE.s5, 'gratuit'), t3 = wt(SE.s5, 'mais');
+  CELLS.forEach((c, i) => { const f = P(t, t15 + i * .06, .18); const three = t >= t3 + .15;
+    c.style.background = f > 0 ? (three ? (i < 3 ? '#F8D3D0' : '#F3F5FA') : `rgba(207,227,251,${f})`) : '#fff';
+    c.style.borderColor = three ? (i < 3 ? '#E9877A' : '#E6EAF2') : '#DCE4FA';
+    c.style.transform = `scale(${1 + .12 * Math.sin(Math.PI * f) + (three && i < 3 ? .06 * Math.sin(Math.PI * P(t, t3 + .15, .4)) : 0)})`; });
+  op(j3, P(t, t3, .25));
+
+  /* duel : VS + balance de la fiabilité */
+  const mx = TIM.codex;
+  const du = win(t, mx.out + .3, TIM.codex.drop - .35, .3, .2);
+  op(vs, du); vs.style.transform = `scale(${lerp(2.4, 1, eob(P(t, mx.out + .3, .4)))}) rotate(${(1 - eo(P(t, mx.out + .3, .4))) * -30}deg)`;
+  Object.entries(DL).forEach(([k, d], i) => { op(d, win(t, wt(SE.s6, i ? 'codex' : 'openhands') - .2, TIM.codex.drop - .35, .25, .2)); });
+  const bb = P(t, SE.s7.start - .1, .3); op(beam, bb * (1 - P(t, TIM.codex.drop - .35, .2)));
+  beam.style.transform = `translateY(${(1 - eob(bb)) * 60}px)`;
+  const tilt = eio(P(t, wt(SE.s7, 'tranche'), .8));
+  bdot.style.left = 330 + 250 * tilt + 'px'; bfill.style.width = 250 * tilt + 'px';
+
+  /* #1 Claude : badge + piège */
+  const ml = TIM.claude;
+  op(abouti, win(t, wt(SE.s9, 'abouti') - .1, SE.s10.start - .05, .25, .2));
+  abouti.style.transform = `scale(${lerp(1.3, 1, eob(P(t, wt(SE.s9, 'abouti') - .1, .35)))})`;
+  op(trapH, win(t, SE.s10.start - .05, ml.drop - .05, .2, .2));
+  TRAP.forEach((c, i) => { const a = i ? wt(SE.s10, 'heures') + .15 : wt(SE.s10, 'limite') - .1;
+    op(c, win(t, a, ml.drop - .05, .25, .2)); c.style.transform = `translateX(${(1 - eob(P(t, a, .4))) * -200}px)`; });
+
+  /* profils */
+  PF.forEach((p, i) => { const a = SE[p.s].start - .15, nxt = PF[i + 1] ? SE[PF[i + 1].s].start - .15 : 1e9;
+    const o = P(t, a, .3) * (1 - P(t, CTA.start - .15, .25));
+    op(p.d, o); p.d.style.transform = `translateY(${(1 - eob(P(t, a, .45))) * 120}px) scale(${t >= nxt ? .97 : 1})`;
+    p.d.style.filter = t >= nxt + .2 ? 'saturate(.6)' : 'none'; p.d.style.zIndex = 30;
+    p.d.querySelector('.why').style.opacity = P(t, wt(SE[p.s], T[p.k].n.split(' ').pop()) - .1, .3); });
+
+  /* CTA doré */
+  op(headCta, P(t, CTA.start, .3)); headCta.style.transform = `scale(${lerp(1.15, 1, eob(P(t, CTA.start, .45)))})`;
+  const g = P(t, CTA.start + .1, .45); op(gold, g); gold.style.zIndex = 40;
+  gold.style.transform = `translateY(${(1 - eob(g)) * 160}px) scale(${1 + .03 * Math.sin(t * 6) * g})`;
+  goldSh.style.left = (-200 + ((t - CTA.start) * 700) % 1300) + 'px';
+  subs(t);
+};
+window.__setTime(0);
+</script>
+</body></html>

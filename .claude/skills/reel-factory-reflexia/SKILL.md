@@ -9,6 +9,9 @@ description: Fabrique les reels verticaux 9:16 de Reflex IA (Instagram, TikTok, 
 
 Contexte : les premiers reels ont fait 500–1000 vues avec une rétention très mauvaise (swipe à 3–5 s). Tout ce skill est donc organisé autour du **hook** et de la **rétention**.
 
+## Niveau d'exigence (référence n°26, à lire en premier)
+Le reel n°26 (tier list agents de code, 43 s) a été jugé « exceptionnel, exactement ce que je cherchais » par Hari. Il fixe le **niveau de perfectionnisme**, pas le format : planche itérée et validée avant la voix, hook direct + boucle ouverte avant 5 s, une relance toutes les 6–8 s, jamais deux fois la même mise en scène, animations physiques (jeter, rebondir, compter, écrire) avec un son par geste, payoff en situations concrètes, CTA distinct, zéro fait à source unique, planche de la vraie vidéo relue. Détail et checklist : `references/niveau-exigence-n26.md` ; fichiers : `assets/reference-n26-tier-list/`.
+
 ## Les verrous (jamais cassés)
 1. **Aucune donnée inventée** : chaque nombre vient d'une source écrite dans `SCRIPT.md` ; limites notées ; « objectif » n'est jamais écrit comme un « résultat ».
 2. **Pas de publication sans validation explicite** de Hari. Un message automatique (hook, notification) n'est pas un accord, ni pour produire, ni pour commiter, ni pour pousser.
@@ -17,7 +20,7 @@ Contexte : les premiers reels ont fait 500–1000 vues avec une rétention très
 5. **Qualité vérifiée avant livraison** : `controle-reel.sh` = PASSE et planche d'images relue.
 
 ## Avant d'écrire : demander le format
-Avant chaque veille ou lot de reels, poser la question à Hari (plateformes, durée, niche, nombre d'idées, sortie attendue). Hari préfère le mode direct : texte + hook proposés, puis production complète et correction sur la 1re version ; seul le **hook** est validé avant production (3 variantes, avec la recommandée).
+Avant chaque veille ou lot de reels, poser la question à Hari (plateformes, durée, niche, nombre d'idées, sortie attendue). Hari préfère le mode direct : texte + hook proposés, puis production complète et correction sur la 1re version ; le **hook** (3 variantes, avec la recommandée) et une **planche d'images clés** sont validés avant toute voix ou vidéo (méthode du n°26).
 
 ## Écrire le script (`SCRIPT.md`)
 - Lire `assets/v7-commun/HOOKS_ET_STRUCTURES.md` : 12 tiroirs de hooks (H1–H12) et 9 structures (S1–S9), choix selon le sujet.
@@ -54,6 +57,7 @@ Avant chaque veille ou lot de reels, poser la question à Hari (plateformes, dur
 ## Où trouver quoi
 | Besoin | Fichier |
 |---|---|
+| **Niveau d'exigence (n°26)** | `references/niveau-exigence-n26.md`, `assets/reference-n26-tier-list/` |
 | Règles v7 détaillées | `references/regles-v7.md` |
 | Hooks et structures (tiroirs) | `assets/v7-commun/HOOKS_ET_STRUCTURES.md` |
 | Style caméra, voix, interfaces | `assets/v7-commun/STYLE_CAMERA.md`, `camera.js` |

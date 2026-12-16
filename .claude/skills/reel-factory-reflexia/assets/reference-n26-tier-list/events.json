@@ -1,0 +1,328 @@
+{
+ "total": 43.19,
+ "events": [
+  {
+   "type": "thump",
+   "t": 0.05,
+   "amp": 0.5
+  },
+  {
+   "type": "whoosh",
+   "t": 0.63,
+   "dur": 0.4
+  },
+  {
+   "type": "pop",
+   "t": 0.65
+  },
+  {
+   "type": "pop",
+   "t": 0.71
+  },
+  {
+   "type": "thump",
+   "t": 0.75,
+   "amp": 0.75,
+   "big": true
+  },
+  {
+   "type": "pop",
+   "t": 0.77
+  },
+  {
+   "type": "pop",
+   "t": 0.83
+  },
+  {
+   "type": "pop",
+   "t": 0.89
+  },
+  {
+   "type": "pop",
+   "t": 0.95
+  },
+  {
+   "type": "whoosh",
+   "t": 3.55,
+   "dur": 0.55,
+   "up": true
+  },
+  {
+   "type": "beep",
+   "t": 4.58,
+   "f": 660
+  },
+  {
+   "type": "whoosh",
+   "t": 5.32,
+   "dur": 0.45
+  },
+  {
+   "type": "thunk",
+   "t": 6.66,
+   "amp": 0.9
+  },
+  {
+   "type": "ticks",
+   "t": 7.44,
+   "n": 15,
+   "dur": 0.8
+  },
+  {
+   "type": "whoosh",
+   "t": 9.5,
+   "dur": 0.35,
+   "down": true
+  },
+  {
+   "type": "thump",
+   "t": 10.05,
+   "amp": 0.7,
+   "big": false
+  },
+  {
+   "type": "ticks",
+   "t": 10.12,
+   "n": 12,
+   "dur": 0.45
+  },
+  {
+   "type": "whoosh",
+   "t": 10.23,
+   "dur": 0.25
+  },
+  {
+   "type": "ding",
+   "t": 10.59,
+   "f": 1046
+  },
+  {
+   "type": "swipe",
+   "t": 13.4
+  },
+  {
+   "type": "thunk",
+   "t": 13.425,
+   "amp": 0.7
+  },
+  {
+   "type": "whoosh",
+   "t": 14.27,
+   "dur": 0.35,
+   "down": true
+  },
+  {
+   "type": "thump",
+   "t": 14.57,
+   "amp": 0.7,
+   "big": false
+  },
+  {
+   "type": "ticks",
+   "t": 14.64,
+   "n": 12,
+   "dur": 0.45
+  },
+  {
+   "type": "whoosh",
+   "t": 14.77,
+   "dur": 0.45
+  },
+  {
+   "type": "ding",
+   "t": 15.11,
+   "f": 1046
+  },
+  {
+   "type": "ticks",
+   "t": 15.75,
+   "n": 15,
+   "dur": 0.9
+  },
+  {
+   "type": "beep",
+   "t": 16.9,
+   "f": 440
+  },
+  {
+   "type": "whoosh",
+   "t": 18.89,
+   "dur": 0.35,
+   "down": true
+  },
+  {
+   "type": "thump",
+   "t": 19.44,
+   "amp": 0.7,
+   "big": false
+  },
+  {
+   "type": "ticks",
+   "t": 19.51,
+   "n": 12,
+   "dur": 0.45
+  },
+  {
+   "type": "whoosh",
+   "t": 19.64,
+   "dur": 0.45
+  },
+  {
+   "type": "thump",
+   "t": 19.94,
+   "amp": 0.8,
+   "big": true
+  },
+  {
+   "type": "ding",
+   "t": 19.98,
+   "f": 1046
+  },
+  {
+   "type": "riser",
+   "t": 22.77,
+   "dur": 0.8
+  },
+  {
+   "type": "whoosh",
+   "t": 24.77,
+   "dur": 0.35,
+   "down": true
+  },
+  {
+   "type": "whoosh",
+   "t": 25.07,
+   "dur": 0.35,
+   "down": true
+  },
+  {
+   "type": "thump",
+   "t": 25.32,
+   "amp": 0.7,
+   "big": false
+  },
+  {
+   "type": "ticks",
+   "t": 25.39,
+   "n": 12,
+   "dur": 0.45
+  },
+  {
+   "type": "thump",
+   "t": 25.62,
+   "amp": 0.7,
+   "big": false
+  },
+  {
+   "type": "riser",
+   "t": 25.62,
+   "dur": 1.7600000000000002
+  },
+  {
+   "type": "ticks",
+   "t": 25.69,
+   "n": 12,
+   "dur": 0.45
+  },
+  {
+   "type": "ding",
+   "t": 25.86,
+   "f": 1046
+  },
+  {
+   "type": "ding",
+   "t": 26.16,
+   "f": 1046
+  },
+  {
+   "type": "whoosh",
+   "t": 27.38,
+   "dur": 0.45
+  },
+  {
+   "type": "pop",
+   "t": 28.84
+  },
+  {
+   "type": "thunk",
+   "t": 30.369,
+   "amp": 0.7
+  },
+  {
+   "type": "thunk",
+   "t": 31.669,
+   "amp": 0.7
+  },
+  {
+   "type": "whoosh",
+   "t": 32.23,
+   "dur": 0.35,
+   "down": true
+  },
+  {
+   "type": "thump",
+   "t": 32.93,
+   "amp": 0.95,
+   "big": true
+  },
+  {
+   "type": "pop",
+   "t": 32.98
+  },
+  {
+   "type": "ticks",
+   "t": 33,
+   "n": 12,
+   "dur": 0.45
+  },
+  {
+   "type": "pop",
+   "t": 33.05
+  },
+  {
+   "type": "swipe",
+   "t": 33.08
+  },
+  {
+   "type": "pop",
+   "t": 33.12
+  },
+  {
+   "type": "pop",
+   "t": 33.19
+  },
+  {
+   "type": "pop",
+   "t": 33.26
+  },
+  {
+   "type": "ding",
+   "t": 33.47,
+   "f": 1318
+  },
+  {
+   "type": "swipe",
+   "t": 34.95
+  },
+  {
+   "type": "swipe",
+   "t": 37.31
+  },
+  {
+   "type": "whoosh",
+   "t": 40.41,
+   "dur": 0.4,
+   "up": true
+  },
+  {
+   "type": "thump",
+   "t": 40.76,
+   "amp": 0.6
+  },
+  {
+   "type": "ding",
+   "t": 40.91,
+   "f": 1568
+  }
+ ]
+}

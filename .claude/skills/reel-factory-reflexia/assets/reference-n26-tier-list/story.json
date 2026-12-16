@@ -1,0 +1,216 @@
+{
+ "_note": "Reel n°26 v4 (16/12/2026) : hook direct, logos en vrac puis rail, mise en scène différente à chaque rang, relances toutes les 6-10 s, profils développés, CTA doré. Faits : src/content/blog/compare_2026-10-02_agents-code-ia-autonomes-claude-code-codex-devin-2026.md.",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadachbia",
+ "asr_model": "gemini-3.5-flash",
+ "gap_sentence": 0.2,
+ "gap_scene": 0.4,
+ "lead": 0.1,
+ "tail": 0.3,
+ "une_prise": true,
+ "style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix, un rythme vif, du punch sur les mots forts et du suspense quand il y a des points de suspension : ",
+ "scenes": [
+  {
+   "id": "intro",
+   "min": 0.75,
+   "sentences": [],
+   "bg": "#F3F6FB",
+   "caption": false,
+   "after": 0
+  },
+  {
+   "id": "hook",
+   "sentences": [
+    {
+     "id": "s0",
+     "voice": "Meilleur agent de code IA ? Le classement.",
+     "cap": "Meilleur agent de code IA? Le classement."
+    }
+   ],
+   "bg": "#F3F6FB",
+   "caption": true,
+   "min": 0,
+   "after": 0.1
+  },
+  {
+   "id": "plan",
+   "sentences": [
+    {
+     "id": "s1",
+     "voice": "Et le premier cache un piège.",
+     "cap": "Et le 1er cache un piège."
+    }
+   ],
+   "bg": "#F3F6FB",
+   "caption": true,
+   "min": 0,
+   "after": 0.1
+  },
+  {
+   "id": "devin",
+   "sentences": [
+    {
+     "id": "s2",
+     "voice": "Sixième : Devin.",
+     "cap": "6e: Devin.",
+     "keep_tail": true
+    },
+    {
+     "id": "s3",
+     "voice": "À peine quinze pour cent de tâches complexes réussies.",
+     "cap": "À peine 15 % de tâches complexes réussies."
+    }
+   ],
+   "bg": "#F3F6FB",
+   "caption": true,
+   "min": 0,
+   "after": 0.9
+  },
+  {
+   "id": "copilot",
+   "sentences": [
+    {
+     "id": "s4",
+     "voice": "Cinquième : Copilot. Dix dollars… mais au jeton.",
+     "cap": "5e: Copilot. 10 $… mais au jeton.",
+     "anchors": {
+      "10": 2.18,
+      "mais": 3.05
+     }
+    }
+   ],
+   "bg": "#F3F6FB",
+   "caption": true,
+   "min": 0,
+   "after": 0.6
+  },
+  {
+   "id": "jules",
+   "sentences": [
+    {
+     "id": "s5",
+     "voice": "Quatrième : Jules. Gratuit… mais trois tâches à la fois.",
+     "cap": "4e: Jules. Gratuit… mais 3 tâches à la fois."
+    }
+   ],
+   "bg": "#F3F6FB",
+   "caption": true,
+   "min": 0,
+   "after": 0.9
+  },
+  {
+   "id": "duel",
+   "sentences": [
+    {
+     "id": "s6",
+     "voice": "Égalité : OpenHands contre Codex.",
+     "cap": "Égalité: OpenHands contre Codex."
+    },
+    {
+     "id": "s7",
+     "voice": "La fiabilité tranche : Codex deuxième.",
+     "cap": "La fiabilité tranche: Codex 2e."
+    }
+   ],
+   "bg": "#F3F6FB",
+   "caption": true,
+   "min": 0,
+   "after": 1.1
+  },
+  {
+   "id": "suspense",
+   "sentences": [
+    {
+     "id": "s8",
+     "voice": "Et le premier…",
+     "cap": "Et le premier…"
+    }
+   ],
+   "bg": "#F3F6FB",
+   "caption": true,
+   "min": 0,
+   "after": 0.7
+  },
+  {
+   "id": "claude",
+   "sentences": [
+    {
+     "id": "s9",
+     "voice": "Claude Code. Le plus abouti.",
+     "cap": "Claude Code. Le plus abouti."
+    },
+    {
+     "id": "s10",
+     "voice": "Le piège : une limite toutes les cinq heures.",
+     "cap": "Le piège: une limite toutes les 5 heures.",
+     "anchors": {
+      "piège:": 0.2,
+      "une": 0.68,
+      "toutes": 1.53
+     }
+    }
+   ],
+   "bg": "#F3F6FB",
+   "caption": true,
+   "min": 0,
+   "after": 1.1
+  },
+  {
+   "id": "profils",
+   "sentences": [
+    {
+     "id": "s11",
+     "voice": "Tu débutes sans budget ? Jules.",
+     "cap": "Tu débutes sans budget? Jules.",
+     "keep_tail": true
+    },
+    {
+     "id": "s12",
+     "voice": "Ton code doit rester chez toi ? OpenHands.",
+     "cap": "Ton code doit rester chez toi? OpenHands.",
+     "keep_tail": true
+    },
+    {
+     "id": "s13",
+     "voice": "Tu codes seul et tu veux le meilleur ? Claude Code.",
+     "cap": "Tu codes seul et tu veux le meilleur? Claude Code.",
+     "keep_tail": true
+    }
+   ],
+   "bg": "#F3F6FB",
+   "caption": true,
+   "min": 0,
+   "after": 0.1
+  },
+  {
+   "id": "cta",
+   "sentences": [
+    {
+     "id": "s14",
+     "voice": "Enregistre le classement avant de payer.",
+     "cap": "Enregistre le classement avant de payer."
+    }
+   ],
+   "bg": "#F3F6FB",
+   "caption": true,
+   "min": 0,
+   "after": 0.7
+  }
+ ],
+ "force_end": {
+  "s0": 2.3,
+  "s1": 4.34,
+  "s2": 6.32,
+  "s3": 8.87,
+  "s4": 13.22,
+  "s5": 17.82,
+  "s6": 20.75,
+  "s7": 23.56,
+  "s8": 24.99,
+  "s9": 27.83,
+  "s10": 30.76,
+  "s11": 33.3,
+  "s12": 36.16,
+  "s13": 39.39
+ }
+}
