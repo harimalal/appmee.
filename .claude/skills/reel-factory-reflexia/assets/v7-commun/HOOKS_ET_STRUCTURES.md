@@ -1,7 +1,7 @@
 # Hooks et structures de reel (v1, 14/12/2026)
 
 > **Niveau d'exigence de référence : `NIVEAU_EXIGENCE_N26.md`** (reel n°26, validé « exceptionnel » par Hari le 16/12/2026) : à relire avant chaque script.
-> **Procédure obligatoire avant toute image ou vidéo : `PROTOCOLE_EXPERTS.md`** (expert-hook → choix de Hari → expert-script → expert-structure → planche → validation). Hooks à 3 couches H16–H29 : section 7.
+> **Procédure obligatoire avant toute image ou vidéo : `PROTOCOLE_EXPERTS.md`** (expert-hook → choix de Hari → expert-script → expert-structure → planche → validation). Hooks à 3 couches H16–H29 : section 7. Hooks mesurés H30–H59 : section 8. Skill : `.claude/skills/hook-patterns/`.
 
 Raison : les premiers reels postés font 500–1000 vues mais la rétention est très mauvaise (swipe à 3–5 s). Le hook et les 3 premières secondes sont à refaire. Ce fichier est lu AVANT d'écrire tout SCRIPT.md. Nouveaux reels uniquement (décision de Hari, 14/12).
 
@@ -21,6 +21,9 @@ Raison : les premiers reels postés font 500–1000 vues mais la rétention est 
 5. Le payoff arrive avant 60 % de la durée ; la fin est le meilleur moment, puis le CTA court.
 6. Chaque SCRIPT.md contient : 3 variantes de hook (prises dans les tiroirs), la structure choisie, un minutage. Hari valide le hook.
 7. Test : à chaque reel, relire la planche 0–3 s : texte-hook visible à 0,0 s, mouvement, question posée.
+8. **« Tu » avant « je » (16/12)** : la 1re phrase met le spectateur aux commandes (tu, ton, ta, tes, votre) ou ne commence pas par « je / j'ai ». Exception : une preuve chiffrée portée par « j'ai » (ex. « J'ai classé 6 agents »), à justifier dans HOOKS.md. Base : corrélation (≈ +56 % de vues relatives, 14 424 vidéos), pas une rétention mesurée ; à combiner avec une boucle de curiosité. Voir 8.1.
+9. **Chiffre exact dans la promesse (16/12)** : jamais « plein de », « beaucoup de ». Chaque chiffre est sourcé dans SCRIPT.md ; un chiffre d'« étude » non retrouvé est interdit.
+10. **Boucle finale (16/12)** : la dernière phrase ou image renvoie à la 1re (rejeu). L'ouverture et la fermeture se répondent en miroir.
 
 ## 3. Tiroirs de hooks (formats courants, à adapter ; sources = guides marketing, chiffres non vérifiés, aucun chiffre repris)
 | N° | Format | Modèle de phrase | Visuel d'ouverture |
@@ -250,3 +253,98 @@ Publier, puis comparer.
 - Fanpage Karma, *Instagram Reels algorithm 2025* : https://www.fanpagekarma.com/insights/instagram-reels-algorithm/
 - Instagram Creators, *Helping creators of all sizes break through* : https://creators.instagram.com/blog/helping-creators-of-all-sizes-break-through
 - Recherche de la source des « 7,4 % » et des « 150 000 vidéos » : aucune trouvée.
+
+## 8. Hooks mesurés (30, 16/12) : H30–H59
+
+Source : 2e document collé par Hari le 16/12 (30 hooks classés par mécanique). Numérotation : hook n° du document + 29, donc H30 à H59. Les fiches ne dupliquent pas H1–H29 : le **renvoi** dit ce qui recoupe, et ce que la fiche apporte en plus. Format : modèle FR · texte écran · visuel · son · déclinaison Reflex IA (faits sourcés entre parenthèses, sinon `[à sourcer]`).
+
+### 8.1 Ce que valent les « études » du document (vérification du 16/12)
+
+| Affirmation du document | Statut | Ce qu'on a retrouvé |
+|---|---|---|
+| 46 605 hooks TikTok analysés | **partiellement vérifié** | L'étude existe : Shruti Mishra, *The Science of the First Three Seconds* (≈ 1 950 comptes de marques, fin 2019 → début 2025). Lue seulement en fragments. |
+| Curiosity gap et urgence battent l'adresse directe et l'instruction dans la plupart des catégories | rapporté par un blog (Klap) | Va **contre** une lecture trop forte de « tu bat je » : la curiosité compte autant que le « tu ». |
+| Hooks émotionnels ≈ 3,2 % des posts, plus de commentaires et de partages | rapporté par un blog | Non vérifié sur le papier. |
+| « Tu/votre » retient presque 2× plus que « je » | **non vérifié, non retrouvé** | Le plus proche : The Content Labs, 14 424 vidéos TikTok + Instagram : « you » = 9,62× les vues habituelles du compte, « I » = 6,18× (≈ +56 %). C'est du **corrélationnel sur les vues**, pas de la rétention. OverseerOS (4 784 hooks YouTube) : 32,5 % des hooks en 2e personne, **ne mesure pas la rétention**. |
+| Les hooks en « je » perdent 40 % avant 2 s | **non retrouvé** | Ne jamais citer. |
+| 63 % des vidéos TikTok les plus performantes accrochent en 3 s (Kantar / TikTok for Business, 3 500 vidéos) | **non vérifié, source de seconde main** | Répété par des blogs avec des formulations différentes (hook, clics, message clé), périmètre = publicités. Kantar jamais retrouvé. |
+| Zeigarnik testé sur 640 répondants dans un flux TikTok | **non retrouvé** | L'effet vient de Zeigarnik (1927) ; sa réplicabilité est discutée (méta-analyse à effet faible rapportée par un blog). La boucle ouverte reste une bonne pratique d'écriture, pas un fait démontré pour nos reels. |
+| 50 000 vidéos, 34 635 clips, 263 vidéos (juillet 2026) | **non retrouvé** | Ne rien citer. |
+| « Chute de plus de 30 % dans les 3 premières secondes = hook raté » | **seuil du document, non vérifié** | Les repères de *hook rate* trouvés divergent (moyennes de 30 à 34 %, < 20 % jugé mauvais). On l'utilise comme **seuil d'alerte interne** (à comparer à nos propres courbes), jamais comme un fait. |
+
+Conséquence : aucune de ces valeurs n'entre dans un reel ou une légende. Elles servent d'**hypothèses à tester** avec la règle des 3 ouvertures rivales.
+
+### 8.2 Les 3 principes du document = règles dures (voir section 2, points 8 à 10)
+1. **« Tu » avant « je »** dans la 1re phrase, sauf exception justifiée. À combiner avec une boucle de curiosité (l'étude Mishra rapportée pèse pour la curiosité).
+2. **Chiffre exact** dans la promesse (jamais « plein de », « beaucoup »). Un chiffre non sourcé est interdit.
+3. **Boucle finale** : la dernière phrase ou image renvoie à la première (rejeu). Ouverture et fermeture en miroir.
+
+### 8.3 Boucles narratives (H30–H39)
+
+**H30 Phrase coupée en plein milieu** (≈ H8/H19 ; apport = la coupe). « Le n°1 des agents de code a un… » [cut]. Écran : « … ». Visuel : la phrase s'arrête sur le logo, cut franc sur la case 1 qui pulse. Son : coupe sèche + 0,2 s de silence. Reflex IA : « Le n°1 a un… » → limite de 5 h + plafond hebdomadaire de Claude Code (article `compare_2026-10-02_agents-code-ia…`).
+
+**H31 Question sans réponse immédiate** (= H1/H19). « Pourquoi 285 de tes pages ne sont pas sur Google ? » Écran : « 285 pages invisibles ». Visuel : rapport GSC avec le chiffre qui grossit. Son : tic. Reflex IA : 285 pages non indexées (rapport GSC du 10/11, `PLAYBOOK/2026-11-seo-indexation-gsc/PLAYBOOK.md`). Ne pas écrire de total d'articles : le « 132 » du playbook était un `dist/` périmé.
+
+**H32 « Ce n'est pas X, c'est Y »** (≈ H3/H13 ; apport = formule symétrique). « Ce n'est pas ton prompt. C'est ta méthode. » Écran : « Pas le prompt » barré → « La méthode ». Visuel : mot barré qui tombe. Son : tampon. Reflex IA : un carrousel IA raté vient de l'absence de méthode, pas du prompt (4 essais, 55 % des crédits perdus sur le 1er carrousel, `ETUDE_MODELES_IMAGE.md` §4 ; vrai pour le 1er carrousel seulement).
+
+**H33 Histoire commencée au milieu** (= H23). « Mon 4e essai de carrousel venait de partir à la poubelle. » Écran : « Essai n°4 ». Visuel : slide ratée plein écran. Son : whoosh. Reflex IA : 4 essais, 55 % des crédits en essais (1er carrousel).
+
+**H34 Cliffhanger de résultat partiel** (≈ H8). « 6 agents de code. Un seul est gratuit. Un seul finit premier. » Écran : « 6 → 1 gratuit · 1 premier ». Visuel : 6 logos, Jules puis Claude Code s'allument. Son : 2 dings. Reflex IA : Jules = « le seul avec un vrai plan gratuit : 15 tâches par jour » ; Claude Code 16/20 = n°1 (article `compare_2026-10-02_agents-code-ia…`, Top 3).
+
+**H35 Boucle visuelle (loop hook)** (= « Fin en boucle », section 4 ; apport = règle dure). La dernière image est la 1re (case 1 vide qui pulse ↔ Claude Code qui s'y pose). Écran de fin = écran de début. Son : le même premier son. Reflex IA : n°26, la case 1 vide ouvre ET ferme.
+
+**H36 « Tu ne devineras jamais », version info choquante** (≈ H8). « J'ai ouvert le rapport. 285 pages hors de Google. » Écran : « 285 ». Visuel : capture réelle du rapport. Son : impact. Reflex IA : rapport GSC du 10/11. Le choc vient du fait, pas de la formule.
+
+**H37 Révélation retardée par un obstacle** (nouveau ; double boucle). « Je te montre le résultat. Mais d'abord, l'erreur qui a failli tout gâcher. » Écran : « Résultat… après l'erreur ». Visuel : résultat flouté + bandeau erreur. Son : montée. Reflex IA : carrousel fini (≈ 0,051 € la slide, `SKILL_CAROUSEL_FACTORY_V3.md`) ; erreur = 55 % de crédits perdus sur le 1er.
+
+**H38 Récit à trois actes compressé** (≈ S3). « J'ai lancé. Ça a échoué. Voici pourquoi. » Écran : « Lancé · Raté · Pourquoi ». Visuel : 3 vignettes qui se remplissent. Son : 3 tics. Reflex IA : premiers reels à 500–1 000 vues et rétention mauvaise → refonte hook (n°25).
+
+**H39 « La partie que personne ne montre »** (≈ H9). « Tout le monde montre le carrousel fini. Personne ne montre les 4 essais d'avant. » Écran : « Les 4 essais ». Visuel : les 4 slides ratées en éventail puis la bonne. Son : froissement de papier. Reflex IA : 4 essais (1er carrousel).
+
+### 8.4 « Tu » aux commandes (H40–H46)
+
+**H40 Diagnostic direct** (= H13). « Ta rétention chute parce que ta 1re phrase est molle. » Écran : « Ta 1re phrase ». Visuel : courbe de rétention qui s'effondre à 3 s. Son : glissando descendant. Reflex IA : nos premiers reels, 500–1 000 vues, swipe à 3–5 s (captures de Hari du 14/12).
+
+**H41 « Si tu es dans ce cas… »** (= H4/H20). « Si tu vends en ligne et que ton site n'est pas indexé, regarde ça. » Écran : pastille « Si ton site n'est pas indexé ». Visuel : pastille + rapport. Son : pop. Reflex IA : 285 pages non indexées (GSC 10/11).
+
+**H42 Miroir de comportement** (nouveau court). « Tu paies encore ton agent de code au hasard ? » Écran : « Au hasard ? ». Visuel : ticket de caisse qui s'allonge. Son : imprimante. Reflex IA : facturation à l'ACU (Devin), au jeton (Copilot, Codex) ; imprévisibilité du prix.
+
+**H43 Interdiction bienveillante** (≈ H3/H17). « Arrête de demander "fais-moi un carrousel". » Écran : « Arrête » + phrase barrée. Visuel : prompt tapé puis barré. Son : buzzer doux. Reflex IA : l'essai générique échoue (4 essais, 1er carrousel).
+
+**H44 « Personne ne te dit ça »** (≈ H15, déjà H20). « Personne ne te dit que le n°1 des agents de code te coupe au bout de 5 heures. » Écran : « 5 h ». Visuel : jauge qui se vide. Son : tic puis stop. Reflex IA : limite de fenêtre 5 h + plafond hebdomadaire (article agents de code).
+
+**H45 Toi vs eux** (nouveau). « Eux paient 500 $. Toi, tu peux commencer gratuit. » Écran : « 500 $ vs 0 $ ». Visuel : écran scindé Devin | Jules. Son : whoosh. Reflex IA : Devin Team 500 $/mois (12/20), Jules gratuit 15 tâches/jour (14/20). Dire « offre Team » si on précise.
+
+**H46 Question de reconnaissance chiffrée** (≈ H12). « Tu as déjà posté un reel et vu 600 vues ? » Écran : « 600 vues ». Visuel : compteur de vues bloqué. Son : tic qui s'arrête. Reflex IA : nos reels à 500–1 000 vues. **Le chiffre exact doit correspondre au reel réel** `[à sourcer par reel]`.
+
+### 8.5 Pattern interrupt (H47–H51)
+
+**H47 Objet hors contexte puis snap** (≈ H17/H25). Un objet sans rapport (marque-page doré, ticket de caisse) dans la 1re image, puis snap sur le sujet. Écran : 3 mots. Son : pop. Reflex IA : ticket de caisse pour la facture à l'ACU.
+
+**H48 « Stop. » sec** (nouveau). Un mot, image immobile 0,4 s, puis le sujet. Écran : « STOP ». Son : silence net puis impact. Reflex IA : « Stop. Tu paies cet agent trop cher. » (article agents de code, à nuancer par outil).
+
+**H49 Geste inversé** (≈ H17). Faire le geste à l'envers (écrire le prompt de la fin vers le début) puis le bon. Écran : « À l'envers ». Son : rewind. Reflex IA : montrer le résultat avant la commande (S3/S4).
+
+**H50 Changement de cadre brutal** (≈ H17 ; apport = règle : large → gros plan en < 1 s). Plan large du classement → gros plan sur la case 1. Son : whoosh court. Reflex IA : n°26, tableau complet → zoom sur la ligne 1.
+
+**H51 Son coupé net** (nouveau). Un son (nappe, musique) qui s'arrête à la 1re seconde, voix sans fond. Écran : 3–4 mots. Reflex IA : tout reel (interdit : musique de tendance sans licence).
+
+### 8.6 Chiffre et spécificité (H52–H56)
+
+**H52 Chiffre exact dans la promesse** (= H18/H6 ; apport = règle dure). « 4 essais. 1 seul a marché. » Écran : « 4 → 1 ». Visuel : 4 slides, 3 grisées. Son : 3 tics + ding. Reflex IA : 4 essais sur le 1er carrousel.
+
+**H53 Price reveal** (nouveau). « Une slide complète pour ≈ 0,05 €. » Écran : « ≈ 0,05 € / slide ». Visuel : slide finie + étiquette prix. Son : caisse enregistreuse. Reflex IA : 255,84 crédits ≈ 0,051 € la slide (`SKILL_CAROUSEL_FACTORY_V3.md`, `ETUDE_MODELES_IMAGE.md`). « Moins d'un euro » **seulement avec « en moyenne »** (0,82 € ; 2 carrousels sur 6 dépassent 1 €).
+
+**H54 Compte à rebours** (nouveau). « Dans 3 secondes, tu vois pourquoi ton hook échoue. » Écran : « 3… 2… 1 ». Visuel : compteur géant. Son : tic. Reflex IA : n°25 « pourquoi tes reels sont swipés en 3 s ».
+
+**H55 Statistique choc** (≈ H18). « À peine 15 % : c'est ce que réussit l'agent le plus cher sur les tâches complexes. » Écran : « ≈ 15 % ». Visuel : jauge qui s'arrête. Son : tic + stop. Reflex IA : Devin ≈ 14–15 % de tâches complexes réussies (article agents de code). Dire « environ ».
+
+**H56 « 1 sur X »** (nouveau). « 1 agent de code sur 6 vaut son prix. » Écran : « 1 sur 6 ». Visuel : 6 logos, 1 reste. Son : 5 tics + ding. Reflex IA : classement n°26, 6 agents testés ; « vaut son prix » = jugement éditorial, à nuancer.
+
+### 8.7 Curiosité et contraste (H57–H59)
+
+**H57 Avant / après sans l'après** (≈ H7). « Avant : 4 essais par carrousel. Maintenant : 1. La différence tient en un fichier. » Écran : « 4 → ? ». Visuel : le « ? » pulse. Son : suspense. Reflex IA : 4 essais → méthode de `SKILL_CAROUSEL_FACTORY_V3.md` `[« 1 essai » à sourcer]`.
+
+**H58 Question interdite** (nouveau ; guillemets). « Pourquoi ton carrousel rate alors que tu fais tout "bien" ? » Écran : « Tout "bien" ». Visuel : checklist cochée + slide ratée. Son : tic-tic puis buzzer. Reflex IA : essais sans méthode (1er carrousel).
+
+**H59 Urgence adossée à une donnée** (≈ H5). « Chaque mois sans index, ce sont 285 pages que Google ne voit pas. » Écran : « 285 pages ». Visuel : pages qui s'éteignent. Son : tic. Reflex IA : GSC 10/11. **Ne jamais écrire de pourcentage de perte non sourcé** (le « 40 % » du document est inventé tant qu'il n'est pas retrouvé).

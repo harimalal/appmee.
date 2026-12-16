@@ -38,7 +38,7 @@ Tu transformes le SCRIPT.md validé en une liste de plans que l'on peut dessiner
    - ombres neutres, pas d'ombre de texte colorée ;
    - pas de REFLEX·IA hors couverture ;
    - rien dans la moitié basse qui gêne les sous-titres.
-7. **Fin** : profils, puis CTA visuellement distinct, puis boucle possible vers l'ouverture.
+7. **Fin** : profils, puis CTA visuellement distinct, puis **boucle finale obligatoire** : la dernière image reprend l'image d'ouverture (même cadre, même élément, même premier son). L'ouverture et la fermeture sont conçues **en miroir** dès le tableau des plans (colonne « Miroir » : plan n°1 ↔ dernier plan).
 
 ## Livrable
 `PLANS.md` :

@@ -2,13 +2,13 @@
 
 Décision de Hari (16/12) : avant de générer **quoi que ce soit**, image, voix, vidéo, reel ou carrousel, on fait une recherche de hook avec un style, puis on fait passer le sujet par trois experts. Les experts sont des agents Claude Code du dépôt : `.claude/agents/expert-hook.md`, `expert-script.md`, `expert-structure.md`.
 
-Référence du niveau attendu : `NIVEAU_EXIGENCE_N26.md`. Formules : `HOOKS_ET_STRUCTURES.md`, sections 3 et 7 (H1–H29, S1–S12).
+Référence du niveau attendu : `NIVEAU_EXIGENCE_N26.md`. Formules : `HOOKS_ET_STRUCTURES.md`, sections 3, 7 et 8 (H1–H59, S1–S12). **Étape 1 = skill `hook-patterns`** : règles dures « tu avant je », chiffre exact, boucle finale (renvoi dernière phrase ↔ 1re).
 
 ## Les 6 étapes (aucune ne se saute)
 
 | # | Étape | Qui | Livrable | Porte |
 |---|---|---|---|---|
-| 1 | Recherche de hook + style | agent `expert-hook` | `HOOKS.md` : leviers, patrons de style, 10 hooks à 3 couches notés /10, top 3 | — |
+| 1 | Recherche de hook + style | skill `hook-patterns` (`.claude/skills/hook-patterns/`) + agent `expert-hook` | `HOOKS.md` : leviers, patrons de style, 10 hooks à 3 couches notés /10, top 3 | — |
 | 2 | Choix de l'ouverture | **Hari** | 1 des 3 ouvertures rivales, ou une demande de reprise | **validation Hari** |
 | 3 | Script minuté | agent `expert-script` | `SCRIPT.md` : texte dit et écrit, relances toutes les 6–8 s, sources, durée | — |
 | 4 | Structure et plans | agent `expert-structure` | `PLANS.md` : structure, charte, tableau des plans, liste des vignettes | — |
@@ -91,3 +91,37 @@ Exemple seulement ; rien n'a été généré. Sources : `src/content/blog/compar
 - **C (cadre visuel)** : n°3 « Le gratuit bat celui à 500 dollars. » Le visuel est un duel Jules contre Devin, au lieu des logos en vrac.
 
 **Recommandé pour le prochain test** : B, puisque A est déjà en ligne. On compare le *skip rate* à 3 s dans les Insights.
+
+---
+
+## Annexe 2 : démonstration du skill `hook-patterns` sur le reel n°26 (16/12)
+
+Exemple seulement ; rien n'a été généré. Même sources que l'annexe 1 (`src/content/blog/compare_2026-10-02_agents-code-ia-autonomes-claude-code-codex-devin-2026.md`). Base de comparaison : la v6 en ligne, « Classement : l'agent de code à 500 $ finit dernier. » (3,25 s, phrase à la 3e personne, pas de « tu »).
+
+**Leviers** : Devin Team 500 $/mois (12/20, dernier) · Jules gratuit, 15 tâches par jour, 14/20 · Claude Code 16/20, limite de 5 h + plafond hebdomadaire · Devin ≈ 14–15 % de tâches complexes réussies · Copilot 10 $, au jeton depuis juin 2026 · Codex inclus dans ChatGPT Plus (20 $) · facture à l'ACU (Devin) et au jeton (Copilot, Codex) = prix difficile à prévoir.
+
+**Règles appliquées** : au moins 5 hooks « tu » sur 10 (ici 7) ; chiffre exact ; 6 familles ; boucle finale prévue pour le top 3 ; aucun chiffre d'étude non vérifié.
+
+| n° | Famille | Formule | Verbal (durée estimée à 2,6 mots/s) | Texte écran | Visuel d'ouverture | Son | « Tu » | Note /10 |
+|---|---|---|---|---|---|---|---|---|
+| 1 | tu aux commandes | H42 miroir | « Tu paies ton agent de code au hasard ? » (≈ 2,7 s) | « Au hasard ? » | ticket de caisse qui s'allonge, les 6 logos en vrac derrière | imprimante | oui | 8 (pas de chiffre) |
+| 2 | chiffre + tu vs eux | H45 + H52 | « Eux paient 500 $. Toi, gratuit. » (≈ 2,0 s) | « 500 $ vs 0 $ » | écran scindé Devin \| Jules | whoosh + tic | oui | 9 (« 500 $ » = offre Team à signaler ; « gratuit » = plan de Jules, 15 tâches par jour) |
+| 3 | interruption + tu | H48 « Stop. » | « Stop. Ne paie pas ton agent de code avant ça. » (≈ 3,5 s : trop long) → « Stop. Ne paie rien avant ça. » (≈ 2,0 s) | « STOP » | image immobile 0,4 s puis les 6 logos | silence + impact | oui | 8 |
+| 4 | tu aux commandes | H44 | « Le n°1 te limite toutes les 5 heures. » (≈ 2,7 s) | « 5 h » | jauge qui se vide | tic puis stop | oui (te) | 7 (spoile le n°1 sans le nommer ; à reformuler) |
+| 5 | tu aux commandes | H43 | « Ne choisis pas ton agent de code au prix. » (≈ 2,7 s) | « Pas au prix » | « prix » barré | buzzer doux | oui | 7 (la phrase doit être tenue par le classement : Devin 500 $ dernier, mais Claude Code payant premier) |
+| 6 | interruption | H47 objet hors contexte | (voix après 1 s) « Ce ticket coûte jusqu'à 500 $. » | « 500 $ » | un ticket de caisse géant dans la 1re image | imprimante | non | 6 |
+| 7 | chiffre | H55 | « Environ 15 % : le score de l'agent le plus cher. » (≈ 3,0 s) | « ≈ 15 % » | jauge qui s'arrête | tic + stop | non | 8 (« environ » obligatoire : source 14–15 %, tâches complexes) |
+| 8 | boucle | H30 phrase coupée | « Le n°1 des agents de code a un… » (≈ 2,3 s) | « … » | cut sur la case 1 vide qui pulse | coupe sèche | non | 8 |
+| 9 | curiosité | H34 | « 6 agents. Un seul est gratuit. Un seul finit premier. » (≈ 3,5 s : trop long) | « 6 → 1 \| 1 » | 6 logos, 2 s'allument | 2 dings | non | 6 |
+| 10 | curiosité / contraste | H58 | « Tu crois que le plus cher est le meilleur ? » (≈ 2,7 s) | « Le plus cher = le meilleur ? » | Devin en haut, qui descend | glissando | oui | 7 (tension OK, réponse du classement à tenir) |
+
+**Top 3, ouvertures rivales** (on compare chacune à la v6 en ligne ; une variable change à la fois par rapport à celle d'avant) :
+- **A (ligne dite, tu vs eux, H45)** : « Eux paient 500 $. Toi, gratuit. » Visuel : écran scindé Devin | Jules. Même corps et même chiffre que la v6, mais la 1re phrase passe à la 2e personne : c'est le test le plus propre de « tu vs il ».
+  - **Boucle finale** : dernière phrase « Toi, tu peux commencer gratuit… ou choisir ton profil. » → dernière image = l'écran scindé 500 $ | 0 $ avec le tableau complet derrière (miroir de la 1re image, même premier son).
+- **B (cadre visuel, H42 miroir)** : « Tu paies ton agent de code au hasard ? » Visuel : ticket de caisse qui s'allonge, les 6 logos derrière. Ligne différente de A.
+  - **Boucle finale** : dernière phrase « Ne paie plus au hasard. Enregistre ce classement. » → dernière image = le ticket qui se déchire, remplacé par la case 1.
+- **C (interruption, H48 « Stop. »)** : « Stop. Ne paie rien avant ça. » Visuel : image immobile 0,4 s puis les 6 logos en vrac.
+  - **Boucle finale** : dernière phrase « Maintenant, tu peux payer. » → dernière image = « STOP » barré, retourné en « GO » (écran ≠ jaune ; charte C).
+
+**Recommandé pour le test** : **A**. Seule la personne grammaticale change par rapport à la v6, et le chiffre est identique ; si la rétention à 3 s monte, c'est le « tu » (hypothèse non démontrée dans nos propres courbes, voir `.claude/skills/hook-patterns/references/etudes-et-sources.md`).
+**Question à Hari** : laquelle des 3 ouvertures ?

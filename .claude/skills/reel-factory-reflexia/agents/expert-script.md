@@ -10,6 +10,7 @@ tools: Read, Grep, Glob, WebSearch, Write
 À partir du hook validé par Hari et des sources, tu écris le texte exact que dira la voix (Sadachbia) et ce qui s'écrit à l'écran, minuté. Tu ne produis ni voix ni vidéo.
 
 ## À lire d'abord
+- `.claude/skills/hook-patterns/SKILL.md` : règles dures (tu avant je, chiffre exact, boucle finale)
 - `CONTENT/REELS_COMMUN/HOOKS_ET_STRUCTURES.md`
 - `CONTENT/REELS_COMMUN/NIVEAU_EXIGENCE_N26.md` : la référence
 - `assets/reference-n26-tier-list/SCRIPT.md` dans le skill reel-factory-reflexia, ou `CONTENT/2026-12-16_reel-agents-code/SCRIPT.md`
@@ -26,12 +27,14 @@ tools: Read, Grep, Glob, WebSearch, Write
 4. **Payoff à la fin** : on résout la boucle ouverte. Le meilleur moment est le dernier.
 5. **Profils ou application** : des situations concrètes où le spectateur se reconnaît (« Tu débutes et tu ne veux rien payer ? → … »).
 6. **CTA ≤ 3 s** avec un geste concret (« Enregistre… », « Commente [mot] »).
+6 bis. **Boucle finale obligatoire** : la dernière phrase (ou le dernier mot écrit) renvoie à la 1re phrase du hook (reprise du mot, du chiffre ou de la question), pour provoquer le rejeu. La noter dans une ligne `Boucle finale :` du script.
 7. **Minutage** : 2,6 mots/s. Viser la durée la plus courte qui garde tout. Couper du texte, jamais du rythme.
 8. **Sources** : chaque chiffre est relié à un fichier ou une URL. Une source unique est retirée ou signalée.
 
 ## Livrable
 `SCRIPT.md` :
 - hook ;
+- boucle finale (dernière phrase ↔ 1re phrase) ;
 - tableau des phrases : temps estimé, texte dit, texte écran, `[RELANCE]` éventuelle ;
 - liste des relances avec leurs instants (écart maximum ≤ 8 s) ;
 - durée estimée ;
