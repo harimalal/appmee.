@@ -4,7 +4,7 @@ Décision de Hari (16/12) : avant de générer **quoi que ce soit**, image, voix
 
 Référence du niveau attendu : `NIVEAU_EXIGENCE_N26.md`. Formules : `HOOKS_ET_STRUCTURES.md`, sections 3, 7 et 8 (H1–H59, S1–S12). **Étape 1 = skill `hook-patterns`** : règles dures « tu avant je », chiffre exact, boucle finale (renvoi dernière phrase ↔ 1re).
 
-## Les 6 étapes (aucune ne se saute)
+## Les 7 étapes (aucune ne se saute)
 
 | # | Étape | Qui | Livrable | Porte |
 |---|---|---|---|---|
@@ -13,7 +13,10 @@ Référence du niveau attendu : `NIVEAU_EXIGENCE_N26.md`. Formules : `HOOKS_ET_S
 | 3 | Script minuté | agent `expert-script` | `SCRIPT.md` : texte dit et écrit, relances toutes les 6–8 s, sources, durée | — |
 | 4 | Structure et plans | agent `expert-structure` | `PLANS.md` : structure, charte, tableau des plans, liste des vignettes | — |
 | 5 | Planche | production | `planche-N.png` (images fixes), relue par nous | **validation Hari** |
-| 6 | Voix, rendu, contrôle | production | mp4 + couverture, `controle-reel.sh` = PASSE, planche tirée de la vidéo relue | livraison |
+| 6 | Voix, rendu, contrôle | production | mp4 + couverture, `controle-reel.sh` = PASSE, planche tirée de la vidéo relue | — |
+| 7 | Simulation 100 viewers + comparaison au n°28 | production | `CONTENT/REELS_COMMUN/simulation-viewers/simuler-reel.sh <mp4> [nom]` : coût affiché, cache par vidéo, `RAPPORT.md` (verdict vs n°28, 3 plus grosses chutes). **Seuil : si durée regardée OU enregistrements < n°28 − 15 pts → corriger UNE fois le passage de plus grosse chute**, re-rendre, re-contrôler, re-simuler | livraison |
+
+La simulation (étape 7) n'est pas un vrai public : elle sert à comparer et à trouver les moments faibles ; les vraies stats Instagram vont dans `CONTENT/REELS_VEILLE/simulations/calibration.csv`.
 
 Pour un carrousel, les étapes 1 à 4 sont identiques : le hook est la slide 1, le « script » est le texte des slides, les « plans » sont les slides. L'étape 5 est la maquette des slides, avant toute génération d'image.
 

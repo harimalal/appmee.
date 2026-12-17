@@ -52,6 +52,11 @@ Fichiers de référence :
 **Chiffre (8.6)** : H52 chiffre exact · H53 price reveal · H54 compte à rebours · H55 statistique choc · H56 « 1 sur X ».
 **Curiosité / contraste (8.7)** : H57 avant/après sans l'après · H58 question interdite · H59 urgence adossée à une donnée.
 
+## Checklist de test avant publication (simulation)
+- `CONTENT/REELS_COMMUN/simulation-viewers/simuler-reel.sh <mp4> [nom]` : 100 viewers IA indépendants, comparés au n°28 (référence) et au n°1 (contrôle).
+- Verdict « en dessous du n°28 » de plus de 15 pts (durée regardée ou enregistrements) → corriger une fois le passage de plus grosse chute.
+- Regarder à part le segment entrepreneurs non-tech (35 viewers) et le son coupé.
+
 ## Checklist de test (après publication)
 - Rétention à 2 s et à 6 s (TikTok) ; *skip rate* et courbe de rétention (Reels, Insights).
 - **Chute > 30 % dans les 3 premières secondes = hook à refaire** : seuil d'alerte interne, à confronter à nos propres courbes (il n'est pas un fait d'étude).
