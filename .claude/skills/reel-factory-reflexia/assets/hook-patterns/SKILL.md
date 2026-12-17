@@ -65,3 +65,7 @@ Fichiers de référence :
 
 ## Lien avec les experts
 `expert-hook` (étape 1) lit ce skill et livre `HOOKS.md` ; Hari choisit une ouverture ; `expert-script` (étape 3) écrit le script avec la boucle finale ; `expert-structure` (étape 4) découpe en plans avec l'ouverture et la fermeture en miroir ; planche, validation de Hari, puis seulement voix et rendu.
+
+## Livrables obligatoires avec chaque reel
+- Légende courte, 1re phrase = hook, 3 premières lignes au choix.
+- Couverture colorée (jamais noire) avec une phrase et une illustration simple ; planche de 3–4 options. Détail : `CONTENT/REELS_COMMUN/LEGENDE_ET_COUVERTURE.md`.

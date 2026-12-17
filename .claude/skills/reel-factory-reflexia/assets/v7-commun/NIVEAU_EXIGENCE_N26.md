@@ -1,5 +1,7 @@
 # Niveau d'exigence : la référence n°26 (16/12/2026)
 
+> **Légende courte + couverture colorée avec phrase (3–4 options sur une planche) pour chaque reel : `LEGENDE_ET_COUVERTURE.md`.**
+
 > **DA prioritaire depuis le 17/12 : `DA_INTERFACE_ZOOM.md`** (interface Claude au centre, zoom sur ce qui est dit, agents nommés en grand, workflows animés, résultats aboutis). **Référence DA depuis le 17/12 : le n°28 « Tu utilises Claude… au niveau 1 ? » = ce qui parle à Hari** ; le n°26 reste la référence de soin et de rythme.
 
 Retour de Hari sur le reel n°26 v4 (tier list des agents de code, 43 s) : « C'est une tuerie. C'est exceptionnel. C'est exactement ce que je cherchais. »

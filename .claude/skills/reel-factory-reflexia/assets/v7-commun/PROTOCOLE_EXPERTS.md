@@ -1,5 +1,7 @@
 # Protocole experts : obligatoire avant toute image ou vidéo (16/12/2026)
 
+> **Obligatoire à chaque reel (17/12)** : légende courte + couverture colorée avec phrase, 3 à 4 options sur une planche : voir `LEGENDE_ET_COUVERTURE.md`. Une couverture (planche de 3–4 options) est présentée avec la planche des ouvertures ; la légende est livrée avec la vidéo.
+
 Décision de Hari (16/12) : avant de générer **quoi que ce soit**, image, voix, vidéo, reel ou carrousel, on fait une recherche de hook avec un style, puis on fait passer le sujet par trois experts. Les experts sont des agents Claude Code du dépôt : `.claude/agents/expert-hook.md`, `expert-script.md`, `expert-structure.md`.
 
 Référence du niveau attendu : `NIVEAU_EXIGENCE_N26.md`. Formules : `HOOKS_ET_STRUCTURES.md`, sections 3, 7 et 8 (H1–H59, S1–S12). **Étape 1 = skill `hook-patterns`** : règles dures « tu avant je », chiffre exact, boucle finale (renvoi dernière phrase ↔ 1re).

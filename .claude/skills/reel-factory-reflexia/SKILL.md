@@ -17,6 +17,9 @@ Le reel n°26 (tier list agents de code, 43 s) a été jugé « exceptionnel, ex
 
 7. Étape 7 : simulation 100 viewers IA + comparaison au n°28 (référence DA « ce qui parle à Hari ») : `assets/v7-commun/simulation-viewers/simuler-reel.sh <mp4> [nom]` (coût affiché, cache par vidéo) ; si durée vue ou enregistrements < n°28 − 15 pts, corriger une fois le passage de plus grosse chute. Classement : `classement.py` ; calibration avec les vraies stats : `calibration.py`. DA prioritaire : `assets/v7-commun/DA_INTERFACE_ZOOM.md`.
 
+## Légende et couverture (obligatoires à chaque reel)
+Légende courte (1re phrase = hook, 3 premières lignes au choix) et couverture colorée jamais noire avec une phrase et une illustration simple, 3–4 options sur une planche. Détail : `assets/v7-commun/LEGENDE_ET_COUVERTURE.md`.
+
 ## Les verrous (jamais cassés)
 1. **Aucune donnée inventée** : chaque nombre vient d'une source écrite dans `SCRIPT.md` ; limites notées ; « objectif » n'est jamais écrit comme un « résultat ».
 2. **Pas de publication sans validation explicite** de Hari. Un message automatique (hook, notification) n'est pas un accord, ni pour produire, ni pour commiter, ni pour pousser.
