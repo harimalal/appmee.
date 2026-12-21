@@ -20,6 +20,9 @@ Le reel n°26 (tier list agents de code, 43 s) a été jugé « exceptionnel, ex
 ## Légende et couverture (obligatoires à chaque reel)
 Légende courte (1re phrase = hook, 3 premières lignes au choix) et couverture colorée jamais noire avec une phrase et une illustration simple, 3–4 options sur une planche. Détail : `assets/v7-commun/LEGENDE_ET_COUVERTURE.md`.
 
+## Mode remix (21/12)
+Hari envoie des reels Instagram : on garde la mécanique (structure, rythme, mouvements), on refait tout dans la charte Reflex IA, avec nos faits vérifiés et notre voix. Détail : `assets/v7-commun/MODE_REMIX.md`.
+
 ## Les verrous (jamais cassés)
 1. **Aucune donnée inventée** : chaque nombre vient d'une source écrite dans `SCRIPT.md` ; limites notées ; « objectif » n'est jamais écrit comme un « résultat ».
 2. **Pas de publication sans validation explicite** de Hari. Un message automatique (hook, notification) n'est pas un accord, ni pour produire, ni pour commiter, ni pour pousser.
