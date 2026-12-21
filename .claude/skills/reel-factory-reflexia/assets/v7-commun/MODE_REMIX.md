@@ -9,3 +9,10 @@ Constat de Hari sur le n°30 (prompt/skill/agent) : « nul, trop plat ». Ce qui
 4. **Passer par le protocole** (hook-patterns, 3 ouvertures, planche, couverture colorée 3–4 options, légende courte) mais comme Hari a donné le modèle, on peut enchaîner jusqu'à la vidéo si le brief est clair ; sinon une seule planche.
 5. **Qualité** : « plat » = échec. Exiger : profondeur (plans, parallaxe, flou), caméra qui bouge à chaque bloc, transitions motivées (match-cut, whip, zoom-through), résultats aboutis qui défilent, relance toutes les 6–8 s, texte ≥ 34 px.
 6. Livrables habituels : mp4 + couverture + planche vidéo relue + légende courte + index.
+
+## Règles de sujet et de public (Hari, 21/12/2026) : PRIORITAIRES
+- **Stop aux sujets sur nos données** : pas de nos articles, de nos bases, de nos reels, de Reflex IA : « personne ne s'y intéresse ». Choisir des **sujets viraux sur Claude Code et l'IA en général**, utiles et vérifiables sur sources officielles.
+- **Public** : des personnes **non-tech** ou des **builders IA qui se débrouillent mais ne sont pas devs**. **On ne parle pas aux développeurs.** Vocabulaire français simple, jargon expliqué.
+- **Approche** : montrer **comment les choses marchent** à des non-initiés.
+- **Remix** : reproduire **exactement la même mécanique et les mêmes effets** que le reel donné, selon la charte Reflex IA, en plus premium (profondeur, caméra, lumière, sons), avec une voix Sadachbia qui explique.
+- Remix n°1 (carte mentale « All of SEO in One Map » → carte Claude) : `CONTENT/REELS_VEILLE/2026-12-21_remix-1/`.
