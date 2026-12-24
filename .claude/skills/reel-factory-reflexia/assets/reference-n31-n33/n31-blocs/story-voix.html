@@ -1,0 +1,467 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8">
+<!--
+  Reel n°31 v5 « Toi, tu utilises ça. » — treemap des 6 blocs de Claude + analogie du smartphone (clé de lecture) + CTA commentaire.
+  Temps RÉEL : tout est calé sur la voix Sadachbia (voix/timeline.js, une prise), ancres = mots prononcés.
+  Fond : recette de la couverture validée « puce » (dégradé bleu clair → lavande → pêche + grille discrète), statique.
+  Premium = sobre : aucun halo, aucune lueur, aucun flash ; ombres neutres ; rien d'incliné.
+  Logos des outils UNIQUEMENT dans les interfaces (lignes d'outil du fil, panneau Connecteurs), jamais flottants.
+  Interfaces : reconstitutions de claude.ai. Contenus d'exemple FICTIFS.
+-->
+<base href="../../2026-12-18_reel-notion-claude/src/">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1080px;height:1920px;overflow:hidden;font-family:Inter,sans-serif;color:#16151A;position:relative;
+ background:radial-gradient(700px 600px at 50% 62%,#FFE3D6 0%,transparent 70%),
+ radial-gradient(900px 700px at 10% 20%,#DDEBFF 0%,transparent 70%),
+ radial-gradient(900px 800px at 95% 90%,#EBDDFF 0%,transparent 70%),
+ linear-gradient(170deg,#EEF4FF 0%,#F7EFFF 55%,#FFEDE6 100%)}
+.grid{position:absolute;inset:0;background-image:linear-gradient(rgba(110,130,200,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(110,130,200,.06) 1px,transparent 1px);background-size:40px 40px;-webkit-mask-image:radial-gradient(circle at 50% 60%,#000 0%,transparent 72%)}
+#stage{position:absolute;inset:0}
+.ttl{position:absolute;left:40px;right:40px;top:200px;text-align:center;font-weight:900;font-size:80px;line-height:1.05;letter-spacing:-3px;z-index:30}
+.hl,.hb{display:inline-block;padding:0 12px;border-radius:12px;position:relative}
+.hl{background:linear-gradient(transparent 14%,#FFCDBD 14%,#FFCDBD 90%,transparent 90%)}
+.hb{background:linear-gradient(transparent 14%,#CFE1FB 14%,#CFE1FB 90%,transparent 90%)}
+.sub2{position:absolute;left:0;right:0;text-align:center;font-weight:700;font-size:36px;color:#4A4858;z-index:30}
+.cnt{position:absolute;left:56px;top:96px;background:#fff;border-radius:999px;padding:10px 26px 10px 12px;font:800 32px Inter;display:flex;align-items:center;gap:14px;box-shadow:0 1px 2px rgba(20,20,40,.06),0 8px 24px rgba(40,40,90,.08);z-index:30}
+.cnt .d{display:flex;gap:7px}.cnt .d i{width:16px;height:16px;border-radius:50%;background:#DADDE6}.cnt .d i.on{background:#D97757}
+.cnt small{font-weight:600;color:#6A6878;font-size:28px}
+.cnt .capp{width:52px;height:52px;border-radius:14px;display:flex;align-items:center;justify-content:center}
+.cnt .capp img{width:30px;height:30px}
+/* treemap */
+#tm{position:absolute;left:60px;top:520px;width:960px;height:1100px;transform-origin:50% 0}
+.tile{position:absolute;border-radius:26px;overflow:hidden;background:#fff;box-shadow:0 1px 2px rgba(20,20,40,.06),0 12px 32px rgba(40,40,90,.10)}
+.tile .hd{position:absolute;left:24px;top:22px;right:20px;display:flex;align-items:center;gap:14px}
+.tile .ic{width:54px;height:54px;border-radius:15px;display:flex;align-items:center;justify-content:center;flex:none}
+.tile .ic img{width:32px;height:32px}
+.tile .nm{font:800 38px Inter;letter-spacing:-.5px}
+.tile .tag{margin-left:auto;font:800 20px Inter;padding:6px 12px;border-radius:9px;letter-spacing:.4px}
+.tile.nar .tag{font-size:15px;padding:5px 9px}.tile.nar .ic{width:46px;height:46px}
+.tile .pv{position:absolute;left:24px;right:24px;top:100px;bottom:20px}
+.tile.lk{background:#F1F2F6;box-shadow:0 1px 2px rgba(20,20,40,.04)}
+.tile.lk .nm{color:#9C9FAD}.tile.lk .ic{background:#E3E5EC!important;filter:grayscale(1);opacity:.6}
+.tile.lk .pv{opacity:.18;filter:grayscale(1)}
+.lock{position:absolute;right:22px;bottom:18px;width:40px;height:40px;opacity:.55}
+.ln{height:12px;border-radius:6px;background:#E9E7F0;margin:10px 0}
+.mrow{display:flex;align-items:center;gap:10px;font:600 22px Inter;color:#3B3A45;margin:8px 0}
+.mrow img{width:26px;height:26px}
+.chip{display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border-radius:10px;font:700 20px Inter}
+/* téléphone (analogie) */
+.phone{position:absolute;left:280px;top:470px;width:520px;height:1060px;border-radius:84px;background:#1B1B1F;
+ box-shadow:0 0 0 3px #3A3A40 inset,0 2px 4px rgba(20,20,40,.10),0 40px 80px -24px rgba(30,30,70,.40),0 90px 140px -60px rgba(30,30,70,.35)}
+.phone .scr{position:absolute;inset:16px;border-radius:68px;overflow:hidden;background:linear-gradient(180deg,#E9EEF8 0%,#F3ECF6 60%,#F8EEE8 100%)}
+.phone .isl{position:absolute;left:50%;top:30px;transform:translateX(-50%);width:150px;height:44px;border-radius:22px;background:#0B0B0D;z-index:5}
+.phone .sb{position:absolute;left:52px;right:52px;top:34px;display:flex;justify-content:space-between;font:700 28px Inter;color:#1B1B1F}
+.phone .dock{position:absolute;left:24px;right:24px;bottom:26px;height:150px;border-radius:44px;background:rgba(255,255,255,.55);border:1px solid rgba(255,255,255,.7)}
+.aic{position:absolute;width:128px;height:128px;border-radius:30px;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 2px rgba(20,20,40,.10),0 8px 18px rgba(40,40,90,.12)}
+.aic img{width:70px;height:70px}
+.alb{position:absolute;width:170px;text-align:center;font:600 24px Inter;color:#2B2A33}
+.aic.off{filter:grayscale(1);opacity:.42}
+.alb.off{opacity:.45}
+.mlock{position:absolute;width:40px;height:40px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 6px rgba(0,0,0,.18)}
+/* panneau agrandi */
+#pn{position:absolute;left:40px;top:500px;width:1000px;height:1120px;border-radius:28px;overflow:hidden;transform-origin:0 0;background:#FAF9F5;z-index:20;
+ box-shadow:0 2px 4px rgba(20,20,40,.08),0 30px 70px rgba(40,40,90,.18)}
+.bar{height:64px;background:#F1EFE8;display:flex;align-items:center;gap:12px;padding:0 22px;border-bottom:1px solid #E4E1D8}
+.bar .dt{display:flex;gap:9px}.bar .dt i{width:15px;height:15px;border-radius:50%}
+.url{margin-left:14px;flex:1;background:#fff;border:1px solid #E2DFD5;border-radius:12px;height:40px;display:flex;align-items:center;padding:0 16px;font:500 24px Inter;color:#55534C}
+.fic{font:700 18px Inter;color:#9A968C;background:#fff;border:1px solid #E2DFD5;border-radius:8px;padding:4px 10px}
+.app{position:absolute;top:64px;left:0;right:0;bottom:0;display:flex}
+.side{width:230px;background:#F2F0E9;border-right:1px solid #E6E3DA;padding:22px 16px;font:500 26px Inter;color:#3C3A35;flex:none}
+.side .lg{display:flex;align-items:center;gap:10px;font:700 27px Georgia,'Liberation Serif',serif;margin-bottom:22px}
+.side .lg img{width:30px}
+.side .it{padding:11px 12px;border-radius:10px;margin:3px 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.side .it.on{background:#E6E2D7;font-weight:700}
+.side .sec{font:700 17px Inter;color:#8E8A80;letter-spacing:.8px;margin:20px 12px 6px}
+.main{flex:1;position:relative;padding:34px 36px;overflow:hidden}
+.h1{font:800 40px Inter;letter-spacing:-.6px;margin-bottom:6px}
+.mut{color:#76736B;font:500 28px Inter}
+.card{background:#fff;border:1px solid #E7E3DA;border-radius:18px;padding:22px 24px;margin-top:20px}
+.row{display:flex;align-items:center;gap:18px;padding:24px 0;border-top:1px solid #EFECE4;font:600 34px Inter}
+.row:first-child{border-top:none}
+.row img{width:54px;height:54px}
+.tg{margin-left:auto;width:76px;height:42px;border-radius:999px;background:#D8D5CC;position:relative;flex:none}
+.tg i{position:absolute;top:4px;left:4px;width:34px;height:34px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.2)}
+.btn{margin-left:auto;font:700 28px Inter;padding:10px 20px;border-radius:12px;border:1px solid #DAD6CC;background:#fff;color:#2E2C27;white-space:nowrap}
+.btn.ok{background:#E6F4EC;border-color:#BFE3CD;color:#21794B}
+.btn.dk{background:#1F1E1D;color:#fff;border-color:#1F1E1D}
+.mem{display:flex;align-items:center;gap:14px;font:600 34px Inter;padding:15px 0;border-top:1px solid #F0EDE5}
+.mem:first-of-type{border-top:none}
+.ubub{align-self:flex-end;max-width:640px;background:#EFEBE1;border-radius:22px;padding:18px 24px;font:500 31px Inter;color:#26241F}
+.asst{display:flex;gap:16px;font:400 33px Georgia,'Liberation Serif',serif;line-height:1.38;color:#2A2925}
+.asst img{width:38px;height:38px;flex:none;margin-top:4px}
+.tl{display:flex;align-items:center;gap:14px;background:#F4F1EA;border:1px solid #E5E1D6;border-radius:14px;padding:14px 18px;font:600 29px Inter;color:#3B3934}
+.tl img{width:34px;height:34px}
+.tl .st2{margin-left:auto;font:700 24px Inter}
+.spin{width:28px;height:28px;border-radius:50%;border:4px solid #DDD8CC;border-top-color:#8E8A80}
+.ok2{color:#2E7D52;font-weight:800}
+.inp{position:absolute;left:36px;right:36px;bottom:30px;background:#fff;border:1px solid #DFDBD1;border-radius:26px;min-height:120px;padding:24px 110px 24px 28px;font:500 31px Inter;color:#26241F;box-shadow:0 4px 14px rgba(60,50,30,.06)}
+.inp .ph{color:#A19D93}
+.send{position:absolute;right:22px;bottom:22px;width:64px;height:64px;border-radius:16px;background:#D97757;display:flex;align-items:center;justify-content:center}
+.caret{display:inline-block;width:3px;height:34px;background:#26241F;vertical-align:-6px;margin-left:2px}
+.sheet{border:1px solid #E3E0D7;border-radius:14px;overflow:hidden;background:#fff}
+.sheet table{width:100%;border-collapse:collapse;font:600 30px Inter}
+.sheet th{background:#F4F2EC;color:#6C695F;font:700 21px Inter;text-align:left;padding:12px 14px;letter-spacing:.3px}
+.sheet td{padding:20px 14px;border-top:1px solid #EFECE4}
+.st{font:800 25px Inter;padding:6px 12px;border-radius:9px}
+.fm label{display:block;font:700 25px Inter;color:#7A776E;margin:20px 0 8px;letter-spacing:.3px}
+.fm .fv{background:#fff;border:1px solid #DFDBD1;border-radius:14px;padding:18px 20px;font:600 30px Inter;white-space:nowrap}
+.toast{position:absolute;right:30px;bottom:34px;width:560px;background:#fff;border:1px solid #E3E0D7;border-radius:20px;padding:20px 22px;box-shadow:0 2px 4px rgba(20,20,40,.06),0 18px 40px rgba(40,40,90,.16);display:flex;gap:16px;align-items:center}
+.toast img{width:52px;height:52px}
+.kpi{display:flex;gap:16px;margin-top:18px}
+.kpi div{flex:1;background:#fff;border:1px solid #E7E3DA;border-radius:16px;padding:16px 16px;font:600 23px Inter;color:#76736B;white-space:nowrap}
+.kpi b{display:block;font:800 38px Inter;white-space:nowrap;color:#16151A;margin-top:6px}
+/* surlignage marqueur (ligne active) */
+.mk{position:relative;z-index:0}
+.mk:before{content:'';position:absolute;z-index:-1;left:-10px;top:.12em;bottom:.02em;width:calc((100% + 20px) * var(--p,0));background:#FFE08A;border-radius:10px 16px 12px 18px;opacity:.85}
+.mk.b:before{background:#CFE1FB}.mk.g:before{background:#CDEFD9}.mk.r:before{background:#FFCDBD}
+.rowhl{box-shadow:0 0 0 3px #2C6BE0 inset;border-radius:14px}
+.arrow{position:absolute;font:800 34px Inter;background:#16151A;color:#fff;padding:10px 20px;border-radius:999px;z-index:25}
+.pill{position:absolute;left:50%;top:392px;font:900 40px Inter;letter-spacing:.5px;color:#21794B;background:#fff;border:4px solid #21794B;border-radius:999px;padding:12px 30px;z-index:30;white-space:nowrap}
+/* commentaires (CTA) */
+.cs{position:absolute;left:40px;right:40px;top:1080px;height:540px;background:#fff;border-radius:36px;box-shadow:0 2px 4px rgba(20,20,40,.06),0 30px 70px rgba(40,40,90,.18);z-index:22;overflow:hidden}
+.cs .hdl{width:90px;height:9px;border-radius:5px;background:#DCDAE2;margin:16px auto 8px}
+.cs .ht{text-align:center;font:800 32px Inter;padding-bottom:16px;border-bottom:1px solid #EFEDF3}
+.cm{display:flex;gap:18px;padding:22px 32px;align-items:flex-start}
+.av{width:64px;height:64px;border-radius:50%;flex:none;display:flex;align-items:center;justify-content:center;font:800 24px Inter;color:#fff}
+.cm .who{font:700 26px Inter;color:#16151A}.cm .who span{font-weight:500;color:#8B8996;margin-left:10px}
+.cm .tx{font:500 32px Inter;color:#2B2A33;margin-top:4px}
+.cm .hrt{margin-left:auto;margin-top:14px}
+.ci{position:absolute;left:24px;right:24px;bottom:24px;height:100px;border:2px solid #E6E4EC;border-radius:999px;display:flex;align-items:center;padding:0 20px 0 14px;gap:18px;background:#fff}
+.ci .f{flex:1;font:600 34px Inter;color:#16151A}.ci .f .ph{color:#A3A1AE;font-weight:500}
+.ci .pub{font:800 32px Inter;color:#B9C8F2}.ci .pub.on{color:#2C6BE0}
+.card2{position:absolute;z-index:24;background:#fff;border-radius:22px;padding:16px 22px;display:flex;align-items:center;gap:16px;box-shadow:0 2px 4px rgba(20,20,40,.06),0 18px 40px rgba(40,40,90,.16);font:800 30px Inter;white-space:nowrap}
+#sub{position:absolute;left:30px;top:1650px;width:1020px;height:104px;display:none;align-items:center;justify-content:center;white-space:nowrap;font:900 54px/1 Inter;letter-spacing:-.02em;color:#fff;z-index:60}
+#sub .in{display:flex;align-items:center;padding:14px 20px;border-radius:30px;background:#1B1A18;box-shadow:0 14px 34px -8px rgba(40,38,34,.35)}
+#sub span{padding:.1em .16em;border-radius:16px;margin:0 .07em}#sub span.on{background:#FFCDBD;color:#16151A}
+</style></head><body>
+<div class="grid"></div>
+<div id="stage"></div>
+<div id="sub"><div class="in"></div></div>
+<script src="../../2026-12-21_reel-carte-claude/video-v5/voix/timeline.js"></script>
+<script>
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), P=(t,a,d)=>cl((t-a)/d), ios=x=>-(Math.cos(Math.PI*x)-1)/2, eo=x=>1-Math.pow(1-x,3);
+const back=x=>{const c1=1.4,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)};
+const lerp=(a,b,k)=>a+(b-a)*k, f1=x=>x.toFixed(1), f3=x=>x.toFixed(3);
+const TYPE=(s,t,a,b)=>s.slice(0,Math.round(s.length*cl((t-a)/(b-a))));
+const A='assets/', E=n=>`assets/emoji/${n}.png`;
+/* ---------- voix ---------- */
+const TL=window.TIMELINE, SE={}; TL.scenes.forEach(sc=>sc.sent.forEach(s=>SE[s.id]=s));
+const nrm=w=>w.toLowerCase().replace(/[^a-zàâäéèêëîïôöùûüÿœæç']/g,'');
+const W=(id,w)=>{ if(!w) return SE[id].start; const x=SE[id].words.find(x=>nrm(x.w)===w); if(!x) console.warn('mot absent',id,w); return x?x.t0:SE[id].start; };
+const S=id=>SE[id].start, EN=id=>SE[id].end;
+const TOTAL=+(EN('s21')+1.75).toFixed(2);
+
+/* ---------- minutage (secondes réelles) ---------- */
+const OPEN={dis:S('s2')-.22, mem:W('s5','mémoire')-.06, con:W('s8','connecteurs')-.06, ski:W('s12','skills')-.06, cre:W('s15','créer')-.06, del:W('s18','pro')+.05};
+const CLOSE={dis:null, mem:S('s7')-.05, con:S('s11')-.05, ski:S('s14')-.05, cre:S('s16')+.35, del:S('s20')-.05};
+const ON={dis:-1, mem:S('s5'), con:S('s8'), ski:S('s12'), cre:S('s15'), del:W('s18','pro')};
+const MODE={mem:'zoom', con:'up', ski:'zoom', cre:'right', del:'zoom'};   // v5 : chaque bloc ne s'ouvre pas pareil
+const LOCK0=W('s1','que')-.12;      // « tu n'utilises que ça » : les 5 autres se grisent
+const PH0=S('s3')-.25;              // la fenêtre de chat se range dans le téléphone
+const M0=S('s4')+.02, M1=M0+1.05;   // les icônes du téléphone deviennent les 6 blocs
+const LOCK1=W('s4','blocs')+.55;    // les blocs se verrouillent (sauf Discuter)
+const RELOCK=CLOSE.del+.42;         // CTA : on revient à « toi » (1 bloc)…
+const UNL=W('s20','cinq')-.08;      // …puis les 5 autres se débloquent un à un
+const CS0=S('s21')-.12;             // feuille de commentaires
+const TYP=[W('s21','claude')-.05, W('s21','claude')+.35], PUB=W('s21','et')-.02, CARD=W('s21','carte')-.1;
+
+/* ---------- tuiles (coordonnées dans le bloc 960×1100) ---------- */
+const G=10;
+const T={
+ con:{x:0,y:0,w:560,h:470,nm:'Connecteurs',ic:A+'gcal.png',bg:'#E4EDFC',col:'#3E73D6',app:'Mail',aic:E('mail')},
+ cre:{x:560,y:0,w:400,h:470,nm:'Créer',ic:E('chart'),bg:'#DDF3E6',col:'#21794B',app:'Docs',aic:E('chart')},
+ mem:{x:0,y:470,w:330,h:360,nm:'Mémoire',ic:E('bulb'),bg:'#FDE6DC',col:'#C25A3E',app:'Notes',aic:E('memo')},
+ ski:{x:330,y:470,w:630,h:360,nm:'Skills',ic:E('puzzle'),bg:'#ECE5FC',col:'#6A4FD0',app:'Raccourcis',aic:E('puzzle')},
+ del:{x:0,y:830,w:640,h:270,nm:'Déléguer',ic:E('date'),bg:'#FCE2EB',col:'#C03C6E',app:'Réveil',aic:E('date')},
+ dis:{x:640,y:830,w:320,h:270,nm:'Discuter',ic:A+'claude.png',bg:'#FBE8E0',col:'#C2603F',app:'Téléphone',aic:null},
+};
+const ORDER=['dis','mem','con','ski','cre','del'];
+const PHONE_ORDER=['dis','mem','con','ski','cre','del'];
+const LOCK=`<svg class="lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="10" rx="2.5" fill="#9AA0B0"/><path d="M8 10V7.5a4 4 0 0 1 8 0V10" fill="none" stroke="#9AA0B0" stroke-width="2.2"/></svg>`;
+const HANDSET=`<svg width="70" height="70" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z" fill="#fff"/></svg>`;
+const APPBG={dis:'linear-gradient(180deg,#5BE27A,#2DBE4F)',mem:'linear-gradient(180deg,#FFE7DC,#FBD0BF)',con:'linear-gradient(180deg,#E3EDFF,#C9DBFB)',ski:'linear-gradient(180deg,#EFE8FF,#DCCFFB)',cre:'linear-gradient(180deg,#E1F6E9,#C5ECD4)',del:'linear-gradient(180deg,#FFE6EF,#F9CADB)'};
+const APPGLYPH=k=>k==='dis'?HANDSET:`<img src="${T[k].aic}" style="width:70px;height:70px">`;
+const UNLOCK_ORDER=['mem','con','ski','cre','del'];
+function lit(k,t){
+ if(k==='dis') return true;
+ if(t<LOCK0) return true;                        // ouverture : Claude au complet
+ if(t<M0) return false;
+ if(t<LOCK1) return true;                        // pendant la métamorphose : les 6 en couleur
+ if(t>=RELOCK && t<UNL+5*.1+.01) return t>=UNL+UNLOCK_ORDER.indexOf(k)*.1;
+ return t>=ON[k];
+}
+function nLit(t){ return ORDER.filter(k=>lit(k,t)).length; }
+function preview(k){
+ if(k==='con') return `<div class="mrow"><img src="${A}gmail.png">Gmail<span class="chip" style="margin-left:auto;background:#E6F4EC;color:#21794B">Connecté</span></div><div class="mrow"><img src="${A}gcal.png">Google Agenda<span class="chip" style="margin-left:auto;background:#E6F4EC;color:#21794B">Connecté</span></div><div class="mrow"><img src="${A}gdrive.png">Google Drive<span class="chip" style="margin-left:auto;background:#E6F4EC;color:#21794B">Connecté</span></div><div class="mrow"><img src="${A}notion.png">Notion<span class="chip" style="margin-left:auto;background:#F1F0EC;color:#55534C">Connecter</span></div>`;
+ if(k==='cre') return `<div class="mrow" style="font-weight:800">Suivi des devis</div>${['Studio Lumen · 2 400 €','Café des Arts · 1 450 €','Maison Céleste · 980 €','Atelier Nova · 3 200 €'].map(s=>`<div class="mrow" style="font-size:20px;border-top:1px solid #EEE;padding-top:6px">${s}</div>`).join('')}`;
+ if(k==='mem') return `<div class="mrow" style="font-size:20px">✓ Tu tutoies tes clients</div><div class="mrow" style="font-size:20px">✓ Phrases courtes</div><div class="mrow" style="font-size:20px">✓ Tarif 450 €/jour</div>`;
+ if(k==='ski') return `<div class="mrow"><img src="${E('memo')}">relance-client/SKILL.md</div><div class="mrow" style="font-size:20px">1. Lire la facture · 2. Vérifier l'échéance</div><div class="mrow" style="font-size:20px">3. Rédiger la relance · 4. Ton poli et court</div>`;
+ if(k==='del') return `<div class="mrow"><img src="${E('date')}">Chaque lundi · 08:00 — Bilan de la semaine<span class="chip" style="margin-left:auto;background:#E6F4EC;color:#21794B">Planifiée</span></div><div class="ln" style="width:70%"></div><div class="ln" style="width:52%"></div>`;
+ if(k==='dis') return `<div class="mrow" style="font-size:20px;background:#F1EEE6;border-radius:10px;padding:6px 10px">Écris une relance…</div><div class="ln" style="width:90%"></div><div class="ln" style="width:70%"></div>`;
+ return '';
+}
+const GR=W('s16','gratuit');
+function TAG(k,t,on){
+ if(k==='del') return `<span class="tag" style="background:${on?'#1F1E1D':'#E3E5EC'};color:${on?'#fff':'#8A8E9C'}">★ PRO</span>`;
+ const ta=GR-.05+UNLOCK_ORDER.concat(['dis']).indexOf(k)*.09; const show=on&&t>=ta&&!(t>=RELOCK&&t<CS0);
+ if(!show) return '';
+ const k2=back(P(t,ta,.35));
+ return `<span class="tag" style="background:#E6F4EC;color:#21794B;transform:scale(${f3(lerp(.6,1,k2))})">GRATUIT</span>`;
+}
+function TILE(k,t,dim){
+ const o=T[k], on=lit(k,t);
+ let ta=ON[k]; if(t>=RELOCK) ta=UNL+UNLOCK_ORDER.indexOf(k)*.1; if(t<LOCK1) ta=-9; if(t<LOCK0) ta=.12+ORDER.indexOf(k)*.11;
+ const pop = on && k!=='dis' ? back(P(t,ta,.42)) : 1;
+ let s=lerp(.94,1,pop);
+ if(k==='del'&&!on&&t>=S('s17')-.1&&t<ON.del) s=1+.015*Math.sin((t-S('s17'))*9);
+ const fadeLk = (t>=RELOCK&&t<RELOCK+.3&&!on) ? 'transition:none' : '';
+ return `<div class="tile ${on?'':'lk'} ${o.w<400?'nar':''}" style="left:${o.x+G/2}px;top:${o.y+G/2}px;width:${o.w-G}px;height:${o.h-G}px;transform:scale(${f3(s)});opacity:${f3(dim)};${fadeLk}">
+  <div class="hd"><div class="ic" style="background:${o.bg}"><img src="${o.ic}"></div><div class="nm" style="color:${on?'#16151A':''};${o.w<400?'font-size:32px':''}">${o.nm}</div>${TAG(k,t,on)}</div>
+  <div class="pv">${preview(k)}</div>${on?'':LOCK}</div>`;
+}
+/* ---------- téléphone ---------- */
+const PH={x:280,y:470,scrx:296,scry:486};
+function iconRect(i){ const c=i%3, r=Math.floor(i/3); return {x:PH.scrx+22+c*158, y:PH.scry+190+r*200, w:128, h:128}; }
+function tileRect(k){ const o=T[k]; return {x:60+o.x+G/2, y:520+o.y+G/2, w:o.w-G, h:o.h-G}; }
+function PHONE(t,o,sc,tap,showIcons=true){
+ const ic = showIcons ? PHONE_ORDER.map((k,i)=>{ const r=iconRect(i), on=k==='dis'; const lx=r.x-PH.scrx, ly=r.y-PH.scry;
+   const pr = (tap!=null&&on&&t>=tap&&t<tap+.2)?.9:1;
+   return `<div class="aic ${on?'':'off'}" style="left:${lx}px;top:${ly}px;background:${APPBG[k]};transform:scale(${pr})">${APPGLYPH(k)}</div>
+    <div class="alb ${on?'':'off'}" style="left:${lx-21}px;top:${ly+138}px">${T[k].app}</div>${on?'':`<div class="mlock" style="left:${lx+100}px;top:${ly-12}px"><svg width="22" height="22" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="10" rx="2.5" fill="#8A8E9C"/><path d="M8 10V7.5a4 4 0 0 1 8 0V10" fill="none" stroke="#8A8E9C" stroke-width="2.4"/></svg></div>`}`; }).join('') : '';
+ return `<div class="phone" style="opacity:${f3(o)};transform:scale(${f3(sc)});transform-origin:50% 50%"><div class="scr"><div class="sb"><span>9:41</span><span>●●● ▮</span></div>${ic}<div class="dock"></div></div><div class="isl"></div></div>`;
+}
+/* curseur macOS + onde au clic */
+function CUR(x,y,t,click,o=1){ let r='';
+ if(click!=null&&t>=click&&t<click+.6){ const k=eo(P(t,click,.55)); r=`<div style="position:absolute;z-index:40;left:${f1(x-60*k)}px;top:${f1(y-60*k)}px;width:${f1(120*k)}px;height:${f1(120*k)}px;border-radius:50%;border:4px solid rgba(30,30,45,${f3(.45*(1-k))});background:rgba(30,30,45,${f3(.10*(1-k))})"></div>`; }
+ const pr=click!=null&&t>=click&&t<click+.15?.86:1;
+ return r+`<svg style="position:absolute;z-index:41;left:${f1(x-6)}px;top:${f1(y-4)}px;opacity:${f3(o)};transform:scale(${pr});transform-origin:6px 4px;filter:drop-shadow(0 4px 6px rgba(0,0,0,.28))" width="46" height="60" viewBox="0 0 23 30"><path d="M2 2v22l6-5.5 4 9 3.6-1.6-4-8.8H20z" fill="#111" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/></svg>`; }
+/* déplacement du curseur : de (x0,y0) à (x1,y1) entre a et a+d */
+const MV=(t,a,d,x0,y0,x1,y1)=>{ const k=ios(P(t,a,d)); return [lerp(x0,x1,k),lerp(y0,y1,k)]; };
+const MK=(html,t,a,cls='')=>`<span class="mk ${cls}" style="--p:${f3(ios(P(t,a,.4)))}">${html}</span>`;
+/* ---------- interfaces (contenus FICTIFS) ---------- */
+const DOTS=`<div class="dt"><i style="background:#FF5F57"></i><i style="background:#FEBC2E"></i><i style="background:#28C840"></i></div>`;
+const WIN=(url,inner)=>`<div class="bar">${DOTS}<div class="url">${url}</div><span class="fic">exemple fictif</span></div><div class="app">${inner}</div>`;
+const CHATSIDE=(on)=>`<div class="side"><div class="lg"><img src="${A}claude.png">Claude</div><div class="it">+ Nouvelle conversation</div><div class="it">Conversations</div><div class="it">Projets</div><div class="it">Artefacts</div>${on?`<div class="it on">${on}</div>`:''}<div class="sec">RÉCENTS</div><div class="it">Relance Studio Lumen</div><div class="it">Devis Café des Arts</div><div class="it">Bilan novembre</div></div>`;
+const SET=['Général','Votre Claude','Capacités','Connecteurs','Confidentialité','Facturation'];
+const SETSIDE=on=>`<div class="side"><div class="lg"><img src="${A}claude.png">Paramètres</div>${SET.map(i=>`<div class="it ${i===on?'on':''}">${i}</div>`).join('')}</div>`;
+const TG=(v)=>`<div class="tg" style="background:${v>.5?'#2C6BE0':'#D8D5CC'}"><i style="left:${(4+v*34).toFixed(1)}px"></i></div>`;
+const CAR=t=>Math.floor(t*2.4)%2?'':'<span class="caret"></span>';
+const SEND=`<div class="send"><svg width="30" height="30" viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>`;
+const FADE=(t,a,d=.22)=>`opacity:${f3(P(t,a,d))};transform:translateY(${f1(14*(1-eo(P(t,a,d))))}px)`;
+const XF=(t,a,d=.22)=>P(t,a,d);  // fondu entre deux écrans dans la même fenêtre
+const ASST=(html,t,a)=>`<div class="asst" style="${FADE(t,a)}"><img src="${A}claude.png"><div>${html}</div></div>`;
+/* ligne d'outil dans le fil : en cours (rond qui tourne) -> fait (coche), surlignée quand elle est dite */
+function TOOL(t,a,done,logo,txt1,txt2,hl){
+ const d=t>=done; const sp=`<div class="spin" style="transform:rotate(${f1((t*540)%360)}deg)"></div>`;
+ return `<div class="tl" style="${FADE(t,a)};${hl!=null&&t>=hl?'box-shadow:0 0 0 3px #2C6BE0 inset':''}"><img src="${logo}">${hl!=null?MK(d?txt2:txt1,t,hl,'b'):(d?txt2:txt1)}<span class="st2">${d?'<span class="ok2">✓</span>':sp}</span></div>`;
+}
+function chatHome(){ return `<div style="display:flex;flex-direction:column;align-items:center;gap:16px;margin-top:220px;font:400 52px Georgia,'Liberation Serif',serif;color:#2A2925"><img src="${A}claude.png" style="width:68px">Comment puis-je t'aider ?</div>`; }
+function PANEL(k,t){
+ const o=OPEN[k];
+ if(k==='dis'){ const cmd='Écris une relance pour Studio Lumen', ta=o+.3, tb=o+.62, snd=tb+.1; const sent=t>=snd+.05;
+  const rep='Bonjour Sophie, petit rappel pour la facture du 2 décembre. Peux-tu me dire quand le virement est prévu ? Belle journée !';
+  const [cx,cy]=MV(t,ta,.5,700,760,935,1015);
+  return WIN('claude.ai/new',CHATSIDE()+`<div class="main" style="padding:34px 36px 0"><div style="display:flex;flex-direction:column;gap:22px">${sent?`<div class="ubub">${cmd}</div>`:''}${sent?`<div class="asst"><img src="${A}claude.png"><div>${TYPE(rep,t,snd+.12,snd+.75)}</div></div>`:''}</div>
+   ${!sent?chatHome():''}<div class="inp">${sent?'<span class="ph">Réponds à Claude…</span>':(t<ta?'<span class="ph">Écris ton message à Claude…</span>':TYPE(cmd,t,ta,tb)+CAR(t))}${SEND}</div></div>`)+(t<snd+.45?CUR(cx,cy,t,snd):''); }
+ if(k==='mem'){ const v=ios(P(t,o+.62,.25)); const [cx,cy]=MV(t,o+.2,.35,760,330,960,316);
+  const L=[['Ton style : phrases courtes, sans jargon',W('s6','style')],['Client principal : Studio Lumen',W('s6','clients')],['Tarif : 450 € / jour',W('s6','prix')],['Tu tutoies, tu signes « Belle journée »',W('s6','façon')]];
+  return WIN('claude.ai/settings',SETSIDE('Votre Claude')+`<div class="main"><div class="h1">Votre Claude</div><div class="mut">Ce que Claude garde d'une conversation à l'autre</div>
+   <div class="card"><div class="row">Rechercher et citer tes conversations${TG(1)}</div><div class="row">Générer la mémoire à partir de l'historique${TG(v)}</div></div>
+   <div class="card" style="${FADE(t,o+.75)}"><div style="font:800 30px Inter;margin-bottom:10px">Ce que Claude retient de toi</div>${L.map(([s,a])=>`<div class="mem" style="${FADE(t,a-.2)}"><span class="ok2">✓</span>${MK(s,t,a)}</div>`).join('')}</div>
+   <div style="margin-top:22px;${FADE(t,W('s6','façon')+.35)}"><span class="tl" style="display:inline-flex"><img src="${E('bulb')}">Utilisé dans tes prochaines conversations</span></div></div>`)+(t<o+1.2?CUR(cx,cy,t,o+.58):''); }
+ if(k==='con'){ const sw=W('s10','il')-.12;
+  const R=[['gcal.png','Google Agenda','agenda',0],['gmail.png','Gmail','mails',0],['gdrive.png','Google Drive','fichiers',0],['notion.png','Notion','notes',0],['slack.png','Slack','équipe',0],['conn/asana.svg','Asana','équipe',.22],['canva.png','Canva','visuels',0],['conn/figma.svg','Figma','visuels',.22]];
+  const RT=R.map(r=>W('s9',r[2])+r[3]);
+  const ck=W('s9','agenda'); const [cx,cy]=MV(t,ck-.6,.45,620,1180,905,772);
+  const A1=`<div class="main" style="position:absolute;inset:0;opacity:${f3(1-XF(t,sw))}"><div class="h1">Connecteurs</div><div class="mut">Branche tes applications à Claude</div>
+    <div class="card" style="padding:8px 24px">${R.map(([i,n],j)=>{ const on=t>=RT[j]; const act=on&&t<(RT[j+1]||sw)+.05;
+      return `<div class="row" style="padding:13px 0;font-size:31px;${act?'background:#F3F7FF;margin:0 -24px;padding-left:24px;padding-right:24px':''}"><img src="${A}${i}" style="width:50px;height:50px">${act?MK(n,t,RT[j],'b'):n}<span class="btn ${on?'ok':''}" style="font-size:25px;padding:8px 16px">${on?'✓ Connecté':'Connecter'}</span></div>`}).join('')}</div>
+    <div style="margin-top:18px"><span class="btn" style="margin-left:0;font-size:25px">+ Parcourir le répertoire</span></div></div>`;
+  const a2=W('s10','lit'), m2=W('s10','écrit'), n2=W('s10','outils');
+  const B1=`<div class="main" style="position:absolute;inset:0;padding:34px 36px 0;opacity:${f3(XF(t,sw))}"><div style="display:flex;flex-direction:column;gap:18px"><div class="ubub">Prépare mon rendez-vous de demain</div>
+    ${TOOL(t,sw+.12,a2+.25,A+'gcal.png','Recherche dans Google Agenda…','Google Agenda · 1 événement trouvé',a2-.05)}
+    <div class="card" style="margin-top:0;padding:16px 22px;${FADE(t,a2+.3)}"><div style="font:800 30px Inter">Demain 10:00 · Visio Studio Lumen</div><div class="mut" style="margin-top:4px;font-size:26px">Sophie Martin · 45 min · lien Meet</div></div>
+    ${TOOL(t,a2+.45,m2+.25,A+'gmail.png','Gmail · rédaction du brouillon…','Gmail · brouillon créé',m2-.05)}
+    ${TOOL(t,m2+.4,n2+.2,A+'notion.png','Notion · ajout de la fiche…','Notion · fiche rendez-vous ajoutée',n2-.1)}
+    ${ASST('Tout est prêt : le rendez-vous, le mail de confirmation et ta fiche Notion.',t,n2+.3)}</div>
+    <div class="inp"><span class="ph">Réponds à Claude…</span>${SEND}</div></div>`;
+  return WIN(t<sw?'claude.ai/settings/connectors':'claude.ai/new',(t<sw?SETSIDE('Connecteurs'):CHATSIDE())+`<div style="flex:1;position:relative">${A1}${B1}</div>`)+(t>=ck-.65&&t<ck+.45?CUR(cx,cy,t,ck-.02):''); }
+ if(k==='ski'){ const sw=W('s13','tu')-.12;
+  const SK=[['relance-client','Rédige tes relances de facture',W('s13','relance'),E('memo')],['devis-express','Prépare un devis à ton format',W('s13','devis'),E('chart')],['compte-rendu','Résume une réunion en 5 points',W('s13','compte'),E('pen')]];
+  const A1=`<div class="main" style="position:absolute;inset:0;opacity:${f3(1-XF(t,sw))}"><div class="h1">Capacités</div><div class="mut">Ce que Claude peut faire pour toi</div>
+    <div class="card"><div class="row">Créer et modifier des fichiers${TG(1)}</div></div>
+    <div style="font:800 30px Inter;margin-top:26px">Skills</div>
+    <div class="card" style="margin-top:12px">${SK.map(([n,d,a,ic])=>`<div class="row" style="${t>=a-.1&&t<a+.8?'background:#F6F2FF;margin:0 -24px;padding-left:24px;padding-right:24px':''}"><img src="${ic}"><div>${MK(n,t,a,'g')}<div class="mut" style="font-size:26px">${d}</div></div>${TG(ios(P(t,a,.25)))}</div>`).join('')}</div>
+    <div style="margin-top:26px"><span class="btn" style="margin-left:0">+ Importer un skill</span></div></div>`;
+  const St=['Lire la facture','Vérifier l\'échéance','Rédiger la relance','Ton poli et court'], pa=W('s13','pareil');
+  const B1=`<div class="main" style="position:absolute;inset:0;padding:34px 36px 0;opacity:${f3(XF(t,sw))}"><div style="display:flex;flex-direction:column;gap:20px"><div class="ubub">Relance Café des Arts</div>
+    ${TOOL(t,sw+.12,sw+.35,E('puzzle'),'Skill relance-client…','Skill utilisé : relance-client',null)}
+    <div class="card" style="margin-top:0;${FADE(t,sw+.3)}">${St.map((s,i)=>{const d=t>sw+.45+i*.16;return `<div class="mem" style="font-size:30px"><span style="color:${d?'#2E7D52':'#C9C5BB'};font-weight:800">${d?'✓':'○'}</span>${i+1}. ${s}</div>`}).join('')}</div>
+    ${ASST('Relance prête pour Café des Arts, '+MK('même format que d\'habitude',t,pa-.05,'r')+'.',t,sw+1.15)}</div>
+    <div class="inp"><span class="ph">Réponds à Claude…</span>${SEND}</div></div>`;
+  return WIN(t<sw?'claude.ai/settings/capabilities':'claude.ai/new',(t<sw?SETSIDE('Capacités'):CHATSIDE())+`<div style="flex:1;position:relative">${A1}${B1}</div>`); }
+ if(k==='cre'){ const V=[['Tableau',W('s15','tableau'),E('chart')],['Document',W('s15','document'),E('memo')],['Présentation',W('s15','présentation'),E('film')],['Page',W('s15','page'),E('home')]];
+  let vi=0; V.forEach((v,i)=>{ if(t>=v[1]-.15) vi=i; });
+  const R=[['Studio Lumen','2 400 €','Signé','#E6F4EC','#21794B'],['Café des Arts','1 450 €','Envoyé','#E7EEFC','#2C5CC0'],['Maison Céleste','980 €','À relancer','#FCE6E1','#B4432F'],['Atelier Nova','3 200 €','Signé','#E6F4EC','#21794B']];
+  const vw=i=>{ const a=V[i][1]-.15; const op=f3(i===vi?P(t,a,.22):0);
+   if(i===0) return `<div style="position:absolute;inset:0;opacity:${i===vi?f3(i===0&&t<V[0][1]?P(t,o+.25,.3):1):0}"><div class="sheet"><table><tr><th>CLIENT</th><th>MONTANT</th><th>STATUT</th></tr>${R.map((r,j)=>`<tr style="${FADE(t,o+.35+j*.18)}"><td>${r[0]}</td><td>${r[1]}</td><td><span class="st" style="background:${r[3]};color:${r[4]}">${r[2]}</span></td></tr>`).join('')}<tr><td style="font-weight:800">Total</td><td style="font-weight:800">8 030 €</td><td></td></tr></table></div></div>`;
+   if(i===1) return `<div style="position:absolute;inset:0;opacity:${op}"><div style="background:#fff;border:1px solid #E3E0D7;border-radius:14px;padding:34px 36px;height:640px"><div style="font:800 40px Georgia,'Liberation Serif',serif">Point devis · décembre</div><div class="mut" style="font-size:24px;margin:8px 0 24px">Document · créé par Claude</div><div style="font:400 28px Georgia,'Liberation Serif',serif;line-height:1.5;color:#33312C">Quatre devis envoyés ce mois-ci, pour 8 030 € au total. Deux sont signés.</div><div style="font:700 28px Inter;margin:26px 0 10px">À faire</div><div class="mem" style="font-size:28px">• Relancer Maison Céleste</div><div class="mem" style="font-size:28px">• Suivre Café des Arts</div><div class="ln" style="width:85%;margin-top:26px"></div><div class="ln" style="width:70%"></div></div></div>`;
+   if(i===2) return `<div style="position:absolute;inset:0;opacity:${op}"><div style="background:#1F2A44;border-radius:16px;height:400px;padding:40px 44px;color:#fff;position:relative;box-shadow:0 10px 30px rgba(30,30,70,.18)"><div style="font:700 24px Inter;opacity:.7;letter-spacing:1px">DEVIS · DÉCEMBRE</div><div style="font:900 96px Inter;letter-spacing:-3px;margin-top:20px">8 030 €</div><div style="font:600 30px Inter;opacity:.85">4 devis · 2 signés</div><div style="position:absolute;right:44px;bottom:44px;display:flex;align-items:flex-end;gap:14px;height:150px">${[60,100,40,130].map(h=>`<div style="width:44px;height:${h}px;border-radius:8px;background:#FFB59C"></div>`).join('')}</div></div><div style="display:flex;gap:14px;margin-top:18px">${[0,1,2].map(j=>`<div style="flex:1;height:110px;border-radius:12px;background:${j===0?'#1F2A44':'#E9E7F0'};border:${j===0?'4px solid #2C6BE0':'1px solid #E3E0D7'}"></div>`).join('')}</div><div class="mut" style="font-size:24px;margin-top:14px">Présentation · 3 diapos</div></div>`;
+   return `<div style="position:absolute;inset:0;opacity:${op}"><div style="border:1px solid #E3E0D7;border-radius:14px;overflow:hidden;background:#fff;height:640px"><div style="height:44px;background:#F4F2EC;border-bottom:1px solid #E7E3DA;display:flex;align-items:center;padding:0 16px;font:500 20px Inter;color:#76736B">atelier-lumen.page</div><div style="padding:44px 40px;background:linear-gradient(160deg,#FFE7DB,#F6E9FF)"><div style="font:900 56px Inter;letter-spacing:-2px;line-height:1.05">Studio Lumen<br>Ateliers photo</div><div style="font:500 28px Inter;color:#4A4858;margin-top:16px">Réserve ta séance en 2 clics.</div><div style="display:inline-block;margin-top:26px;background:#16151A;color:#fff;font:800 28px Inter;padding:16px 28px;border-radius:14px">Réserver</div></div><div style="display:flex;gap:16px;padding:26px 40px">${[0,1,2].map(()=>`<div style="flex:1;height:150px;border-radius:12px;background:#EEECF3"></div>`).join('')}</div></div></div>`; };
+  return WIN('claude.ai/chat',`<div class="main" style="flex:none;width:300px;padding:28px 20px;border-right:1px solid #E6E3DA;background:#FAF9F5"><div class="ubub" style="font-size:24px;max-width:none">Fais-moi le suivi de mes devis</div>
+   <div class="asst" style="font-size:24px;margin-top:20px;${FADE(t,o+.3)}"><img src="${A}claude.png" style="width:30px;height:30px"><div>Voici ton suivi, ${MK(['en tableau','en document','en présentation','en page web'][vi],t,V[vi][1]-.1,'g')}.</div></div></div>
+   <div class="main" style="background:#fff;padding:26px 28px"><div style="display:flex;gap:8px;margin-bottom:20px">${V.map((v,i)=>`<div style="display:flex;align-items:center;gap:8px;padding:10px 14px;border-radius:12px;font:700 23px Inter;${i===vi?'background:#16151A;color:#fff':t>=v[1]-.15?'background:#EEF6F1;color:#21794B':'background:#F2F0EA;color:#8E8A80'}"><img src="${v[2]}" style="width:26px;height:26px">${v[0]}</div>`).join('')}</div>
+   <div style="position:relative;height:700px">${[0,1,2,3].map(vw).join('')}</div></div>`); }
+ if(k==='del'){ const sw=W('s19','avance')-.15;
+  const TK=[['Bilan du lundi','Chaque lundi · 08:00',W('s19','bilan')],['Veille concurrents','Chaque matin · 07:30',W('s19','veille')],['Tri de la boîte mail','Chaque soir · 18:00',W('s19','tri')]];
+  const side=CHATSIDE('Tâches planifiées');
+  const A1=`<div class="main" style="position:absolute;inset:0;opacity:${f3(1-XF(t,sw))}"><div style="display:flex;align-items:center"><div class="h1">Tâches planifiées</div><span class="btn dk" style="font-size:26px">+ Nouvelle</span></div><div class="mut">Claude les lance tout seul, au bon moment</div>
+   <div class="card">${TK.map(([n,q,a])=>`<div class="row" style="${FADE(t,a-.2)}"><img src="${E('date')}"><div>${MK(n,t,a,'r')}<div class="mut" style="font-size:26px">${q}</div></div><span class="btn ok" style="font-size:24px">Planifiée</span></div>`).join('')}</div></div>`;
+  const B1=`<div class="main" style="position:absolute;inset:0;opacity:${f3(XF(t,sw))}"><div class="mut">${MK('Lundi 08:00 · généré sans toi',t,W('s19','sans')-.05,'r')}</div><div class="h1" style="margin-top:6px">Bilan de la semaine 52</div>
+   <div class="kpi"><div>Encaissé<b>6 850 €</b></div><div>Devis envoyés<b>4</b></div><div>À relancer<b>2</b></div></div>
+   <div class="card"><div style="font:800 30px Inter;margin-bottom:8px">À faire cette semaine</div><div class="mem">✓ Relancer Maison Céleste</div><div class="mem">✓ Envoyer le devis signé</div></div>
+   <div class="toast" style="${FADE(t,sw+.2,.3)}"><img src="${A}claude.png"><div><div style="font:800 28px Inter">Rapport prêt</div><div class="mut" style="font-size:25px">Bilan de la semaine · lundi 08:00</div></div></div></div>`;
+  return WIN(t<sw?'claude.ai/scheduled':'claude.ai/scheduled/bilan-semaine',side+`<div style="flex:1;position:relative">${A1}${B1}</div>`); }
+ return '';
+}
+/* ---------- titres (mot-clé en relief : il « sort » puis se pose) ---------- */
+const LZ='§';   // liaison : petite phrase de transition, en petit
+const TT=[[0,'Claude à son<br><span class="hl">plein potentiel</span>.'],[S('s1')-.08,'Toi, tu n\'utilises<br>que <span class="hl">ça</span>.'],[S('s2')-.08,'Une question.<br>Une réponse.'],
+ [S('s3')-.08,'C\'est comme un<br><span class="hb">smartphone</span>…'],[W('s3','qui')-.08,'…qui ne sert<br>qu\'à <span class="hl">appeler</span>.'],
+ [S('s4')-.08,'Parce que Claude…'],[W('s4','six')-.1,'c\'est <span class="hl">6 blocs</span>.'],
+ [S('s5')-.08,'Bloc 2 · <span class="hl">Mémoire</span>'],[S('s6')-.08,'Il retient<br><span class="hl">ta façon de faire</span>.'],
+ [S('s7')-.05,LZ+'Mais encore.'],
+ [S('s8')-.08,'Bloc 3 · <span class="hb">Connecteurs</span>'],[S('s9')-.08,'Branche<br><span class="hb">tous tes outils</span>.'],[S('s10')-.08,'Il lit. Il écrit.<br><span class="hb">Dans tes outils</span>.'],
+ [S('s11')-.05,LZ+'Et ce n\'est pas tout.'],
+ [S('s12')-.08,'Bloc 4 · <span class="hl">Skills</span>'],[S('s13')-.08,'Tes tâches<br><span class="hl">qui reviennent</span>.'],[W('s13','tu')-.08,'Tu expliques une fois.<br>Il refait <span class="hl">pareil</span>.'],
+ [S('s14')-.05,LZ+'Encore mieux.'],
+ [S('s15')-.08,'Bloc 5 · <span class="hb">Créer</span>'],[W('s15','un')-.08,'Le fichier,<br><span class="hb">prêt à envoyer</span>.'],
+ [S('s16')-.08,'Et tout ça…'],[W('s16','gratuit')-.3,'C\'est <span class="hl">gratuit</span>.'],
+ [S('s17')-.05,LZ+'Et là…'],
+ [S('s18')-.08,'Le dernier bloc…'],[S('s19')-.08,'Il travaille<br><span class="hl">à heure fixe</span>.'],[W('s19','il')-.08,'Il avance<br><span class="hl">sans toi</span>.'],
+ [S('s20')-.08,'Tu veux débloquer<br>les <span class="hl">5 autres</span> ?'],
+ [S('s21')-.08,'Commente <span class="hl">CLAUDE</span>'],[W('s21','et')-.08,'La carte <span class="hl">complète</span>,<br>en message.']];
+function TITLE(t){
+ let i=0; for(let j=0;j<TT.length;j++) if(t>=TT[j][0]) i=j;
+ const [a,txt]=TT[i]; const k=i===0?1:eo(P(t,a,.26)); const out=i+1<TT.length?1-P(t,TT[i+1][0]-.1,.1):1;
+ const kp=i===0?1:back(P(t,a+.12,.4));   // le mot-clé surligné ressort puis se pose
+ const html=txt.replace(/class="(hl|hb)"/g,`class="$1" style="transform:translateY(${f1(-10*(1-kp))}px) scale(${f3(lerp(1.18,1,kp))});box-shadow:0 ${f1(10*(1-kp)+2)}px ${f1(18*(1-kp)+4)}px rgba(40,40,90,${f3(.10+.10*(1-kp))})"`);
+ const lz=html.startsWith(LZ); let s=lz?`<div class="ttl" style="top:250px;font-size:56px;font-weight:800;letter-spacing:-1.5px;color:#5A5868;opacity:${f3(k*out)};transform:translateY(${f1(14*(1-k))}px)"><span style="background:#fff;border-radius:999px;padding:14px 34px;box-shadow:0 1px 2px rgba(20,20,40,.06),0 8px 24px rgba(40,40,90,.08)">${html.slice(1)}</span></div>`:`<div class="ttl" style="opacity:${f3(k*out)};transform:translateY(${f1(18*(1-k))}px)">${html}</div>`;
+ if(t>=W('s18','pro')-.08&&t<S('s20')-.1) s+=`<div class="sub2" style="top:395px;opacity:${f3(P(t,W('s18','pro')+.05,.3))}">Avec l'abonnement Pro</div>`;
+ return s;
+}
+const ACT=[['dis',0],['mem',S('s5')],['con',S('s8')],['ski',S('s12')],['cre',S('s15')],['del',S('s18')]];
+function COUNTER(t){
+ if(t>=S('s3')-.3&&t<M0+.6) return '';
+ const n=nLit(t); let cur='dis'; for(const [k,a] of ACT) if(t>=a) cur=k; if(t>=S('s16')&&t<S('s18')) cur=null; if(t>=RELOCK) cur=null;
+ const o=t<M0+.6?1:P(t,M0+.6,.3);
+ const app=cur?`<div class="capp" style="background:${APPBG[cur]}">${cur==='dis'?HANDSET.replace(/70/g,'30'):`<img src="${T[cur].aic}">`}</div>`:'';
+ return `<div class="cnt" style="opacity:${f3(o)}">${app}<div class="d">${ORDER.map((_,i)=>`<i class="${i<n?'on':''}"></i>`).join('')}</div>${n}/6 <small>blocs</small></div>`;
+}
+/* ---------- rendu ---------- */
+function render0(t){
+ let out='';
+ // panneau actif : ouverture depuis sa tuile, fermeture dans sa tuile
+ let pk=null,pe=0;
+ for(const k of ORDER){ const a=OPEN[k], b=CLOSE[k]; if(b==null){ if(t>=a-.001&&t<PH0+.5){ pk=k; pe=ios(P(t,a,.42)); } continue; }
+  if(t>=a-.001&&t<=b+.42){ pk=k; pe= t<a+.42? ios(P(t,a,.42)) : 1-ios(P(t,b,.42)); } }
+ const phase = t<PH0 ? 'hook' : t<M0 ? 'phone' : t<M1 ? 'morph' : 'map';
+ // treemap
+ let tmO=1, tmS=1, tmY=0;
+ if(phase==='hook'){ tmO=pk==='dis'?1-.88*pe:1; }
+ if(phase==='phone') tmO=0;
+ if(phase==='map'){ tmS=lerp(1.03,1,ios(P(t,M1,.8))); }
+ let dim=1; if(phase==='map'&&pk&&pe>0) dim=1-.88*pe;
+ // CTA : le bloc monte et rétrécit pour laisser la place aux commentaires
+ const cz=ios(P(t,CS0,.55)); if(t>=CS0){ tmS=lerp(1,.5,cz); tmY=lerp(0,-70,cz); }
+ if(phase==='hook'||phase==='map'){
+  out+=`<div id="tm" style="opacity:${f3(tmO)};transform:translateX(${f1(480*(1-tmS)/1)}px) translateY(${f1(tmY)}px) scale(${f3(tmS)});transform-origin:0 0">${Object.keys(T).map(k=>TILE(k,t,dim)).join('')}</div>`;
+  if(t>=CARD){ const k=back(P(t,CARD,.45)); const y=520+tmY+1100*tmS;
+   out+=`<div class="card2" style="left:540px;top:${f1(y-36)}px;opacity:${f3(cl(k))};transform:translateX(-50%) translateY(${f1(24*(1-k))}px) scale(${f3(lerp(.85,1,k))})"><img src="${E('check')}" style="width:40px">Carte complète · envoyée en message</div>`; }
+ }
+ // la fenêtre de chat du hook se range dans l'écran du téléphone
+ if(phase==='hook'&&t>=PH0-.001){}
+ if(pk==='dis'){ const o=tileRect('dis'); const sh=ios(P(t,PH0,.45));
+  const sc=lerp(lerp(o.w/1000,1,pe), .488, sh), x=lerp(lerp(o.x,40,pe), 296, sh), y=lerp(lerp(o.y,500,pe), 560, sh);
+  out+=`<div id="pn" style="transform:translate(${f1(x-40)}px,${f1(y-500)}px) scale(${f3(sc)});opacity:${f3(cl(pe*1.6)*(1-P(t,PH0+.3,.2)))}">${PANEL('dis',t)}</div>`; }
+ // téléphone
+ if(t>=PH0&&t<M0+.5){ const k=eo(P(t,PH0,.45)); const tap=W('s3','appeler')-.02; const off=P(t,M0,.3);
+  out+=PHONE(t,cl(k*1.4)*(1-off),lerp(1.1,1,k)*lerp(1,1.04,off),tap,t<M0+.08);
+  if(t>=tap-.55&&t<tap+.55){ const r=iconRect(0); const [cx,cy]=MV(t,tap-.55,.45,560,1180,r.x+70,r.y+64); out+=CUR(cx,cy,t,tap); }
+  if(t>=tap+.05&&t<M0){ const r=iconRect(0); const kk=back(P(t,tap+.05,.35));
+   out+=`<div class="arrow" style="left:${r.x-30}px;top:${r.y-90}px;opacity:${f3(cl(kk))};transform:scale(${f3(lerp(.7,1,kk))})">toi</div>`; } }
+ // métamorphose : chaque icône devient son bloc
+ if(phase==='morph'){ PHONE_ORDER.forEach((k,i)=>{ const a=iconRect(i), b=tileRect(k); const kk=ios(P(t,M0+.06+i*.06,.78));
+   const x=lerp(a.x,b.x,kk), y=lerp(a.y,b.y,kk), w=lerp(a.w,b.w,kk), h=lerp(a.h,b.h,kk); const face=P(t,M0+.55+i*.04,.35);
+   out+=`<div style="position:absolute;left:${f1(x)}px;top:${f1(y)}px;width:${f1(w)}px;height:${f1(h)}px;border-radius:${f1(lerp(30,26,kk))}px;background:${APPBG[k]};overflow:hidden;box-shadow:0 1px 2px rgba(20,20,40,.08),0 12px 32px rgba(40,40,90,.12)">
+    <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;opacity:${f3(1-face)}">${APPGLYPH(k)}</div>
+    <div style="position:absolute;inset:0;background:#fff;opacity:${f3(face)}"><div style="position:absolute;left:24px;top:22px;display:flex;align-items:center;gap:14px"><div class="ic" style="width:54px;height:54px;border-radius:15px;display:flex;align-items:center;justify-content:center;background:${T[k].bg}"><img src="${T[k].ic}" style="width:32px;height:32px"></div><div style="font:800 ${T[k].w<400?32:38}px Inter;letter-spacing:-.5px">${T[k].nm}</div></div></div></div>`; }); }
+ // panneaux des blocs 2 à 6 (v5 : zoom depuis la tuile, montée par le bas, glissé depuis la droite)
+ if(pk&&pk!=='dis'&&pe>0){ const o=tileRect(pk); const md=MODE[pk]; let sc=lerp(o.w/1000,1,pe), x=lerp(o.x,40,pe), y=lerp(o.y,500,pe), op=cl(pe*1.6);
+  if(md==='up'){ sc=1; x=40; y=lerp(1940,500,pe); op=1; }
+  if(md==='right'){ sc=1; x=lerp(1100,40,pe); y=500; op=1; }
+  const zm = pe>=1 ? lerp(1,1.025,ios(P(t,OPEN[pk]+.42,CLOSE[pk]-OPEN[pk]))) : 1;
+  out+=`<div id="pn" style="transform:translate(${f1(x-40)}px,${f1(y-500)}px) scale(${f3(sc*zm)});opacity:${f3(op)}">${PANEL(pk,t)}</div>`; }
+ { const r=tileRect('ski'), c=OPEN.ski-.08; if(t>=c-.6&&t<c+.2){ const [cx,cy]=MV(t,c-.6,.45,880,1560,r.x+r.w/2,r.y+r.h/2); out+=CUR(cx,cy,t,c); } }
+ // flèche « toi »
+ if(t>=W('s1','toi')-.05&&t<PH0-.1){ const k=eo(P(t,W('s1','toi')-.05,.3)); out+=`<div class="arrow" style="left:${470-20*(1-k)}px;top:1480px;opacity:${f3(k*(1-P(t,OPEN.dis-.05,.15)))}">toi →</div>`; }
+ if(t>=RELOCK&&t<CS0){ const k=eo(P(t,RELOCK+.05,.25)); out+=`<div class="arrow" style="left:470px;top:1480px;opacity:${f3(k*(1-P(t,UNL,.2)))}">toi →</div>`; }
+ // « 5 blocs gratuits » : pastille droite
+ if(t>=GR&&t<S('s17')+.05){ const k=back(P(t,GR+.25,.4)); out+=`<div class="pill" style="transform:translateX(-50%) scale(${f3(k)});opacity:${f3(cl(k)*(1-P(t,S('s17')-.15,.2)))}">5 BLOCS GRATUITS</div>`; }
+ // feuille de commentaires
+ if(t>=CS0){ const k=eo(P(t,CS0+.05,.5)); const typed=TYPE('CLAUDE',t,TYP[0],TYP[1]); const posted=t>=PUB+.08;
+  const [cx,cy]=MV(t,TYP[1]-.05,.35,700,1440,980,1550);
+  out+=`<div class="cs" style="transform:translateY(${f1(560*(1-k))}px)"><div class="hdl"></div><div class="ht">Commentaires</div>
+   ${posted?`<div class="cm" style="${FADE(t,PUB+.08,.25)};background:${t<PUB+.9?'#F5F8FF':'transparent'}"><div class="av" style="background:#D97757">toi</div><div><div class="who">toi<span>à l'instant</span></div><div class="tx">${MK('CLAUDE',t,PUB+.2,'r')}</div></div><div class="hrt"><svg width="34" height="34" viewBox="0 0 24 24"><path d="M12 21s-7.5-4.6-9.6-9.2C1 8.6 3 5 6.4 5c2.1 0 3.5 1.2 4.4 2.5h.4C12.1 6.2 13.5 5 15.6 5 19 5 21 8.6 19.6 11.8 17.5 16.4 12 21 12 21z" fill="none" stroke="#8B8996" stroke-width="2"/></svg></div></div>`:''}
+   <div class="cm" style="transform:translateY(${posted?0:0}px)"><div class="av" style="background:#7FA7E8">LM</div><div><div class="who">lea.martin<span>2 min</span></div><div class="tx">CLAUDE 🙏</div></div></div>
+   <div class="ci"><div class="av" style="width:72px;height:72px;background:#D97757">toi</div><div class="f">${posted?'<span class="ph">Ajouter un commentaire…</span>':t<TYP[0]?'<span class="ph">Ajouter un commentaire…</span>':typed+CAR(t)}</div><div class="pub ${typed.length&&!posted?'on':''}">Publier</div></div></div>`;
+  if(t>=TYP[1]-.1&&t<PUB+.5) out+=CUR(cx,cy,t,PUB); }
+ document.getElementById('stage').innerHTML=TITLE(t)+COUNTER(t)+out;
+}
+/* ---------- sous-titres karaoké (identiques au n°28/29/31) ---------- */
+const subIn2=document.querySelector('#sub .in'), subBox2=document.getElementById('sub');
+const GRP=(()=>{
+  const Wd=[]; TL.scenes.forEach(sc=>sc.sent.forEach(s=>s.words.forEach(w=>{ if(w.w===':') return; Wd.push({w:w.w,t0:w.t0,t1:w.t1,se:s.id}); })));
+  const cv=document.createElement('canvas').getContext('2d'); cv.font='900 54px Inter';
+  const width=ws=>cv.measureText(ws.map(x=>x.w).join(' ')).width+ws.length*14;
+  const G=[]; let cur=[];
+  const GLUE=new Set(['le','la','les','un','une','des','du','de','à','au','en','il','je','tu','ton','tes','ta','ce','mes','avec','sur','par','dans','et','ne','que','qui','quand','y','lui','son','c\'est','qu\'à']);
+  const flush=()=>{ while(cur.length){ let n=cur.length; while(n>1&&(n>5||width(cur.slice(0,n))>900)) n--;
+      while(n>1&&n<cur.length&&GLUE.has(cur[n-1].w.toLowerCase())) n--; G.push(cur.slice(0,n)); cur=cur.slice(n); } };
+  Wd.forEach(x=>{ const pv=cur[cur.length-1]; if(pv&&(pv.se!==x.se||x.t0-pv.t1>.45)) flush(); cur.push(x); if(/[.,:;!?…]$/.test(x.w)) flush(); });
+  flush();
+  return G.map((ws,i)=>{ const nx=G[i+1]; const last=ws[ws.length-1]; return {ws,t0:ws[0].t0-.06,end:nx?Math.min(nx[0].t0-.06,last.t1+.6):last.t1+.8}; });
+})();
+let shown=-2, spans=[];
+function subs(t){
+  const k=GRP.findIndex(g=>t>=g.t0&&t<g.end);
+  if(k!==shown){ shown=k; subIn2.innerHTML=''; spans=k<0?[]:GRP[k].ws.map(x=>{ const s=document.createElement('span'); s.textContent=x.w.replace(/([^\s])([?:!])$/,'$1\u202F$2'); subIn2.appendChild(s); return s; }); }
+  if(k<0){ subBox2.style.display='none'; return; }
+  subBox2.style.display='flex'; const g=GRP[k], p=P(t,g.t0,.14); subBox2.style.opacity=cl(p*2.5); subBox2.style.transform=`translateY(${(1-eo(p))*22}px)`;
+  g.ws.forEach((x,i)=>{ const nx=g.ws[i+1]; const on=t>=x.t0-.03&&(nx?t<nx.t0-.03:t<g.end); spans[i].className=on?'on':''; });
+}
+function render(t){ render0(t); subs(t); }
+window.__setTime=render; window.REEL={total:TOTAL};
+/* ---------- sons (un par geste, sobres) ---------- */
+const EV=[]; const ev=(type,t,o={})=>EV.push({type,t:+t.toFixed(3),...o});
+ORDER.forEach((k,i)=>ev('pop',.12+i*.11)); ev('thunk',LOCK0,{amp:.4});
+ev('whoosh',OPEN.dis,{dur:.4,up:true}); ev('ticks',OPEN.dis+.3,{n:10,dur:.32}); ev('tick',OPEN.dis+.72,{f:2000});
+ev('whoosh',PH0,{dur:.45,down:true}); ev('thump',PH0+.35,{amp:.45}); ev('tick',W('s3','appeler')-.02,{f:1600}); ev('pop',W('s3','appeler')+.06);
+ev('riser',M0-.15,{dur:.9}); PHONE_ORDER.forEach((k,i)=>ev('tick',M0+.5+i*.06,{f:1500+i*120})); ev('thump',M1-.05,{amp:.55}); ev('ding',W('s4','six'),{f:880});
+ev('thunk',LOCK1,{amp:.35});
+for(const k of ['mem','con','ski','cre']){ ev('pop',ON[k]); ev('whoosh',OPEN[k],{dur:.4,up:true}); ev('whoosh',CLOSE[k],{dur:.4,down:true}); }
+for(const id of ['s7','s11','s14','s17']) ev('tick',S(id),{f:1300});
+ev('tick',OPEN.mem+.58,{f:1800}); ['style','clients','prix','façon'].forEach(w=>ev('tick',W('s6',w),{f:2200})); ev('ding',W('s6','façon')+.4,{f:988});
+ev('tick',W('s9','agenda')-.02,{f:1700}); ['agenda','mails','fichiers','notes','équipe','visuels'].forEach((w,i)=>ev('pop',W('s9',w)+.02)); ev('whoosh',W('s10','il')-.12,{dur:.3,up:true});
+ev('ding',W('s10','lit')+.25,{f:988}); ev('ding',W('s10','écrit')+.25,{f:1108}); ev('ding',W('s10','outils')+.2,{f:1318});
+ev('tick',OPEN.ski-.08,{f:1700}); ['relance','devis','compte'].forEach(w=>ev('tick',W('s13',w),{f:2100})); ev('whoosh',W('s13','tu')-.12,{dur:.3,up:true}); [0,1,2,3].forEach(i=>ev('tick',W('s13','tu')+.33+i*.16,{f:2300})); ev('ding',W('s13','pareil'),{f:988});
+['tableau','document','présentation','page'].forEach((w,i)=>{ ev('whoosh',W('s15',w)-.15,{dur:.22,up:true}); ev('tick',W('s15',w)-.1,{f:1800+i*150}); }); ev('ding',W('s15','page')+.15,{f:1175});
+UNLOCK_ORDER.concat(['dis']).forEach((k,i)=>ev('tick',GR-.05+i*.09,{f:1900+i*90})); ev('thunk',GR+.25,{amp:.7});
+ev('riser',S('s17')-.1,{dur:.9}); ev('pop',ON.del); ev('whoosh',OPEN.del,{dur:.4,up:true}); ['bilan','veille','tri'].forEach(w=>ev('tick',W('s19',w)-.1,{f:1800})); ev('whoosh',W('s19','avance')-.15,{dur:.3,up:true}); ev('ding',W('s19','avance')+.1,{f:1175}); ev('whoosh',CLOSE.del,{dur:.4,down:true});
+ev('thunk',RELOCK,{amp:.35}); UNLOCK_ORDER.forEach((k,i)=>ev('pop',UNL+i*.1)); ev('ding',UNL+5*.1,{f:1318});
+ev('whoosh',CS0,{dur:.5,up:true}); ev('ticks',TYP[0],{n:6,dur:.38}); ev('tick',PUB,{f:1700}); ev('pop',PUB+.08); ev('ding',CARD+.1,{f:1046});
+window.EVENTS=EV.slice().sort((a,b)=>a.t-b.t);
+render(0);
+</script>
+</body></html>

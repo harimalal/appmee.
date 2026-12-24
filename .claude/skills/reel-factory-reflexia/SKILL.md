@@ -12,10 +12,20 @@ Contexte : les premiers reels ont fait 500–1000 vues avec une rétention très
 ## Niveau d'exigence (référence n°26, à lire en premier)
 Le reel n°26 (tier list agents de code, 43 s) a été jugé « exceptionnel, exactement ce que je cherchais » par Hari. Il fixe le **niveau de perfectionnisme**, pas le format : planche itérée et validée avant la voix, hook direct + boucle ouverte avant 5 s, une relance toutes les 6–8 s, jamais deux fois la même mise en scène, animations physiques (jeter, rebondir, compter, écrire) avec un son par geste, payoff en situations concrètes, CTA distinct, zéro fait à source unique, planche de la vraie vidéo relue. Détail et checklist : `references/niveau-exigence-n26.md` ; fichiers : `assets/reference-n26-tier-list/`.
 
+## Niveau de rendu de référence (n°31 v5, n°32 v3, n°33 v4, 24/12)
+Validé « excellent » par Hari. C'est une **palette de procédés**, pas un format imposé : on choisit ce qui sert le sujet. Le niveau de soin, lui, est toujours exigé.
+- **Script** : hook ≤ 2 s avec visuel en mouvement dès 0 s, analogie simple juste après (GPS, smartphone), phrases courtes reliées par des liaisons brèves (« Mais encore. », « Encore mieux. ») ; l'écran montre, la voix liste ; CTA « Commente [MOT] » avec une ressource réelle à envoyer.
+- **Interfaces** : claude.ai et Claude Code hyper-réalistes, logos et connecteurs DANS l'interface (lignes d'outil cochées, panneau Connecteurs), jamais en badges flottants, rien d'incliné.
+- **Visuels illustrés** : flat premium (aplats, traits de 2 px, icônes linéaires d'une même famille, palette restreinte, chiffre clé en grand), sans emojis, orbes 3D ni halos.
+- **Transitions** : un raccord de mouvement par plan, aucun plan de moins d'une seconde.
+- **Couvertures** : typographie en grand, 3D three.js (`assets/v7-commun/couv3d/`, badges blancs) ou grille des visuels ; image IA seulement avec accord, modèle le moins cher.
+
+Détail, rejets de Hari et sources : `references/niveau-rendu-n31-n33.md` ; scènes : `assets/reference-n31-n33/`.
+
 ## Protocole experts (obligatoire avant toute image ou vidéo)
 1. **Skill `assets/hook-patterns/SKILL.md` (à charger d'abord : méthode en 6 étapes, arbre de choix, règles dures « tu avant je », chiffre exact, boucle finale ; `references/etudes-et-sources.md` = ce qui est vérifié ou non)** puis `agents/expert-hook.md` : 10 hooks à 3 couches (verbal ≤ 2,5 s / texte écran / visuel), formules H1–H59, ≥ 6 familles dont ≥ 5 hooks « tu », notés → 3 ouvertures rivales. 2. Hari choisit. 3. `agents/expert-script.md` : script minuté, relance toutes les 6–8 s, boucle finale (dernière phrase ↔ 1re). 4. `agents/expert-structure.md` : plans, mise en scène différente par bloc, ouverture et fermeture en miroir. 5. Planche → validation de Hari. 6. Seulement alors voix et rendu. Détail : `assets/v7-commun/PROTOCOLE_EXPERTS.md` (copier `agents/` dans `.claude/agents/` et `assets/hook-patterns/` dans `.claude/skills/hook-patterns/` du projet pour les invoquer).
 
-7. Étape 7 : simulation 100 viewers IA + comparaison au n°28 (référence DA « ce qui parle à Hari ») : `assets/v7-commun/simulation-viewers/simuler-reel.sh <mp4> [nom]` (coût affiché, cache par vidéo) ; si durée vue ou enregistrements < n°28 − 15 pts, corriger une fois le passage de plus grosse chute. Classement : `classement.py` ; calibration avec les vraies stats : `calibration.py`. DA prioritaire : `assets/v7-commun/DA_INTERFACE_ZOOM.md`.
+7. Étape 7 : test de rétention GRATUIT avec le skill `viewer-sim` (des sous-agents Claude jouent les viewers : 20 pour un test rapide, 40 par version pour un A/B). La simulation payante via Google (`simulation-viewers/simuler-reel.sh`) est désactivée à la demande de Hari : elle n'est possible qu'avec `ALLOW_GOOGLE_PAID=1` et son accord explicite. DA prioritaire : `assets/v7-commun/DA_INTERFACE_ZOOM.md`.
 
 ## Légende et couverture (obligatoires à chaque reel)
 Légende courte (1re phrase = hook, 3 premières lignes au choix) et couverture colorée jamais noire avec une phrase et une illustration simple, 3–4 options sur une planche. Détail : `assets/v7-commun/LEGENDE_ET_COUVERTURE.md`.
@@ -68,6 +78,7 @@ Avant chaque veille ou lot de reels, poser la question à Hari (plateformes, dur
 ## Où trouver quoi
 | Besoin | Fichier |
 |---|---|
+| **Niveau de rendu (n°31–33)** | `references/niveau-rendu-n31-n33.md`, `assets/reference-n31-n33/`, `assets/v7-commun/couv3d/`, `couv-shot.cjs`, `couv-planche.py` |
 | **Niveau d'exigence (n°26)** | `references/niveau-exigence-n26.md`, `assets/reference-n26-tier-list/` |
 | Règles v7 détaillées | `references/regles-v7.md` |
 | Hooks et structures (tiroirs) | `assets/v7-commun/HOOKS_ET_STRUCTURES.md` |
@@ -82,4 +93,4 @@ Avant chaque veille ou lot de reels, poser la question à Hari (plateformes, dur
 ## Historique (marqué dépassé, gardé pour référence)
 Ouverture longue avec logo, voix Charon puis Zubenelgenubi, ralenti ×1,25, « jamais de code ni de terminal », « captures ≥ 60 % », cases de match anciennes, bandeau permanent : voir `references/historique-skill-reel-histoire.md`. Les formats « match » (logos + cases + classement) restent valides comme format, avec les règles v7 pour le hook, la voix et la caméra.
 
-Ce skill ne fait pas : écouter le son, voir l'app Instagram, publier, commiter sans demande, générer images ou vidéos (tout est calculé en HTML).
+Ce skill ne fait pas : écouter le son, voir l'app Instagram, publier, commiter sans demande, générer des vidéos ; les images IA ne servent qu'en option, avec l'accord de Hari (tout le reste est calculé en HTML/SVG/three.js).

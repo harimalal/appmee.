@@ -1,0 +1,526 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8">
+<!--
+  Reel n°32 v2 « Prompt, skill, agent » (voix Sadachbia). Retour de Hari du 23/12 : le GPS d'abord (clé de lecture), puis l'escalier
+  et les 3 exemples, interfaces hyper-réalistes (claude.ai, Claude Code, Capacités, agent avec vrais logos), effets wow sobres
+  (surlignage marqueur, mots en relief, icônes qui flottent en parallaxe, caméra collée à la phrase, raccords de mouvement, curseur + onde).
+  Règle premium : aucun halo, aucun flash, aucun contour lumineux. Fond : recette de la couverture validée « puce ».
+  Tout le minutage vient de la voix (timeline.js produit par plan.py). Contenus d'exemple FICTIFS (étiquetés).
+-->
+<base href="../../2026-12-18_reel-notion-claude/src/">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1080px;height:1920px;overflow:hidden;font-family:Inter,sans-serif;color:#16151A;position:relative;
+ background:radial-gradient(700px 600px at 50% 62%,#FFE3D6 0%,transparent 70%),
+ radial-gradient(900px 700px at 10% 20%,#DDEBFF 0%,transparent 70%),
+ radial-gradient(900px 800px at 95% 90%,#EBDDFF 0%,transparent 70%),
+ linear-gradient(170deg,#EEF4FF 0%,#F7EFFF 55%,#FFEDE6 100%)}
+.grid{position:absolute;inset:0;background-image:linear-gradient(rgba(110,130,200,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(110,130,200,.06) 1px,transparent 1px);background-size:40px 40px;-webkit-mask-image:radial-gradient(circle at 50% 60%,#000 0%,transparent 75%)}
+#cam{position:absolute;inset:0;perspective:2200px;perspective-origin:540px 1000px}
+#world{position:absolute;inset:0;transform-style:preserve-3d;transform-origin:540px 1040px}
+#hud{position:absolute;inset:0}
+.abs{position:absolute}
+/* titres */
+.ttl{position:absolute;left:40px;right:40px;top:196px;text-align:center;font:900 84px/1.04 Inter;letter-spacing:-3px}
+.mk{position:relative;z-index:0;white-space:nowrap}
+.mk:before{content:'';position:absolute;z-index:-1;left:-10px;top:.16em;bottom:.04em;width:calc((100% + 20px) * var(--p,1));background:#FFCDBD;border-radius:14px 22px 16px 24px;transform:rotate(-1.2deg)}
+.mk.b:before{background:#CFE1FB}.mk.v:before{background:#E2D9FB}.mk.g:before{background:#CDEFD9}
+/* badge de niveau (rappel GPS) */
+.lvl{position:absolute;left:44px;top:92px;display:flex;align-items:center;gap:16px;background:#fff;border-radius:999px;padding:10px 30px 10px 10px;font:800 32px Inter;
+ box-shadow:0 1px 2px rgba(20,20,40,.06),0 10px 26px rgba(40,40,90,.10)}
+.lvl small{display:block;font:600 24px Inter;color:#76736B;margin-top:2px}
+/* tuiles niveaux */
+.tile{position:absolute;width:280px;height:380px;border-radius:40px;background:#fff;transform-origin:0 0;
+ box-shadow:0 1px 0 rgba(255,255,255,.9) inset,0 2px 4px rgba(20,20,40,.06),0 30px 60px -24px rgba(40,40,90,.30),0 60px 90px -50px rgba(40,40,90,.25)}
+.tile .n{position:absolute;left:26px;top:24px;width:58px;height:58px;border-radius:50%;display:flex;align-items:center;justify-content:center;font:900 32px Inter;color:#fff}
+.tile .ic{position:absolute;left:50%;top:104px;transform:translateX(-50%);width:132px;height:132px;border-radius:36px;display:flex;align-items:center;justify-content:center}
+.tile .nm{position:absolute;left:0;right:0;top:256px;text-align:center;font:900 50px Inter;letter-spacing:-1.5px}
+.tile .sb{position:absolute;left:12px;right:12px;top:318px;text-align:center;font:700 25px Inter;color:#6E6B78;white-space:nowrap}
+/* pop en relief */
+.pop{position:absolute;white-space:nowrap;font:900 60px Inter;letter-spacing:-2px;padding:18px 34px;border-radius:26px;background:#fff;color:#16151A;
+ box-shadow:0 2px 0 #EEEAF3,0 4px 0 #E3DEEA,0 6px 0 #D8D2E1,0 8px 0 #CEC7D9,0 34px 44px -14px rgba(40,30,90,.38)}
+/* macOS */
+.mac{position:absolute;border-radius:22px;overflow:hidden;background:#FAF9F5;
+ box-shadow:0 0 0 1px rgba(0,0,0,.10),0 2px 4px rgba(20,20,40,.06),0 26px 50px -14px rgba(30,30,70,.30),0 70px 120px -40px rgba(30,30,70,.32)}
+.tb{height:56px;display:flex;align-items:center;padding:0 20px;gap:9px;background:linear-gradient(#F3F1EC,#ECE9E2);border-bottom:1px solid #DEDAD0;position:relative}
+.tb i{width:15px;height:15px;border-radius:50%;display:block}
+.tb .tt{position:absolute;left:0;right:0;text-align:center;font:600 22px Inter;color:#5E5C55;pointer-events:none}
+.tb .fic{margin-left:auto;font:700 18px Inter;color:#8E8A80;background:#fff;border:1px solid #E2DFD5;border-radius:8px;padding:4px 9px;position:relative}
+.mac.dark{background:#1D1C21}.mac.dark .tb{background:linear-gradient(#2E2D33,#28272D);border-bottom:1px solid #121115}.mac.dark .tb .tt{color:#A9A6B0}
+.mac.dark .tb .fic{background:#2E2D33;border-color:#3C3A42;color:#8C8A93}
+/* claude.ai */
+.side{position:absolute;left:0;top:56px;bottom:0;width:264px;background:#F3F1EA;border-right:1px solid #E6E2D8;padding:18px 14px}
+.side .lg{display:flex;align-items:center;gap:10px;font:500 31px Georgia,'Liberation Serif',serif;color:#2A2925;padding:4px 8px 16px}
+.side .lg img{width:32px;height:32px}
+.side .nw{display:flex;align-items:center;gap:12px;font:600 22px Inter;color:#B5502F;padding:10px 8px}
+.side .nw b{width:30px;height:30px;border-radius:50%;background:#D97757;color:#fff;display:flex;align-items:center;justify-content:center;font:700 24px Inter}
+.side .it{font:500 21px Inter;color:#3B3934;padding:9px 10px;border-radius:10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.side .it.on{background:#E6E2D6;font-weight:700}
+.side .sec{font:700 17px Inter;color:#8E8A80;letter-spacing:.6px;margin:18px 10px 6px}
+.side .usr{position:absolute;left:14px;right:14px;bottom:16px;display:flex;align-items:center;gap:12px;font:700 21px Inter;color:#3B3934}
+.side .usr b{width:40px;height:40px;border-radius:50%;background:#2C2B28;color:#fff;display:flex;align-items:center;justify-content:center;font:700 19px Inter}
+.side .usr small{display:block;font:500 17px Inter;color:#8E8A80}
+.mn{position:absolute;left:264px;right:0;top:56px;bottom:0}
+.mn .hd{height:62px;display:flex;align-items:center;justify-content:center;font:600 22px Inter;color:#3B3934;border-bottom:1px solid #EFECE4}
+.mn .bd{position:absolute;left:34px;right:34px;top:84px;display:flex;flex-direction:column;gap:22px}
+.ub{align-self:flex-end;max-width:560px;background:#EFEBE1;border-radius:22px;padding:18px 24px;font:500 28px/1.32 Inter;color:#26241F}
+.as{display:flex;gap:14px;font:400 29px/1.42 Georgia,'Liberation Serif',serif;color:#2A2925}
+.as img{width:36px;height:36px;flex:none;margin-top:4px}
+.ip{position:absolute;left:26px;right:26px;bottom:24px;background:#fff;border:1px solid #DCD8CE;border-radius:24px;padding:20px 22px 78px;font:500 27px/1.3 Inter;color:#26241F;
+ box-shadow:0 2px 10px rgba(60,50,30,.06)}
+.ip .ph{color:#A19D93}
+.ip .row{position:absolute;left:16px;right:16px;bottom:14px;height:52px;display:flex;align-items:center;gap:10px}
+.ip .cb{width:48px;height:48px;border-radius:14px;border:1px solid #E1DDD3;display:flex;align-items:center;justify-content:center;color:#5E5C55;font:500 30px Inter}
+.ip .md{margin-left:auto;font:600 21px Inter;color:#5E5C55;padding:0 10px}
+.ip .snd{width:52px;height:52px;border-radius:14px;background:#D97757;display:flex;align-items:center;justify-content:center}
+.ip .snd.off{background:#E8C3B4}
+.caret{display:inline-block;width:3px;height:1.05em;background:#26241F;vertical-align:-.16em;margin-left:2px}
+.tool{display:inline-flex;align-items:center;gap:10px;background:#F2EFE7;border:1px solid #E5E1D6;border-radius:12px;padding:9px 16px;font:600 23px Inter;color:#3B3934}
+.tool img{width:28px;height:28px}
+/* terminal Claude Code */
+.term{position:absolute;left:0;right:0;top:56px;bottom:0;padding:26px 30px;font:500 31px/1.5 'JetBrains Mono','DejaVu Sans Mono',monospace;color:#E6E4E0;white-space:pre}
+.term .dm{color:#8C8A93}.term .or{color:#E08A68}.term .gr{color:#6FC48A}.term .bl{color:#8AB4F8}.term .vi{color:#B9A6FF}
+.wel{border:2px solid #D97757;border-radius:12px;padding:12px 20px;margin-bottom:22px;display:inline-block;min-width:600px}
+.cin{border:2px solid #4A4852;border-radius:12px;padding:10px 18px;margin-top:18px}
+.menu{margin-top:6px;padding:4px 18px}
+.menu div{padding:2px 0}
+.hlr{background:rgba(217,119,87,.22);border-radius:6px}
+/* éditeur */
+.ed{position:absolute;left:0;right:0;top:56px;bottom:0;display:flex;font:500 26px/1.62 'JetBrains Mono','DejaVu Sans Mono',monospace;background:#FFFFFF}
+.ed .gut{width:62px;background:#F7F6F2;color:#B3AFA5;text-align:right;padding:20px 12px 0 0;border-right:1px solid #EEEBE3;white-space:pre}
+.ed .cd{padding:20px 22px;white-space:pre;color:#2E2C27;flex:1}
+.ed .k{color:#A0522D;font-weight:700}.ed .c{color:#9A968C}.ed .s{color:#2F6F4F}
+.lnm{border-radius:8px;padding:0 6px;margin:0 -6px}
+/* téléphone */
+.phone{position:absolute;width:520px;height:1060px;border-radius:84px;background:#1B1B1F;padding:16px;
+ box-shadow:0 0 0 3px #3A3A40 inset,0 2px 4px rgba(20,20,40,.10),0 40px 80px -24px rgba(30,30,70,.40),0 90px 140px -60px rgba(30,30,70,.35)}
+.phone .scr{position:absolute;inset:16px;border-radius:68px;overflow:hidden;background:#EEF1F4}
+.phone .isl{position:absolute;left:50%;top:30px;transform:translateX(-50%);width:150px;height:44px;border-radius:22px;background:#0B0B0D;z-index:5}
+.nav{position:absolute;left:18px;right:18px;top:92px;border-radius:26px;padding:18px 22px;color:#fff;display:flex;align-items:center;gap:18px;font:800 32px Inter;
+ box-shadow:0 10px 24px -8px rgba(0,0,0,.35)}
+.nav small{display:block;font:600 22px Inter;opacity:.8}
+.sheet{position:absolute;left:0;right:0;bottom:0;background:#fff;border-radius:34px 34px 0 0;padding:22px 26px 40px;box-shadow:0 -10px 30px rgba(20,20,40,.12)}
+.sheet .gr{width:60px;height:7px;border-radius:4px;background:#D6D6DC;margin:0 auto 16px}
+/* agent : cartes résultat */
+.rc{position:absolute;width:420px;background:#fff;border-radius:24px;padding:18px 22px;
+ box-shadow:0 0 0 1px rgba(0,0,0,.05),0 2px 0 #ECE9F1,0 4px 0 #E1DDE8,0 30px 44px -14px rgba(40,30,90,.36)}
+.rc .h{display:flex;align-items:center;gap:12px;font:800 26px Inter;margin-bottom:8px}
+.rc .h img{width:36px;height:36px}
+.rc .b{font:700 27px/1.3 Inter;color:#2E2C27}.rc .b small{display:block;font:500 22px Inter;color:#76736B;margin-top:4px}
+.fl{position:absolute;width:104px;height:104px;border-radius:28px;background:#fff;display:flex;align-items:center;justify-content:center;
+ box-shadow:0 2px 4px rgba(20,20,40,.08),0 22px 36px -12px rgba(40,40,90,.32)}
+.fl img{width:64px;height:64px}
+.stp{display:flex;align-items:center;gap:14px;font:600 25px Inter;color:#3B3934;padding:7px 0}
+.stp img{width:30px;height:30px}
+.cta{position:absolute;left:50%;padding:28px 58px;border-radius:999px;font:900 52px Inter;color:#3A2A00;white-space:nowrap;display:flex;align-items:center;gap:18px;
+ background:linear-gradient(180deg,#F8DE8C 0%,#EDC25A 55%,#E1AE3F 100%);box-shadow:0 2px 0 rgba(255,255,255,.6) inset,0 2px 4px rgba(80,50,0,.18),0 18px 36px rgba(120,80,10,.24)}
+/* sous-titres karaoké */
+#sub{position:absolute;left:30px;top:1600px;width:1020px;height:100px;display:flex;align-items:center;justify-content:center;white-space:nowrap;font:900 52px/1 Inter;letter-spacing:-.02em;color:#fff;z-index:60}
+#sub .in{display:flex;align-items:center;padding:12px 18px;border-radius:28px;background:#1B1A18;box-shadow:0 14px 34px -8px rgba(40,38,34,.35)}
+#sub span{padding:.1em .16em;border-radius:14px;margin:0 .06em}#sub span.on{background:#D6E4FC;color:#0E1220}
+</style></head><body>
+<div class="grid"></div>
+<div id="cam"><div id="world"></div></div>
+<div id="hud"></div>
+<div id="sub"><div class="in"></div></div>
+<script src="../../2026-12-21_reel-prompt-skill-agent-remix/voix/timeline.js"></script>
+<script>
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), P=(t,a,d)=>cl((t-a)/d), ios=x=>-(Math.cos(Math.PI*x)-1)/2, eo=x=>1-Math.pow(1-x,3);
+const back=x=>{const c1=1.5,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)};
+const lerp=(a,b,k)=>a+(b-a)*k, f1=x=>x.toFixed(1), f3=x=>x.toFixed(3);
+const TYPE=(s,t,a,b)=>s.slice(0,Math.round(s.length*cl((t-a)/(b-a))));
+const CAR=t=>Math.floor(t*2.4)%2?'':'<span class="caret"></span>';
+const A='assets/', EM=n=>`assets/emoji/${n}.png`;
+/* ---------- minutage piloté par la voix ---------- */
+const TL=window.TIMELINE, SN={}; TL.scenes.forEach(sc=>sc.sent.forEach(s=>SN[s.id]=s));
+const A0=id=>SN[id].start, A1=id=>SN[id].end;
+const nw=w=>w.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9\/-]/g,'');
+const WT=(id,sub,n=0)=>{const ws=SN[id].words.filter(x=>nw(x.w).includes(sub)); return ws.length?ws[Math.min(n,ws.length-1)].t0:SN[id].start;};
+const TOTAL=TL.total; window.REEL={total:TOTAL};
+const T={gps:A0('g1')-.25, st:A0('g5')-.15, pr:A0('p1')-.25, sk:A0('k1')-.3, ag:A0('a1')-.3, fin:A0('e1')-.3};
+
+/* ---------- pictogrammes (clé de lecture GPS) ---------- */
+const LV=[{n:'Prompt',sb:'tu donnes chaque virage',c:'#D97757',bg:'#FDEBE3'},{n:'Skill',sb:'itinéraire enregistré',c:'#6A4FD0',bg:'#ECE6FC'},{n:'Agent',sb:'il conduit',c:'#2C5CC0',bg:'#E3ECFC'}];
+function PICT(i,sz=80,col){ const c=col||LV[i].c;
+ if(i===0) return `<svg width="${sz}" height="${sz}" viewBox="0 0 64 64"><path d="M20 54V30a8 8 0 0 1 8-8h16" fill="none" stroke="${c}" stroke-width="8" stroke-linecap="round"/><path d="M38 12l10 10-10 10" fill="none" stroke="${c}" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+ if(i===1) return `<svg width="${sz}" height="${sz}" viewBox="0 0 64 64"><path d="M32 6l7.6 16.2 17.4 2-12.9 12 3.5 17.3L32 45l-15.6 8.5 3.5-17.3-12.9-12 17.4-2z" fill="${c}" stroke="${c}" stroke-width="3" stroke-linejoin="round"/></svg>`;
+ return `<svg width="${sz}" height="${sz}" viewBox="0 0 64 64"><path d="M12 38l5-14a6 6 0 0 1 5.6-4h18.8a6 6 0 0 1 5.6 4l5 14v10a3 3 0 0 1-3 3h-4a3 3 0 0 1-3-3v-3H22v3a3 3 0 0 1-3 3h-4a3 3 0 0 1-3-3z" fill="${c}"/><circle cx="21" cy="38" r="4" fill="#fff"/><circle cx="43" cy="38" r="4" fill="#fff"/><path d="M19 30l3-7h20l3 7z" fill="#fff" opacity=".85"/></svg>`;
+}
+/* tuile de niveau : position (x,y), échelle, allumée ou non */
+function TILE(i,x,y,s,lit,o=1,extra='',sub=false,z=0){ const L=LV[i];
+ const g=lit?1:0;
+ return `<div class="tile" style="left:${f1(x)}px;top:${f1(y)}px;opacity:${f3(o)};transform:translateZ(${f1(z)}px) scale(${f3(s)});filter:${g?'none':'grayscale(1)'};background:${g?'#fff':'#F2F3F7'}">
+  <div class="n" style="background:${g?L.c:'#C9CCD6'}">${i+1}</div>
+  <div class="ic" style="background:${g?L.bg:'#E6E8EE'}">${PICT(i,84,g?L.c:'#AEB2BF')}</div>
+  <div class="nm" style="color:${g?'#16151A':'#A6A9B5'}">${L.n}</div>${sub?`<div class="sb">${L.sb}</div>`:''}${extra}</div>`;
+}
+function LVL(i,t,a){ const k=back(P(t,a,.45)); const L=LV[i];
+ return `<div class="lvl" style="transform:scale(${f3(k)});transform-origin:0 50%;opacity:${f3(cl(k))}"><div style="width:62px;height:62px;border-radius:50%;background:${L.bg};display:flex;align-items:center;justify-content:center">${PICT(i,40)}</div><div>Niveau ${i+1} · ${L.n}<small>${L.sb}</small></div></div>`; }
+/* mot en relief qui sort de l'écran */
+function POP(txt,t,a,b,x,y,col='#16151A',r=-3,fs=60){ if(t<a-.01||t>b+.3) return '';
+ const k=back(P(t,a,.5)), o=cl(P(t,a,.12))*(1-P(t,b,.3));
+ return `<div class="pop" style="left:${x}px;top:${y}px;color:${col};font-size:${fs}px;opacity:${f3(o)};transform:perspective(1000px) translateZ(${f1(160*(1-k))}px) rotateX(${f1(55*(1-k))}deg) rotate(${r}deg) scale(${f3(.6+.4*k)});transform-origin:50% 100%">${txt}</div>`; }
+/* curseur macOS + onde au clic */
+function CUR(x,y,t,click,o=1){ let r='';
+ if(click!=null&&t>=click&&t<click+.6){ const k=eo(P(t,click,.55)); r=`<div style="position:absolute;left:${f1(x-60*k)}px;top:${f1(y-60*k)}px;width:${f1(120*k)}px;height:${f1(120*k)}px;border-radius:50%;border:4px solid rgba(30,30,45,${f3(.45*(1-k))});background:rgba(30,30,45,${f3(.10*(1-k))})"></div>`; }
+ const pr=click!=null&&t>=click&&t<click+.15?.86:1;
+ return r+`<svg style="position:absolute;left:${f1(x-6)}px;top:${f1(y-4)}px;opacity:${f3(o)};transform:scale(${pr});transform-origin:6px 4px;filter:drop-shadow(0 4px 6px rgba(0,0,0,.28))" width="46" height="60" viewBox="0 0 23 30"><path d="M2 2v22l6-5.5 4 9 3.6-1.6-4-8.8H20z" fill="#111" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/></svg>`; }
+const MK=(html,t,a,cls='')=>`<span class="mk ${cls}" style="--p:${f3(ios(P(t,a,.45)))}">${html}</span>`;
+const TB=(title,fic=true)=>`<div class="tb"><i style="background:#FF5F57"></i><i style="background:#FEBC2E"></i><i style="background:#28C840"></i><span class="tt">${title}</span>${fic?'<span class="fic">exemple fictif</span>':''}</div>`;
+const SENDI=`<svg width="26" height="26" viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+/* flottement (parallaxe) : dérive lente + décalage selon la caméra */
+const BOB=(t,i,amp=12)=>({x:Math.sin(t*.9+i*1.9)*amp*.6,y:Math.sin(t*1.25+i*2.3)*amp});
+
+/* ---------- claude.ai ---------- */
+function CLAUDE(t,o){
+ const rec=o.rec||['Avis client 2★','Idées newsletter janvier','Fiche produit bougie Figue','Planning salon','Prix coffret hiver'];
+ const typing=o.ta!=null&&t>=o.ta&&t<o.sent;
+ const inp=t>=o.sent?'<span class="ph">Réponds à Claude…</span>':typing?TYPE(o.cmd,t,o.ta,o.tb)+CAR(t):'<span class="ph">Comment puis-je t\'aider ?</span>';
+ const home=t<o.sent?`<div style="position:absolute;left:0;right:0;top:300px;text-align:center;font:400 46px Georgia,'Liberation Serif',serif;color:#2A2925"><img src="${A}claude.png" style="width:58px;vertical-align:-12px;margin-right:14px">Bonsoir, Léa</div>`:'';
+ return `<div class="mac" style="width:1000px;height:1060px">${TB('claude.ai')}
+  <div class="side"><div class="lg"><img src="${A}claude.png">Claude</div><div class="nw"><b>+</b>Nouvelle conversation</div>
+   <div class="it">Discussions</div><div class="it">Projets</div><div class="it">Artefacts</div><div class="sec">RÉCENTS</div>
+   ${rec.map((r,i)=>`<div class="it ${i===0&&t>=o.sent?'on':''}">${r}</div>`).join('')}
+   <div class="usr"><b>L</b><div>Léa · Bougies<small>Plan Pro</small></div></div></div>
+  <div class="mn"><div class="hd">${t>=o.sent?o.title:'Nouvelle conversation'}</div>${home}
+   <div class="bd">${t>=o.sent?(o.attS?o.attS:'')+`<div class="ub">${o.cmdH||o.cmd}</div>`+(o.body?o.body(t):''):''}</div>
+   <div class="ip">${o.att&&t<o.sent?o.att(t):''}${inp}<div class="row"><div class="cb">+</div><div class="cb"><svg width="26" height="26" viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h4M12 17h8" stroke="#5E5C55" stroke-width="2" stroke-linecap="round"/><circle cx="16" cy="7" r="2.4" fill="none" stroke="#5E5C55" stroke-width="2"/><circle cx="10" cy="17" r="2.4" fill="none" stroke="#5E5C55" stroke-width="2"/></svg></div>
+    <div class="md">Sonnet 5.6 ⌄</div><div class="snd ${typing||t<o.sent?'':'off'}">${SENDI}</div></div></div></div></div>`;
+}
+
+/* ---------- plan 0 : hook (tuiles 3 niveaux) / plan 1 : GPS / plan 2 : escalier ---------- */
+const HK=i=>({x:60+i*340,y:740,s:1});
+const GP=i=>({x:836,y:610+i*300,s:.68});
+const SW=280, BOT=700, HH=[210,400,590], DX=46, DY=-34, STX=70, STY=650;
+const STP=i=>({x:STX+40+i*SW+SW/2+DX/2-280*.52/2, y:STY+BOT-HH[i]+DY/2-380*.52+14, s:.52});
+function STAIR(o){
+ let svg=`<svg width="940" height="760" viewBox="0 0 940 760" style="position:absolute;left:${STX}px;top:${STY}px;overflow:visible;opacity:${f3(o)}">`;
+ for(let i=0;i<3;i++){ const x=40+i*SW, h=HH[i], y=BOT-h; const L=LV[i];
+  svg+=`<polygon points="${x},${y} ${x+DX},${y+DY} ${x+SW+DX},${y+DY} ${x+SW},${y}" fill="${L.bg}"/>`
+   +(i===2?`<polygon points="${x+SW},${y} ${x+SW+DX},${y+DY} ${x+SW+DX},${BOT+DY} ${x+SW},${BOT}" fill="#DCE3F0"/>`:'')
+   +`<rect x="${x}" y="${y}" width="${SW}" height="${h}" fill="#fff"/><rect x="${x}" y="${y}" width="${SW}" height="8" fill="${L.c}" opacity=".85"/>`
+   +`<text x="${x+SW/2}" y="${y+h-34}" text-anchor="middle" font-family="Inter" font-weight="900" font-size="34" fill="#C9CCD6">${i+1}</text>`;
+ }
+ return svg+`<ellipse cx="470" cy="${BOT+30}" rx="470" ry="26" fill="rgba(40,40,90,.10)"/></svg>`;
+}
+const PC={x:400,y:800};
+function tilesState(t,i){
+ // hook → GPS (colonne droite) → escalier → plongée dans la marche 1
+ const a=HK(i), b=GP(i), c=STP(i);
+ if(t<T.gps){ const k=back(P(t,.0+.12*i,.5)); return {x:a.x,y:a.y+120*(1-k),s:a.s*(.7+.3*k),o:cl(k*1.6),z:-500*(1-k)}; }
+ if(t<T.st){ const k=ios(P(t,T.gps+.05*i,.7)); return {x:lerp(a.x,b.x,k),y:lerp(a.y,b.y,k),s:lerp(a.s,b.s,k),o:1,z:0}; }
+ // v3 (23/12) : plus d'escalier. « Maintenant, en vrai » : la tuile 1 vient au centre et s'ouvre en fenêtre claude.ai, les tuiles 2-3 sortent à droite
+ if(i===0){ const k=ios(P(t,T.st+.05,.8)); return {x:lerp(b.x,PC.x,k),y:lerp(b.y,PC.y,k),s:lerp(b.s,1,k),o:1-cl(P(t,T.pr+.05,.3)),z:0}; }
+ const k=ios(P(t,T.st+.05*i,.55)); return {x:b.x+420*k,y:b.y,s:b.s,o:1-k,z:0};
+}
+function HOOK(t){
+ let h='';
+ const h2=A0('h2');
+ for(let i=0;i<3;i++){ const S=tilesState(t,i);
+  let lit=true, z=S.z, extra='', sub=false;
+  if(t<T.gps){ if(t>=h2-.1&&i>0){ lit=false; z=-140*ios(P(t,h2-.1,.4)); } if(i===0&&t>=h2-.1) z=90*back(P(t,h2-.1,.45));
+   if(i===0&&t>=h2){ const k=back(P(t,h2+.1,.45)); extra=`<div style="position:absolute;left:50%;top:-86px;transform:translateX(-50%) translateY(${f1(-40*(1-k))}px) scale(${f3(k)});opacity:${f3(cl(k))};background:#16151A;color:#fff;font:800 34px Inter;padding:10px 24px;border-radius:999px;white-space:nowrap">toi ↓</div>`; } }
+  else if(t<T.st){ const at=[A0('g2'),A0('g3'),A0('g4')][i]; lit=t>=at-.1; sub=false; if(lit&&t<at+.5) z=60*Math.sin(Math.PI*P(t,at-.1,.6)); }
+  h+=TILE(i,S.x,S.y,S.s,lit,S.o,extra,sub,z);
+ }
+ return h;
+}
+/* carte GPS dans le téléphone */
+const RT=[[250,960],[250,800],[110,800],[110,610],[380,610],[380,420],[190,420],[190,230]];
+function along(f){ let L=0; const seg=[]; for(let i=1;i<RT.length;i++){ const d=Math.hypot(RT[i][0]-RT[i-1][0],RT[i][1]-RT[i-1][1]); seg.push(d); L+=d; }
+ let r=f*L; for(let i=0;i<seg.length;i++){ if(r<=seg[i]||i===seg.length-1){ const k=cl(r/seg[i]); return [lerp(RT[i][0],RT[i+1][0],k),lerp(RT[i][1],RT[i+1][1],k),Math.atan2(RT[i+1][1]-RT[i][1],RT[i+1][0]-RT[i][0])]; } r-=seg[i]; } }
+function PATHLEN(){ let L=0; for(let i=1;i<RT.length;i++) L+=Math.hypot(RT[i][0]-RT[i-1][0],RT[i][1]-RT[i-1][1]); return L; }
+const RL=PATHLEN(), RD='M'+RT.map(p=>p.join(' ')).join(' L');
+function MAPSVG(t,mode,draw,car){
+ let s=`<svg width="488" height="1028" viewBox="0 0 488 1028" style="position:absolute;left:0;top:0">
+  <rect width="488" height="1028" fill="#EEF1F4"/>
+  <path d="M-20 300 C 120 340, 260 250, 520 330 L520 380 C 260 300, 120 390, -20 350z" fill="#CFE2F7"/>
+  <rect x="300" y="700" width="170" height="160" rx="18" fill="#D6EDD6"/><rect x="20" y="460" width="70" height="120" rx="14" fill="#D6EDD6"/>`;
+ for(let x=-40;x<520;x+=135) s+=`<rect x="${x}" y="0" width="22" height="1028" fill="#fff"/>`;
+ for(let y=40;y<1028;y+=190) s+=`<rect x="0" y="${y}" width="488" height="22" fill="#fff"/>`;
+ s+=`<path d="${RD}" fill="none" stroke="#C9D2E3" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>`;
+ const col=mode===0?'#D97757':mode===1?'#6A4FD0':'#2C5CC0';
+ if(mode>=0) s+=`<path d="${RD}" fill="none" stroke="${col}" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="${f1(RL*draw)} ${RL}"/>`;
+ s+=`<circle cx="190" cy="230" r="22" fill="#16151A"/><circle cx="190" cy="230" r="9" fill="#fff"/><circle cx="250" cy="960" r="16" fill="#fff" stroke="#16151A" stroke-width="6"/>`;
+ if(car!=null){ const [x,y,a]=along(car); s+=`<g transform="translate(${f1(x)},${f1(y)}) rotate(${f1(a*180/Math.PI+90)})"><circle r="30" fill="#fff"/><path d="M0 -20 L14 16 L0 8 L-14 16z" fill="#2C5CC0"/></g>`; }
+ return s+'</svg>';
+}
+function PHONE(t){
+ const g1=A0('g1'), g2=A0('g2'), g3=A0('g3'), g4=A0('g4');
+ let mode=-1, draw=0, car=null, nav='', sheet='', extra='';
+ if(t>=g2&&t<g3){ mode=0; draw=ios(P(t,g2+.2,A1('g2')-g2-.1));
+  const turns=[['↱','À droite','#D97757'],['↰','À gauche','#D97757'],['↱','À droite','#D97757'],['↰','À gauche','#D97757']];
+  const k=Math.min(3,Math.floor(draw*4.2)); nav=`<div class="nav" style="background:#2A2925"><span style="font-size:52px">${turns[k][0]}</span><div>${turns[k][1]}<small>c'est toi qui dis chaque virage</small></div></div>`; }
+ if(t>=g3&&t<g4){ mode=1; const tap=WT('g3','itineraire')+.1; draw=t>=tap+.15?1:0;
+  sheet=`<div class="sheet"><div class="gr"></div><div style="font:800 30px Inter;margin-bottom:14px">Itinéraires enregistrés</div>
+   <div style="display:flex;align-items:center;gap:16px;padding:16px;border-radius:18px;background:${t>=tap?'#ECE6FC':'#F5F5F8'}"><div style="width:58px;height:58px;border-radius:16px;background:#fff;display:flex;align-items:center;justify-content:center">${PICT(1,36)}</div><div style="font:800 29px Inter">Maison → Atelier<div style="font:600 22px Inter;color:#76736B">même trajet, en 1 geste</div></div></div></div>`;
+  extra=CUR(330,860,t,tap,cl(P(t,g3,.3))); }
+ if(t>=g4){ mode=2; draw=1; car=ios(P(t,WT('g4','conduit')-.4,1.6));
+  const q='Lyon, 9 h'; const qa=WT('g4','destination')-.5;
+  nav=`<div class="nav" style="background:#fff;color:#16151A;top:92px"><svg width="36" height="36" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7" fill="none" stroke="#76736B" stroke-width="2.4"/><path d="M15 15l6 6" stroke="#76736B" stroke-width="2.4" stroke-linecap="round"/></svg><div>${TYPE(q,t,qa,qa+.7)||'<span style="color:#A19D93">Destination</span>'}<small style="color:#2C5CC0;opacity:1">${t>=qa+.8?'Arrivée prévue 8 h 52':'&nbsp;'}</small></div></div>`; }
+ return `<div class="phone"><div class="scr">${MAPSVG(t,mode,draw,car)}${nav}${sheet}${extra}</div><div class="isl"></div></div>`;
+}
+function GPSPLAN(t){
+ const k=ios(P(t,T.gps,.7)), out=ios(P(t,T.st,.6));
+ const ry=lerp(18,6,k)+Math.sin(t*.6)*1.5;
+ let h=`<div style="position:absolute;left:250px;top:${f1(530+60*(1-k)+300*out)}px;transform:translateZ(${f1(-600*(1-k)-500*out)}px) rotateY(${f1(ry)}deg) rotateX(${f1(4-2*k)}deg);opacity:${f3(cl(k*1.5)*(1-out))};transform-origin:50% 50%">${PHONE(t)}</div>`;
+ // virages donnés un par un : bulles qui sortent à gauche
+ const g2=A0('g2'), g3=A0('g3');
+ if(t>=g2&&t<g3+.3){ const W=['à droite','à gauche','à droite','à gauche'];
+  W.forEach((w,i)=>{ const a=g2+.35+i*(A1('g2')-g2-.3)/4.2; const kk=back(P(t,a,.4)); const o=cl(P(t,a,.12))*(1-P(t,g3-.1,.3)); const b=BOB(t,i,8);
+   h+=`<div style="position:absolute;left:${f1(28+b.x+(i%2)*22)}px;top:${f1(640+i*170+b.y)}px;opacity:${f3(o)};transform:translateZ(${f1(120*(1-kk)+40)}px) scale(${f3(.5+.5*kk)});background:#fff;border-radius:20px 20px 20px 6px;padding:14px 24px;font:800 36px Inter;color:#B5502F;box-shadow:0 2px 0 #EEE6E1,0 4px 0 #E6DBD4,0 22px 30px -12px rgba(90,40,20,.35)">« ${w} »</div>`; }); }
+ return h;
+}
+
+/* ---------- plan 3 : prompt (claude.ai) ---------- */
+/* v3 : l'avis n'est plus une carte flottante, c'est une pièce jointe « texte collé » dans le champ de saisie de claude.ai */
+function ATT(t,a,sentMode){ const k=sentMode?1:eo(P(t,a,.35));
+ return `<div style="${sentMode?'align-self:flex-end;':''}display:flex;align-items:center;gap:16px;width:${sentMode?560:660}px;background:#F7F5EF;border:1px solid #E3DFD4;border-radius:16px;padding:12px 16px;margin-bottom:${sentMode?0:16}px;opacity:${f3(k)};transform:translateY(${f1(14*(1-k))}px)">
+  <div style="width:52px;height:52px;border-radius:50%;background:#E9D8CC;display:flex;align-items:center;justify-content:center;font:800 21px Inter;color:#7A4A30;flex:none">MD</div>
+  <div style="font:700 26px/1.3 Inter;color:#2E2C27;white-space:nowrap"><span style="color:#E5A33B;letter-spacing:2px">★★</span><span style="color:#D9D6CE;letter-spacing:2px">★★★</span> · Marc D.<div style="font:600 26px Inter;color:#3B3934">« Colis arrivé en retard. Déçu. »</div></div>
+  <div style="margin-left:auto;font:700 16px Inter;color:#8E8A80;border:1px solid #DCD8CE;border-radius:6px;padding:3px 7px">COLLÉ</div></div>`; }
+function REVIEW(t,a,x,y,fo=1){ const k=back(P(t,a,.5)); const b=BOB(t,1,10);
+ return `<div class="rc" style="left:${f1(x+b.x)}px;top:${f1(y+b.y)}px;width:470px;opacity:${f3(cl(P(t,a,.15))*fo)};transform:translateZ(${f1(220*(1-k)+260)}px) rotateX(${f1(40*(1-k))}deg) rotate(3deg)">
+  <div class="h"><div style="width:44px;height:44px;border-radius:50%;background:#E9D8CC;display:flex;align-items:center;justify-content:center;font:800 20px Inter;color:#7A4A30">MD</div>Marc D.<span style="margin-left:auto;font:600 20px Inter;color:#8E8A80">il y a 2 h</span></div>
+  <div style="font-size:40px;letter-spacing:4px;color:#E5A33B;line-height:1">★★<span style="color:#D9D6CE">★★★</span></div>
+  <div class="b" style="margin-top:8px">« Colis arrivé en retard. Déçu. »</div></div>`; }
+function PROMPTPLAN(t){
+ const p1=A0('p1'), p2=A0('p2'), p3=A0('p3');
+ const ta=p2+.05, tb=WT('p2','il')-.45, sent=WT('p2','il')-.2;
+ const cmd='Réponds calmement à cet avis 2★, en 4 lignes.';
+ const cmdH=`Réponds ${MK('calmement',t,sent+.35)} à cet avis 2★, en 4 lignes.`;
+ const rep='Bonjour Marc, merci pour votre retour, et toutes nos excuses pour ce retard. Votre colis est reparti hier, avec un suivi. Nous restons à votre écoute.';
+ const ra=WT('p2','ecrit')-.05, rb=ra+2.3;
+ const body=t=>`<div class="as"><img src="${A}claude.png"><div>${TYPE(rep,t,ra,rb)}${t<rb+.3?CAR(t):''}</div></div>`;
+ const enter=ios(P(t,T.pr,.75));
+ // fenêtre qui naît de la marche 1 (raccord de mouvement)
+ const s0=.28, sx=0, sy=lerp(-40,0,enter);
+ const back3=ios(P(t,p3-.1,.6)); const exit=ios(P(t,T.sk-.35,.35));
+ const tilt=lerp(-10,-4,enter)+Math.sin(t*.5)*1;
+ let h='';
+ // copies de la même conversation (lundi, mercredi, vendredi) : on réexplique
+ if(t>=p3-.2){ ['Lun.','Mer.','Ven.'].forEach((d,i)=>{ const k=back(P(t,p3+.15+i*.35,.5)); const b=BOB(t,i+3,6);
+   h+=`<div style="position:absolute;left:${f1(80+i*60+b.x)}px;top:${f1(600+i*150+b.y)}px;opacity:${f3(cl(P(t,p3+.15+i*.35,.15))*(1-exit))};transform:translateZ(${f1(-80+i*70+200*(1-k))}px) rotateY(${f1(-14+i*4)}deg) rotate(${(-3+i*2.5)}deg)">
+    <div class="mac" style="width:780px;height:300px;position:relative">${TB('claude.ai · nouvelle conversation',false)}<div style="padding:26px 30px;display:flex;flex-direction:column;gap:16px">
+    <span style="align-self:flex-start;font:800 24px Inter;color:#B5502F;background:#FDEBE3;border-radius:10px;padding:6px 14px">${d}</span>
+    <div class="ub" style="align-self:flex-end;font-size:26px">Réponds calmement à cet avis, en 4 lignes. Je vends des bougies, je vouvoie…</div></div></div></div>`; }); }
+ // zoom ≤ 1,06 centré : la barre latérale de claude.ai reste dans l'image (défaut v2 corrigé)
+ const cam=t<sent? 1+.06*ios(P(t,WT('p1','client')-.4,.6)) : 1.06-.04*ios(P(t,sent,.5));
+ const org=t<sent?'50% 100%':'50% 30%';
+ h=`<div style="position:absolute;left:40px;top:500px;width:1000px;height:1060px;transform:translate(${f1(sx-900*back3*0)}px,${f1(sy)}px) translateZ(${f1(-700*back3-400*exit)}px) translateX(${f1(-220*back3)}px) rotateY(${f1(tilt+20*back3)}deg) scale(${f3(lerp(s0,1,enter))});opacity:${f3(cl(enter*2)*(1-.75*back3)*(1-exit))};transform-origin:50% 50%">
+  <div style="position:absolute;inset:0;transform-origin:${org};transform:scale(${f3(back3>0?1:cam)})">${CLAUDE(t,{ta,tb,sent,cmd,cmdH,body,title:'Réponse à un avis 2★',att:t=>ATT(t,WT('p1','client')-.2),attS:ATT(t,0,true)})}
+  ${t>=tb-.5&&t<sent+.7?CUR(lerp(780,938,ios(P(t,tb-.5,.4))),lerp(820,1004,ios(P(t,tb-.5,.4))),t,sent-.08):''}</div></div>`+h;
+ // zoom doux sur le champ de saisie quand l'avis arrive dedans (au lieu d'une carte qui sort de l'écran)
+ return h;
+}
+
+/* ---------- plan 4 : skill (Claude Code + SKILL.md + Capacités) ---------- */
+function FOLDER(sz){ return `<svg width="${sz}" height="${sz*.8}" viewBox="0 0 100 80"><path d="M4 12a8 8 0 0 1 8-8h22l8 8h46a8 8 0 0 1 8 8v48a8 8 0 0 1-8 8H12a8 8 0 0 1-8-8z" fill="#5AA9F0"/><path d="M4 26h92v42a8 8 0 0 1-8 8H12a8 8 0 0 1-8-8z" fill="#7FC0F7"/></svg>`; }
+function SKILLPLAN(t){
+ const k1=A0('k1'), k2=A0('k2'), k3=A0('k3'), k4=A0('k4');
+ const enter=ios(P(t,T.sk,.75)), exit=ios(P(t,T.ag-.35,.35));
+ const edIn=ios(P(t,k2-.15,.5)), edOut=ios(P(t,k3-.2,.5));
+ // terminal
+ const tr0=WT('k1','recette'), dossier=WT('k1','dossier');
+ const tree=[['.claude','bl'],['└── skills','bl'],['    └── recap-ventes','or'],['        └── SKILL.md','']];
+ let term=`<div class="wel"><span class="or">✻</span> Welcome to Claude Code!\n<span class="dm">  cwd: ~/boutique</span></div>\n`;
+ if(t<k3-.1){ term+=`<span class="gr">$</span> tree .claude\n`+tree.map(([l,c],i)=>`<span class="${c}" style="opacity:${f3(P(t,tr0+i*.22,.15))}">${i===2&&t>=dossier?`<span class="lnm" style="background:rgba(217,119,87,${f3(.28*P(t,dossier,.3))})">${l}</span>`:l}</span>`).join('\n'); }
+ else {
+  const cmd='/recap-ventes', ca=WT('k3','commande')-.1, cb=WT('k3','slash')+.5, ent=A1('k3')+.1;
+  const typed=t<ent?TYPE(cmd,t,ca,cb):cmd;
+  term+=`<div class="cin">&gt; ${t<ent?typed+CAR(t):'<span class="dm">'+cmd+'</span>'}</div>`;
+  if(t>=ca+.25&&t<ent) term+=`<div class="menu"><div class="hlr"><span class="or">/recap-ventes</span>   <span class="dm">Récap hebdo des ventes (project)</span></div><div class="dm">/resume         Resume a conversation</div></div>`;
+  if(t>=ent){ const o=i=>`opacity:${f3(P(t,ent+.15+i*.18,.15))}`;
+   const R=[['Bougie Figue','42','↑ +8','gr'],['Bougie Cèdre','31','↑ +3','gr'],['Coffret Hiver','12','↓ −5','or']];
+   term+=`\n<span style="${o(0)}"><span class="gr">⏺</span> Skill(recap-ventes)</span>\n<span class="dm" style="${o(1)}">  ⎿  Lecture de ventes-s51.csv…</span>\n`;
+   term+=`<div style="margin:12px 0 0 34px;border:2px solid #4A4852;border-radius:10px;display:inline-block;${o(2)}"><div style="padding:6px 18px;border-bottom:2px solid #4A4852" class="dm">PRODUIT          VENTES  TENDANCE</div>${R.map((r,i)=>`<div style="padding:4px 18px;${o(3+i)}">${r[0].padEnd(17)}${r[1].padEnd(8)}<span class="${r[3]}">${r[2]}</span></div>`).join('')}</div>\n<span style="${o(6)}"><span class="vi">→</span> 3 actions : relancer le Coffret Hiver,\n  réassort Figue, mail aux fidèles.</span>`; }
+ }
+ const camS=t>=k3-.1&&t<A1('k4')? 1+.14*ios(P(t,k3,.5)) : 1;
+ let h=`<div style="position:absolute;left:40px;top:520px;width:1000px;height:1000px;transform:translateZ(${f1(-900*(1-enter)-260*edIn*(1-edOut)-500*exit)}px) translateX(${f1(300*(1-enter)-60*edIn*(1-edOut))}px) rotateY(${f1(lerp(-24,6,enter)+Math.sin(t*.5))}deg) rotateX(2deg);opacity:${f3(cl(enter*1.6)*(1-exit))}">
+  <div style="position:absolute;inset:0;transform-origin:30% 30%;transform:scale(${f3(camS)})"><div class="mac dark" style="width:1000px;height:1000px">${TB('boutique — claude — 100×36')}<div class="term">${term}</div></div></div></div>`;
+ // dossier Finder qui sort du terminal
+ if(false){ const k=back(P(t,dossier,.5)); const b=BOB(t,2,10);
+  h+=`<div style="position:absolute;left:${f1(690+b.x)}px;top:${f1(560+b.y)}px;opacity:${f3(cl(P(t,dossier,.12))*(1-edIn))};transform:translateZ(${f1(260*(1-k)+60)}px) scale(${f3(.5+.5*k)}) rotate(4deg);text-align:center;font:700 26px Inter">
+   <div class="fl" style="width:210px;height:180px;border-radius:34px">${FOLDER(140)}</div><div style="margin-top:12px;background:#fff;border-radius:10px;padding:6px 14px;box-shadow:0 8px 18px -8px rgba(40,40,90,.3)">recap-ventes</div></div>`; }
+ // SKILL.md dans l'éditeur, surlignage marqueur ligne par ligne
+ if(t>=k2-.2&&t<k3+.5){
+  const nm=WT('k2','nom'), qd=WT('k2','quand'), et=WT('k2','etapes');
+  const HL=(a,c)=>`background:linear-gradient(90deg,${c} ${f1(100*ios(P(t,a,.45)))}%,transparent ${f1(100*ios(P(t,a,.45)))}%)`;
+  const lines=[['<span class="c">---</span>',null],[`<span class="lnm" style="${HL(nm,'#FFD9CC')}"><span class="k">name:</span> recap-ventes</span>`,null],
+   [`<span class="lnm" style="${HL(qd,'#CFE1FB')}"><span class="k">description:</span> Récap hebdo des ventes.</span>`,null],[`<span class="lnm" style="${HL(qd+.15,'#CFE1FB')}">  À utiliser quand on demande le bilan</span>`,null],[`<span class="lnm" style="${HL(qd+.3,'#CFE1FB')}">  de la semaine.</span>`,null],['<span class="c">---</span>',null],
+   [`<span class="lnm" style="${HL(et,'#E2D9FB')}">1. Ouvre ventes-s[N].csv</span>`,null],[`<span class="lnm" style="${HL(et+.15,'#E2D9FB')}">2. Total par produit + tendance</span>`,null],[`<span class="lnm" style="${HL(et+.3,'#E2D9FB')}">3. Propose 3 actions</span>`,null],[`<span class="lnm" style="${HL(et+.45,'#E2D9FB')}">4. Toujours ce tableau</span>`,null]];
+  const k=back(P(t,k2-.15,.55)); const b=BOB(t,4,6);
+  h+=`<div style="position:absolute;left:${f1(120+b.x)}px;top:${f1(700+b.y)}px;opacity:${f3(cl(P(t,k2-.15,.15))*(1-edOut))};transform:translateZ(${f1(300*(1-k)+120-400*edOut)}px) rotateY(${f1(-8+3*k)}deg) rotate(-1.5deg)">
+   <div class="mac" style="width:880px;height:620px;position:relative">${TB('SKILL.md — recap-ventes',false)}<div class="ed"><div class="gut">${lines.map((_,i)=>i+1).join('\n')}</div><div class="cd">${lines.map(l=>l[0]).join('\n')}</div></div></div></div>`;
+  // étiquettes en relief synchronisées
+  h+=POP('un nom',t,nm,qd-.1,120,1370,'#C2603F',-4,54)+POP('quand l\'utiliser',t,qd,et-.1,330,1370,'#2C5CC0',3,54)+POP('les étapes',t,et,k3-.2,580,1370,'#6A4FD0',-3,54);
+ }
+ if(t>=k3) h+=POP('/recap-ventes',t,WT('k3','slash'),A1('k3')+.3,470,470,'#C2603F',-3,64);
+ // panneau Capacités (claude.ai) qui flotte : le même skill marche aussi là
+ if(t>=k4-.1){ const k=eo(P(t,k4+.4,.45)); const b={x:0,y:0}; const on=ios(P(t,k4+.9,.3));
+  h+=`<div style="position:absolute;left:${f1(560+b.x)}px;top:${f1(1290+b.y)}px;opacity:${f3(cl(P(t,k4+.4,.15))*(1-exit))};transform:translateY(${f1(30*(1-k))}px) translateZ(120px)">
+   <div class="mac" style="width:470px;height:236px;position:relative">${TB('Paramètres › Capacités',false)}<div style="padding:18px 24px;font:800 26px Inter">Skills<div style="display:flex;align-items:center;gap:14px;margin-top:14px;font:700 26px Inter"><img src="${EM('puzzle')}" style="width:40px">recap-ventes
+   <div style="margin-left:auto;width:76px;height:42px;border-radius:999px;background:${on>.5?'#2C6BE0':'#D8D5CC'};position:relative"><i style="position:absolute;top:4px;left:${f1(4+on*34)}px;width:34px;height:34px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.25)"></i></div></div>
+   <div style="font:600 20px Inter;color:#76736B;margin-top:10px">aussi dans claude.ai, sans terminal</div></div></div></div>`;
+  h+=POP('même format',t,WT('k4','meme')-.05,T.ag-.45,90,1320,'#6A4FD0',-4,52); }
+ return h;
+}
+
+/* ---------- plan 5 : agent ---------- */
+/* v3 (23/12, retour de Hari « les badges qui flottent, ça fait trop bizarre ») : plus aucun logo ni carte hors fenêtre.
+   Les outils apparaissent comme claude.ai les montre : une ligne d'étape par connecteur dans la réponse (en cours → fait),
+   avec son petit logo, puis le résultat dans la ligne. Ordre de la voix : Agenda, Drive, Gmail, Notion. */
+const APPS=[['gcal','Recherche dans Google Agenda…','Google Agenda','Lu : Salon des créateurs, jeu. 9 h – 18 h','agenda'],
+ ['gdrive','Recherche dans Google Drive…','Google Drive','clients-2026.xlsx · 18 clients en Rhône-Alpes','clients'],
+ ['gmail','Gmail : rédaction des invitations…','Gmail','18 brouillons créés · « On se voit jeudi ? »','invitations'],
+ ['notion','Notion : mise à jour de la checklist…','Notion','Checklist cochée · plaquette, stock, TPE','liste']];
+function SPIN(t){ return `<svg width="28" height="28" viewBox="0 0 28 28" style="transform:rotate(${f1((t*360*1.6)%360)}deg)"><circle cx="14" cy="14" r="10" fill="none" stroke="#E6E2D8" stroke-width="3.5"/><path d="M14 4a10 10 0 0 1 10 10" fill="none" stroke="#D97757" stroke-width="3.5" stroke-linecap="round"/></svg>`; }
+const CHK=`<svg width="28" height="28" viewBox="0 0 28 28"><circle cx="14" cy="14" r="13" fill="#2E7D52"/><path d="M8 14.5l4 4 8-9" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+function AGENTPLAN(t){
+ const a1=A0('a1'), a2=A0('a2'), a3=A0('a3');
+ const enter=ios(P(t,T.ag,.75)), exit=ios(P(t,T.fin-.35,.35));
+ const ta=WT('a1','prepare')-.05, tb=A1('a1')-.15, sent=A1('a1')+.05;
+ const ST=APPS.map(x=>WT('a2',x[4])-.2);
+ const DN=ST.map((x,i)=>i<3?ST[i+1]-.12:Math.min(ST[i]+.75,a3-.2));
+ const body=t=>`<div class="as"><img src="${A}claude.png"><div style="flex:1">${t>=a2-.3?`<div style="opacity:${f3(P(t,a2-.3,.25))}">Je m'en occupe.</div>`:''}
+   <div style="margin-top:12px;font-family:Inter;display:flex;flex-direction:column;gap:10px">${APPS.map((x,i)=>{ if(t<ST[i]) return '';
+    const k=eo(P(t,ST[i],.3)), done=t>=DN[i], act=!done, kr=eo(P(t,DN[i],.3));
+    return `<div style="opacity:${f3(k)};transform:translateY(${f1(16*(1-k))}px);border:1px solid ${act?'#E9C9BB':'#E5E1D6'};background:${act?'#FDF3EE':'#F7F5EF'};border-radius:14px;padding:12px 16px">
+     <div style="display:flex;align-items:center;gap:14px;font:600 27px Inter;color:#3B3934"><img src="${A}${x[0]}.png" style="width:34px;height:34px">${done?x[2]:x[1]}<span style="margin-left:auto">${done?CHK:SPIN(t)}</span></div>
+     ${done?`<div style="margin:8px 0 0 48px;font:700 26px Inter;color:#26241F;opacity:${f3(kr)}">${x[3]}</div>`:''}</div>`; }).join('')}</div>
+   ${t>=a3-.1?`<div style="margin-top:16px;opacity:${f3(P(t,a3-.1,.3))}"><b>C'est prêt pour jeudi.</b> Tu n'as plus qu'à cliquer « Envoyer ».</div>`:''}</div></div>`;
+ // caméra : zoom doux (≤ 1,06) qui suit la ligne en cours, sans sortir la barre latérale de l'image
+ const cur=ST.reduce((c,x,i)=>t>=x?i:c,-1);
+ const zy=cur<0?30:38+cur*7;
+ const camS=t<sent?1+.06*ios(P(t,ta-.3,.5)):1+.06*ios(P(t,a2-.2,.6));
+ const org=t<sent?'50% 96%':`50% ${zy}%`;
+ let h=`<div style="position:absolute;left:40px;top:500px;width:1000px;height:1060px;transform:translateZ(${f1(-900*(1-enter)-400*exit)}px) translateX(${f1(-300*(1-enter))}px) rotateY(${f1(lerp(22,-3,enter)+Math.sin(t*.5))}deg);opacity:${f3(cl(enter*1.6)*(1-exit))}">
+  <div style="position:absolute;inset:0;transform-origin:${org};transform:scale(${f3(camS)})">${CLAUDE(t,{ta,tb,sent,cmd:'Prépare mon salon pro de jeudi.',body,title:'Salon de jeudi',rec:['Salon de jeudi','Avis client 2★','Idées newsletter janvier','Fiche produit bougie Figue','Prix coffret hiver']})}
+  ${t>=tb-.5&&t<sent+.7?CUR(lerp(780,938,ios(P(t,tb-.5,.4))),lerp(820,1004,ios(P(t,tb-.5,.4))),t,sent-.08):''}</div></div>`;
+ if(t>=a3-.2) h+=POP(`${PICT(2,52)} la destination`,t,WT('a3','destination')-.1,T.fin-.45,250,1380,'#2C5CC0',-3,56);
+ return h;
+}
+
+/* ---------- titres ---------- */
+function TITLE(t){
+ const L=[[0,()=>`Claude a ${MK('3 niveaux',t,.35)}.`],[A0('h2')-.1,()=>`Et tu restes<br>au ${MK('1er',t,A0('h2')+.2)}.`],
+  [A0('g1')-.15,()=>`Pense à un ${MK('GPS',t,WT('g1','gps'),'b')}.`],
+  [A0('g2')-.1,()=>`Prompt : tu donnes<br>${MK('chaque virage',t,WT('g2','virage'))}.`],
+  [A0('g3')-.1,()=>`Skill : ton itinéraire<br>${MK('enregistré',t,WT('g3','enregistre'),'v')}.`],
+  [A0('g4')-.1,()=>`Agent : la destination.<br>${MK('Il conduit',t,WT('g4','conduit'),'b')}.`],
+  [A0('g5')-.15,()=>`Maintenant,<br>${MK('en vrai',t,WT('g5','vrai'))}.`],
+  [A0('p1')-.1,()=>`Un client<br>te met ${MK('2★',t,WT('p1','etoiles'))}.`],
+  [A0('p2')-.05,()=>`Tu demandes.<br>${MK('Il écrit',t,WT('p2','ecrit'),'g')}.`],
+  [A0('p3')-.1,()=>`Et la semaine prochaine,<br>tu ${MK('réexpliques tout',t,WT('p3','tout')-.3)}.`],
+  [A0('k1')-.1,()=>`Tu ranges<br>la ${MK('recette',t,WT('k1','recette'),'v')}. Une fois.`],
+  [A0('k2')-.1,()=>`Un ${MK('dossier',t,A0('k2')+.1,'b')}.<br>Un fichier.`],
+  [A0('k3')-.1,()=>`Puis une<br>${MK('commande',t,WT('k3','commande'))}.`],
+  [A0('k4')-.1,()=>`Ton récap.<br>${MK('Même format',t,WT('k4','format'),'v')}.`],
+  [A0('a1')-.1,()=>`Tu donnes<br>${MK('le but',t,WT('a1','prepare'),'b')}.`],
+  [A0('a2')-.1,()=>`Il ouvre<br>${MK('tes outils',t,WT('a2','ouvre'),'b')}.`],
+  [A0('a3')-.1,()=>`Toi, tu as donné<br>${MK('la destination',t,WT('a3','destination'))}.`],
+  [A0('e1')-.15,()=>`Tu veux passer au<br>${MK('niveau 2 ou 3',t,WT('e1','2'),'v')} ?`],
+  [A0('e2')-.1,()=>`Commente ${MK('SKILL',t,WT('e2','skill'),'v')}.`]];
+ let i=0; for(let j=0;j<L.length;j++) if(t>=L[j][0]) i=j;
+ const a=L[i][0]; const k=i===0?1:eo(P(t,a,.3)); const out=i+1<L.length?1-P(t,L[i+1][0]-.12,.12):1;
+ return `<div class="ttl" style="opacity:${f3(k*out)};transform:translateY(${f1(20*(1-k))}px)">${L[i][1]()}</div>`;
+}
+
+/* ---------- sous-titres karaoké ---------- */
+const subIn=document.querySelector('#sub .in'), subBox=document.getElementById('sub');
+const GRP=(()=>{ const Wd=[]; TL.scenes.forEach(sc=>sc.sent.forEach(s=>s.words.forEach(w=>Wd.push({w:w.w,t0:w.t0,t1:w.t1,se:s.id}))));
+ const cv=document.createElement('canvas').getContext('2d'); cv.font='900 52px Inter';
+ const width=ws=>cv.measureText(ws.map(x=>x.w).join(' ')).width+ws.length*14;
+ const G=[]; let cur=[]; const GLUE=new Set(['le','la','les','un','une','des','du','de','à','au','en','il','je','tu','ton','tes','ta','ce','mes','avec','sur','par','dans','et','ne','que','qui','mon','ma','lui']);
+ const flush=()=>{ while(cur.length){ let n=cur.length; while(n>1&&(n>5||width(cur.slice(0,n))>900)) n--; while(n>1&&n<cur.length&&GLUE.has(cur[n-1].w.toLowerCase())) n--; G.push(cur.slice(0,n)); cur=cur.slice(n); } };
+ Wd.forEach(x=>{ const pv=cur[cur.length-1]; if(pv&&(pv.se!==x.se||x.t0-pv.t1>.45)) flush(); cur.push(x); if(/[.,:;!?…»]$/.test(x.w)) flush(); }); flush();
+ return G.map((ws,i)=>{ const nx=G[i+1]; const last=ws[ws.length-1]; return {ws,t0:ws[0].t0-.06,end:nx?Math.min(nx[0].t0-.06,last.t1+.6):last.t1+.8}; }); })();
+let shown=-2, spans=[];
+function subs(t){ const k=GRP.findIndex(g=>t>=g.t0&&t<g.end);
+ if(k!==shown){ shown=k; subIn.innerHTML=''; spans=k<0?[]:GRP[k].ws.map(x=>{ const s=document.createElement('span'); s.textContent=x.w.replace(/([^\s])([?:!])$/,'$1\u202F$2'); subIn.appendChild(s); return s; }); }
+ if(k<0){ subBox.style.display='none'; return; }
+ subBox.style.display='flex'; const g=GRP[k], p=P(t,g.t0,.14); subBox.style.opacity=cl(p*2.5); subBox.style.transform=`translateY(${(1-eo(p))*22}px)`;
+ g.ws.forEach((x,i)=>{ const nx=g.ws[i+1]; const on=t>=x.t0-.03&&(nx?t<nx.t0-.03:t<g.end); spans[i].className=on?'on':''; }); }
+
+/* ---------- rendu ---------- */
+const WORLD=document.getElementById('world'), HUD=document.getElementById('hud');
+function camera(t){ // poussée lente continue + respiration
+ let s=1, y=0;
+ if(t<T.gps) s=1+.04*P(t,0,T.gps);
+ else if(t<T.st) s=1.02+.05*ios(P(t,A0('g4'),1.2));
+ return `scale(${f3(s)}) translateY(${f1(y)}px)`; }
+/* v3 fin (23/12) : « Tu veux passer au niveau 2… ou 3 ? Commente SKILL, et je t'envoie le système. »
+   La pastille « toi » monte de la tuile 1 à la 2 puis à la 3, puis un champ de commentaire où SKILL s'écrit, clic « Publier », et la carte « Le système » arrive. */
+function FIN(t){
+ const k=ios(P(t,T.fin,.7)); let h='';
+ const t2=WT('e1','2')-.1, t3=WT('e1','3')-.1, eB=A0('e2')-.25;
+ const up=ios(P(t,eB,.6));
+ const pos=i=>({x:lerp(60+i*340,285+i*180,up),y:lerp(740,400,up),s:lerp(1,.5,up)});
+ for(let i=0;i<3;i++){ const kk=back(P(t,T.fin+.1+i*.1,.5)); const a=pos(i);
+  const lit=i===0||(i===1&&t>=t2)||(i===2&&t>=t3); const at=i===1?t2:i===2?t3:0;
+  const z=-400*(1-kk)+(i>0&&t>=at&&t<at+.6?70*Math.sin(Math.PI*P(t,at,.6)):0);
+  h+=TILE(i,a.x,a.y+100*(1-kk),a.s*(.7+.3*kk),lit,cl(kk*1.6)*k,'',false,z); }
+ // pastille « toi » : 1 → 2 → 3
+ if(t>=A0('e1')){ const kp=back(P(t,A0('e1'),.4)); const step=ios(P(t,t2,.35))+ios(P(t,t3,.35));
+  const i0=Math.min(1,Math.floor(step)), fr=step-i0, A_=pos(i0), B_=pos(Math.min(2,i0+1));
+  const x=lerp(A_.x,B_.x,fr)+140*A_.s, y=lerp(A_.y,B_.y,fr)-(up>0?60:86)-40*Math.sin(Math.PI*fr);
+  h+=`<div style="position:absolute;left:${f1(x)}px;top:${f1(y)}px;transform:translateX(-50%) scale(${f3(kp*lerp(1,.8,up))});opacity:${f3(cl(kp))};background:#16151A;color:#fff;font:800 34px Inter;padding:10px 24px;border-radius:999px;white-space:nowrap">toi ↓</div>`; }
+ // relief sur la question
+ h+=POP(`niveau 2 ou 3 ?`,t,WT('e1','2')+.15,eB-.1,250,1210,'#6A4FD0',-3,64);
+ // champ de commentaire (reproduction sobre) : SKILL s'écrit, clic « Publier »
+ if(t>=eB+.1){ const kc=eo(P(t,eB+.1,.4)); const sk=WT('e2','skill')-.05, typedEnd=sk+.4, clk=sk+.7;
+  const txt=t>=clk?'':TYPE('SKILL',t,sk,typedEnd);
+  const posted=t>=clk+.05, kq=eo(P(t,clk+.05,.35));
+  h+=`<div style="position:absolute;left:70px;top:${f1(620+30*(1-kc))}px;width:940px;opacity:${f3(kc)};background:#fff;border-radius:28px;padding:22px 26px;box-shadow:0 0 0 1px rgba(0,0,0,.06),0 24px 44px -18px rgba(30,30,70,.30)">
+   <div style="font:800 26px Inter;color:#16151A;text-align:center;margin-bottom:16px">Commentaires</div>
+   ${posted?`<div style="display:flex;align-items:center;gap:16px;margin-bottom:18px;opacity:${f3(kq)};transform:translateY(${f1(14*(1-kq))}px)"><div style="width:54px;height:54px;border-radius:50%;background:linear-gradient(135deg,#F9CE34,#EE2A7B,#6228D7);padding:3px"><div style="width:100%;height:100%;border-radius:50%;background:#E3ECFC;border:3px solid #fff;display:flex;align-items:center;justify-content:center;font:800 20px Inter;color:#2C5CC0">toi</div></div><div style="font:500 28px Inter;color:#16151A"><b>toi</b> <span style="color:#8E8A80;font-size:22px">· à l'instant</span><div style="font:800 32px Inter">SKILL</div></div><span style="margin-left:auto;font-size:30px;color:#C9C5BB">♡</span></div>`:''}
+   <div style="display:flex;align-items:center;gap:16px;border:1px solid #E1DDD3;border-radius:999px;padding:12px 14px 12px 20px">
+    <div style="width:44px;height:44px;border-radius:50%;background:#E3ECFC;display:flex;align-items:center;justify-content:center;font:800 16px Inter;color:#2C5CC0">toi</div>
+    <div style="flex:1;font:600 30px Inter;color:${txt?'#16151A':'#A19D93'}">${txt?txt+(t<clk?CAR(t):''):'Ajoute un commentaire…'}</div>
+    <div style="font:800 28px Inter;color:${txt.length===5?'#0095F6':'#B8D9F7'};padding:0 12px">Publier</div></div></div>`;
+  if(t>=typedEnd-.2&&t<clk+.6) h+=CUR(lerp(760,925,ios(P(t,typedEnd-.2,.3))),lerp(900,722,ios(P(t,typedEnd-.2,.3))),t,clk);
+ }
+ // carte « Le système » : le dossier de skills
+ const sy=WT('e2','systeme')-.15;
+ if(t>=sy){ const kk=eo(P(t,sy,.45));
+  const L=[['.claude/','bl',0],['└─ skills/','bl',1],['   ├─ recap-ventes/SKILL.md','or',2],['   ├─ relance-clients/SKILL.md','or',3],['   └─ reponse-avis/SKILL.md','or',4]];
+  h+=`<div style="position:absolute;left:110px;top:${f1(1010+40*(1-kk))}px;opacity:${f3(kk)}"><div class="mac dark" style="width:860px;height:440px;position:relative">${TB('Le système',false)}
+   <div class="term" style="font-size:32px">${L.map(([l,c,i])=>`<span class="${c}" style="opacity:${f3(P(t,sy+.25+i*.16,.15))}">${l}</span>`).join('\n')}
+<span class="dm" style="opacity:${f3(P(t,sy+1.2,.2))}">  3 skills · prêts à copier</span></div></div></div>`; }
+ return h; }
+window.__setTime=t=>{
+ let w='';
+ if(t<T.pr+.4) w+=HOOK(t);
+ if(t>=T.gps-.05&&t<T.st+.7) w+=GPSPLAN(t);
+ if(t>=T.pr-.05&&t<T.sk) w+=PROMPTPLAN(t);
+ if(t>=T.sk-.05&&t<T.ag) w+=SKILLPLAN(t);
+ if(t>=T.ag-.05&&t<T.fin) w+=AGENTPLAN(t);
+ if(t>=T.fin-.05) w+=FIN(t);
+ WORLD.innerHTML=w; WORLD.style.transform=camera(t);
+ let h=TITLE(t);
+ if(t>=T.pr&&t<T.sk) h+=LVL(0,t,T.pr+.3); else if(t>=T.sk&&t<T.ag) h+=LVL(1,t,T.sk+.3); else if(t>=T.ag&&t<T.fin) h+=LVL(2,t,T.ag+.3);
+ HUD.innerHTML=h; subs(t);
+};
+/* ---------- sons : un par geste, sobres ---------- */
+const EV=[]; const ev=(type,t,o={})=>EV.push({type,t:+Math.max(0,t).toFixed(3),...o});
+ev('thump',.05,{amp:.5}); [0,.12,.24].forEach(x=>ev('pop',x+.25)); ev('thunk',A0('h2'),{amp:.55});
+ev('whoosh',T.gps,{dur:.5,up:true}); ev('ding',WT('g1','gps'),{f:784});
+ev('pop',A0('g2')); for(let i=0;i<4;i++) ev('tick',A0('g2')+.35+i*(A1('g2')-A0('g2')-.3)/4.2,{f:1900});
+ev('pop',A0('g3')); ev('beep',WT('g3','itineraire')+.1,{f:988});
+ev('pop',A0('g4')); ev('ticks',WT('g4','destination')-.5,{n:8,dur:.7}); ev('riser',WT('g4','conduit')-.5,{dur:1.2});
+ev('whoosh',T.st,{dur:.45}); ev('pop',T.pr+.05,{amp:.4});
+ev('swipe',T.pr+.1); ev('pop',WT('p1','client')); ev('ticks',WT('p2','calme')-.6,{n:14,dur:1.2}); ev('beep',WT('p2','il')-.2,{f:880}); ev('ticks',WT('p2','ecrit'),{n:20,dur:2.2});
+[0,1,2].forEach(i=>ev('thunk',A0('p3')+.15+i*.35,{amp:.45}));
+ev('riser',T.sk-.6,{dur:.6}); ev('whoosh',T.sk,{dur:.45,up:true}); [0,1,2,3].forEach(i=>ev('tick',WT('k1','recette')+i*.22,{f:2100})); ev('pop',WT('k1','dossier'));
+ev('swipe',A0('k2')-.15); ev('pop',WT('k2','nom')); ev('pop',WT('k2','quand')); ev('pop',WT('k2','etapes'));
+ev('ticks',WT('k3','commande')-.1,{n:12,dur:1.0}); ev('ding',WT('k3','slash'),{f:1046}); ev('beep',A1('k3')+.1,{f:988}); [0,1,2].forEach(i=>ev('tick',A1('k3')+.7+i*.18,{f:2300})); ev('pop',A0('k4')+.4); ev('tick',A0('k4')+.9,{f:2600});
+ev('riser',T.ag-.6,{dur:.6}); ev('whoosh',T.ag,{dur:.45,up:true}); ev('ticks',WT('a1','prepare'),{n:12,dur:1.0}); ev('beep',A1('a1')+.05,{f:880});
+APPS.forEach((x,i)=>{ const a=WT('a2',x[4])-.2; ev('pop',a,{amp:.35}); ev('tick',(i<3?WT('a2',APPS[i+1][4])-.32:a+.75),{f:2300}); }); ev('ding',A0('a3'),{f:1318});
+ev('whoosh',T.fin,{dur:.5,down:true}); [0,.12,.24].forEach(x=>ev('pop',T.fin+.15+x)); ev('pop',A0('e1'));
+ev('thump',WT('e1','2')-.1,{amp:.45}); ev('ding',WT('e1','2'),{f:988}); ev('thump',WT('e1','3')-.1,{amp:.5}); ev('ding',WT('e1','3'),{f:1175});
+ev('swipe',A0('e2')-.15); ev('ticks',WT('e2','skill')-.05,{n:5,dur:.4}); ev('beep',WT('e2','skill')+.65,{f:988}); ev('pop',WT('e2','skill')+.75);
+ev('whoosh',WT('e2','systeme')-.15,{dur:.4,up:true}); [0,1,2,3,4].forEach(i=>ev('tick',WT('e2','systeme')+.1+i*.16,{f:2200})); ev('ding',WT('e2','systeme')+1.05,{f:1318});
+window.EVENTS=EV;
+window.__setTime(0);
+</script>
+</body></html>
