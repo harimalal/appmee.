@@ -1,0 +1,122 @@
+{
+ "_note": "Registre anti-répétition des reels et file d'attente. Statuts : idee, en_cours, a_valider, livre, refuse, publie.",
+ "reels": [
+  {
+   "n": 31,
+   "statut": "livre",
+   "gisement": "claude",
+   "sujet": "Les 6 blocs de Claude",
+   "format": "visite guidee",
+   "style": "interface claude + treemap",
+   "structure": "liste",
+   "son": "nappe",
+   "preuve": "SCRIPT.md",
+   "mot_cle": "CLAUDE",
+   "ressource": "carte des 6 blocs"
+  },
+  {
+   "n": 32,
+   "statut": "livre",
+   "gisement": "claude",
+   "sujet": "Prompt, skill, agent",
+   "format": "analogie GPS",
+   "style": "interface claude + GPS",
+   "structure": "3 niveaux",
+   "son": "nappe",
+   "preuve": "SCRIPT.md",
+   "mot_cle": "SKILL",
+   "ressource": "3 skills"
+  },
+  {
+   "n": 33,
+   "statut": "livre",
+   "gisement": "tendance",
+   "sujet": "12 mots qui font dessiner Claude",
+   "format": "liste rapide",
+   "style": "flat premium pastel",
+   "structure": "liste",
+   "son": "nappe",
+   "preuve": "SCRIPT.md",
+   "mot_cle": "VISUEL",
+   "ressource": "12 formules"
+  },
+  {
+   "n": 34,
+   "statut": "livre",
+   "gisement": "livrable",
+   "sujet": "Le cockpit des artefacts",
+   "format": "demonstration",
+   "style": "captures reelles",
+   "structure": "question/reponse",
+   "son": "nappe",
+   "preuve": "FAITS.md",
+   "mot_cle": "COCKPIT",
+   "ressource": "cockpit-starter"
+  },
+  {
+   "n": 35,
+   "statut": "refuse",
+   "gisement": "livrable",
+   "sujet": "Skill video-playbook",
+   "format": "demonstration",
+   "style": "captures + pastel",
+   "structure": "visite",
+   "son": "nappe",
+   "preuve": "FAITS.md",
+   "mot_cle": "PLAYBOOK",
+   "ressource": "bibliotheque"
+  },
+  {
+   "n": 36,
+   "statut": "refuse",
+   "gisement": "livrable",
+   "sujet": "5 regles de carrousel",
+   "format": "liste",
+   "style": "flat + pastel",
+   "structure": "liste",
+   "son": "nappe",
+   "preuve": "FAITS.md",
+   "mot_cle": "CARROUSEL",
+   "ressource": "playbook"
+  },
+  {
+   "n": 37,
+   "statut": "en_cours",
+   "gisement": "site",
+   "sujet": "1 dollar : combien de taches chez Zapier, Make, n8n",
+   "format": "simulation physique",
+   "style": "billes de verre 3D",
+   "structure": "comparaison a chute",
+   "son": "billes et verre",
+   "preuve": "article n8n-vs-zapier-vs-make + 2 sources de prix",
+   "mot_cle": "BILLES",
+   "ressource": "tableau de cout reel par scenario"
+  },
+  {
+   "n": 38,
+   "statut": "en_cours",
+   "gisement": "livrable",
+   "sujet": "Le puzzle a la piece manquante (Hexa)",
+   "format": "histoire vraie",
+   "style": "pate a modeler image par image",
+   "structure": "recit",
+   "son": "bruitages foley",
+   "preuve": "playbook premiers-clients, 7:15 a 8:30",
+   "mot_cle": "PUZZLE",
+   "ressource": "recette 5 comptes en une semaine"
+  },
+  {
+   "n": 39,
+   "statut": "en_cours",
+   "gisement": "tendance",
+   "sujet": "Ce que Claude a appris en decembre",
+   "format": "edition speciale",
+   "style": "journal decoupe",
+   "structure": "compte a rebours",
+   "son": "imprimerie et ciseaux",
+   "preuve": "claude.com/changelog",
+   "mot_cle": "DECEMBRE",
+   "ressource": "fiche des nouveautes et comment les essayer"
+  }
+ ]
+}

@@ -22,6 +22,9 @@ Validé « excellent » par Hari. C'est une **palette de procédés**, pas un fo
 
 Détail, rejets de Hari et sources : `references/niveau-rendu-n31-n33.md` ; scènes : `assets/reference-n31-n33/`.
 
+## Orchestrateur de lots (26/12)
+Demande de plusieurs reels, « lance un batch », ou idées en continu : suivre `references/orchestrateur/ORCHESTRATEUR.md`. Un lot = 3 reels qui diffèrent par la source (site, livrable ou masterclass, tendance), le format, le style, la structure et le son ; `file.py verifier` refuse le lot sinon. Fiches des 6 rôles dans `references/orchestrateur/agents/`, formats qui surperforment avec leur preuve dans `FORMATS.md`, consignes à donner à chaque réalisateur dans `BRIEF_COMMUN.md`. Deux portes : la planche avant tout rendu, un critique indépendant après.
+
 ## Protocole experts (obligatoire avant toute image ou vidéo)
 1. **Skill `assets/hook-patterns/SKILL.md` (à charger d'abord : méthode en 6 étapes, arbre de choix, règles dures « tu avant je », chiffre exact, boucle finale ; `references/etudes-et-sources.md` = ce qui est vérifié ou non)** puis `agents/expert-hook.md` : 10 hooks à 3 couches (verbal ≤ 2,5 s / texte écran / visuel), formules H1–H59, ≥ 6 familles dont ≥ 5 hooks « tu », notés → 3 ouvertures rivales. 2. Hari choisit. 3. `agents/expert-script.md` : script minuté, relance toutes les 6–8 s, boucle finale (dernière phrase ↔ 1re). 4. `agents/expert-structure.md` : plans, mise en scène différente par bloc, ouverture et fermeture en miroir. 5. Planche → validation de Hari. 6. Seulement alors voix et rendu. Détail : `assets/v7-commun/PROTOCOLE_EXPERTS.md` (copier `agents/` dans `.claude/agents/` et `assets/hook-patterns/` dans `.claude/skills/hook-patterns/` du projet pour les invoquer).
 
