@@ -1,6 +1,6 @@
 ---
 name: video-agentique
-description: Système agentique vidéo de Reflex IA. À utiliser dès que Hari donne une thématique et veut une ou plusieurs vidéos (« fais-moi des vidéos sur X », « produis à la volée », « décline ce sujet », « un lot sur… »), ou envoie des vidéos de référence à reproduire. Choisit parmi 9 modèles vidéo, fait travailler les agents hook, script, adaptateur et critique, montre une planche à valider, puis produit.
+description: Système agentique vidéo de Reflex IA. À utiliser dès que Hari donne une thématique et veut une ou plusieurs vidéos (« fais-moi des vidéos sur X », « produis à la volée », « décline ce sujet », « un lot sur… »), ou envoie des vidéos de référence à reproduire. Choisit parmi 10 modèles vidéo, fait travailler les agents hook, script, adaptateur et critique, montre une planche à valider, puis produit.
 ---
 
 # Système agentique vidéo
@@ -29,6 +29,7 @@ description: Système agentique vidéo de Reflex IA. À utiliser dès que Hari d
 | un processus, une carte d'outils | `schema-vivant` | 2 |
 | plusieurs « comment ça marche » | `mecanismes` | 1 |
 | une idée, un cap à passer | `concept` | 1 |
+| **une vraie tâche faite avec un outil, pas à pas** | **`ecran-demo`** | 2 (réf. 02, 08) |
 | quelque chose qui se fabrique | `ecran-agents` | 2 |
 | une explication à défendre | `camera-tableau` | 3 |
 | une opposition, un classement mesuré | `camera-devant` | 2 |
@@ -50,6 +51,13 @@ Ensuite : copie dans `CONTENT/REELS_INSTAGRAM/`, `INDEX.md`, registre (`CONTENT/
 
 ## Quand Hari envoie des références
 Décortiquer avant de produire. Si le moule existe, adapter. Sinon, créer le modèle (procédure dans `video-moteur`), le prouver sur deux sujets sans rapport, puis l'ajouter à `catalogue.json` et à la table ci-dessus.
+
+## Cas pratique d'abord (retour de Hari, 26/12/2026 : « il faut que le cas soit très pratique, là ils sont conceptuels »)
+- Refusés avant rendu : tricot, contrat-paysage, feuilles 3D. Beaux, mais on n'apprenait pas à faire.
+- **On part d'un style de ses références, jamais d'un univers inventé**, et d'un moment précis de la vie du spectateur (un mail reçu, un dossier en vrac, un contrat à signer).
+- La vidéo montre : l'outil ouvert, **la phrase exacte à taper**, tenue au moins 2 s, le résultat, puis la vérification. Test : « est-ce que je saurais le refaire ce soir ? »
+- La démonstration a **vraiment** été faite ; on garde ses mots, ses chiffres et ses erreurs. Mieux : la refaire avec un agent neuf qui ne reçoit que la phrase montrée.
+- Composants pour ça : `fil` et `mail` (caméra + tableau), `demande`, `vue: depot | citation` et `signature` (feuille de route), tout `ecran-demo`. Exemples : `CONTENT/2026-12-26_lot-cas-pratiques/`.
 
 ## Règles qui ne bougent pas
 - Aucune donnée inventée ; un chiffre sans source fait échouer le contrôle.

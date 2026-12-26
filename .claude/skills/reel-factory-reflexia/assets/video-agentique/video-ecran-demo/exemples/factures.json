@@ -1,0 +1,444 @@
+{
+ "modele": "ecran-demo",
+ "theme": "papier",
+ "decor": "ecran-vertical",
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "apercu",
+   "nom": "scan_0042.pdf",
+   "image": "img/vasselin2.jpg",
+   "tourne": 180,
+   "etiquette": "scan_0042 ? *C’est quoi, ça ?*",
+   "apres": 0,
+   "redresse": 1.55
+  },
+  {
+   "id": "vrac",
+   "type": "fichiers",
+   "dossier": "factures",
+   "total": 40,
+   "noms": [
+    "scan_0042.pdf",
+    "facture (3) FINAL.pdf",
+    "IMG_8831.pdf",
+    "A PAYER !!.pdf",
+    "sans nom.pdf",
+    "scan_0043.pdf",
+    "download (4).pdf",
+    "nouveau scan.pdf",
+    "ticket 2.pdf",
+    "pour le compta.pdf",
+    "Document sans titre (2).pdf",
+    "scan_0041.pdf",
+    "IMG_8829.pdf",
+    "IMG_8830.pdf",
+    "IMG_8832.pdf",
+    "IMG_8834.pdf",
+    "IMG_8835.pdf",
+    "IMG_8840.pdf",
+    "IMG_8841.pdf",
+    "IMG_8902.pdf",
+    "PJ mail.pdf",
+    "facture (2).pdf",
+    "facture (3).pdf",
+    "facture-2.pdf",
+    "imprimeur.pdf",
+    "scan_0031.pdf",
+    "scan_0032.pdf",
+    "scan_0033.pdf",
+    "scan_0034.pdf",
+    "scan_0036.pdf",
+    "scan_0037.pdf",
+    "scan_0038.pdf",
+    "scan_0039.pdf",
+    "scan_0040.pdf",
+    "scan_0044.pdf",
+    "scan_0045.pdf",
+    "ticket.pdf",
+    "Document sans titre.pdf",
+    "facture (1).pdf",
+    "facture.pdf"
+   ],
+   "choisi": 0,
+   "defile": true,
+   "etiquette": "40 factures en vrac",
+   "apres": 0,
+   "mention": "factures inventées, vrai test",
+   "cam": [
+    1.1,
+    0,
+    500,
+    0.2
+   ]
+  },
+  {
+   "id": "appli",
+   "type": "appli",
+   "titre": "Onglet *Code*",
+   "note": "appli d’ordinateur Claude|offres payantes",
+   "clic": 1.5,
+   "etiquette": "1. Ouvre Claude Code",
+   "apres": 0,
+   "cam": [
+    1.26,
+    0,
+    500,
+    1.2
+   ]
+  },
+  {
+   "id": "demande",
+   "type": "demande",
+   "dossier": "factures - copie",
+   "texte": "Lis chaque PDF du dossier. Renomme-le *date_fournisseur_montant.* Range par mois. Et dis-moi ce qui cloche.",
+   "etiquette": "2. Colle cette phrase",
+   "apres": 0,
+   "taille": 70,
+   "conseil": "sur une *copie* du dossier",
+   "cam": [
+    1.2,
+    0,
+    500,
+    0
+   ]
+  },
+  {
+   "id": "lit",
+   "type": "lecture",
+   "eclairs": [
+    "img/p1.jpg",
+    "img/hotel.jpg",
+    "img/p2.jpg",
+    "img/taxi.jpg",
+    "img/p3.jpg",
+    "img/p4.jpg",
+    "img/p5.jpg",
+    "img/loyer18.jpg"
+   ],
+   "page": "img/tasseau.jpg",
+   "ancien": "scan_0037.pdf",
+   "marques": [
+    {
+     "r": [
+      0.075,
+      0.353,
+      0.2,
+      0.034
+     ],
+     "t": 1.28,
+     "texte": "2026-01-26"
+    },
+    {
+     "r": [
+      0.075,
+      0.055,
+      0.39,
+      0.17
+     ],
+     "t": 2.13,
+     "texte": "menuiserie-tasseau"
+    },
+    {
+     "r": [
+      0.515,
+      0.745,
+      0.41,
+      0.05
+     ],
+     "t": 3.01,
+     "texte": "258.00"
+    }
+   ],
+   "etiquette": "3. Il lit, il renomme",
+   "apres": 0,
+   "cam": [
+    1.1,
+    0,
+    500,
+    1.0
+   ],
+   "suite_t": 3.75,
+   "suite": [
+    {
+     "image": "img/hotel.jpg",
+     "ancien": "scan_0038.pdf",
+     "nom": [
+      "2026-03-27",
+      "hotel-du-petit-quai",
+      "121.20"
+     ]
+    },
+    {
+     "image": "img/taxi.jpg",
+     "ancien": "IMG_8831.pdf",
+     "nom": [
+      "2026-01-24",
+      "taxi-mirabel",
+      "25.40"
+     ]
+    },
+    {
+     "image": "img/p2.jpg",
+     "ancien": "imprimeur.pdf",
+     "nom": [
+      "2026-01-09",
+      "imprimerie-vasselin",
+      "280.20"
+     ]
+    },
+    {
+     "image": "img/p3.jpg",
+     "ancien": "scan_0039.pdf",
+     "nom": [
+      "2026-05-06",
+      "traiteur-amarante",
+      "281.40"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "range",
+   "type": "dossiers",
+   "titre": "factures - copie",
+   "mois": [
+    [
+     "Janvier",
+     12
+    ],
+    [
+     "Février",
+     7
+    ],
+    [
+     "Mars",
+     5
+    ],
+    [
+     "Avril",
+     5
+    ],
+    [
+     "Mai",
+     6
+    ],
+    [
+     "Juin",
+     5
+    ]
+   ],
+   "etiquette": "Rangé en ≈ 1 minute",
+   "apres": 0,
+   "mention": "factures inventées, vrai test",
+   "cam": [
+    1,
+    760,
+    500,
+    0
+   ]
+  },
+  {
+   "id": "sauf",
+   "type": "reponse",
+   "titre": "Ce qui *cloche* :",
+   "cache": 0.75,
+   "lignes": [
+    {
+     "icone": "calendar-x",
+     "texte": "Loyer d’avril absent"
+    },
+    {
+     "icone": "scan-search",
+     "texte": "Ticket à vérifier"
+    },
+    {
+     "icone": "copy",
+     "texte": "Payée deux fois ?"
+    }
+   ],
+   "etiquette": "Le vrai résultat",
+   "apres": 0,
+   "cam": [
+    1.2,
+    0,
+    500,
+    0.1
+   ]
+  },
+  {
+   "id": "m17",
+   "type": "serie",
+   "titre": "Loyers",
+   "cases": [
+    {
+     "image": "img/loyer14.jpg"
+    },
+    {
+     "image": "img/loyer15.jpg"
+    },
+    {
+     "image": "img/loyer16.jpg"
+    },
+    {
+     "n": "17",
+     "texte": "avril ?"
+    },
+    {
+     "image": "img/loyer18.jpg"
+    },
+    {
+     "image": "img/loyer19.jpg"
+    }
+   ],
+   "etiquette": "Il manque un loyer",
+   "apres": 0,
+   "cam": [
+    1.2,
+    0,
+    560,
+    0.75
+   ]
+  },
+  {
+   "id": "ticket",
+   "type": "page",
+   "nom": "scan_0043.pdf",
+   "image": "img/ticket.jpg",
+   "note": "Café Sardine, *15,70 € ?*",
+   "note2": "marqué « à vérifier »",
+   "note_t": 1.35,
+   "etiquette": "Un ticket effacé",
+   "apres": 0,
+   "lisible": "img/ticket-lu.jpg",
+   "cam": [
+    1.12,
+    0,
+    500,
+    1.1
+   ]
+  },
+  {
+   "id": "scan",
+   "type": "deux",
+   "zoom_t": 1.95,
+   "pages": [
+    {
+     "nom": "scan_0041.pdf",
+     "image": "img/vasselin1.jpg",
+     "pose": [
+      -872,
+      -1385,
+      1.9
+     ],
+     "cible": [
+      545,
+      384,
+      205,
+      108
+     ]
+    },
+    {
+     "nom": "scan_0042.pdf",
+     "image": "img/vasselin2.jpg",
+     "pose": [
+      -872,
+      -1385,
+      1.9
+     ],
+     "cible": [
+      545,
+      384,
+      205,
+      108
+     ]
+    }
+   ],
+   "apres": 0,
+   "cam": [
+    1.1,
+    0,
+    500,
+    1.8
+   ],
+   "etiquettes": [
+    [
+     0,
+     "Et scan_0042 ?"
+    ],
+    [
+     3.1,
+     "*Payée 2 fois ?*"
+    ]
+   ]
+  },
+  {
+   "id": "relis",
+   "type": "fichiers",
+   "dossier": "2026-01",
+   "total": 12,
+   "noms": [
+    "2026-01-01_sci-des-tanneurs_640.00.pdf",
+    "2026-01-09_cabinet-orlu_346.80.pdf",
+    "2026-01-09_imprimerie-vasselin_280.20.pdf",
+    "2026-01-10_cafe-sardine_6.20.pdf",
+    "2026-01-12_papeterie-du-loriot_32.94.pdf",
+    "2026-01-17_transports-belleroche_93.00.pdf",
+    "2026-01-18_cabinet-orlu_346.80.pdf",
+    "2026-01-20_taxi-mirabel_2.00.pdf",
+    "2026-01-24_taxi-mirabel_25.40.pdf",
+    "2026-01-26_atelier-cobalt_408.00.pdf",
+    "2026-01-26_cabinet-orlu_78.00.pdf",
+    "2026-01-26_menuiserie-tasseau_258.00.pdf"
+   ],
+   "taille": 42,
+   "coche": true,
+   "etiquette": "Commente FACTURE",
+   "cta": true,
+   "etiquette_t": 1.4,
+   "apres": 0,
+   "coupe": true,
+   "h": 152,
+   "cam": [
+    0.72,
+    900,
+    500,
+    1.35
+   ],
+   "cam_d": 1.6,
+   "etiquettes": [
+    [
+     0,
+     "Relis avant de valider"
+    ],
+    [
+     1.4,
+     "Commente FACTURE",
+     1
+    ]
+   ]
+  }
+ ],
+ "musique": "calme",
+ "sources": [
+  {
+   "fait": "démonstration réelle, factures fictives",
+   "valeur": "40 fichiers, 12/7/5/5/6/5, 258.00, 486,00 €, 15,70 €, environ 1 minute (63 s), 2 fois ; noms : journal_renommage.csv",
+   "url": "CONTENT/2026-12-26_reel-scan-0042/work/demo-neuve/RESULTAT.md",
+   "date": "2026-12-26"
+  }
+ ],
+ "voix": {
+  "hook": "Scan quarante-deux. C'est quoi, ça ?",
+  "vrac": "Quarante fichiers, et pas un nom qui parle.",
+  "appli": "Ouvre Claude Code. Dans l'appli d'ordinateur, rien à coder.",
+  "demande": "Sur une copie du dossier, tu écris : lis, renomme, range. Et dis-moi ce qui cloche.",
+  "lit": "Il ouvre chaque feuille. Date, fournisseur, montant : elle a enfin un nom.",
+  "range": "Une minute plus tard, c'est rangé.",
+  "sauf": "Sauf que ranger, c'était le plus facile.",
+  "m17": "Il te manque la dix-sept : ton loyer d'avril.",
+  "ticket": "Ce ticket, presque effacé ? Il te demande de vérifier.",
+  "scan": "Et scan quarante-deux ? Deux tampons. Tu l'as payée deux fois ?",
+  "relis": "Relis avant de valider. Et commente FACTURE, je t'envoie la demande."
+ }
+}

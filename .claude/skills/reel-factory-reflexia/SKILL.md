@@ -23,7 +23,7 @@ Validé « excellent » par Hari. C'est une **palette de procédés**, pas un fo
 Détail, rejets de Hari et sources : `references/niveau-rendu-n31-n33.md` ; scènes : `assets/reference-n31-n33/`.
 
 ## Vidéos à la volée sur une thématique (26/12)
-Neuf modèles paramétrables, un moteur commun, une porte d'entrée : `assets/video-agentique/video-agentique/SKILL.md` (copier les dossiers `assets/video-agentique/video-*` dans `.claude/skills/` du projet). On change le sujet dans un fichier de contenu, jamais le code. Planche validée par Hari avant toute vidéo.
+Dix modèles paramétrables, un moteur commun, une porte d'entrée : `assets/video-agentique/video-agentique/SKILL.md` (copier les dossiers `assets/video-agentique/video-*` dans `.claude/skills/` du projet). On change le sujet dans un fichier de contenu, jamais le code. Planche validée par Hari avant toute vidéo.
 
 ## Hooks et rétention 2026 (à lire avant tout hook)
 `assets/v7-commun/HOOKS_RETENTION_2026.md` : preuves triées par force, 12 hooks et 5 scripts reproductibles sur n'importe quel sujet, contrôle en 6 questions. Prime sur les autres fichiers en cas de désaccord.

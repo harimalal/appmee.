@@ -1,10 +1,104 @@
-{"modeles":[
-{"nom":"feuille-de-route","forme":"progression","duree":"20-35 s","voix":"option","camera":"non","son":"calme","but":"enregistrer","elements":"4-8 étapes × 3-7 points"},
-{"nom":"une-page","forme":"synthese","duree":"10-15 s","voix":"non","camera":"non","son":"vif","but":"enregistrer","elements":"5-6 familles, 26 lignes"},
-{"nom":"schema-vivant","forme":"processus","duree":"8 s","voix":"non","camera":"non","son":"calme","but":"revoir","elements":"3-6 lignes × 3-5 cases, ou arbre de 16 feuilles"},
-{"nom":"mecanismes","forme":"fonctionnement","duree":"10-15 s","voix":"non","camera":"non","son":"calme","but":"enregistrer","elements":"3-6 mini-schémas"},
-{"nom":"concept","forme":"idee","duree":"10-13 s","voix":"non","camera":"non","son":"pouls","but":"partager","elements":"3-5 mots"},
-{"nom":"ecran-agents","forme":"fabrication","duree":"12-28 s","voix":"option","camera":"non","son":"pouls","but":"commenter","elements":"3-6 écrans construits"},
-{"nom":"camera-tableau","forme":"explication","duree":"20-60 s","voix":"oui","camera":"conseillée","son":"pouls","but":"commenter","elements":"4-10 scènes"},
-{"nom":"camera-devant","forme":"opposition ou classement","duree":"10-20 s","voix":"option","camera":"oui ou photo","son":"calme","but":"partager","elements":"4-6 paires, ou 5-10 rangs"},
-{"nom":"stylo","forme":"antiseche","duree":"15-30 s ou carrousel","voix":"option","camera":"non","son":"calme","but":"enregistrer","elements":"4-12 pages"}]}
+{
+ "modeles": [
+  {
+   "nom": "feuille-de-route",
+   "forme": "progression",
+   "duree": "20-35 s",
+   "voix": "option",
+   "camera": "non",
+   "son": "calme",
+   "but": "enregistrer",
+   "elements": "4-8 étapes × 3-7 points"
+  },
+  {
+   "nom": "une-page",
+   "forme": "synthese",
+   "duree": "10-15 s",
+   "voix": "non",
+   "camera": "non",
+   "son": "vif",
+   "but": "enregistrer",
+   "elements": "5-6 familles, 26 lignes"
+  },
+  {
+   "nom": "schema-vivant",
+   "forme": "processus",
+   "duree": "8 s",
+   "voix": "non",
+   "camera": "non",
+   "son": "calme",
+   "but": "revoir",
+   "elements": "3-6 lignes × 3-5 cases, ou arbre de 16 feuilles"
+  },
+  {
+   "nom": "mecanismes",
+   "forme": "fonctionnement",
+   "duree": "10-15 s",
+   "voix": "non",
+   "camera": "non",
+   "son": "calme",
+   "but": "enregistrer",
+   "elements": "3-6 mini-schémas"
+  },
+  {
+   "nom": "concept",
+   "forme": "idee",
+   "duree": "10-13 s",
+   "voix": "non",
+   "camera": "non",
+   "son": "pouls",
+   "but": "partager",
+   "elements": "3-5 mots"
+  },
+  {
+   "nom": "ecran-agents",
+   "forme": "fabrication",
+   "duree": "12-28 s",
+   "voix": "option",
+   "camera": "non",
+   "son": "pouls",
+   "but": "commenter",
+   "elements": "3-6 écrans construits"
+  },
+  {
+   "nom": "camera-tableau",
+   "forme": "explication",
+   "duree": "20-60 s",
+   "voix": "oui",
+   "camera": "conseillée",
+   "son": "pouls",
+   "but": "commenter",
+   "elements": "4-10 scènes"
+  },
+  {
+   "nom": "camera-devant",
+   "forme": "opposition ou classement",
+   "duree": "10-20 s",
+   "voix": "option",
+   "camera": "oui ou photo",
+   "son": "calme",
+   "but": "partager",
+   "elements": "4-6 paires, ou 5-10 rangs"
+  },
+  {
+   "nom": "stylo",
+   "forme": "antiseche",
+   "duree": "15-30 s ou carrousel",
+   "voix": "option",
+   "camera": "non",
+   "son": "calme",
+   "but": "enregistrer",
+   "elements": "4-12 pages"
+  },
+  {
+   "nom": "ecran-demo",
+   "forme": "demonstration",
+   "duree": "25-45 s",
+   "voix": "oui",
+   "camera": "non",
+   "son": "pouls",
+   "but": "commenter",
+   "elements": "6-12 scènes"
+  }
+ ]
+}
