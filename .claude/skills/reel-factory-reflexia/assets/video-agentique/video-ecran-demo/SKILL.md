@@ -18,10 +18,10 @@ Communs : `id`, `etiquette` (28 signes) ou `etiquettes: [[seconde, texte, appel?
 | `apercu` | un document | `nom`, `image`, `tourne`, `redresse` |
 | `fichiers` | un dossier | `dossier`, `noms[]`, `total`, `choisi`, `defile`, `coupe`, `coche`, `mention` |
 | `appli` | l'onglet à cliquer | `titre`, `note`, `clic` |
-| `demande` | **la phrase à recopier**, tapée puis tenue | `texte`, `dossier`, `conseil`, `taille` |
+| `demande` | **la phrase à recopier**, tapée puis tenue | `texte`, `dossier`, `conseil`, `taille`, `frappe` ([début, fin] pour taper au rythme de la voix) |
 | `lecture` | l'IA lit et renomme | `eclairs[]`, `page`, `marques[{r,t,texte}]`, `ancien`, `suite[]`, `suite_t` |
 | `dossiers` | le rangement, compteurs | `mois[[nom, nombre]]` |
-| `reponse` | la réponse, floutée puis révélée | `titre`, `lignes[]`, `cache` (seconde) |
+| `reponse` | la réponse, floutée puis révélée | `titre`, `lignes[]` (chaque ligne peut avoir `t`, seconde d’apparition calée sur la voix), `pas` (écart entre lignes, 220 ; 178 pour quatre lignes lisibles au-dessus des sous-titres), `cache` (seconde) |
 | `serie` | ce qui manque dans une suite | `cases[{image}\|{n,texte}]` |
 | `page` | un document difficile, relu | `image`, `lisible`, `note`, `note2`, `note_t` |
 | `deux` | deux documents comparés | `pages[{nom,image,pose,cible}]`, `zoom_t` |
@@ -32,3 +32,5 @@ Communs : `id`, `etiquette` (28 signes) ou `etiquettes: [[seconde, texte, appel?
 - Rien d'important sous y = 1500 (sous-titres).
 
 Exemple : `exemples/factures.json`. Commandes : skill `video-moteur`.
+
+**Changement de scène = coupe franche.** Jamais de fondu depuis le blanc : même deux images blanches se voient comme un bug (critique du 26/12/2026).
