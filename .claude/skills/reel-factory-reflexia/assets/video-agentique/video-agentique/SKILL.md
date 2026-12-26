@@ -1,6 +1,6 @@
 ---
 name: video-agentique
-description: Système agentique vidéo de Reflex IA. À utiliser dès que Hari donne une thématique et veut une ou plusieurs vidéos (« fais-moi des vidéos sur X », « produis à la volée », « décline ce sujet », « un lot sur… »), ou envoie des vidéos de référence à reproduire. Choisit parmi 10 modèles vidéo, fait travailler les agents hook, script, adaptateur et critique, montre une planche à valider, puis produit.
+description: Système agentique vidéo de Reflex IA. À utiliser dès que Hari donne une thématique et veut une ou plusieurs vidéos (« fais-moi des vidéos sur X », « produis à la volée », « décline ce sujet », « un lot sur… »), ou envoie des vidéos de référence à reproduire. Choisit parmi 11 modèles vidéo, fait travailler les agents hook, script, adaptateur et critique, montre une planche à valider, puis produit.
 ---
 
 # Système agentique vidéo
@@ -29,6 +29,7 @@ description: Système agentique vidéo de Reflex IA. À utiliser dès que Hari d
 | un processus, une carte d'outils | `schema-vivant` | 2 |
 | plusieurs « comment ça marche » | `mecanismes` | 1 |
 | une idée, un cap à passer | `concept` | 1 |
+| **un fichier qui devient autre chose, une fonctionnalité de Claude** (style préféré de Hari) | **`ecran-biais`** | demande du 26/12 |
 | **une vraie tâche faite avec un outil, pas à pas** | **`ecran-demo`** | 2 (réf. 02, 08) |
 | quelque chose qui se fabrique | `ecran-agents` | 2 |
 | une explication à défendre | `camera-tableau` | 3 |

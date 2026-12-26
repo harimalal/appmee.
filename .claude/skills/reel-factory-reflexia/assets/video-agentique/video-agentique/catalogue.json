@@ -99,6 +99,16 @@
    "son": "pouls",
    "but": "commenter",
    "elements": "6-12 scènes"
+  },
+  {
+   "nom": "ecran-biais",
+   "forme": "transformation filmee",
+   "duree": "40-46 s",
+   "voix": "oui",
+   "camera": "non",
+   "son": "pouls",
+   "but": "commenter",
+   "elements": "6-12 scènes"
   }
  ]
 }

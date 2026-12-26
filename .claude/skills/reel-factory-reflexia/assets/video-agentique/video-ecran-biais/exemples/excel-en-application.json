@@ -1,0 +1,2591 @@
+{
+ "modele": "ecran-biais",
+ "theme": "papier",
+ "musique": "vif",
+ "scenes": [
+  {
+   "type": "xl",
+   "fichier": "atelier-2026.xlsx",
+   "feuilles": {
+    "Clients": {
+     "l": [
+      0.7,
+      2,
+      1,
+      1,
+      1.2,
+      1.4,
+      1.3
+     ],
+     "large": 1560,
+     "lignes": [
+      [
+       "Code",
+       "Client",
+       "Contact",
+       "Ville",
+       "Délai (jours)",
+       "Total commandé",
+       "Reste à payer"
+      ],
+      [
+       "C01",
+       "Boulangerie Pontier",
+       "Nadia",
+       "Lyon",
+       "30",
+       "1 400,00",
+       "312,00"
+      ],
+      [
+       "C02",
+       "Studio Marelle",
+       "Sam",
+       "Nantes",
+       "30",
+       "2 850,00",
+       "0,00"
+      ],
+      [
+       "C03",
+       "Vélos Garrigue",
+       "Hugo",
+       "Nîmes",
+       "15",
+       "488,00",
+       "0,00"
+      ],
+      [
+       "C04",
+       "Clinique du Meuble",
+       "Inès",
+       "Lille",
+       "45",
+       "2 280,00",
+       "151,20"
+      ],
+      [
+       "C05",
+       "Épicerie Tilleul",
+       "Marc",
+       "Tours",
+       "30",
+       "1 080,00",
+       "1 296,00"
+      ],
+      [
+       "C06",
+       "Gîte des Trois Sources",
+       "Lina",
+       "Annecy",
+       "30",
+       "780,00",
+       "0,00"
+      ],
+      [
+       "C07",
+       "Librairie Ombelle",
+       "Paul",
+       "Rennes",
+       "30",
+       "2 292,00",
+       "48,00"
+      ],
+      [
+       "C08",
+       "Fleurs Cassiopée",
+       "Rosa",
+       "Dijon",
+       "15",
+       "0,00",
+       "0,00"
+      ]
+     ]
+    },
+    "Commandes": {
+     "l": [
+      1.1,
+      0.8,
+      1.25,
+      1.6,
+      1,
+      1.25,
+      1.2,
+      1.1
+     ],
+     "large": 1600,
+     "lignes": [
+      [
+       "N°",
+       "Client",
+       "Date",
+       "Article",
+       "Quantité",
+       "Prix unitaire",
+       "Total HT",
+       "Statut"
+      ],
+      [
+       "CMD-001",
+       "C03",
+       "15/01/2026",
+       "Plaque de porte",
+       "6",
+       "38,00",
+       "228,00",
+       "Livrée"
+      ],
+      [
+       "CMD-002",
+       "C02",
+       "14/01/2026",
+       "Enseigne bois",
+       "4",
+       "420,00",
+       "1 680,00",
+       "Livrée"
+      ],
+      [
+       "CMD-003",
+       "C04",
+       "04/02/2026",
+       "Lettrage mural",
+       "1",
+       "180,00",
+       "180,00",
+       "Livrée"
+      ],
+      [
+       "CMD-004",
+       "C02",
+       "10/02/2026",
+       "Totem vitrine",
+       "1",
+       "260,00",
+       "260,00",
+       "En cours"
+      ],
+      [
+       "CMD-005",
+       "C01",
+       "21/03/2026",
+       "Totem vitrine",
+       "1",
+       "260,00",
+       "260,00",
+       "Livrée"
+      ],
+      [
+       "CMD-006",
+       "C01",
+       "21/03/2026",
+       "Lettrage mural",
+       "4",
+       "180,00",
+       "720,00",
+       "Livrée"
+      ],
+      [
+       "CMD-007",
+       "C04",
+       "04/04/2026",
+       "Enseigne bois",
+       "4",
+       "420,00",
+       "1 680,00",
+       "Livrée"
+      ],
+      [
+       "CMD-008",
+       "C07",
+       "07/04/2026",
+       "Plaque de porte",
+       "4",
+       "38,00",
+       "192,00",
+       "Livrée"
+      ],
+      [
+       "CMD-009",
+       "C05",
+       "20/05/2026",
+       "Lettrage mural",
+       "6",
+       "180,00",
+       "1 080,00",
+       "Livrée"
+      ],
+      [
+       "CMD-010",
+       "C04",
+       "14/05/2026",
+       "Enseigne bois",
+       "1",
+       "420,00",
+       "420,00",
+       "En cours"
+      ],
+      [
+       "CMD-011",
+       "C01",
+       "22/06/2026",
+       "Enseigne bois",
+       "1",
+       "420,00",
+       "420,00",
+       "Livrée"
+      ],
+      [
+       "CMD-012",
+       "C07",
+       "13/06/2026",
+       "Lettrage mural",
+       "3",
+       "180,00",
+       "540,00",
+       "En cours"
+      ],
+      [
+       "CMD-013",
+       "C06",
+       "12/07/2026",
+       "Totem vitrine",
+       "1",
+       "260,00",
+       "260,00",
+       "Livrée"
+      ],
+      [
+       "CMD-014",
+       "C02",
+       "21/07/2026",
+       "Panneau gravé",
+       "2",
+       "95,00",
+       "190,00",
+       "En cours"
+      ],
+      [
+       "CMD-015",
+       "C06",
+       "17/08/2026",
+       "Totem vitrine",
+       "2",
+       "260,00",
+       "520,00",
+       "En cours"
+      ],
+      [
+       "CMD-016",
+       "C02",
+       "06/08/2026",
+       "Lettrage mural",
+       "4",
+       "180,00",
+       "720,00",
+       "En cours"
+      ],
+      [
+       "CMD-017",
+       "C03",
+       "13/09/2026",
+       "Totem vitrine",
+       "1",
+       "260,00",
+       "260,00",
+       "En cours"
+      ],
+      [
+       "CMD-018",
+       "C07",
+       "04/09/2026",
+       "Totem vitrine",
+       "6",
+       "260,00",
+       "1 560,00",
+       "En cours"
+      ]
+     ]
+    },
+    "Factures": {
+     "l": [
+      1,
+      1.15,
+      0.8,
+      1.2,
+      1.2,
+      1.15,
+      1.05,
+      1.05,
+      1.1
+     ],
+     "large": 1720,
+     "lignes": [
+      [
+       "N°",
+       "Commande",
+       "Client",
+       "Date",
+       "Échéance",
+       "Total TTC",
+       "Payé",
+       "Reste",
+       "État"
+      ],
+      [
+       "F26-001",
+       "CMD-001",
+       "C03",
+       "19/01/2026",
+       "03/02/2026",
+       "273,60",
+       "273,60",
+       "0,00",
+       "Payée"
+      ],
+      [
+       "F26-002",
+       "CMD-002",
+       "C02",
+       "18/01/2026",
+       "17/02/2026",
+       "2 016,00",
+       "2 016,00",
+       "0,00",
+       "Payée"
+      ],
+      [
+       "F26-003",
+       "CMD-003",
+       "C04",
+       "08/02/2026",
+       "25/03/2026",
+       "216,00",
+       "64,80",
+       "151,20",
+       "En retard"
+      ],
+      [
+       "F26-004",
+       "CMD-005",
+       "C01",
+       "25/03/2026",
+       "24/04/2026",
+       "312,00",
+       "0,00",
+       "312,00",
+       "En retard"
+      ],
+      [
+       "F26-005",
+       "CMD-006",
+       "C01",
+       "25/03/2026",
+       "24/04/2026",
+       "864,00",
+       "864,00",
+       "0,00",
+       "Payée"
+      ],
+      [
+       "F26-006",
+       "CMD-007",
+       "C04",
+       "08/04/2026",
+       "23/05/2026",
+       "2 016,00",
+       "2 016,00",
+       "0,00",
+       "Payée"
+      ],
+      [
+       "F26-007",
+       "CMD-008",
+       "C07",
+       "11/04/2026",
+       "11/05/2026",
+       "230,40",
+       "182,40",
+       "48,00",
+       "En retard"
+      ],
+      [
+       "F26-008",
+       "CMD-009",
+       "C05",
+       "24/05/2026",
+       "23/06/2026",
+       "1 296,00",
+       "0,00",
+       "1 296,00",
+       "En retard"
+      ],
+      [
+       "F26-009",
+       "CMD-011",
+       "C01",
+       "26/06/2026",
+       "26/07/2026",
+       "504,00",
+       "504,00",
+       "0,00",
+       "Payée"
+      ],
+      [
+       "F26-010",
+       "CMD-013",
+       "C06",
+       "16/07/2026",
+       "15/08/2026",
+       "312,00",
+       "312,00",
+       "0,00",
+       "Payée"
+      ]
+     ]
+    },
+    "Budget": {
+     "l": [
+      1.2,
+      1.3,
+      1.5,
+      1.55,
+      1.5,
+      1.2,
+      1.45
+     ],
+     "large": 1640,
+     "lignes": [
+      [
+       "Mois",
+       "Objectif CA",
+       "CA facturé TTC",
+       "Dépenses prévues",
+       "Dépenses réelles",
+       "Résultat",
+       "Écart objectif"
+      ],
+      [
+       "Janvier",
+       "1 500,00",
+       "2 289,60",
+       "600,00",
+       "550,00",
+       "1 739,60",
+       "789,60"
+      ],
+      [
+       "Février",
+       "1 500,00",
+       "216,00",
+       "600,00",
+       "680,00",
+       "-464,00",
+       "-1 284,00"
+      ],
+      [
+       "Mars",
+       "1 500,00",
+       "1 176,00",
+       "600,00",
+       "805,00",
+       "371,00",
+       "-324,00"
+      ],
+      [
+       "Avril",
+       "1 500,00",
+       "2 246,40",
+       "600,00",
+       "420,00",
+       "1 826,40",
+       "746,40"
+      ],
+      [
+       "Mai",
+       "1 500,00",
+       "1 296,00",
+       "600,00",
+       "415,00",
+       "881,00",
+       "-204,00"
+      ],
+      [
+       "Juin",
+       "1 500,00",
+       "0,00",
+       "600,00",
+       "575,00",
+       "-575,00",
+       "-1 500,00"
+      ],
+      [
+       "Juillet",
+       "1 500,00",
+       "0,00",
+       "600,00",
+       "790,00",
+       "-790,00",
+       "-1 500,00"
+      ],
+      [
+       "Août",
+       "1 500,00",
+       "0,00",
+       "600,00",
+       "745,00",
+       "-745,00",
+       "-1 500,00"
+      ],
+      [
+       "Septembre",
+       "1 500,00",
+       "0,00",
+       "600,00",
+       "815,00",
+       "-815,00",
+       "-1 500,00"
+      ],
+      [
+       "Octobre",
+       "1 500,00",
+       "0,00",
+       "600,00",
+       "665,00",
+       "-665,00",
+       "-1 500,00"
+      ],
+      [
+       "Novembre",
+       "1 500,00",
+       "0,00",
+       "600,00",
+       "560,00",
+       "-560,00",
+       "-1 500,00"
+      ],
+      [
+       "Décembre",
+       "1 500,00",
+       "0,00",
+       "600,00",
+       "0,00",
+       "0,00",
+       "-1 500,00"
+      ],
+      [
+       "Total",
+       "18 000,00",
+       "7 224,00",
+       "7 200,00",
+       "7 020,00",
+       "204,00",
+       "-10 776,00"
+      ]
+     ]
+    }
+   },
+   "id": "hook",
+   "pas": [
+    {
+     "t": -1,
+     "onglet": "Factures",
+     "cel": [
+      3,
+      7
+     ],
+     "fx": "=F4-G4",
+     "rouge": [
+      [
+       3,
+       8
+      ],
+      [
+       4,
+       8
+      ],
+      [
+       7,
+       8
+      ],
+      [
+       8,
+       8
+      ]
+     ]
+    },
+    {
+     "t": 1.5,
+     "onglet": "Factures",
+     "cel": [
+      3,
+      5
+     ],
+     "fx": "=RECHERCHEV(B4;Commandes!A:H;7;FAUX)*1,2"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.5,
+     1300,
+     560
+    ],
+    [
+     0.35,
+     2.4,
+     1200,
+     440,
+     0.7
+    ]
+   ],
+   "etiquette": "Ton Excel. *En application.*",
+   "min": 2.4
+  },
+  {
+   "type": "app",
+   "titre": "Atelier",
+   "adresse": "application.html, sur ton ordinateur",
+   "id": "flash",
+   "vues": [
+    {
+     "t": 0,
+     "image": "img/app-factures.jpg"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.5,
+     560,
+     520,
+     0.4,
+     1
+    ]
+   ],
+   "min": 1.8
+  },
+  {
+   "type": "xl",
+   "fichier": "atelier-2026.xlsx",
+   "feuilles": {
+    "Clients": {
+     "l": [
+      0.7,
+      2,
+      1,
+      1,
+      1.2,
+      1.4,
+      1.3
+     ],
+     "large": 1560,
+     "lignes": [
+      [
+       "Code",
+       "Client",
+       "Contact",
+       "Ville",
+       "Délai (jours)",
+       "Total commandé",
+       "Reste à payer"
+      ],
+      [
+       "C01",
+       "Boulangerie Pontier",
+       "Nadia",
+       "Lyon",
+       "30",
+       "1 400,00",
+       "312,00"
+      ],
+      [
+       "C02",
+       "Studio Marelle",
+       "Sam",
+       "Nantes",
+       "30",
+       "2 850,00",
+       "0,00"
+      ],
+      [
+       "C03",
+       "Vélos Garrigue",
+       "Hugo",
+       "Nîmes",
+       "15",
+       "488,00",
+       "0,00"
+      ],
+      [
+       "C04",
+       "Clinique du Meuble",
+       "Inès",
+       "Lille",
+       "45",
+       "2 280,00",
+       "151,20"
+      ],
+      [
+       "C05",
+       "Épicerie Tilleul",
+       "Marc",
+       "Tours",
+       "30",
+       "1 080,00",
+       "1 296,00"
+      ],
+      [
+       "C06",
+       "Gîte des Trois Sources",
+       "Lina",
+       "Annecy",
+       "30",
+       "780,00",
+       "0,00"
+      ],
+      [
+       "C07",
+       "Librairie Ombelle",
+       "Paul",
+       "Rennes",
+       "30",
+       "2 292,00",
+       "48,00"
+      ],
+      [
+       "C08",
+       "Fleurs Cassiopée",
+       "Rosa",
+       "Dijon",
+       "15",
+       "0,00",
+       "0,00"
+      ]
+     ]
+    },
+    "Commandes": {
+     "l": [
+      1.1,
+      0.8,
+      1.25,
+      1.6,
+      1,
+      1.25,
+      1.2,
+      1.1
+     ],
+     "large": 1600,
+     "lignes": [
+      [
+       "N°",
+       "Client",
+       "Date",
+       "Article",
+       "Quantité",
+       "Prix unitaire",
+       "Total HT",
+       "Statut"
+      ],
+      [
+       "CMD-001",
+       "C03",
+       "15/01/2026",
+       "Plaque de porte",
+       "6",
+       "38,00",
+       "228,00",
+       "Livrée"
+      ],
+      [
+       "CMD-002",
+       "C02",
+       "14/01/2026",
+       "Enseigne bois",
+       "4",
+       "420,00",
+       "1 680,00",
+       "Livrée"
+      ],
+      [
+       "CMD-003",
+       "C04",
+       "04/02/2026",
+       "Lettrage mural",
+       "1",
+       "180,00",
+       "180,00",
+       "Livrée"
+      ],
+      [
+       "CMD-004",
+       "C02",
+       "10/02/2026",
+       "Totem vitrine",
+       "1",
+       "260,00",
+       "260,00",
+       "En cours"
+      ],
+      [
+       "CMD-005",
+       "C01",
+       "21/03/2026",
+       "Totem vitrine",
+       "1",
+       "260,00",
+       "260,00",
+       "Livrée"
+      ],
+      [
+       "CMD-006",
+       "C01",
+       "21/03/2026",
+       "Lettrage mural",
+       "4",
+       "180,00",
+       "720,00",
+       "Livrée"
+      ],
+      [
+       "CMD-007",
+       "C04",
+       "04/04/2026",
+       "Enseigne bois",
+       "4",
+       "420,00",
+       "1 680,00",
+       "Livrée"
+      ],
+      [
+       "CMD-008",
+       "C07",
+       "07/04/2026",
+       "Plaque de porte",
+       "4",
+       "38,00",
+       "192,00",
+       "Livrée"
+      ],
+      [
+       "CMD-009",
+       "C05",
+       "20/05/2026",
+       "Lettrage mural",
+       "6",
+       "180,00",
+       "1 080,00",
+       "Livrée"
+      ],
+      [
+       "CMD-010",
+       "C04",
+       "14/05/2026",
+       "Enseigne bois",
+       "1",
+       "420,00",
+       "420,00",
+       "En cours"
+      ],
+      [
+       "CMD-011",
+       "C01",
+       "22/06/2026",
+       "Enseigne bois",
+       "1",
+       "420,00",
+       "420,00",
+       "Livrée"
+      ],
+      [
+       "CMD-012",
+       "C07",
+       "13/06/2026",
+       "Lettrage mural",
+       "3",
+       "180,00",
+       "540,00",
+       "En cours"
+      ],
+      [
+       "CMD-013",
+       "C06",
+       "12/07/2026",
+       "Totem vitrine",
+       "1",
+       "260,00",
+       "260,00",
+       "Livrée"
+      ],
+      [
+       "CMD-014",
+       "C02",
+       "21/07/2026",
+       "Panneau gravé",
+       "2",
+       "95,00",
+       "190,00",
+       "En cours"
+      ],
+      [
+       "CMD-015",
+       "C06",
+       "17/08/2026",
+       "Totem vitrine",
+       "2",
+       "260,00",
+       "520,00",
+       "En cours"
+      ],
+      [
+       "CMD-016",
+       "C02",
+       "06/08/2026",
+       "Lettrage mural",
+       "4",
+       "180,00",
+       "720,00",
+       "En cours"
+      ],
+      [
+       "CMD-017",
+       "C03",
+       "13/09/2026",
+       "Totem vitrine",
+       "1",
+       "260,00",
+       "260,00",
+       "En cours"
+      ],
+      [
+       "CMD-018",
+       "C07",
+       "04/09/2026",
+       "Totem vitrine",
+       "6",
+       "260,00",
+       "1 560,00",
+       "En cours"
+      ]
+     ]
+    },
+    "Factures": {
+     "l": [
+      1,
+      1.15,
+      0.8,
+      1.2,
+      1.2,
+      1.15,
+      1.05,
+      1.05,
+      1.1
+     ],
+     "large": 1720,
+     "lignes": [
+      [
+       "N°",
+       "Commande",
+       "Client",
+       "Date",
+       "Échéance",
+       "Total TTC",
+       "Payé",
+       "Reste",
+       "État"
+      ],
+      [
+       "F26-001",
+       "CMD-001",
+       "C03",
+       "19/01/2026",
+       "03/02/2026",
+       "273,60",
+       "273,60",
+       "0,00",
+       "Payée"
+      ],
+      [
+       "F26-002",
+       "CMD-002",
+       "C02",
+       "18/01/2026",
+       "17/02/2026",
+       "2 016,00",
+       "2 016,00",
+       "0,00",
+       "Payée"
+      ],
+      [
+       "F26-003",
+       "CMD-003",
+       "C04",
+       "08/02/2026",
+       "25/03/2026",
+       "216,00",
+       "64,80",
+       "151,20",
+       "En retard"
+      ],
+      [
+       "F26-004",
+       "CMD-005",
+       "C01",
+       "25/03/2026",
+       "24/04/2026",
+       "312,00",
+       "0,00",
+       "312,00",
+       "En retard"
+      ],
+      [
+       "F26-005",
+       "CMD-006",
+       "C01",
+       "25/03/2026",
+       "24/04/2026",
+       "864,00",
+       "864,00",
+       "0,00",
+       "Payée"
+      ],
+      [
+       "F26-006",
+       "CMD-007",
+       "C04",
+       "08/04/2026",
+       "23/05/2026",
+       "2 016,00",
+       "2 016,00",
+       "0,00",
+       "Payée"
+      ],
+      [
+       "F26-007",
+       "CMD-008",
+       "C07",
+       "11/04/2026",
+       "11/05/2026",
+       "230,40",
+       "182,40",
+       "48,00",
+       "En retard"
+      ],
+      [
+       "F26-008",
+       "CMD-009",
+       "C05",
+       "24/05/2026",
+       "23/06/2026",
+       "1 296,00",
+       "0,00",
+       "1 296,00",
+       "En retard"
+      ],
+      [
+       "F26-009",
+       "CMD-011",
+       "C01",
+       "26/06/2026",
+       "26/07/2026",
+       "504,00",
+       "504,00",
+       "0,00",
+       "Payée"
+      ],
+      [
+       "F26-010",
+       "CMD-013",
+       "C06",
+       "16/07/2026",
+       "15/08/2026",
+       "312,00",
+       "312,00",
+       "0,00",
+       "Payée"
+      ]
+     ]
+    },
+    "Budget": {
+     "l": [
+      1.2,
+      1.3,
+      1.5,
+      1.55,
+      1.5,
+      1.2,
+      1.45
+     ],
+     "large": 1640,
+     "lignes": [
+      [
+       "Mois",
+       "Objectif CA",
+       "CA facturé TTC",
+       "Dépenses prévues",
+       "Dépenses réelles",
+       "Résultat",
+       "Écart objectif"
+      ],
+      [
+       "Janvier",
+       "1 500,00",
+       "2 289,60",
+       "600,00",
+       "550,00",
+       "1 739,60",
+       "789,60"
+      ],
+      [
+       "Février",
+       "1 500,00",
+       "216,00",
+       "600,00",
+       "680,00",
+       "-464,00",
+       "-1 284,00"
+      ],
+      [
+       "Mars",
+       "1 500,00",
+       "1 176,00",
+       "600,00",
+       "805,00",
+       "371,00",
+       "-324,00"
+      ],
+      [
+       "Avril",
+       "1 500,00",
+       "2 246,40",
+       "600,00",
+       "420,00",
+       "1 826,40",
+       "746,40"
+      ],
+      [
+       "Mai",
+       "1 500,00",
+       "1 296,00",
+       "600,00",
+       "415,00",
+       "881,00",
+       "-204,00"
+      ],
+      [
+       "Juin",
+       "1 500,00",
+       "0,00",
+       "600,00",
+       "575,00",
+       "-575,00",
+       "-1 500,00"
+      ],
+      [
+       "Juillet",
+       "1 500,00",
+       "0,00",
+       "600,00",
+       "790,00",
+       "-790,00",
+       "-1 500,00"
+      ],
+      [
+       "Août",
+       "1 500,00",
+       "0,00",
+       "600,00",
+       "745,00",
+       "-745,00",
+       "-1 500,00"
+      ],
+      [
+       "Septembre",
+       "1 500,00",
+       "0,00",
+       "600,00",
+       "815,00",
+       "-815,00",
+       "-1 500,00"
+      ],
+      [
+       "Octobre",
+       "1 500,00",
+       "0,00",
+       "600,00",
+       "665,00",
+       "-665,00",
+       "-1 500,00"
+      ],
+      [
+       "Novembre",
+       "1 500,00",
+       "0,00",
+       "600,00",
+       "560,00",
+       "-560,00",
+       "-1 500,00"
+      ],
+      [
+       "Décembre",
+       "1 500,00",
+       "0,00",
+       "600,00",
+       "0,00",
+       "0,00",
+       "-1 500,00"
+      ],
+      [
+       "Total",
+       "18 000,00",
+       "7 224,00",
+       "7 200,00",
+       "7 020,00",
+       "204,00",
+       "-10 776,00"
+      ]
+     ]
+    }
+   },
+   "id": "relie",
+   "pas": [
+    {
+     "t": 0,
+     "onglet": "Clients",
+     "cel": [
+      1,
+      5
+     ],
+     "fx": "=SOMME.SI(Commandes!B:B;A2;Commandes!G:G)"
+    },
+    {
+     "t": 1.1,
+     "onglet": "Commandes",
+     "cel": [
+      4,
+      6
+     ],
+     "fx": "=E5*F5"
+    },
+    {
+     "t": 2.1,
+     "onglet": "Factures",
+     "cel": [
+      2,
+      4
+     ],
+     "fx": "=D3+RECHERCHEV(C3;Clients!A:E;5;FAUX)"
+    },
+    {
+     "t": 3.2,
+     "onglet": "Budget",
+     "cel": [
+      2,
+      2
+     ],
+     "fx": "=SOMMEPROD((MOIS(Factures!D$2:D$9)=2)*Factures!F$2:F$9)"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.7,
+     1120,
+     450,
+     0.4,
+     1
+    ],
+    [
+     1.1,
+     1.9,
+     1330,
+     520
+    ],
+    [
+     2.1,
+     1.75,
+     560,
+     470
+    ],
+    [
+     3.2,
+     1.75,
+     570,
+     470
+    ]
+   ],
+   "etiquettes": [
+    [
+     0,
+     "4 onglets, tous reliés"
+    ],
+    [
+     3.2,
+     "Personne n’ose y toucher"
+    ]
+   ],
+   "min": 5
+  },
+  {
+   "id": "demande",
+   "type": "claude",
+   "fichier": "atelier-2026 (copie).xlsx",
+   "texte": "Transforme ce classeur en application : un écran par onglet, *tout reste relié.* Si je change une commande, la facture et le budget suivent. Dis-moi aussi ce qui cloche dans mes formules.",
+   "conseil": "travaille sur une *copie* de ton fichier",
+   "cam": [
+    [
+     0,
+     1.45,
+     752,
+     640,
+     0.4,
+     1
+    ],
+    [
+     0.9,
+     1.76,
+     745,
+     700,
+     0.6
+    ]
+   ],
+   "etiquettes": [
+    [
+     0,
+     "1. Ouvre Claude Code"
+    ],
+    [
+     1.3,
+     "2. Colle cette phrase"
+    ]
+   ],
+   "min": 6.6
+  },
+  {
+   "id": "accelere",
+   "type": "accelere",
+   "code": [
+    "<!doctype html>",
+    "<html lang=\"fr\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1,viewport-fit=cover\"><meta name=\"theme-color\" content=\"#17408b\"><meta name=\"format-detection\" content=\"telephone=no,date=no\"><title>Atelier</title><link rel=\"icon\" href=\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%2317408b'/%3E%3Crect x='3.5' y='3.5' width='25' height='25' rx='3' fill='none' stroke='white' stroke-width='1.5'/%3E%3Cpath d='M10 23l6-14 6 14M12.500 18h7' fill='none' stroke='white' stroke-width='2.500'/%3E%3C/svg%3E\"><style>",
+    ":root{color-scheme:light;--bleu:#17408b;--bleu-f:#0f2e68;--bleu-c:#e6ecf8;--fond:#f2f4f8;--carte:#fff;--encre:#141d2b;--gris:#566175;--trait:#d5dbe6;--rouge:#ab1f1a;--rouge-c:#fbe9e7;--vert:#17693f;--vert-c:#e3f3ea;--ambre:#7c5200;--ambre-c:#fbf0d9;--r:5px}",
+    "*{box-sizing:border-box}",
+    "html{-webkit-text-size-adjust:100%}",
+    "body{margin:0;background:var(--fond);color:var(--encre);font:16px/1.45 system-ui,-apple-system,\"Segoe UI\",Roboto,sans-serif;font-variant-numeric:tabular-nums}",
+    "button,input,select{font:inherit;color:inherit}",
+    "button{cursor:pointer}",
+    ":focus-visible{outline:3px solid #f0a92b;outline-offset:2px}",
+    "h1,h2,h3,p{margin:0}",
+    ".enseigne{background:var(--bleu);color:#fff;padding:calc(6px + env(safe-area-inset-top)) 6px 6px}",
+    ".enseigne>div{border:1.5px solid rgba(255,255,255,.75);border-radius:var(--r);padding:8px 14px;display:flex;align-items:center;gap:8px 22px;max-width:1240px;margin:auto}",
+    ".marque{font-weight:750;font-size:19px;letter-spacing:.01em}",
+    ".onglets{display:flex;gap:4px;flex:1}",
+    ".onglets a{color:#fff;text-decoration:none;padding:8px 14px;border-radius:var(--r);font-weight:600}",
+    ".onglets a:hover{background:var(--bleu-f)}",
+    ".onglets a[aria-current]{background:#fff;color:var(--bleu-f)}",
+    ".outils{display:flex;gap:6px}",
+    ".outils button{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.5);border-radius:var(--r);padding:7px 12px;font-size:15px}",
+    ".outils button:hover{background:var(--bleu-f)}",
+    "#etat{font-size:13.5px;color:var(--gris);max-width:1240px;margin:10px auto 0;padding:0 20px}",
+    "main{max-width:1240px;margin:0 auto;padding:10px 20px 90px}",
+    ".tete{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin-bottom:6px}",
+    ".tete h1{font-size:27px;letter-spacing:-.01em;flex:1}",
+    ".resume{color:var(--gris);margin-bottom:14px;max-width:75ch}",
+    ".resume b{color:var(--encre)}",
+    ".barre{display:flex;flex-wrap:wrap;gap:8px 12px;margin-bottom:12px;align-items:center}",
+    ".barre input[type=search]{flex:0 1 280px}",
+    "input,select{background:#fff;border:1px solid #aab4c5;border-radius:var(--r);padding:9px 11px;min-height:44px;width:100%}",
+    "input[aria-invalid=true]{border-color:var(--rouge);box-shadow:0 0 0 1px var(--rouge)}",
+    ".btn{background:#fff;border:1px solid #aab4c5;border-radius:var(--r);padding:9px 16px;min-height:44px;font-weight:600;white-space:nowrap}",
+    ".btn:hover{border-color:var(--bleu);color:var(--bleu)}",
+    ".btn.p{background:var(--bleu);border-color:var(--bleu);color:#fff}.btn.p:hover{background:var(--bleu-f)}",
+    ".btn.s{min-height:34px;padding:4px 11px;font-size:14px}",
+    ".btn.d{color:var(--rouge);border-color:transparent;background:none;padding-inline:4px}.btn.d:hover{text-decoration:underline}",
+    ".puces{display:flex;flex-wrap:wrap;gap:6px}",
+    ".puces button{border:1px solid #aab4c5;background:#fff;border-radius:99px;padding:6px 14px;min-height:38px;font-size:15px;white-space:nowrap}",
+    ".puces button[aria-pressed=true]{background:var(--bleu-c);border-color:var(--bleu);color:var(--bleu-f);font-weight:650}",
+    "table{width:100%;border-collapse:collapse;background:var(--carte);border:1px solid var(--trait)}",
+    "th{font-size:13.5px;font-weight:600;color:var(--gris);text-align:left;padding:0 12px;height:42px;border-bottom:1px solid var(--trait);white-space:nowrap}",
+    "th button{all:unset;cursor:pointer;padding:10px 0}th button:hover{color:var(--bleu)}th button:focus-visible{outline:3px solid #f0a92b}",
+    "td{padding:7px 12px;border-bottom:1px solid #e8ecf3;height:49px}",
+    "tbody tr:last-child td{border-bottom:0}",
+    "tbody tr[data-ouvre]{cursor:pointer}tbody tr[data-ouvre]:hover{background:#f7f9fd}",
+    ".n{text-align:right;white-space:nowrap}",
+    ".fort{font-weight:650}",
+    ".lien{all:unset;cursor:pointer;font-weight:650;white-space:nowrap}.lien:hover{text-decoration:underline}.lien:focus-visible{outline:3px solid #f0a92b;outline-offset:2px}",
+    ".plaque{border:1px solid var(--bleu);color:var(--bleu);background:#fff;box-shadow:inset 0 0 0 2px #fff,inset 0 0 0 2.8px var(--bleu-c);border-radius:4px;padding:3px 9px;min-height:32px;font-size:14px;font-weight:650;white-space:nowrap}",
+    ".plaque:hover{background:var(--bleu);color:#fff;box-shadow:inset 0 0 0 2px var(--bleu),inset 0 0 0 2.8px rgba(255,255,255,.7)}",
+    ".e{display:inline-block;border-radius:4px;padding:2px 9px;font-size:14px;font-weight:600;white-space:nowrap;background:#e9edf4;color:#3b475b}",
+    ".e.ret,.e.trop{background:var(--rouge-c);color:var(--rouge)}.e.apa{background:var(--ambre-c);color:var(--ambre)}.e.pay,.e.liv{background:var(--vert-c);color:var(--vert)}",
+    ".neg{color:var(--rouge)}.pale{color:var(--gris)}",
+    ".vide{background:#fff;border:1px solid var(--trait);padding:34px 20px;text-align:center;color:var(--gris)}",
+    "#budget-t input{text-align:right;min-height:38px;padding:5px 9px;width:112px}",
+    "#budget-t tfoot td{font-weight:700;border-top:2px solid var(--encre);border-bottom:0}",
+    "#budget-t .edit{text-align:right}",
+    "dialog{border:0;border-radius:8px;padding:0;width:min(620px,calc(100vw - 32px));max-height:calc(100dvh - 40px);box-shadow:0 20px 60px rgba(10,25,60,.35);color:inherit;overflow:hidden}",
+    "dialog[open]{display:flex;flex-direction:column}",
+    "dialog::backdrop{background:rgba(12,22,45,.5)}",
+    "dialog>form,dialog>.boite{display:flex;flex-direction:column;min-height:0;flex:1}",
+    ".dt{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 12px 12px 22px;border-bottom:1px solid var(--trait)}",
+    ".dt h2{font-size:20px}",
+    ".x{border:0;background:none;width:44px;height:44px;font-size:26px;line-height:1;border-radius:var(--r)}.x:hover{background:var(--fond)}",
+    ".dc{padding:18px 22px;overflow:auto;flex:1;overscroll-behavior:contain}",
+    ".dp{display:flex;align-items:center;gap:10px;padding:12px 22px calc(12px + env(safe-area-inset-bottom));border-top:1px solid var(--trait)}",
+    ".dp .pousse{flex:1}",
+    ".champs{display:grid;grid-template-columns:1fr 1fr;gap:14px 16px}",
+    ".champs .l{grid-column:1/-1}",
+    "label{display:block;font-size:14.5px;font-weight:600}",
+    "label input,label select{margin-top:4px;font-weight:400;font-size:16px}",
+    ".aide{font-size:13.5px;color:var(--gris);font-weight:400;margin-top:3px;display:block}",
+    ".err{color:var(--rouge);font-size:14px;font-weight:600;margin-top:10px}",
+    ".effet{background:var(--bleu-c);border-radius:var(--r);padding:12px 16px;margin-top:18px;font-size:15px}",
+    ".effet h3{font-size:14.5px;margin-bottom:5px;color:var(--bleu-f)}",
+    ".effet ul,.liste{list-style:none;margin:0;padding:0}",
+    ".effet li{padding:2px 0}.effet s{color:var(--gris)}",
+    ".liste li{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;padding:7px 0;border-bottom:1px solid #e8ecf3}",
+    ".liste li span:last-child{margin-left:auto}",
+    ".dc h3.sec{font-size:15.5px;margin:22px 0 4px}",
+    ".bloc{padding:14px 0;border-bottom:1px solid #e8ecf3}.bloc:first-child{padding-top:0}.bloc:last-child{border:0}",
+    ".bloc h3{font-size:16.5px}.bloc p{font-size:15px;margin:4px 0 10px;color:#3b475b;max-width:66ch}",
+    ".bloc .btn{margin-right:6px}",
+    ".cell{font-size:13.5px;color:var(--gris)}",
+    ".sort{font-size:14px;font-weight:650}.sort.ok{color:var(--vert)}.sort.vous{color:var(--rouge)}.sort.info{color:var(--ambre)}",
+    "dialog.large{width:min(780px,calc(100vw - 32px))}",
+    "#toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--encre);color:#fff;border-radius:var(--r);padding:12px 12px 12px 18px;display:flex;gap:16px;align-items:center;width:max-content;max-width:min(640px,calc(100vw - 24px));font-size:15px;z-index:20}",
+    "#toast[hidden]{display:none}",
+    "#toast button{background:none;border:1px solid #8d99ae;color:#fff;border-radius:var(--r);padding:6px 12px;min-height:38px;font-weight:600}",
+    "#alerte{background:var(--rouge-c);color:#6d1410;padding:12px 20px;font-size:15px}#alerte[hidden]{display:none}#alerte .btn{margin:6px 0 0}",
+    ".sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}",
+    ".mob{display:none}",
+    "@media(max-width:1000px) and (min-width:761px){.enseigne>div{flex-wrap:wrap}.onglets{order:3;flex-basis:100%}.outils{margin-left:auto}td,th{padding-inline:7px}#budget-t input{width:92px}.moy{display:none}}",
+    "@media(max-width:760px){",
+    " .mob{display:inline}",
+    " .enseigne>div{padding:6px 8px 6px 12px;justify-content:space-between}",
+    " .outils button{min-height:44px;padding:6px 10px}",
+    " .onglets{position:fixed;left:0;right:0;bottom:0;background:var(--bleu);padding:6px 6px calc(6px + env(safe-area-inset-bottom));z-index:10;gap:4px}",
+    " .onglets a{flex:1;text-align:center;padding:12px 2px;font-size:14.5px}",
+    " #etat{padding:0 16px}",
+    " main{padding:8px 16px calc(110px + env(safe-area-inset-bottom))}",
+    " .tete h1{font-size:24px}",
+    " .barre input[type=search]{flex:1 1 100%}.puces button{min-height:42px}",
+    " #toast{bottom:calc(76px + env(safe-area-inset-bottom))}",
+    " table,tbody,tfoot{display:block}thead{display:none}",
+    " table{border:0;background:none}",
+    " tbody tr,tfoot tr{display:grid;background:#fff;border:1px solid var(--trait);border-radius:var(--r);padding:11px 14px;margin-bottom:9px;gap:3px 12px;align-items:center}",
+    " td{display:block;padding:0;border:0!important;height:auto}",
+    " .plaque,.btn.s{min-height:40px}",
+    " .t-cmd tr{grid-template-columns:1fr auto;grid-template-areas:\"num stat\" \"cli tot\" \"art fac\" \"date fac\"}",
+    " .t-cmd .qte,.t-cmd .prix{display:none}",
+    " .t-fac tr{grid-template-columns:1fr auto;grid-template-areas:\"num etat\" \"cli ttc\" \"ech reste\" \"cmd act\"}",
+    " .t-fac .date,.t-fac .paye{display:none}",
+    " .t-cli tr{grid-template-columns:1fr auto;grid-template-areas:\"nom tot\" \"ville reste\" \"delai delai\"}",
+    " .t-cli .code,.t-cli .contact{display:none}",
+    " .num{grid-area:num}.stat{grid-area:stat;text-align:right}.cli{grid-area:cli}.tot{grid-area:tot}.art{grid-area:art}.fac{grid-area:fac;text-align:right}.date{grid-area:date}.etat{grid-area:etat;text-align:right}.ttc{grid-area:ttc}.ech{grid-area:ech}.reste{grid-area:reste}.cmd{grid-area:cmd}.act{grid-area:act;text-align:right}.nom{grid-area:nom}.ville{grid-area:ville}.delai{grid-area:delai;text-align:left}",
+    " .art,.date,.ech,.ville,.delai{font-size:15px;color:var(--gris)}",
+    " #budget-t tr{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px 10px}",
+    " #budget-t .mois{grid-column:1/-1;font-weight:700;font-size:17px}",
+    " #budget-t td[data-l]{text-align:left}",
+    " #budget-t td[data-l]::before{content:attr(data-l);display:block;font-size:13px;color:var(--gris);font-weight:400}",
+    " #budget-t .edit{order:1}#budget-t .calc{order:2}",
+    " #budget-t input{width:100%;text-align:left;min-height:44px;font-size:16px}",
+    " dialog,dialog.large{width:100vw;max-width:100vw;height:100dvh;max-height:100dvh;border-radius:0;margin:0}",
+    " .dt{padding-left:16px;padding-top:calc(10px + env(safe-area-inset-top))}.dc{padding:16px}.dp{padding-inline:16px}",
+    "}",
+    "@media(max-width:430px){.champs{gap:12px}.champs.c1{grid-template-columns:1fr}}",
+    ".bloc .btn{margin-bottom:8px}.btn:disabled{background:var(--fond);border-color:var(--trait);color:var(--gris);cursor:default}",
+    "button,a,tr,label{-webkit-tap-highlight-color:rgba(23,64,139,.1)}",
+    "@media(max-width:400px){.onglets a{font-size:13.5px;padding-inline:0}}",
+    "</style></head><body>",
+    "<header class=\"enseigne\"><div><span class=\"marque\">Atelier</span><nav class=\"onglets\" aria-label=\"Écrans\"><a href=\"#clients\">Clients</a><a href=\"#commandes\">Commandes</a><a href=\"#factures\">Factures</a><a href=\"#budget\">Budget</a></nav><div class=\"outils\"><button data-a=\"controle\">Ce qui cloche</button><button data-a=\"donnees\">Mes données</button></div></div></header>",
+    "<div id=\"alerte\" hidden>Ce navigateur n’enregistre pas vos saisies : elles disparaîtront à la fermeture. Avant de fermer, téléchargez une copie.<br><button class=\"btn s\" data-a=\"copie\">Télécharger l’application avec mes données</button></div>",
+    "<p id=\"etat\"></p><main></main>",
+    "<noscript><p style=\"padding:20px\">Cet aperçu ne fait pas tourner l’application. Ouvrez le fichier dans un navigateur (Chrome, Safari, Firefox, Edge).</p></noscript>",
+    "<dialog id=\"fiche\" aria-labelledby=\"dtitre\"></dialog><div id=\"toast\" role=\"status\" hidden></div>",
+    "<script type=\"application/json\" id=\"donnees\">{\"app\":\"atelier\",\"v\":1,\"maj\":0,\"sauve\":0,\"prefs\":{\"ht\":false},\"clients\":[{\"code\":\"C01\",\"nom\":\"Boulangerie Pontier\",\"contact\":\"Nadia\",\"ville\":\"Lyon\",\"delai\":30},{\"code\":\"C02\",\"nom\":\"Studio Marelle\",\"contact\":\"Sam\",\"ville\":\"Nantes\",\"delai\":30},{\"code\":\"C03\",\"nom\":\"Vélos Garrigue\",\"contact\":\"Hugo\",\"ville\":\"Nîmes\",\"delai\":15},{\"code\":\"C04\",\"nom\":\"Clinique du Meuble\",\"contact\":\"Inès\",\"ville\":\"Lille\",\"delai\":45},{\"code\":\"C05\",\"nom\":\"Épicerie Tilleul\",\"contact\":\"Marc\",\"ville\":\"Tours\",\"delai\":30},{\"code\":\"C06\",\"nom\":\"Gîte des Trois Sources\",\"contact\":\"Lina\",\"ville\":\"Annecy\",\"delai\":30},{\"code\":\"C07\",\"nom\":\"Librairie Ombelle\",\"contact\":\"Paul\",\"ville\":\"Rennes\",\"delai\":30},{\"code\":\"C08\",\"nom\":\"Fleurs Cassiopée\",\"contact\":\"Rosa\",\"ville\":\"Dijon\",\"delai\":15}],\"commandes\":[{\"num\":\"CMD-001\",\"client\":\"C03\",\"date\":\"2026-01-15\",\"article\":\"Plaque de porte\",\"qte\":6,\"prix\":38,\"statut\":\"Livrée\"},{\"num\":\"CMD-002\",\"client\":\"C02\",\"date\":\"2026-01-14\",\"article\":\"Enseigne bois\",\"qte\":4,\"prix\":420,\"statut\":\"Livrée\"},{\"num\":\"CMD-003\",\"client\":\"C04\",\"date\":\"2026-02-04\",\"article\":\"Lettrage mural\",\"qte\":1,\"prix\":180,\"statut\":\"Livrée\"},{\"num\":\"CMD-004\",\"client\":\"C02\",\"date\":\"2026-02-10\",\"article\":\"Totem vitrine\",\"qte\":1,\"prix\":260,\"statut\":\"En cours\"},{\"num\":\"CMD-005\",\"client\":\"C01\",\"date\":\"2026-03-21\",\"article\":\"Totem vitrine\",\"qte\":1,\"prix\":260,\"statut\":\"Livrée\"},{\"num\":\"CMD-006\",\"client\":\"C01\",\"date\":\"2026-03-21\",\"article\":\"Lettrage mural\",\"qte\":4,\"prix\":180,\"statut\":\"Livrée\"},{\"num\":\"CMD-007\",\"client\":\"C04\",\"date\":\"2026-04-04\",\"article\":\"Enseigne bois\",\"qte\":4,\"prix\":420,\"statut\":\"Livrée\"},{\"num\":\"CMD-008\",\"client\":\"C07\",\"date\":\"2026-04-07\",\"article\":\"Plaque de porte\",\"qte\":4,\"prix\":38,\"statut\":\"Livrée\"},{\"num\":\"CMD-009\",\"client\":\"C05\",\"date\":\"2026-05-20\",\"article\":\"Lettrage mural\",\"qte\":6,\"prix\":180,\"statut\":\"Livrée\"},{\"num\":\"CMD-010\",\"client\":\"C04\",\"date\":\"2026-05-14\",\"article\":\"Enseigne bois\",\"qte\":1,\"prix\":420,\"statut\":\"En cours\"},{\"num\":\"CMD-011\",\"client\":\"C01\",\"date\":\"2026-06-22\",\"article\":\"Enseigne bois\",\"qte\":1,\"prix\":420,\"statut\":\"Livrée\"},{\"num\":\"CMD-012\",\"client\":\"C07\",\"date\":\"2026-06-13\",\"article\":\"Lettrage mural\",\"qte\":3,\"prix\":180,\"statut\":\"En cours\"},{\"num\":\"CMD-013\",\"client\":\"C06\",\"date\":\"2026-07-12\",\"article\":\"Totem vitrine\",\"qte\":1,\"prix\":260,\"statut\":\"Livrée\"},{\"num\":\"CMD-014\",\"client\":\"C02\",\"date\":\"2026-07-21\",\"article\":\"Panneau gravé\",\"qte\":2,\"prix\":95,\"statut\":\"En cours\"},{\"num\":\"CMD-015\",\"client\":\"C06\",\"date\":\"2026-08-17\",\"article\":\"Totem vitrine\",\"qte\":2,\"prix\":260,\"statut\":\"En cours\"},{\"num\":\"CMD-016\",\"client\":\"C02\",\"date\":\"2026-08-06\",\"article\":\"Lettrage mural\",\"qte\":4,\"prix\":180,\"statut\":\"En cours\"},{\"num\":\"CMD-017\",\"client\":\"C03\",\"date\":\"2026-09-13\",\"article\":\"Totem vitrine\",\"qte\":1,\"prix\":260,\"statut\":\"En cours\"},{\"num\":\"CMD-018\",\"client\":\"C07\",\"date\":\"2026-09-04\",\"article\":\"Totem vitrine\",\"qte\":6,\"prix\":260,\"statut\":\"En cours\"}],\"factures\":[{\"num\":\"F26-001\",\"commande\":\"CMD-001\",\"date\":\"2026-01-19\",\"paye\":273.6,\"tva\":20},{\"num\":\"F26-002\",\"commande\":\"CMD-002\",\"date\":\"2026-01-18\",\"paye\":2016,\"tva\":20},{\"num\":\"F26-003\",\"commande\":\"CMD-003\",\"date\":\"2026-02-08\",\"paye\":64.8,\"tva\":20},{\"num\":\"F26-004\",\"commande\":\"CMD-005\",\"date\":\"2026-03-25\",\"paye\":0,\"tva\":20},{\"num\":\"F26-005\",\"commande\":\"CMD-006\",\"date\":\"2026-03-25\",\"paye\":864,\"tva\":20},{\"num\":\"F26-006\",\"commande\":\"CMD-007\",\"date\":\"2026-04-08\",\"paye\":2016,\"tva\":20},{\"num\":\"F26-007\",\"commande\":\"CMD-008\",\"date\":\"2026-04-11\",\"paye\":182.4,\"tva\":20},{\"num\":\"F26-008\",\"commande\":\"CMD-009\",\"date\":\"2026-05-24\",\"paye\":0,\"tva\":20},{\"num\":\"F26-009\",\"commande\":\"CMD-011\",\"date\":\"2026-06-26\",\"paye\":504,\"tva\":20},{\"num\":\"F26-010\",\"commande\":\"CMD-013\",\"date\":\"2026-07-16\",\"paye\":312,\"tva\":20}],\"budget\":{\"2026\":[{\"obj\":1500,\"prev\":600,\"reel\":550},{\"obj\":1500,\"prev\":600,\"reel\":680},{\"obj\":1500,\"prev\":600,\"reel\":805},{\"obj\":1500,\"prev\":600,\"reel\":420},{\"obj\":1500,\"prev\":600,\"reel\":415},{\"obj\":1500,\"prev\":600,\"reel\":575},{\"obj\":1500,\"prev\":600,\"reel\":790},{\"obj\":1500,\"prev\":600,\"reel\":745},{\"obj\":1500,\"prev\":600,\"reel\":815},{\"obj\":1500,\"prev\":600,\"reel\":665},{\"obj\":1500,\"prev\":600,\"reel\":560},{\"obj\":1500,\"prev\":600,\"reel\":0}]}}</script>",
+    "<script type=\"application/json\" id=\"origine\">{\"app\":\"atelier\",\"v\":1,\"maj\":0,\"sauve\":0,\"prefs\":{\"ht\":false},\"clients\":[{\"code\":\"C01\",\"nom\":\"Boulangerie Pontier\",\"contact\":\"Nadia\",\"ville\":\"Lyon\",\"delai\":30},{\"code\":\"C02\",\"nom\":\"Studio Marelle\",\"contact\":\"Sam\",\"ville\":\"Nantes\",\"delai\":30},{\"code\":\"C03\",\"nom\":\"Vélos Garrigue\",\"contact\":\"Hugo\",\"ville\":\"Nîmes\",\"delai\":15},{\"code\":\"C04\",\"nom\":\"Clinique du Meuble\",\"contact\":\"Inès\",\"ville\":\"Lille\",\"delai\":45},{\"code\":\"C05\",\"nom\":\"Épicerie Tilleul\",\"contact\":\"Marc\",\"ville\":\"Tours\",\"delai\":30},{\"code\":\"C06\",\"nom\":\"Gîte des Trois Sources\",\"contact\":\"Lina\",\"ville\":\"Annecy\",\"delai\":30},{\"code\":\"C07\",\"nom\":\"Librairie Ombelle\",\"contact\":\"Paul\",\"ville\":\"Rennes\",\"delai\":30},{\"code\":\"C08\",\"nom\":\"Fleurs Cassiopée\",\"contact\":\"Rosa\",\"ville\":\"Dijon\",\"delai\":15}],\"commandes\":[{\"num\":\"CMD-001\",\"client\":\"C03\",\"date\":\"2026-01-15\",\"article\":\"Plaque de porte\",\"qte\":6,\"prix\":38,\"statut\":\"Livrée\"},{\"num\":\"CMD-002\",\"client\":\"C02\",\"date\":\"2026-01-14\",\"article\":\"Enseigne bois\",\"qte\":4,\"prix\":420,\"statut\":\"Livrée\"},{\"num\":\"CMD-003\",\"client\":\"C04\",\"date\":\"2026-02-04\",\"article\":\"Lettrage mural\",\"qte\":1,\"prix\":180,\"statut\":\"Livrée\"},{\"num\":\"CMD-004\",\"client\":\"C02\",\"date\":\"2026-02-10\",\"article\":\"Totem vitrine\",\"qte\":1,\"prix\":260,\"statut\":\"En cours\"},{\"num\":\"CMD-005\",\"client\":\"C01\",\"date\":\"2026-03-21\",\"article\":\"Totem vitrine\",\"qte\":1,\"prix\":260,\"statut\":\"Livrée\"},{\"num\":\"CMD-006\",\"client\":\"C01\",\"date\":\"2026-03-21\",\"article\":\"Lettrage mural\",\"qte\":4,\"prix\":180,\"statut\":\"Livrée\"},{\"num\":\"CMD-007\",\"client\":\"C04\",\"date\":\"2026-04-04\",\"article\":\"Enseigne bois\",\"qte\":4,\"prix\":420,\"statut\":\"Livrée\"},{\"num\":\"CMD-008\",\"client\":\"C07\",\"date\":\"2026-04-07\",\"article\":\"Plaque de porte\",\"qte\":4,\"prix\":38,\"statut\":\"Livrée\"},{\"num\":\"CMD-009\",\"client\":\"C05\",\"date\":\"2026-05-20\",\"article\":\"Lettrage mural\",\"qte\":6,\"prix\":180,\"statut\":\"Livrée\"},{\"num\":\"CMD-010\",\"client\":\"C04\",\"date\":\"2026-05-14\",\"article\":\"Enseigne bois\",\"qte\":1,\"prix\":420,\"statut\":\"En cours\"},{\"num\":\"CMD-011\",\"client\":\"C01\",\"date\":\"2026-06-22\",\"article\":\"Enseigne bois\",\"qte\":1,\"prix\":420,\"statut\":\"Livrée\"},{\"num\":\"CMD-012\",\"client\":\"C07\",\"date\":\"2026-06-13\",\"article\":\"Lettrage mural\",\"qte\":3,\"prix\":180,\"statut\":\"En cours\"},{\"num\":\"CMD-013\",\"client\":\"C06\",\"date\":\"2026-07-12\",\"article\":\"Totem vitrine\",\"qte\":1,\"prix\":260,\"statut\":\"Livrée\"},{\"num\":\"CMD-014\",\"client\":\"C02\",\"date\":\"2026-07-21\",\"article\":\"Panneau gravé\",\"qte\":2,\"prix\":95,\"statut\":\"En cours\"},{\"num\":\"CMD-015\",\"client\":\"C06\",\"date\":\"2026-08-17\",\"article\":\"Totem vitrine\",\"qte\":2,\"prix\":260,\"statut\":\"En cours\"},{\"num\":\"CMD-016\",\"client\":\"C02\",\"date\":\"2026-08-06\",\"article\":\"Lettrage mural\",\"qte\":4,\"prix\":180,\"statut\":\"En cours\"},{\"num\":\"CMD-017\",\"client\":\"C03\",\"date\":\"2026-09-13\",\"article\":\"Totem vitrine\",\"qte\":1,\"prix\":260,\"statut\":\"En cours\"},{\"num\":\"CMD-018\",\"client\":\"C07\",\"date\":\"2026-09-04\",\"article\":\"Totem vitrine\",\"qte\":6,\"prix\":260,\"statut\":\"En cours\"}],\"factures\":[{\"num\":\"F26-001\",\"commande\":\"CMD-001\",\"date\":\"2026-01-19\",\"paye\":273.6,\"tva\":20},{\"num\":\"F26-002\",\"commande\":\"CMD-002\",\"date\":\"2026-01-18\",\"paye\":2016,\"tva\":20},{\"num\":\"F26-003\",\"commande\":\"CMD-003\",\"date\":\"2026-02-08\",\"paye\":64.8,\"tva\":20},{\"num\":\"F26-004\",\"commande\":\"CMD-005\",\"date\":\"2026-03-25\",\"paye\":0,\"tva\":20},{\"num\":\"F26-005\",\"commande\":\"CMD-006\",\"date\":\"2026-03-25\",\"paye\":864,\"tva\":20},{\"num\":\"F26-006\",\"commande\":\"CMD-007\",\"date\":\"2026-04-08\",\"paye\":2016,\"tva\":20},{\"num\":\"F26-007\",\"commande\":\"CMD-008\",\"date\":\"2026-04-11\",\"paye\":182.4,\"tva\":20},{\"num\":\"F26-008\",\"commande\":\"CMD-009\",\"date\":\"2026-05-24\",\"paye\":0,\"tva\":20},{\"num\":\"F26-009\",\"commande\":\"CMD-011\",\"date\":\"2026-06-26\",\"paye\":504,\"tva\":20},{\"num\":\"F26-010\",\"commande\":\"CMD-013\",\"date\":\"2026-07-16\",\"paye\":312,\"tva\":20}],\"budget\":{\"2026\":[{\"obj\":1500,\"prev\":600,\"reel\":550},{\"obj\":1500,\"prev\":600,\"reel\":680},{\"obj\":1500,\"prev\":600,\"reel\":805},{\"obj\":1500,\"prev\":600,\"reel\":420},{\"obj\":1500,\"prev\":600,\"reel\":415},{\"obj\":1500,\"prev\":600,\"reel\":575},{\"obj\":1500,\"prev\":600,\"reel\":790},{\"obj\":1500,\"prev\":600,\"reel\":745},{\"obj\":1500,\"prev\":600,\"reel\":815},{\"obj\":1500,\"prev\":600,\"reel\":665},{\"obj\":1500,\"prev\":600,\"reel\":560},{\"obj\":1500,\"prev\":600,\"reel\":0}]}}</script>",
+    "<script>",
+    "'use strict';",
+    "const CLE='atelier-2026.donnees',MOIS=['Janvier','Février','Mars','Avril','Mai','Juin','Juillet','Août','Septembre','Octobre','Novembre','Décembre'];",
+    "const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];",
+    "const esc=s=>String(s??'').replace(/[&<>\"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','\"':'&quot;',\"'\":'&#39;'}[c]));",
+    "const clone=o=>JSON.parse(JSON.stringify(o));",
+    "const cts=x=>{const y=Math.round((Math.abs(x)+1e-9)*100)/100;return y===0?0:x<0?-y:y};",
+    "const nfE=new Intl.NumberFormat('fr-FR',{style:'currency',currency:'EUR'}),nf=new Intl.NumberFormat('fr-FR',{maximumFractionDigits:3,useGrouping:false});",
+    "const eur=x=>nfE.format(x),nb=x=>nf.format(x);",
+    "const pl=(n,s)=>n+' '+(n>1?s.split(' ').map(m=>m+'s').join(' '):s);",
+    "const lire=s=>{const t=String(s??'').replace(/[\\s\\u00a0\\u202f€]/g,'').replace(',','.');return /^-?(\\d+\\.?\\d*|\\.\\d+)$/.test(t)?Number(t):NaN};",
+    "const p2=n=>String(n).padStart(2,'0');",
+    "const auj=()=>{const d=new Date();return d.getFullYear()+'-'+p2(d.getMonth()+1)+'-'+p2(d.getDate())};",
+    "const dateOk=s=>/^\\d{4}-\\d\\d-\\d\\d$/.test(s)&&!isNaN(Date.parse(s))&&new Date(s+'T00:00:00Z').toISOString().slice(0,10)===s;",
+    "const plus=(s,j)=>{const d=new Date(s+'T00:00:00Z');d.setUTCDate(d.getUTCDate()+j);return d.toISOString().slice(0,10)};",
+    "const jour=s=>s?s.split('-').reverse().join('/'):'';",
+    "/* ---------- Calculs : tout part d'ici ---------- */",
+    "function calculer(d){",
+    "  const t=auj(),cli={},cmd={},fac={},ca={};",
+    "  d.clients.forEach(c=>cli[c.code]={...c,total:0,reste:0,cmds:[],facs:[]});",
+    "  d.commandes.forEach(c=>{const o=cmd[c.num]={...c,ht:cts(c.qte*c.prix),facture:null};const k=cli[c.client];if(k){k.total=cts(k.total+o.ht);k.cmds.push(o)}});",
+    "  d.factures.forEach(f=>{",
+    "    const c=cmd[f.commande]||{ht:0,client:''},k=cli[c.client];",
+    "    const ttc=cts(c.ht*(1+f.tva/100)),reste=cts(ttc-f.paye),ech=plus(f.date,k?k.delai:0);",
+    "    const etat=reste===0?'Payée':reste<0?'Trop-perçu':ech<t?'En retard':'À payer';",
+    "    const o=fac[f.num]={...f,client:c.client,ht:c.ht,ttc,reste,ech,etat};",
+    "    if(cmd[f.commande])c.facture=f.num;",
+    "    if(k){k.facs.push(o);if(reste>0)k.reste=cts(k.reste+reste)}",
+    "    const a=f.date.slice(0,4),m=+f.date.slice(5,7)-1;",
+    "    ca[a]=ca[a]||Array.from({length:12},()=>({ttc:0,ht:0}));",
+    "    ca[a][m].ttc=cts(ca[a][m].ttc+ttc);ca[a][m].ht=cts(ca[a][m].ht+c.ht);",
+    "  });",
+    "  return{cli,cmd,fac,ca};",
+    "}",
+    "const mode=()=>D.prefs.ht?'ht':'ttc';",
+    "function budget(d,k,a){",
+    "  const b=d.budget[a]||[],ca=k.ca[a];",
+    "  const l=MOIS.map((m,i)=>{const x=b[i]||{obj:0,prev:0,reel:0},c=ca?ca[i][mode()]:0;return{...x,ca:c,res:cts(c-x.reel),ec:cts(c-x.obj)}});",
+    "  const t=l.reduce((s,x)=>{for(const p in s)s[p]=cts(s[p]+x[p]);return s},{obj:0,prev:0,reel:0,ca:0,res:0,ec:0});",
+    "  return{l,t};",
+    "}",
+    "/* Ce qu'une modification change ailleurs (affiché avant d'enregistrer) */",
+    "function effets(a,b){",
+    "  const A=calculer(a),B=calculer(b),r=[],f=(l,x,y)=>r.push(`<li>${l} : <s>${x}</s> → <b>${y}</b></li>`);",
+    "  for(const n in B.fac){const x=A.fac[n],y=B.fac[n];",
+    "    if(!x){r.push(`<li>Nouvelle facture ${esc(n)} : <b>${eur(y.ttc)}</b> TTC, échéance ${jour(y.ech)}</li>`);continue}",
+    "    const N='Facture '+esc(n);",
+    "    if(x.client!==y.client)f(N+', client',esc(A.cli[x.client]?.nom),esc(B.cli[y.client]?.nom));",
+    "    if(x.ttc!==y.ttc)f(N+', total TTC',eur(x.ttc),eur(y.ttc));",
+    "    if(x.ech!==y.ech)f(N+', échéance',jour(x.ech),jour(y.ech));",
+    "    if(x.reste!==y.reste)f(N+', reste à payer',eur(x.reste),eur(y.reste));",
+    "    if(x.etat!==y.etat)f(N+', état',x.etat,y.etat)}",
+    "  const M=mode(),an=new Set([...Object.keys(A.ca),...Object.keys(B.ca)]);",
+    "  [...an].sort().forEach(y=>MOIS.forEach((m,i)=>{const u=A.ca[y]?.[i][M]||0,v=B.ca[y]?.[i][M]||0;if(u!==v)f(`Budget ${m.toLowerCase()} ${y}, CA facturé`,eur(u),eur(v))}));",
+    "  for(const c in B.cli){const x=A.cli[c],y=B.cli[c];if(!x)continue;",
+    "    if(x.total!==y.total)f(`${esc(y.nom)}, total commandé HT`,eur(x.total),eur(y.total));",
+    "    if(x.reste!==y.reste)f(`${esc(y.nom)}, reste à payer`,eur(x.reste),eur(y.reste))}",
+    "  return r;",
+    "}",
+    "const suivCmd=d=>'CMD-'+String(Math.max(0,...d.commandes.map(c=>+(c.num.match(/(\\d+)$/)||[0,0])[1]))+1).padStart(3,'0');",
+    "const suivCli=d=>'C'+String(Math.max(0,...d.clients.map(c=>+(c.code.match(/(\\d+)$/)||[0,0])[1]))+1).padStart(2,'0');",
+    "const suivFac=(d,date)=>{const p='F'+date.slice(2,4)+'-';return p+String(Math.max(0,...d.factures.filter(f=>f.num.startsWith(p)).map(f=>+f.num.slice(p.length)||0))+1).padStart(3,'0')};",
+    "/* ---------- Enregistrement ---------- */",
+    "const GRAINE=JSON.parse($('#donnees').textContent),ORIGINE=JSON.parse($('#origine').textContent);",
+    "let D,K,stockOk=true,passe=null;",
+    "function valider(o){ // relit un fichier extérieur : ne garde que ce qui est cohérent, sinon refuse",
+    "  const E=m=>{throw new Error(m)},A=x=>Array.isArray(x)?x:E('liste manquante'),T=x=>typeof x==='string'||typeof x==='number'?String(x):'',N=x=>typeof x==='number'&&isFinite(x)&&x>=0?x:E('nombre invalide'),J=x=>dateOk(x)?x:E('date invalide');",
+    "  if(!o||o.app!=='atelier')E('ce fichier ne vient pas de cette application');",
+    "  const uniq=(l,c)=>new Set(l.map(x=>x[c])).size===l.length&&l.every(x=>x[c])?l:E('numéro en double ou manquant');",
+    "  const r={app:'atelier',v:1,maj:+o.maj||0,sauve:+o.sauve||0,prefs:{ht:!!o.prefs?.ht},",
+    "   clients:uniq(A(o.clients).map(c=>({code:T(c.code),nom:T(c.nom),contact:T(c.contact),ville:T(c.ville),delai:Math.round(N(c.delai))})),'code'),",
+    "   commandes:uniq(A(o.commandes).map(c=>({num:T(c.num),client:T(c.client),date:J(c.date),article:T(c.article),qte:N(c.qte),prix:N(c.prix),statut:c.statut==='Livrée'?'Livrée':'En cours'})),'num'),",
+    "   factures:uniq(A(o.factures).map(f=>({num:T(f.num),commande:T(f.commande),date:J(f.date),paye:N(f.paye),tva:N(f.tva)})),'num'),budget:{}};",
+    "  for(const a in o.budget||{})if(/^\\d{4}$/.test(a))r.budget[a]=MOIS.map((_,i)=>{const x=A(o.budget[a])[i]||{};return{obj:N(x.obj??0),prev:N(x.prev??0),reel:N(x.reel??0)}});",
+    "  const cc=new Set(r.clients.map(c=>c.code)),nn=new Set(r.commandes.map(c=>c.num));",
+    "  r.commandes.every(c=>cc.has(c.client))||E('commande sans client');r.factures.every(f=>nn.has(f.commande))||E('facture sans commande');",
+    "  uniq(r.factures,'commande');return r;",
+    "}",
+    "function lireStock(){try{const s=localStorage.getItem(CLE);return s?valider(JSON.parse(s)):null}catch(e){return null}}",
+    "function ecrire(){",
+    "  try{const s=JSON.stringify(D);localStorage.setItem(CLE,s);stockOk=localStorage.getItem(CLE)===s}catch(e){stockOk=false}",
+    "  etat();",
+    "}",
+    "function etat(){",
+    "  $('#etat').textContent=stockOk?(D.maj?'Enregistré sur cet appareil le '+quand(D.maj):'Données reprises de votre classeur. Vos saisies s’enregistrent toutes seules sur cet appareil.'):'';",
+    "  $('#alerte').hidden=stockOk;",
+    "}",
+    "const quand=t=>new Date(t).toLocaleString('fr-FR',{day:'2-digit',month:'2-digit',year:'numeric',hour:'2-digit',minute:'2-digit'}).replace(' ',' à ');",
+    "function changer(n,msg){passe=clone(D);n.maj=Date.now();D=n;K=calculer(D);ecrire();if(msg)toast(msg,true)}",
+    "let tt;",
+    "function toast(m,annul){",
+    "  const e=$('#toast');e.innerHTML=`<span>${m}</span>${annul?'<button data-a=\"annuler\">Annuler</button>':''}`;e.hidden=false;clearTimeout(tt);tt=setTimeout(()=>e.hidden=true,annul?9000:5000);",
+    "}",
+    "/* ---------- Écrans ---------- */",
+    "const U={cmd:{q:'',f:'Toutes',t:'num',s:-1},fac:{q:'',f:'Toutes',t:'num',s:-1},cli:{q:'',t:'code',s:1},an:null};",
+    "const TITRES={clients:'Clients',commandes:'Commandes',factures:'Factures',budget:'Budget'};",
+    "const ecran=()=>{const h=location.hash.slice(1);return TITRES[h]?h:'commandes'};",
+    "const CLS={'En retard':'ret','À payer':'apa','Payée':'pay','Trop-perçu':'trop','Livrée':'liv'};",
+    "const et=e=>`<span class=\"e ${CLS[e]||''}\">${e}</span>`;",
+    "const plaque=(t,id,txt)=>`<button class=\"plaque\" data-a=\"ouvrir\" data-t=\"${t}\" data-id=\"${esc(id)}\">${esc(txt||id)}</button>`;",
+    "const lien=(t,id,txt)=>`<button class=\"lien\" data-a=\"ouvrir\" data-t=\"${t}\" data-id=\"${esc(id)}\">${esc(txt||id)}</button>`;",
+    "const norm=s=>String(s).normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase();",
+    "const nomCli=c=>K.cli[c]?.nom||'?';",
+    "function trier(l,u,v){return l.sort((a,b)=>{const x=v(a,u.t),y=v(b,u.t);return(typeof x==='number'?x-y:String(x).localeCompare(String(y),'fr',{numeric:true}))*u.s||String(a.num||a.code).localeCompare(b.num||b.code)})}",
+    "const th=(z,c,l,n,x='')=>{const u=U[z],o=u.t===c;return`<th class=\"${n?'n':''} ${x}\" ${o?`aria-sort=\"${u.s>0?'ascending':'descending'}\"`:''}><button data-a=\"trier\" data-z=\"${z}\" data-c=\"${c}\">${l}${o?(u.s>0?' ↑':' ↓'):''}</button></th>`};",
+    "const puces=(z,l)=>`<div class=\"puces\" role=\"group\" aria-label=\"Filtrer\">${l.map(([n,c])=>`<button data-a=\"filtre\" data-z=\"${z}\" data-f=\"${n}\" aria-pressed=\"${U[z].f===n}\">${n} (${c})</button>`).join('')}</div>`;",
+    "const cherche=(z,p)=>`<input type=\"search\" data-q=\"${z}\" value=\"${esc(U[z].q)}\" placeholder=\"${p}\" aria-label=\"${p}\">`;",
+    "const vide=(u,m)=>`<div class=\"vide\">${u.q||(u.f&&u.f!=='Toutes')?'Rien ne correspond à cette recherche. <button class=\"btn s\" data-a=\"toutvoir\">Tout afficher</button>':m}</div>`;",
+    "const LISTE={",
+    " clients(){",
+    "  const u=U.cli,q=norm(u.q),l=trier(Object.values(K.cli).filter(c=>norm([c.code,c.nom,c.contact,c.ville].join(' ')).includes(q)),u,(c,k)=>c[k]);",
+    "  if(!l.length)return vide(u,'Aucun client pour le moment.');",
+    "  return`<table class=\"t-cli\"><thead><tr>${th('cli','code','Code')}${th('cli','nom','Client')}${th('cli','contact','Contact')}${th('cli','ville','Ville')}${th('cli','delai','Délai',1)}${th('cli','total','Total commandé HT',1)}${th('cli','reste','Reste à payer TTC',1)}</tr></thead><tbody>${l.map(c=>`<tr data-ouvre=\"cli\" data-id=\"${esc(c.code)}\"><td class=\"code\">${esc(c.code)}</td><td class=\"nom\">${lien('cli',c.code,c.nom)}</td><td class=\"contact\">${esc(c.contact)}</td><td class=\"ville\"><span class=\"mob\">${esc(c.contact)}${c.contact&&c.ville?', ':''}</span>${esc(c.ville)}</td><td class=\"n delai\"><span class=\"mob\">Paie à </span>${c.delai} jours</td><td class=\"n tot\">${eur(c.total)}<span class=\"mob\"> HT</span></td><td class=\"n reste ${c.reste?'fort':'pale'}\">${c.reste?'<span class=\"mob\">Doit </span>'+eur(c.reste):'0 €'}</td></tr>`).join('')}</tbody></table>`},",
+    " commandes(){",
+    "  const u=U.cmd,q=norm(u.q),l=trier(Object.values(K.cmd).filter(c=>(u.f==='Toutes'||c.statut===u.f||(u.f==='À facturer'&&!c.facture))&&norm([c.num,c.article,c.client,nomCli(c.client),c.facture].join(' ')).includes(q)),u,(c,k)=>k==='client'?nomCli(c.client):c[k]||'');",
+    "  if(!l.length)return vide(u,'Aucune commande pour le moment.');",
+    "  return`<table class=\"t-cmd\"><thead><tr>${th('cmd','num','N°')}${th('cmd','client','Client')}${th('cmd','date','Date')}${th('cmd','article','Article')}${th('cmd','qte','Quantité',1)}${th('cmd','prix','Prix unitaire',1,'moy')}${th('cmd','ht','Total HT',1)}${th('cmd','statut','Statut')}${th('cmd','facture','Facture')}</tr></thead><tbody>${l.map(c=>`<tr data-ouvre=\"cmd\" data-id=\"${esc(c.num)}\"><td class=\"num\">${lien('cmd',c.num)}</td><td class=\"cli\">${esc(nomCli(c.client))}</td><td class=\"date\">${jour(c.date)}</td><td class=\"art\"><span class=\"mob\">${nb(c.qte)} × </span>${esc(c.article)}</td><td class=\"n qte\">${nb(c.qte)}</td><td class=\"n prix moy\">${eur(c.prix)}</td><td class=\"n tot fort\">${eur(c.ht)}</td><td class=\"stat\">${et(c.statut)}</td><td class=\"fac\">${c.facture?plaque('fac',c.facture):`<button class=\"btn s\" data-a=\"facturer\" data-id=\"${esc(c.num)}\">Facturer</button>`}</td></tr>`).join('')}</tbody></table>`},",
+    " factures(){",
+    "  const u=U.fac,q=norm(u.q),l=trier(Object.values(K.fac).filter(f=>(u.f==='Toutes'||f.etat===u.f)&&norm([f.num,f.commande,f.client,nomCli(f.client)].join(' ')).includes(q)),u,(f,k)=>k==='client'?nomCli(f.client):f[k]);",
+    "  if(!l.length)return vide(u,'Aucune facture pour le moment.');",
+    "  return`<table class=\"t-fac\"><thead><tr>${th('fac','num','N°')}${th('fac','commande','Commande')}${th('fac','client','Client')}${th('fac','date','Date',0,'moy')}${th('fac','ech','Échéance')}${th('fac','ttc','Total TTC',1)}${th('fac','paye','Payé',1,'moy')}${th('fac','reste','Reste',1)}${th('fac','etat','État')}<th><span class=\"sr\">Action</span></th></tr></thead><tbody>${l.map(f=>`<tr data-ouvre=\"fac\" data-id=\"${esc(f.num)}\"><td class=\"num\">${lien('fac',f.num)}</td><td class=\"cmd\">${plaque('cmd',f.commande)}</td><td class=\"cli\">${esc(nomCli(f.client))}</td><td class=\"date moy\">${jour(f.date)}</td><td class=\"ech\"><span class=\"mob\">Échéance </span>${jour(f.ech)}</td><td class=\"n ttc fort\">${eur(f.ttc)}</td><td class=\"n paye moy\">${eur(f.paye)}</td><td class=\"n reste ${f.reste?'fort':'pale'}\"><span class=\"mob\">Reste </span>${eur(f.reste)}</td><td class=\"etat\">${et(f.etat)}</td><td class=\"act n\">${f.reste>0?`<button class=\"btn s\" data-a=\"encaisser\" data-id=\"${esc(f.num)}\">Encaisser</button>`:''}</td></tr>`).join('')}</tbody></table>`}",
+    "};",
+    "function annees(){return[...new Set([...Object.keys(D.budget),...Object.keys(K.ca),auj().slice(0,4)])].sort()}",
+    "const sg=(v)=>v<0?'neg':'';",
+    "const BC=[['ca','calc'],['res','calc'],['ec','calc']];",
+    "const VUE={",
+    " clients(){const l=Object.values(K.cli),r=cts(l.reduce((s,c)=>s+c.reste,0));",
+    "  return tete('Clients','cli','Nouveau client')+`<p class=\"resume\">${pl(l.length,'client')}. Il reste <b>${eur(r)}</b> TTC à encaisser.</p><div class=\"barre\">${cherche('cli','Chercher un client, une ville')}</div><div id=\"liste\"></div>`},",
+    " commandes(){const l=Object.values(K.cmd),af=l.filter(c=>!c.facture),s=x=>cts(x.reduce((t,c)=>t+c.ht,0));",
+    "  return tete('Commandes','cmd','Nouvelle commande')+`<p class=\"resume\">${pl(l.length,'commande')}, <b>${eur(s(l))}</b> HT. ${af.length?`${af.length} pas encore ${af.length>1?'facturées':'facturée'} : <b>${eur(s(af))}</b> HT.`:'Toutes sont facturées.'}</p><div class=\"barre\">${cherche('cmd','Chercher un client, un article')}${puces('cmd',[['Toutes',l.length],['En cours',l.filter(c=>c.statut==='En cours').length],['Livrée',l.filter(c=>c.statut==='Livrée').length],['À facturer',af.length]])}</div><div id=\"liste\"></div>`},",
+    " factures(){const l=Object.values(K.fac),n=e=>l.filter(f=>f.etat===e),s=x=>cts(x.reduce((t,f)=>t+f.reste,0)),re=n('En retard');",
+    "  return tete('Factures','fac','Nouvelle facture')+`<p class=\"resume\">Reste à encaisser : <b>${eur(s(l.filter(f=>f.reste>0)))}</b> TTC${re.length?`, dont <b>${eur(s(re))}</b> en retard`:''}.</p><div class=\"barre\">${cherche('fac','Chercher un client, un numéro')}${puces('fac',[['Toutes',l.length],['En retard',re.length],['À payer',n('À payer').length],['Payée',n('Payée').length],...(n('Trop-perçu').length||U.fac.f==='Trop-perçu'?[['Trop-perçu',n('Trop-perçu').length]]:[])])}</div><div id=\"liste\"></div>`},",
+    " budget(){const as=annees();if(!as.includes(U.an))U.an=as.includes(auj().slice(0,4))?auj().slice(0,4):as.at(-1);",
+    "  const a=U.an,b=budget(D,K,a),pre=String(+a-1),H=D.prefs.ht?'HT':'TTC',tous=[...new Set([...as,String(+as.at(-1)+1)])];",
+    "  const cel=(i,c,l,v)=>`<td class=\"n edit\" data-l=\"${l}\"><input inputmode=\"decimal\" data-b=\"${i}.${c}\" value=\"${v?nb(v):''}\" placeholder=\"0\" aria-label=\"${l}, ${MOIS[i]}\"></td>`;",
+    "  const cal=(i,c,l,v)=>`<td class=\"n calc ${c==='ca'?'':sg(v)}\" data-l=\"${l}\" data-k=\"${i}.${c}\">${eur(v)}</td>`;",
+    "  const lig=(x,i)=>`<tr><td class=\"mois\">${MOIS[i]}</td>${cel(i,'obj','Objectif CA',x.obj)}${cal(i,'ca','CA '+H,x.ca)}${cel(i,'prev','Dép. prévues',x.prev)}${cel(i,'reel','Dép. réelles',x.reel)}${cal(i,'res','Résultat',x.res)}${cal(i,'ec','Écart objectif',x.ec)}</tr>`;",
+    "  const T=(c,l,k)=>`<td class=\"n ${k} ${c==='res'||c==='ec'?sg(b.t[c]):''}\" data-l=\"${l}\" data-k=\"t.${c}\">${eur(b.t[c])}</td>`;",
+    "  return`<div class=\"tete\"><h1>Budget ${a}</h1><label class=\"sr\" for=\"an\">Année</label><select id=\"an\" data-an style=\"width:auto\">${tous.map(y=>`<option ${y===a?'selected':''}>${y}</option>`).join('')}</select></div>",
+    "  <p class=\"resume\" id=\"bres\"></p>",
+    "  <div class=\"barre\"><span>Compter le chiffre d’affaires</span><div class=\"puces\" role=\"group\" aria-label=\"Chiffre d’affaires\"><button data-a=\"ht\" data-v=\"\" aria-pressed=\"${!D.prefs.ht}\">TTC, comme le classeur</button><button data-a=\"ht\" data-v=\"1\" aria-pressed=\"${D.prefs.ht}\">HT</button></div>${!D.budget[a]&&D.budget[pre]?`<button class=\"btn s\" data-a=\"reprendre\">Reprendre objectifs et prévisions de ${pre}</button>`:''}</div>",
+    "  <table id=\"budget-t\"><thead><tr><th>Mois</th><th class=\"n\">Objectif CA</th><th class=\"n\">CA facturé ${H}</th><th class=\"n\">Dépenses prévues</th><th class=\"n\">Dépenses réelles</th><th class=\"n\">Résultat</th><th class=\"n\">Écart objectif</th></tr></thead><tbody>${b.l.map(lig).join('')}</tbody><tfoot><tr><td class=\"mois\">Total</td>${T('obj','Objectif CA','edit')}${T('ca','CA '+H,'calc')}${T('prev','Dép. prévues','edit')}${T('reel','Dép. réelles','edit')}${T('res','Résultat','calc')}${T('ec','Écart objectif','calc')}</tr></tfoot></table>`}",
+    "};",
+    "const tete=(t,z,b)=>`<div class=\"tete\"><h1>${t}</h1><button class=\"btn p\" data-a=\"nouveau\" data-t=\"${z}\">${b}</button></div>`;",
+    "function budgetResume(){const e=$('#bres');if(!e)return;const b=budget(D,K,U.an).t;e.innerHTML=`Facturé <b>${eur(b.ca)}</b> ${D.prefs.ht?'HT':'TTC'}, dépensé <b>${eur(b.reel)}</b> : résultat <b class=\"${sg(b.res)}\">${eur(b.res)}</b>. Une commande compte ici dès qu’elle est facturée, au mois de la facture.`}",
+    "function budgetMaj(){const b=budget(D,K,U.an);$$('[data-k]').forEach(e=>{const[i,c]=e.dataset.k.split('.'),v=(i==='t'?b.t:b.l[i])[c];e.textContent=eur(v);if(c==='res'||c==='ec')e.classList.toggle('neg',v<0)});budgetResume()}",
+    "function afficher(){",
+    "  const e=ecran();K=calculer(D);document.title=TITRES[e]+' · Atelier';",
+    "  $$('.onglets a').forEach(a=>a.hash==='#'+e?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));",
+    "  $('main').innerHTML=VUE[e]();lister();budgetResume();etat();",
+    "}",
+    "function lister(){const l=$('#liste');if(l)l.innerHTML=LISTE[ecran()]()}",
+    "/* ---------- Fiches ---------- */",
+    "const dlg=$('#fiche');let F=null;",
+    "function boite(html,large){dlg.className=large?'large':'';dlg.innerHTML=html;if(!dlg.open)dlg.showModal();const c=$('.dc',dlg);if(c)c.scrollTop=0}",
+    "const titre=t=>`<div class=\"dt\"><h2 id=\"dtitre\">${t}</h2><button type=\"button\" class=\"x\" data-a=\"fermer\" aria-label=\"Fermer\">×</button></div>`;",
+    "const opt=(l,v)=>l.map(([k,t])=>`<option value=\"${esc(k)}\" ${k===v?'selected':''}>${esc(t)}</option>`).join('');",
+    "const ch=(n,l,v,a='',aide='')=>`<label>${l}<input name=\"${n}\" value=\"${esc(v)}\" autocomplete=\"off\" ${a}>${aide?`<span class=\"aide\">${aide}</span>`:''}</label>`;",
+    "function fiche(t,id,pre={}){",
+    "  let v,c,h='',nom;",
+    "  const neuf=!id;",
+    "  if(t==='cli'){",
+    "    v=neuf?{code:suivCli(D),nom:'',contact:'',ville:'',delai:30}:D.clients.find(x=>x.code===id);if(!v)return;",
+    "    nom=neuf?'Nouveau client '+v.code:'Client '+v.code;",
+    "    c=`<div class=\"champs\"><div class=\"l\">${ch('nom','Nom du client',v.nom,'required')}</div>${ch('contact','Contact',v.contact)}${ch('ville','Ville',v.ville)}<div class=\"l\">${ch('delai','Délai de paiement, en jours',v.delai,'inputmode=\"numeric\"','Fixe l’échéance de toutes ses factures.')}</div></div>`;",
+    "    if(!neuf){const k=K.cli[id];h=`<h3 class=\"sec\">Commandes : ${eur(k.total)} HT</h3><ul class=\"liste\">${k.cmds.map(x=>`<li>${plaque('cmd',x.num)}<span>${nb(x.qte)} × ${esc(x.article)}</span><span>${eur(x.ht)}</span></li>`).join('')||'<li class=\"pale\">Aucune commande</li>'}</ul><h3 class=\"sec\">Factures : reste ${eur(k.reste)} TTC</h3><ul class=\"liste\">${k.facs.map(x=>`<li>${plaque('fac',x.num)}${et(x.etat)}<span>${eur(x.ttc)}</span></li>`).join('')||'<li class=\"pale\">Aucune facture</li>'}</ul>`}",
+    "  }",
+    "  if(t==='cmd'){",
+    "    if(neuf&&!D.clients.length)return toast('Ajoutez d’abord un client.');",
+    "    v=neuf?{num:suivCmd(D),client:'',date:auj(),article:'',qte:1,prix:'',statut:'En cours'}:D.commandes.find(x=>x.num===id);if(!v)return;",
+    "    nom=neuf?'Nouvelle commande '+v.num:'Commande '+v.num;",
+    "    const cl=D.clients.map(x=>[x.code,x.nom]).sort((a,b)=>a[1].localeCompare(b[1],'fr'));",
+    "    c=`<div class=\"champs\"><label class=\"l\">Client<select name=\"client\">${neuf?'<option value=\"\">Choisir un client</option>':''}${opt(cl,v.client)}</select></label><div class=\"l\">${ch('article','Article',v.article,'list=\"articles\"')}<datalist id=\"articles\">${[...new Set(D.commandes.map(x=>x.article))].sort().map(a=>`<option value=\"${esc(a)}\">`).join('')}</datalist></div>${ch('qte','Quantité',nb(v.qte),'inputmode=\"decimal\"')}${ch('prix','Prix unitaire HT (€)',v.prix===''?'':nb(v.prix),'inputmode=\"decimal\"')}${ch('date','Date',v.date,'type=\"date\"')}<label>Statut<select name=\"statut\">${opt([['En cours','En cours'],['Livrée','Livrée']],v.statut)}</select></label></div>`;",
+    "    if(!neuf){const f=K.cmd[id].facture;h=`<h3 class=\"sec\">Liens</h3><ul class=\"liste\"><li>${plaque('cli',v.client,nomCli(v.client))}${f?plaque('fac',f)+et(K.fac[f].etat):'<span class=\"pale\">Pas encore facturée</span>'}</li></ul>`}",
+    "  }",
+    "  if(t==='fac'){",
+    "    const libres=Object.values(K.cmd).filter(x=>!x.facture||x.facture===id);",
+    "    if(neuf&&!libres.length)return toast('Toutes les commandes sont déjà facturées.');",
+    "    const der=D.factures.at(-1);",
+    "    v=neuf?{num:suivFac(D,auj()),commande:pre.commande||'',date:auj(),paye:0,tva:der?der.tva:20}:D.factures.find(x=>x.num===id);if(!v)return;",
+    "    nom=(neuf?'Nouvelle facture ':'Facture ')+v.num;",
+    "    c=`<div class=\"champs\"><label class=\"l\">Commande facturée<select name=\"commande\">${neuf?'<option value=\"\">Choisir une commande</option>':''}${opt(libres.map(x=>[x.num,`${x.num}, ${nomCli(x.client)}, ${eur(x.ht)} HT`]).reverse(),v.commande)}</select></label>${ch('date','Date de facture',v.date,'type=\"date\"')}${ch('tva','TVA (%)',nb(v.tva),'inputmode=\"decimal\"')}<div class=\"l\">${ch('paye','Déjà payé TTC (€)',nb(v.paye),'inputmode=\"decimal\"')}<button type=\"button\" class=\"btn s\" data-a=\"solde\" style=\"margin-top:8px\">Tout est payé</button></div></div><div id=\"recap\" class=\"effet\" style=\"background:var(--fond)\"></div>`;",
+    "    if(!neuf)h=`<h3 class=\"sec\">Liens</h3><ul class=\"liste\"><li>${plaque('cmd',v.commande)}${plaque('cli',K.fac[id].client,nomCli(K.fac[id].client))}</li></ul>`;",
+    "  }",
+    "  F={t,id,num:v.num||v.code,prixAuto:neuf,lie:!!h};",
+    "  boite(`<form novalidate aria-labelledby=\"dtitre\">${titre(esc(nom))}<div class=\"dc\">${c}<p class=\"err\" role=\"alert\" hidden></p><div class=\"effet\" id=\"effet\" aria-live=\"polite\" hidden></div>${h}</div><div class=\"dp\">${neuf?'':'<button type=\"button\" class=\"btn d\" data-a=\"supprimer\">Supprimer</button>'}<span class=\"pousse\"></span><button type=\"button\" class=\"btn\" data-a=\"fermer\">Fermer</button><button class=\"btn p\">Enregistrer</button></div></form>`);",
+    "  F.init=empreinte();apercu();",
+    "  const p=$(neuf?(pre.commande?'[name=date]':'.champs input,.champs select'):'.x',dlg);p&&matchMedia('(min-width:761px)').matches&&p.focus();",
+    "}",
+    "const empreinte=()=>{const f=$('form',dlg);return f?JSON.stringify([...new FormData(f)]):''};",
+    "const sale=()=>F&&empreinte()!==F.init;",
+    "function brouillon(){ // lit la fiche ; renvoie {n: données modifiées} ou {err,champ}",
+    "  const f=$('form',dlg),g=n=>f.elements[n].value.trim(),n=clone(D),bad=(champ,err)=>({champ,err});",
+    "  const num=(c,l,min=0)=>{const x=lire(g(c));return isNaN(x)||x<min?bad(c,l):x};",
+    "  let o;",
+    "  if(F.t==='cli'){",
+    "    if(!g('nom'))return bad('nom','Indiquez le nom du client.');",
+    "    const d=num('delai','Le délai doit être un nombre de jours entier, par exemple 30.');if(d.err)return d;if(d%1||d>3650)return bad('delai','Le délai doit être un nombre de jours entier, par exemple 30.');",
+    "    o={code:F.num,nom:g('nom'),contact:g('contact'),ville:g('ville'),delai:d};poser(n.clients,'code',o);",
+    "  }else if(F.t==='cmd'){",
+    "    if(!g('client'))return bad('client','Choisissez un client.');",
+    "    if(!g('article'))return bad('article','Indiquez l’article.');",
+    "    const q=num('qte','La quantité doit être un nombre supérieur à zéro.');if(q.err)return q;if(q===0)return bad('qte','La quantité doit être un nombre supérieur à zéro.');",
+    "    const p=num('prix','Le prix doit être un nombre, par exemple 38 ou 38,50.');if(p.err)return p;",
+    "    if(!dateOk(g('date')))return bad('date','Indiquez une date complète.');",
+    "    o={num:F.num,client:g('client'),date:g('date'),article:g('article'),qte:q,prix:p,statut:g('statut')};poser(n.commandes,'num',o);",
+    "  }else{",
+    "    if(!g('commande'))return bad('commande','Choisissez la commande à facturer.');",
+    "    if(!dateOk(g('date')))return bad('date','Indiquez une date complète.');",
+    "    const t=num('tva','La TVA doit être un pourcentage, par exemple 20.');if(t.err)return t;if(t>100)return bad('tva','La TVA doit être un pourcentage, par exemple 20.');",
+    "    const p=num('paye','Le montant payé doit être un nombre, par exemple 182,40.');if(p.err)return p;",
+    "    if(!F.id)F.num=suivFac(D,g('date'));",
+    "    o={num:F.num,commande:g('commande'),date:g('date'),paye:cts(p),tva:t};poser(n.factures,'num',o);",
+    "  }",
+    "  return{n,o};",
+    "}",
+    "function poser(l,k,o){const i=l.findIndex(x=>x[k]===o[k]);i<0?l.push(o):l[i]=o}",
+    "function apercu(){",
+    "  if(!F)return;const r=brouillon(),z=$('#effet',dlg);",
+    "  if(F.t==='fac'){const R=$('#recap',dlg);",
+    "    if(!F.id)$('#dtitre').textContent='Nouvelle facture '+F.num;",
+    "    if(r.n){const f=calculer(r.n).fac[F.num],av=!F.id&&D.factures.filter(x=>x.num.slice(0,4)===F.num.slice(0,4)).some(x=>x.date>f.date);",
+    "      R.innerHTML=`${esc(K.cli[f.client]?.nom)} : <b>${eur(f.ttc)}</b> TTC (${eur(f.ht)} HT). Échéance le ${jour(f.ech)}. Reste <b>${eur(f.reste)}</b> ${et(f.etat)}${av?'<br><span class=\"neg\">Une facture plus ancienne en numéro porte une date postérieure : les dates doivent suivre l’ordre des numéros.</span>':''}`;R.hidden=false}else R.hidden=true}",
+    "  if(!r.n||(F.id&&!sale())){z.hidden=true;return}",
+    "  const l=effets(D,r.n);",
+    "  if(F.t==='cmd'){const c=calculer(r.n).cmd[F.num];l.unshift(`<li>Total HT de la commande : <b>${eur(c.ht)}</b></li>`);if(!c.facture)l.push('<li>Pas encore facturée : le budget ne bouge pas.</li>')}",
+    "  z.innerHTML=`<h3>Ce que ça change</h3><ul>${l.slice(0,9).join('')||'<li>Aucun montant ne change ailleurs.</li>'}${l.length>9?`<li>et ${l.length-9} autres lignes</li>`:''}</ul>`;z.hidden=false;",
+    "}",
+    "function erreur(m,c){const e=$('.err',dlg);e.textContent=m;e.hidden=!m;$$('[aria-invalid]',dlg).forEach(x=>x.removeAttribute('aria-invalid'));if(c){const x=$('form',dlg).elements[c];x.setAttribute('aria-invalid','true');x.focus()}}",
+    "function enregistrer(){",
+    "  const r=brouillon();if(r.err)return erreur(r.err,r.champ);",
+    "  const neuf=!F.id,av=K,ap=calculer(r.n),num=F.num,t=F.t;let m;",
+    "  if(t==='cmd'){const c=ap.cmd[num],x=c.facture;m=`Commande ${num} enregistrée.`;if(x&&av.fac[x].ttc!==ap.fac[x].ttc)m+=` Facture ${x} : ${eur(ap.fac[x].ttc)} TTC. Budget à jour.`}",
+    "  if(t==='fac')m=`Facture ${num} enregistrée.`;",
+    "  if(t==='cli')m=`Client ${num} enregistré.`;",
+    "  fermer(true);changer(r.n,esc(m));",
+    "  if(neuf){const z=U[t];z.q='';if(z.f)z.f='Toutes'}",
+    "  afficher();",
+    "}",
+    "function supprimer(){",
+    "  const n=clone(D),{t,id}=F;",
+    "  if(t==='cli'){const c=K.cli[id].cmds.length;if(c)return erreur(`Ce client a ${pl(c,'commande')} : supprimez-les ou changez leur client d’abord.`);n.clients=n.clients.filter(x=>x.code!==id)}",
+    "  if(t==='cmd'){const f=K.cmd[id].facture;if(f)return erreur(`La facture ${f} dépend de cette commande : supprimez d’abord la facture.`);n.commandes=n.commandes.filter(x=>x.num!==id)}",
+    "  if(t==='fac'&&!F.sur){F.sur=1;return erreur('Supprimer une facture déjà envoyée laisse un trou dans la numérotation. Appuyez encore sur Supprimer pour confirmer.')}",
+    "  if(t==='fac')n.factures=n.factures.filter(x=>x.num!==id);",
+    "  fermer(true);changer(n,esc(id)+(t==='cmd'||t==='fac'?' supprimée.':' supprimé.'));afficher();",
+    "}",
+    "function fermer(force){",
+    "  if(!force&&sale()&&!F.sorti){F.sorti=1;setTimeout(()=>F&&(F.sorti=0),6000);erreur('Vos changements ne sont pas enregistrés. Fermez encore une fois pour les abandonner.');$('.err',dlg).scrollIntoView({block:'nearest'});return false}",
+    "  F=null;if(dlg.open)dlg.close();dlg.innerHTML='';return true;",
+    "}",
+    "/* ---------- Contrôle du classeur ---------- */",
+    "function controle(){",
+    "  F=null;const c8=D.commandes.find(c=>c.num==='CMD-008');",
+    "  const B=(t,s,l,cel,txt,b='')=>`<section class=\"bloc\"><p class=\"sort ${s}\" style=\"margin:0\">${l}</p><h3>${t}</h3><span class=\"cell\">${cel}</span><p>${txt}</p>${b}</section>`;",
+    "  const ok='Corrigé dans l’application',vous='À vous de trancher',info='À savoir';",
+    "  boite(`<div class=\"boite\">${titre('Ce qui cloche dans le classeur')}<div class=\"dc\">",
+    "  ${B('Le budget oublie deux factures','ok',ok,'Budget, C2 à C13','Les formules s’arrêtent à la ligne 9 de l’onglet Factures. F26-009 (juin, 504 €) et F26-010 (juillet, 312 €) ne sont pas comptées, soit 816 € TTC. Toute facture ajoutée ensuite aurait été ignorée aussi. Ici, toutes les factures comptent.')}",
+    "  ${B('CMD-008 : total tapé à la main','vous',vous,'Commandes, G9','La case contient 192 au lieu de 4 × 38 € = 152 €. La facture F26-007 sort donc à 230,40 € au lieu de 182,40 €. Librairie Ombelle a payé exactement 182,40 €, et le classeur lui réclame encore 48 €. L’application retient 152 €. Si le vrai prix était 48 € pièce, remettez 192 €.',c8?`<button class=\"btn s\" data-a=\"c8\" data-p=\"48\" ${c8.prix===48?'disabled':''}>Remettre 192 € (4 × 48 €)</button><button class=\"btn s\" data-a=\"c8\" data-p=\"38\" ${c8.prix===38?'disabled':''}>Garder 152 € (4 × 38 €)</button>`:'')}",
+    "  ${B('Le résultat mélange TTC et dépenses','vous',vous,'Budget, C, F et G','Le chiffre d’affaires est compté TTC : la TVA que vous reversez gonfle le résultat. Avec les données d’origine corrigées, 2026 donne +972 € en TTC, mais −360 € en HT si vos dépenses sont notées HT. L’écran Budget a un bouton TTC / HT ; il démarre en TTC, comme votre classeur.')}",
+    "  ${B('Les années se mélangent','ok',ok,'Budget, C2 à C13','La formule regarde le mois, pas l’année. Une facture de janvier 2027 se serait ajoutée à janvier 2026. Ici, chaque année a son budget.')}",
+    "  ${B('La date du jour est figée','ok',ok,'Factures, I2 à I11','« En retard » est calculé par rapport au 26/12/2026, écrit en dur. Après cette date, aucune facture ne serait plus passée en retard. L’application prend la date du jour.')}",
+    "  ${B('Les échéances s’affichent à l’américaine','ok',ok,'Factures, E2 à E11','Le format est mois/jour/année : l’échéance de F26-001 s’affiche 02/03/26 alors qu’il s’agit du 3 février.')}",
+    "  ${B('F26-001 et F26-002 sont dans le désordre','info',info,'Factures, D2 et D3','F26-001 est datée du 19/01 et F26-002 du 18/01. Les numéros de facture doivent suivre l’ordre des dates. Je n’ai rien changé : vérifiez les factures envoyées.')}",
+    "  ${B('La TVA est écrite dans chaque formule','ok',ok,'Factures, F2 à F11','× 1,2 est recopié dix fois. Ici, chaque facture a son taux, 20 % par défaut, modifiable.')}",
+    "  ${B('HT et TTC côte à côte sans le dire','ok',ok,'Clients, F et G','« Total commandé » est HT, « Reste à payer » est TTC : les deux ne se comparent pas. Les titres le précisent maintenant.')}",
+    "  </div></div>`,true);",
+    "}",
+    "/* ---------- Données : exports, sauvegarde ---------- */",
+    "function donnees(){",
+    "  F=null;boite(`<div class=\"boite\">${titre('Mes données')}<div class=\"dc\">",
+    "  <section class=\"bloc\"><h3>Exporter vers Excel</h3><p>Un classeur avec les quatre onglets et des formules reliées, corrigées.</p><button class=\"btn p\" data-a=\"xlsx\">Télécharger le fichier Excel</button></section>",
+    "  <section class=\"bloc\"><h3>Passer sur un autre appareil</h3><p>Le téléphone et l’ordinateur ne se synchronisent pas. Cette copie de l’application contient toutes vos données du moment : envoyez-la-vous et ouvrez-la dans le navigateur de l’autre appareil. Modifiez sur un seul appareil à la fois.</p><button class=\"btn\" data-a=\"copie\">Télécharger l’application avec mes données</button></section>",
+    "  <section class=\"bloc\"><h3>Sauvegarder et restaurer</h3><p>Vider l’historique du navigateur efface vos saisies : gardez une sauvegarde ailleurs. ${D.sauve?'Dernière sauvegarde le '+quand(D.sauve)+'.':'Aucune sauvegarde pour le moment.'}</p><button class=\"btn\" data-a=\"json\">Sauvegarder</button><button class=\"btn\" data-a=\"choisir\">Restaurer un fichier</button><input type=\"file\" id=\"fichier\" accept=\".json,.html,application/json,text/html\" hidden><p class=\"err\" role=\"alert\" hidden></p></section>",
+    "  <section class=\"bloc\"><h3>Repartir du classeur</h3><p>Remplace tout par les données d’origine de atelier-2026.xlsx.</p><button class=\"btn d\" data-a=\"origine\">Revenir aux données d’origine</button></section>",
+    "  </div></div>`);",
+    "}",
+    "function telecharger(nom,type,contenu){const u=URL.createObjectURL(new Blob([contenu],{type})),a=document.createElement('a');a.href=u;a.download=nom;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),60000)}",
+    "const SOURCE=document.documentElement.outerHTML; // page telle qu'ouverte, avant tout affichage",
+    "function copie(){const j=JSON.stringify(D).replace(/</g,'\\\\u003c');return'<!doctype html>\\n'+SOURCE.replace(/(<script type=\"application\\/json\" id=\"donnees\">)[\\s\\S]*?(<\\/script>)/,(m,a,b)=>a+j+b)}",
+    "async function restaurer(f){",
+    "  const e=$('.err',dlg);",
+    "  try{let t=await f.text();if(/^\\s*</.test(t)){const x=new DOMParser().parseFromString(t,'text/html').querySelector('#donnees');if(!x)throw new Error('ce fichier ne vient pas de cette application');t=x.textContent}",
+    "    let o;try{o=JSON.parse(t)}catch(_){throw new Error('le fichier est illisible')}",
+    "    const n=valider(o);fermer(true);changer(n,`Données restaurées : ${pl(n.clients.length,'client')}, ${pl(n.commandes.length,'commande')}, ${pl(n.factures.length,'facture')}.`);afficher()}",
+    "  catch(x){e.textContent='Restauration impossible : '+x.message+'. Vos données n’ont pas changé.';e.hidden=false}",
+    "}",
+    "/* Fabrication du .xlsx (zip sans compression) */",
+    "function classeur(){",
+    "  const X=s=>esc(s).replace(/[\\x00-\\x08\\x0b\\x0c\\x0e-\\x1f]/g,''),L=i=>String.fromCharCode(65+i),serie=s=>Math.round((Date.parse(s+'T00:00:00Z')-Date.UTC(1899,11,30))/864e5);",
+    "  const c=(v,s=0,f)=>({v,s,f}),d=s=>c(serie(s),2),H=l=>l.map(x=>c(x,1)),fin=Math.max(1000,D.factures.length+500),ht=D.prefs.ht;",
+    "  const feuille=(lg,w)=>`<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><worksheet xmlns=\"http://schemas.openxmlformats.org/spreadsheetml/2006/main\"><sheetViews><sheetView workbookViewId=\"0\"><pane ySplit=\"1\" topLeftCell=\"A2\" activePane=\"bottomLeft\" state=\"frozen\"/></sheetView></sheetViews><cols>${w.map((x,i)=>`<col min=\"${i+1}\" max=\"${i+1}\" width=\"${x}\" customWidth=\"1\"/>`).join('')}</cols><sheetData>${lg.map((r,i)=>`<row r=\"${i+1}\">${r.map((k,j)=>{const a=`r=\"${L(j)}${i+1}\" s=\"${k.s}\"`,f=k.f?`<f>${X(k.f)}</f>`:'';return typeof k.v==='number'?`<c ${a}>${f}<v>${k.v}</v></c>`:f?`<c ${a} t=\"str\">${f}<v>${X(k.v)}</v></c>`:`<c ${a} t=\"inlineStr\"><is><t xml:space=\"preserve\">${X(k.v)}</t></is></c>`}).join('')}</row>`).join('')}</sheetData></worksheet>`;",
+    "  const fs=[['Clients',feuille([H(['Code','Client','Contact','Ville','Délai (jours)','Total commandé HT','Reste à payer TTC']),...D.clients.map((x,i)=>{const r=i+2,k=K.cli[x.code];return[c(x.code),c(x.nom),c(x.contact),c(x.ville),c(x.delai),c(k.total,3,`SUMIF(Commandes!B:B,A${r},Commandes!G:G)`),c(k.reste,3,`SUMIFS(Factures!H:H,Factures!C:C,A${r},Factures!H:H,\">0\")`)]})],[8,26,14,14,13,20,20])],",
+    "  ['Commandes',feuille([H(['N°','Client','Date','Article','Quantité','Prix unitaire','Total HT','Statut']),...D.commandes.map((x,i)=>[c(x.num),c(x.client),d(x.date),c(x.article),c(x.qte),c(x.prix,3),c(K.cmd[x.num].ht,3,`ROUND(E${i+2}*F${i+2},2)`),c(x.statut)])],[11,8,12,26,10,14,14,12])],",
+    "  ['Factures',feuille([H(['N°','Commande','Client','Date','Échéance','Total TTC','Payé','Reste','État','TVA']),...D.factures.map((x,i)=>{const r=i+2,k=K.fac[x.num];return[c(x.num),c(x.commande),c(k.client,0,`VLOOKUP(B${r},Commandes!A:H,2,FALSE)`),d(x.date),c(serie(k.ech),2,`D${r}+VLOOKUP(C${r},Clients!A:E,5,FALSE)`),c(k.ttc,3,`ROUND(VLOOKUP(B${r},Commandes!A:H,7,FALSE)*(1+J${r}),2)`),c(x.paye,3),c(k.reste,3,`ROUND(F${r}-G${r},2)`),c(k.etat,0,`IF(H${r}=0,\"Payée\",IF(H${r}<0,\"Trop-perçu\",IF(E${r}<TODAY(),\"En retard\",\"À payer\")))`),c(x.tva/100,4)]})],[11,11,8,12,12,13,13,13,12,8])]];",
+    "  const as=[...new Set([...Object.keys(D.budget),...Object.keys(K.ca)])].sort();",
+    "  as.forEach(a=>{const b=budget(D,K,a),R=x=>`Factures!$${x}$2:$${x}$${fin}`,l=[H(['Mois','Objectif CA',`CA facturé ${ht?'HT':'TTC'}`,'Dépenses prévues','Dépenses réelles','Résultat','Écart objectif'])];",
+    "    b.l.forEach((x,i)=>{const r=i+2;l.push([c(MOIS[i]),c(x.obj,3),c(x.ca,3,`SUMPRODUCT((YEAR(${R('D')})=${a})*(MONTH(${R('D')})=${i+1})*${R('F')}${ht?`/(1+${R('J')})`:''})`),c(x.prev,3),c(x.reel,3),c(x.res,3,`C${r}-E${r}`),c(x.ec,3,`C${r}-B${r}`)])});",
+    "    l.push([c('Total',1),...['obj','ca','prev','reel','res','ec'].map((p,j)=>c(b.t[p],5,`SUM(${L(j+1)}2:${L(j+1)}13)`))]);fs.push(['Budget'+(as.length>1?' '+a:''),feuille(l,[13,14,17,18,17,14,16])])});",
+    "  const P='<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?>',O='http://schemas.openxmlformats.org/',W=O+'spreadsheetml/2006/main',Q=O+'officeDocument/2006/relationships',PK=O+'package/2006/';",
+    "  return zip([['[Content_Types].xml',`${P}<Types xmlns=\"${PK}content-types\"><Default Extension=\"rels\" ContentType=\"application/vnd.openxmlformats-package.relationships+xml\"/><Default Extension=\"xml\" ContentType=\"application/xml\"/><Override PartName=\"/xl/workbook.xml\" ContentType=\"application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml\"/><Override PartName=\"/xl/styles.xml\" ContentType=\"application/vnd.openxmlformats-officedocument.spreadsheetml.styles+xml\"/>${fs.map((_,i)=>`<Override PartName=\"/xl/worksheets/sheet${i+1}.xml\" ContentType=\"application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml\"/>`).join('')}</Types>`],",
+    "  ['_rels/.rels',`${P}<Relationships xmlns=\"${PK}relationships\"><Relationship Id=\"rId1\" Type=\"${Q}/officeDocument\" Target=\"xl/workbook.xml\"/></Relationships>`],",
+    "  ['xl/workbook.xml',`${P}<workbook xmlns=\"${W}\" xmlns:r=\"${Q}\"><sheets>${fs.map((f,i)=>`<sheet name=\"${f[0]}\" sheetId=\"${i+1}\" r:id=\"rId${i+1}\"/>`).join('')}</sheets><calcPr calcId=\"191029\" fullCalcOnLoad=\"1\"/></workbook>`],",
+    "  ['xl/_rels/workbook.xml.rels',`${P}<Relationships xmlns=\"${PK}relationships\">${fs.map((_,i)=>`<Relationship Id=\"rId${i+1}\" Type=\"${Q}/worksheet\" Target=\"worksheets/sheet${i+1}.xml\"/>`).join('')}<Relationship Id=\"rIdS\" Type=\"${Q}/styles\" Target=\"styles.xml\"/></Relationships>`],",
+    "  ['xl/styles.xml',`${P}<styleSheet xmlns=\"${W}\"><numFmts count=\"2\"><numFmt numFmtId=\"164\" formatCode=\"dd/mm/yyyy\"/><numFmt numFmtId=\"165\" formatCode=\"#,##0.00&quot; €&quot;\"/></numFmts><fonts count=\"2\"><font><sz val=\"11\"/><name val=\"Calibri\"/></font><font><b/><sz val=\"11\"/><name val=\"Calibri\"/></font></fonts><fills count=\"3\"><fill><patternFill patternType=\"none\"/></fill><fill><patternFill patternType=\"gray125\"/></fill><fill><patternFill patternType=\"solid\"><fgColor rgb=\"FFE6ECF8\"/></patternFill></fill></fills><borders count=\"1\"><border><left/><right/><top/><bottom/><diagonal/></border></borders><cellStyleXfs count=\"1\"><xf numFmtId=\"0\" fontId=\"0\" fillId=\"0\" borderId=\"0\"/></cellStyleXfs><cellXfs count=\"6\"><xf numFmtId=\"0\" fontId=\"0\" fillId=\"0\" borderId=\"0\" xfId=\"0\"/><xf numFmtId=\"0\" fontId=\"1\" fillId=\"2\" borderId=\"0\" xfId=\"0\" applyFont=\"1\" applyFill=\"1\"/><xf numFmtId=\"164\" fontId=\"0\" fillId=\"0\" borderId=\"0\" xfId=\"0\" applyNumberFormat=\"1\"/><xf numFmtId=\"165\" fontId=\"0\" fillId=\"0\" borderId=\"0\" xfId=\"0\" applyNumberFormat=\"1\"/><xf numFmtId=\"9\" fontId=\"0\" fillId=\"0\" borderId=\"0\" xfId=\"0\" applyNumberFormat=\"1\"/><xf numFmtId=\"165\" fontId=\"1\" fillId=\"0\" borderId=\"0\" xfId=\"0\" applyNumberFormat=\"1\" applyFont=\"1\"/></cellXfs><cellStyles count=\"1\"><cellStyle name=\"Normal\" xfId=\"0\" builtinId=\"0\"/></cellStyles></styleSheet>`],",
+    "  ...fs.map((f,i)=>[`xl/worksheets/sheet${i+1}.xml`,f[1]])]);",
+    "}",
+    "function zip(fs){",
+    "  const T=Array.from({length:256},(_,n)=>{for(let k=0;k<8;k++)n=n&1?0xEDB88320^(n>>>1):n>>>1;return n>>>0}),crc=b=>{let c=~0;for(const x of b)c=T[(c^x)&255]^(c>>>8);return~c>>>0},E=new TextEncoder,out=[],cd=[];let o=0;",
+    "  const e=(...p)=>{const b=[];p.forEach(([v,n])=>{for(let i=0;i<n;i++)b.push((v>>>(8*i))&255)});return Uint8Array.from(b)};",
+    "  fs.forEach(([n,t])=>{const N=E.encode(n),B=E.encode(t),c=crc(B),h=[[20,2],[0x800,2],[0,2],[0,2],[0x5C21,2],[c,4],[B.length,4],[B.length,4],[N.length,2],[0,2]];out.push(e([0x04034b50,4],...h),N,B);cd.push(e([0x02014b50,4],[20,2],...h,[0,2],[0,2],[0,2],[0,4],[o,4]),N);o+=30+N.length+B.length});",
+    "  const s=cd.reduce((a,b)=>a+b.length,0);return new Blob([...out,...cd,e([0x06054b50,4],[0,2],[0,2],[fs.length,2],[fs.length,2],[s,4],[o,4],[0,2])]);",
+    "}",
+    "/* ---------- Actions ---------- */",
+    "const A={",
+    "  ouvrir:b=>{if(dlg.open&&!fermer())return;fiche(b.dataset.t,b.dataset.id)},",
+    "  nouveau:b=>fiche(b.dataset.t),",
+    "  facturer:b=>fiche('fac',null,{commande:b.dataset.id}),",
+    "  encaisser:b=>{const n=clone(D),f=n.factures.find(x=>x.num===b.dataset.id),r=K.fac[f.num].reste;f.paye=K.fac[f.num].ttc;changer(n,`${esc(f.num)} : ${eur(r)} encaissés, facture payée.`);afficher()},",
+    "  solde:()=>{const r=brouillon();if(r.err&&r.champ!=='paye')return erreur(r.err,r.champ);const e=$('form',dlg).elements,c=K.cmd[e.commande.value];e.paye.value=nb(cts(c.ht*(1+lire(e.tva.value)/100)));erreur('');apercu()},",
+    "  supprimer,fermer:()=>fermer(),controle,donnees,",
+    "  filtre:b=>{U[b.dataset.z].f=b.dataset.f;afficher();$(`[data-f=\"${b.dataset.f}\"]`)?.focus()},",
+    "  trier:b=>{const u=U[b.dataset.z],c=b.dataset.c;u.s=u.t===c?-u.s:1;u.t=c;lister();$(`[data-c=\"${c}\"]`)?.focus()},",
+    "  toutvoir:()=>{const z=U[{clients:'cli',commandes:'cmd',factures:'fac'}[ecran()]];z.q='';if(z.f)z.f='Toutes';afficher()},",
+    "  annuler:()=>{if(!passe)return;D=passe;D.maj=Date.now();passe=null;ecrire();afficher();toast('Changement annulé.')},",
+    "  ht:b=>{const n=clone(D);n.prefs.ht=!!b.dataset.v;changer(n);afficher()},",
+    "  reprendre:()=>{const n=clone(D);n.budget[U.an]=n.budget[+U.an-1].map(x=>({...x,reel:0}));changer(n,`Objectifs et prévisions repris pour ${U.an}.`);afficher()},",
+    "  c8:b=>{const n=clone(D);n.commandes.find(c=>c.num==='CMD-008').prix=+b.dataset.p;fermer(true);changer(n);afficher();const f=K.cmd['CMD-008'].facture;toast(`CMD-008 : ${eur(K.cmd['CMD-008'].ht)} HT.${f?` Facture ${esc(f)} : ${eur(K.fac[f].ttc)} TTC, reste ${eur(K.fac[f].reste)}.`:''}`,true)},",
+    "  xlsx:()=>telecharger(`atelier-${auj()}.xlsx`,'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet',classeur()),",
+    "  json:()=>{D.sauve=Date.now();ecrire();telecharger(`atelier-sauvegarde-${auj()}.json`,'application/json',JSON.stringify(D,null,1));donnees()},",
+    "  copie:()=>{D.sauve=Date.now();ecrire();telecharger(`application-${auj()}.html`,'text/html',copie())},",
+    "  choisir:()=>$('#fichier').click(),",
+    "  origine:b=>{if(!b.dataset.sur){b.dataset.sur=1;b.textContent='Appuyez encore pour tout remplacer';return}fermer(true);changer(clone(ORIGINE),'Données d’origine rétablies.');afficher()},",
+    "  prendre:()=>{vue();fermer(true);passe=clone(D);D=valider(GRAINE);K=calculer(D);ecrire();afficher();toast('Données de la copie chargées.',true)},",
+    "  garder:()=>{vue();fermer(true)}",
+    "};",
+    "document.addEventListener('click',e=>{",
+    "  const b=e.target.closest('[data-a]');if(b)return A[b.dataset.a](b);",
+    "  if(e.target===dlg){const r=dlg.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)fermer();return}",
+    "  const l=e.target.closest('tr[data-ouvre]');if(l&&!String(getSelection()))fiche(l.dataset.ouvre,l.dataset.id);",
+    "});",
+    "document.addEventListener('submit',e=>{e.preventDefault();enregistrer()});",
+    "document.addEventListener('input',e=>{",
+    "  const t=e.target;",
+    "  if(t.dataset.q){U[t.dataset.q].q=t.value;lister();return}",
+    "  if(F&&t.form&&t.name){F.sorti=F.sur=0;",
+    "    if(F.t==='cmd'){if(t.name==='prix')F.prixAuto=false;if(t.name==='article'&&F.prixAuto){const c=D.commandes.filter(x=>x.article===t.value.trim()).at(-1);if(c)t.form.elements.prix.value=nb(c.prix)}}",
+    "    erreur('');apercu()}",
+    "});",
+    "document.addEventListener('change',e=>{",
+    "  const t=e.target;",
+    "  if(t.id==='fichier'&&t.files[0]){const f=t.files[0];t.value='';restaurer(f)}",
+    "  if('an' in t.dataset){U.an=t.value;afficher();$('#an').focus()}",
+    "  if(t.dataset.b){const v=t.value.trim()===''?0:lire(t.value);",
+    "    if(isNaN(v)||v<0){t.setAttribute('aria-invalid','true');toast('Écrivez un montant, par exemple 600 ou 612,50. L’ancien montant est conservé.');return}",
+    "    t.removeAttribute('aria-invalid');const[i,c]=t.dataset.b.split('.'),n=clone(D);",
+    "    n.budget[U.an]=n.budget[U.an]||MOIS.map(()=>({obj:0,prev:0,reel:0}));if(n.budget[U.an][i][c]===cts(v))return;",
+    "    n.budget[U.an][i][c]=cts(v);changer(n);t.value=v?nb(cts(v)):'';budgetMaj()}",
+    "});",
+    "dlg.addEventListener('cancel',e=>{e.preventDefault();fermer()});",
+    "dlg.addEventListener('close',()=>{if(!dlg.open){F=null;dlg.innerHTML=''}});",
+    "addEventListener('hashchange',()=>{if(dlg.open)fermer(true);afficher();scrollTo(0,0)});",
+    "addEventListener('storage',e=>{if(e.key===CLE&&e.newValue){const n=lireStock();if(n){D=n;passe=null;K=calculer(D);if(!dlg.open)afficher();else dlg.addEventListener('close',afficher,{once:true})}}});",
+    "/* le jour change pendant que la page reste ouverte : recalcul des retards */",
+    "let jourVu=auj();document.addEventListener('visibilitychange',()=>{if(!document.hidden&&auj()!==jourVu){jourVu=auj();if(!dlg.open)afficher()}});",
+    "/* ---------- Démarrage ---------- */",
+    "/* une copie ouverte pour la première fois sur un appareil qui a déjà des données : on demande, une seule fois */",
+    "function vue(){try{localStorage.setItem(CLE+'.copie',GRAINE.maj)}catch(e){}}",
+    "function dejaVue(){try{return localStorage.getItem(CLE+'.copie')===String(GRAINE.maj)}catch(e){return true}}",
+    "const ici=lireStock();D=ici||valider(GRAINE);K=calculer(D);",
+    "if(!ici){ecrire();vue()}",
+    "afficher();",
+    "if(ici&&GRAINE.maj&&GRAINE.maj!==ici.maj&&!dejaVue())boite(`<div class=\"boite\">${titre('Quelles données ouvrir ?')}<div class=\"dc\"><p>Ce fichier contient des données du <b>${quand(GRAINE.maj)}</b>. Ce navigateur en a déjà, ${ici.maj?`du <b>${quand(ici.maj)}</b>`:'reprises du classeur d’origine'}.</p></div><div class=\"dp\"><span class=\"pousse\"></span><button class=\"btn\" data-a=\"garder\">Garder celles du navigateur</button><button class=\"btn p\" data-a=\"prendre\">Ouvrir celles du fichier</button></div></div>`);",
+    "</script></body></html>"
+   ],
+   "secondes": 522,
+   "etapes": [
+    [
+     0.0,
+     "Lit les 4 onglets et leurs formules"
+    ],
+    [
+     0.12,
+     "Dessine l’écran Clients"
+    ],
+    [
+     0.26,
+     "Dessine Commandes"
+    ],
+    [
+     0.4,
+     "Relie les Factures"
+    ],
+    [
+     0.52,
+     "Relie le Budget"
+    ],
+    [
+     0.63,
+     "Teste : l’écran *casse*",
+     "rouge"
+    ],
+    [
+     0.74,
+     "Corrige"
+    ],
+    [
+     0.84,
+     "Reteste, écran par écran"
+    ],
+    [
+     0.92,
+     "Vérifie l’export Excel"
+    ]
+   ],
+   "apercus": [
+    {
+     "t0": 0.1,
+     "t1": 0.22,
+     "image": "img/etroit-clients.jpg",
+     "blocs": [
+      [
+       0,
+       0,
+       600,
+       90
+      ],
+      [
+       10,
+       95,
+       580,
+       130
+      ],
+      [
+       10,
+       228,
+       580,
+       60
+      ],
+      [
+       10,
+       292,
+       580,
+       130
+      ],
+      [
+       12,
+       430,
+       576,
+       134
+      ],
+      [
+       12,
+       570,
+       576,
+       134
+      ],
+      [
+       12,
+       710,
+       576,
+       134
+      ],
+      [
+       12,
+       850,
+       576,
+       134
+      ],
+      [
+       12,
+       990,
+       576,
+       134
+      ]
+     ]
+    },
+    {
+     "t0": 0.24,
+     "t1": 0.36,
+     "image": "img/etroit-commandes.jpg",
+     "blocs": [
+      [
+       0,
+       0,
+       600,
+       90
+      ],
+      [
+       10,
+       95,
+       580,
+       130
+      ],
+      [
+       10,
+       228,
+       580,
+       60
+      ],
+      [
+       10,
+       292,
+       580,
+       130
+      ],
+      [
+       12,
+       430,
+       576,
+       134
+      ],
+      [
+       12,
+       570,
+       576,
+       134
+      ],
+      [
+       12,
+       710,
+       576,
+       134
+      ],
+      [
+       12,
+       850,
+       576,
+       134
+      ],
+      [
+       12,
+       990,
+       576,
+       134
+      ]
+     ]
+    },
+    {
+     "t0": 0.38,
+     "t1": 0.48,
+     "image": "img/etroit-factures.jpg",
+     "blocs": [
+      [
+       0,
+       0,
+       600,
+       90
+      ],
+      [
+       10,
+       95,
+       580,
+       130
+      ],
+      [
+       10,
+       228,
+       580,
+       60
+      ],
+      [
+       10,
+       292,
+       580,
+       130
+      ],
+      [
+       12,
+       430,
+       576,
+       134
+      ],
+      [
+       12,
+       570,
+       576,
+       134
+      ],
+      [
+       12,
+       710,
+       576,
+       134
+      ],
+      [
+       12,
+       850,
+       576,
+       134
+      ],
+      [
+       12,
+       990,
+       576,
+       134
+      ]
+     ]
+    },
+    {
+     "t0": 0.5,
+     "t1": 0.6,
+     "image": "img/etroit-budget.jpg",
+     "blocs": [
+      [
+       0,
+       0,
+       600,
+       90
+      ],
+      [
+       10,
+       95,
+       580,
+       130
+      ],
+      [
+       10,
+       228,
+       580,
+       60
+      ],
+      [
+       10,
+       292,
+       580,
+       130
+      ],
+      [
+       12,
+       430,
+       576,
+       134
+      ],
+      [
+       12,
+       570,
+       576,
+       134
+      ],
+      [
+       12,
+       710,
+       576,
+       134
+      ],
+      [
+       12,
+       850,
+       576,
+       134
+      ],
+      [
+       12,
+       990,
+       576,
+       134
+      ]
+     ]
+    },
+    {
+     "t0": 0.63,
+     "image": "img/etroit-casse.jpg",
+     "erreur": 1
+    },
+    {
+     "t0": 0.8,
+     "t1": 0.87,
+     "image": "img/etroit-budget.jpg",
+     "blocs": [
+      [
+       0,
+       0,
+       600,
+       420
+      ],
+      [
+       0,
+       420,
+       600,
+       740
+      ]
+     ]
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.75,
+     690,
+     440,
+     0.4,
+     1
+    ],
+    [
+     1.4,
+     1.66,
+     1275,
+     560,
+     0.5
+    ],
+    [
+     5.9,
+     2.3,
+     1265,
+     420,
+     0.3
+    ],
+    [
+     6.9,
+     1.75,
+     690,
+     560,
+     0.5
+    ],
+    [
+     8.2,
+     1.66,
+     1275,
+     560,
+     0.5
+    ]
+   ],
+   "etiquettes": [
+    [
+     0,
+     "8 min 42, *en accéléré*"
+    ],
+    [
+     5.7,
+     "Ça casse…",
+     "rouge"
+    ],
+    [
+     7.0,
+     "…il répare"
+    ]
+   ],
+   "min": 9.6
+  },
+  {
+   "type": "app",
+   "titre": "Atelier",
+   "adresse": "application.html, sur ton ordinateur",
+   "id": "voila",
+   "vues": [
+    {
+     "t": 0,
+     "image": "img/app-clients.jpg"
+    },
+    {
+     "t": 0.9,
+     "image": "img/app-commandes.jpg"
+    },
+    {
+     "t": 1.7,
+     "image": "img/app-factures.jpg"
+    },
+    {
+     "t": 2.5,
+     "image": "img/app-budget.jpg"
+    }
+   ],
+   "souris": [
+    [
+     -1,
+     900,
+     600
+    ],
+    [
+     0.9,
+     398,
+     48,
+     1
+    ],
+    [
+     1.7,
+     572,
+     48,
+     1
+    ],
+    [
+     2.5,
+     711,
+     48,
+     1
+    ]
+   ],
+   "cam": [
+    [
+     0,
+     1.5,
+     415,
+     520,
+     0.4,
+     1
+    ]
+   ],
+   "etiquette": "4 onglets, *4 écrans*",
+   "min": 3.6
+  },
+  {
+   "type": "app",
+   "titre": "Atelier",
+   "adresse": "application.html, sur ton ordinateur",
+   "id": "change",
+   "vues": [
+    {
+     "t": 0,
+     "image": "img/cmd-tilleul.jpg"
+    },
+    {
+     "t": 1.0,
+     "image": "img/fiche-6.jpg"
+    },
+    {
+     "t": 2.3,
+     "image": "img/fiche-10.jpg"
+    }
+   ],
+   "souris": [
+    [
+     -1,
+     700,
+     760
+    ],
+    [
+     1.0,
+     140,
+     477,
+     1
+    ],
+    [
+     2.0,
+     690,
+     658,
+     1
+    ]
+   ],
+   "cam": [
+    [
+     0,
+     1.6,
+     390,
+     560,
+     0.4,
+     1
+    ],
+    [
+     1.0,
+     1.7,
+     760,
+     720,
+     0.5
+    ],
+    [
+     1.75,
+     2.5,
+     745,
+     650,
+     0.5
+    ]
+   ],
+   "cadres": [
+    {
+     "r": [
+      520,
+      503,
+      436,
+      82
+     ],
+     "t": 2.45
+    }
+   ],
+   "etiquettes": [
+    [
+     0,
+     "Change une commande"
+    ],
+    [
+     2.3,
+     "6 devient *10*"
+    ]
+   ],
+   "min": 3.6
+  },
+  {
+   "type": "app",
+   "titre": "Atelier",
+   "adresse": "application.html, sur ton ordinateur",
+   "id": "suit",
+   "suite": true,
+   "vues": [
+    {
+     "t": 0,
+     "image": "img/fiche-10.jpg"
+    },
+    {
+     "t": 3.3,
+     "image": "img/mai-apres.jpg"
+    }
+   ],
+   "souris": [
+    [
+     -1,
+     690,
+     658
+    ],
+    [
+     2.0,
+     1000,
+     980
+    ],
+    [
+     3.2,
+     1303,
+     1256,
+     1
+    ]
+   ],
+   "cadres": [
+    {
+     "r": [
+      544,
+      823,
+      596,
+      43
+     ],
+     "t": 0.7,
+     "fin": 1.75
+    },
+    {
+     "r": [
+      544,
+      900,
+      596,
+      43
+     ],
+     "t": 1.8,
+     "fin": 3.2
+    },
+    {
+     "r": [
+      639,
+      670,
+      180,
+      64
+     ],
+     "t": 4.25,
+     "vert": 1
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.78,
+     835,
+     900,
+     0.6
+    ],
+    [
+     3.35,
+     1.5,
+     430,
+     740,
+     0.3,
+     1
+    ],
+    [
+     4.0,
+     2.5,
+     660,
+     800,
+     0.6
+    ]
+   ],
+   "etiquettes": [
+    [
+     0,
+     "La facture suit"
+    ],
+    [
+     1.8,
+     "Le budget aussi"
+    ],
+    [
+     4.0,
+     "Mai : 1 296 → *2 160 €*"
+    ]
+   ],
+   "min": 5.9
+  },
+  {
+   "type": "app",
+   "titre": "Atelier",
+   "adresse": "application.html, sur ton ordinateur",
+   "id": "cloche",
+   "vues": [
+    {
+     "t": 0,
+     "image": "img/cloche.jpg"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.45,
+     750,
+     420,
+     0.4,
+     1
+    ],
+    [
+     0.9,
+     2.5,
+     864,
+     414,
+     0.7
+    ]
+   ],
+   "cadres": [
+    {
+     "r": [
+      894,
+      298,
+      136,
+      41
+     ],
+     "t": 1.6
+    }
+   ],
+   "etiquette": "Il a trouvé *816 € oubliés*",
+   "min": 3.7
+  },
+  {
+   "type": "app",
+   "titre": "Atelier",
+   "adresse": "application.html, sur ton ordinateur",
+   "id": "fin",
+   "vues": [
+    {
+     "t": 0,
+     "image": "img/app-budget.jpg"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.5,
+     415,
+     540,
+     0.4,
+     1
+    ]
+   ],
+   "etiquettes": [
+    [
+     0,
+     "Commente APPLI",
+     "appel"
+    ]
+   ],
+   "min": 2.9
+  }
+ ],
+ "voix": {
+  "hook": "Ton Excel, avec tous ses onglets ?",
+  "flash": "Regarde-le devenir une application.",
+  "relie": "Clients, commandes, factures, budget : tout est relié, et plus personne n'ose y toucher.",
+  "demande": "Ouvre Claude Code. Choisis une copie de ton fichier, et colle cette phrase.",
+  "accelere": "Il lit tes formules. Il dessine un écran par onglet. Il teste : aïe, ça casse ! Alors, il répare.",
+  "voila": "Et voilà ton classeur, en vraie application.",
+  "change": "Maintenant, change une commande. Six devient dix.",
+  "suit": "Avant même d'enregistrer, tu vois tout ce qui bouge : la facture, et le budget.",
+  "cloche": "Et il a trouvé une erreur : ton budget oubliait deux factures.",
+  "fin": "Commente APPLI, je t'envoie la phrase."
+ },
+ "voix_style": "Dis ce texte comme une personne complice qui montre une astuce à un ami : souriante, vive mais posée, chaque mot bien articulé : ",
+ "sources": [
+  {
+   "fait": "démonstration réelle, classeur inventé",
+   "valeur": "522 s, 816 €, 1 296 €, 2 160 €",
+   "url": "CONTENT/2026-12-26_lot-claude-fonctions/work/demo-application/",
+   "date": "2026-12-26"
+  }
+ ]
+}
