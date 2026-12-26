@@ -19,6 +19,9 @@ def carillon(): x = t(1.3); return sum(np.sin(2 * np.pi * f * x) * np.exp(-3.4 *
 def frappe(): return passe(bruit(.035), 1400, 6500) * env(.035, .001, 130) * .55
 def crayon(d=.3): x = t(d); return passe(bruit(d), 1800, 7000) * (.55 + .45 * np.sin(2 * np.pi * 11 * x)) * np.sin(np.pi * x / d) * .2
 def influx(): x = t(.3); return np.sin(2 * np.pi * (520 * x + 900 * x * x)) * np.sin(np.pi * x / .3) ** 2 * .2
+# sans musique, aucune note tenue : le carillon et la note « valide » s'entendaient comme un fond musical sous la voix (Hari, 26/12/2026)
+def clic(): x = t(.06); return np.sin(2 * np.pi * 620 * x) * env(.06, .001, 70) * .8 + passe(bruit(.06), 1500, 6000) * env(.06, .001, 120) * .4
+if P.get('musique') in (None, 'aucune', False): carillon = clic; valide = clic; influx = clic
 SONS = dict(tic=tic, pop=pop, valide=valide, souffle=souffle, impact=impact, carillon=carillon, frappe=frappe, crayon=crayon, influx=influx)
 fx = np.zeros(N)
 for e in P['sons']:
@@ -49,7 +52,7 @@ def lire(p):
 voix = np.zeros(N); ex = False
 for b in P['temps']:
     f = os.path.join(P['voix_dossier'], b['id'] + '.wav')
-    if os.path.exists(f): s = lire(f); i = int(b['a'] * SR); s = s[:N - i]; voix[i:i + len(s)] += s; ex = True
+    if os.path.exists(f): s = lire(f).copy(); k = min(int(.03 * SR), len(s)); s[-k:] *= np.linspace(1, 0, k); i = int(b['a'] * SR); s = s[:N - i]; voix[i:i + len(s)] += s; ex = True
 if not ex and P.get('camera') and os.path.exists(P['camera']): s = lire(P['camera'])[:N]; voix[:len(s)] = s; ex = len(s) > 0
 if ex:
     act = np.abs(voix); w = int(.12 * SR); lis = np.convolve(act, np.ones(w) / w, 'same'); voix *= .16 / (np.sqrt(np.mean(voix[act > .02] ** 2)) + 1e-9); duck = 1 - .62 * np.clip(lis / (lis.max() * .25 + 1e-9), 0, 1)

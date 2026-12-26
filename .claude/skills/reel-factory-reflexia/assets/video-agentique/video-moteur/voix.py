@@ -10,8 +10,13 @@ while racine != '/' and not os.path.exists(os.path.join(racine, 'CONTENT/REELS_C
 src = next((p for p in (os.path.join(ICI, 'tts-sadachbia.py'), os.path.join(racine, 'CONTENT/REELS_COMMUN/tts-sadachbia.py')) if os.path.exists(p)), None)
 if not src: sys.exit('tts-sadachbia.py introuvable')
 shutil.copy(src, D + '/tts.py')
+# ton choisi par Hari le 26/12/2026 (extrait A) : ne pas l'adoucir en « posé », la voix devient monotone
+STYLE = "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix et un rythme vif : "
+# le cache est lié au texte, pas au ton : si le ton change, on met l'ancienne prise de côté
+if os.path.exists(D + '/story.json') and json.load(open(D + '/story.json')).get('style') != C.get('voix_style', STYLE) and os.path.isdir(D + '/audio/voice-raw'):
+    shutil.rmtree(D + '/audio/voice-raw-avant', ignore_errors=True); os.rename(D + '/audio/voice-raw', D + '/audio/voice-raw-avant')
 json.dump({'model': 'gemini-3.8-flash-tts', 'voice': C.get('voix_nom', 'Sadachbia'), 'asr_model': 'gemini-3.5-flash', 'une_prise': True, 'force_end': C.get('force_end', {}),
-           'style': C.get('voix_style', "Dis ce texte comme une personne enjouée et complice qui montre une trouvaille à un ami : vive, souriante, articulée : "),
+           'style': C.get('voix_style', STYLE),
            'scenes': [{'id': k, 'sentences': [{'id': k, 'voice': v, 'cap': v}]} for k, v in C['voix'].items()]}, open(D + '/story.json', 'w'), ensure_ascii=False, indent=1)
 if subprocess.run([sys.executable, '-I', D + '/tts.py', D + '/work']).returncode: sys.exit(1)
 dur = {}

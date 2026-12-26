@@ -24,6 +24,11 @@ BASE = 'https://generativelanguage.googleapis.com/v1beta/models/'
 LAST_TTS = [0.0]
 
 
+def texte(d):   # une transcription peut revenir vide : on la traite comme « rien entendu » au lieu de planter
+    try: return d['candidates'][0]['content']['parts'][0]['text'].strip()
+    except (KeyError, IndexError): return ''
+
+
 def call(model, body, name):
     """Un appel ; limite du modèle vocal : 10 requêtes/minute (niveau 1) -> 7 s mini entre deux synthèses, reprise après un 429."""
     req = os.path.join(WORK, 'tmp', name + '.req.json'); out = os.path.join(WORK, 'tmp', name + '.resp.json')
@@ -49,6 +54,19 @@ def call(model, body, name):
 
 def wav_dur(p):
     w = wave.open(p); return w.getnframes() / w.getframerate()
+
+
+def pcm_seul(b):
+    """La réponse est un WAV complet dont le bloc « data » est suivi d'un bloc C2PA (origine du fichier). Tout écrire comme du son
+    donnait deux rafales de bruit en toute fin de vidéo (Hari, 26/12/2026) : on ne garde que le bloc « data ». Rend (son, fréquence ou None)."""
+    if b[:4] != b'RIFF': return b, None
+    i, rate = 12, None
+    while i + 8 <= len(b):
+        cid, n = b[i:i + 4], int.from_bytes(b[i + 4:i + 8], 'little')
+        if cid == b'fmt ': rate = int.from_bytes(b[i + 12:i + 16], 'little')
+        if cid == b'data': return b[i + 8:i + 8 + n], rate
+        i += 8 + n + (n & 1)
+    sys.exit('WAV sans bloc data')
 
 
 def norm(s):
@@ -91,9 +109,13 @@ if CFG.get('une_prise'):
         STYLE = CFG.get('style', '')   # consigne de ton placée devant le texte : la synthèse la lit à voix haute, on la coupe ensuite
         body = {'contents': [{'parts': [{'text': STYLE + full}]}], 'generationConfig': {'responseModalities': ['AUDIO'],
                 'speechConfig': {'voiceConfig': {'prebuiltVoiceConfig': {'voiceName': CFG['voice']}}}}}
-        d = call(CFG['model'], body, 'tts-prise')
-        part = d['candidates'][0]['content']['parts'][0]['inlineData']; pcm = base64.b64decode(part['data'])
-        rate = int(re.search(r'rate=(\d+)', part.get('mimeType', '')).group(1)) if 'rate=' in part.get('mimeType', '') else 24000
+        if STYLE and os.path.exists(rawall + '.orig.wav'):   # prise déjà payée, coupe de la consigne à refaire
+            w = wave.open(rawall + '.orig.wav'); part = {'mimeType': 'rate=%d' % w.getframerate()}; pcm = w.readframes(w.getnframes()); w.close(); spent -= 1
+        else:
+            d = call(CFG['model'], body, 'tts-prise')
+            part = d['candidates'][0]['content']['parts'][0]['inlineData']; pcm = base64.b64decode(part['data'])
+        pcm, vrai = pcm_seul(pcm)
+        rate = vrai or (int(re.search(r'rate=(\d+)', part.get('mimeType', '')).group(1)) if 'rate=' in part.get('mimeType', '') else 24000)
         with wave.open(rawall, 'wb') as w: w.setnchannels(1); w.setsampwidth(2); w.setframerate(rate); w.writeframes(pcm)
         spent += 1
         if STYLE:   # on retire la consigne lue à voix haute (n°21 v2 : choix de la coupe vérifié par transcription, prise brute gardée en .orig.wav)
@@ -106,7 +128,7 @@ if CFG.get('une_prise'):
                 seg = os.path.join(WORK, 'tmp', 'style-%d.wav' % k)
                 subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-ss', '%.3f' % b, '-t', '3.0', '-i', orig, '-ar', '24000', '-ac', '1', seg], check=True)
                 bodyA = {'contents': [{'parts': [{'text': "Transcris exactement, en français, ce qui est dit dans cet audio. Réponds uniquement par la transcription."}, {'inlineData': {'mimeType': 'audio/wav', 'data': base64.b64encode(open(seg, 'rb').read()).decode()}}]}]}
-                h = call(CFG['asr_model'], bodyA, 'asr-style-%d' % k)['candidates'][0]['content']['parts'][0]['text'].strip()
+                h = texte(call(CFG['asr_model'], bodyA, 'asr-style-%d' % k))
                 print('coupe candidate %.2f s : %s' % (b, h[:60]), flush=True)
                 if norm(h)[:8] and difflib.SequenceMatcher(None, norm(h)[:12], first).ratio() >= .7: cut = b; break
             if cut is None: sys.exit('consigne de style : aucune coupe ne fait commencer la prise par la 1re phrase')
@@ -123,7 +145,7 @@ if CFG.get('une_prise'):
         seg = os.path.join(WORK, 'tmp', 'seg-%s.wav' % tag)
         subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', rawall, '-ss', '%.3f' % a, '-to', '%.3f' % b, '-ar', '24000', '-ac', '1', seg], check=True)
         body = {'contents': [{'parts': [{'text': APROMPT}, {'inlineData': {'mimeType': 'audio/wav', 'data': base64.b64encode(open(seg, 'rb').read()).decode()}}]}]}
-        return call(CFG['asr_model'], body, 'asrseg-' + tag)['candidates'][0]['content']['parts'][0]['text'].strip()
+        return texte(call(CFG['asr_model'], body, 'asrseg-' + tag))
     bounds, start = [0.0], 0.0
     for k in range(n - 1):   # frontière k : parmi les silences proches de la fin attendue, celui dont le morceau transcrit colle le mieux à la phrase k
         expE = start + L[k] * rate
@@ -164,7 +186,7 @@ for sc in CFG['scenes']:
         prompt = ("Transcris exactement, en français, ce qui est dit dans cet audio. Écris tous les nombres en toutes lettres "
                   "(par exemple « vingt-trois »). Les noms propres anglais (InVideo, Synthesia, Runway, CapCut, Descript, HeyGen, Pictory, Lumen) s'écrivent tels quels. Réponds uniquement par la transcription.")
         body = {'contents': [{'parts': [{'text': prompt}, {'inlineData': {'mimeType': 'audio/wav', 'data': base64.b64encode(open(tr, 'rb').read()).decode()}}]}]}
-        heard = call(CFG['asr_model'], body, 'asr-' + s['id'])['candidates'][0]['content']['parts'][0]['text'].strip()
+        heard = texte(call(CFG['asr_model'], body, 'asr-' + s['id']))
         sim = difflib.SequenceMatcher(None, norm(s['voice']), norm(heard)).ratio()
         rows.append({'id': s['id'], 'scene': sc['id'], 'attendu': s['voice'], 'entendu': heard, 'similarite': round(sim, 2), 'parole_s': round(wav_dur(tr), 2), 'ok_texte': sim >= 0.85})
 

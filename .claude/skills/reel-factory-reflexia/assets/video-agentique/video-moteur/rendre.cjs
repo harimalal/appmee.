@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-/* node rendre.cjs <contenu.json> <planche|images|video|carrousel|verifier> [sortie] [--t 0,1.5,3] [--fps 30] [--processus 3]
+/* node rendre.cjs <contenu.json> <planche|images|video|son|carrousel|verifier> [sortie] [--t 0,1.5,3] [--fps 30] [--processus 3]
    Le modèle est lu dans .claude/skills/video-<modele>/modele.js. Aucune image n'est inventée ici : tout vient du contenu. */
 const {chromium}=require('playwright'),fs=require('fs'),path=require('path'),os=require('os'),{spawn,execFileSync}=require('child_process');
 const arg=(n,d)=>{const i=process.argv.indexOf('--'+n);return i>0?process.argv[i+1]:d};
@@ -28,8 +28,11 @@ const ouvrir=async(b)=>{const p=await b.newPage({viewport:{width:1080,height:192
   const nb=new Set();txt.forEach(s=>(s.match(/\d[\d\u00a0 .,]*\s?(?:%|€|\$|k\b|M\b|milli\w*|fois|×)/g)||[]).forEach(x=>{const v=x.replace(/[\u00a0\s]+$/,'');if(!src.includes(v.trim())&&!src.includes(v.replace(/[^\d.,]/g,'')))nb.add(v.trim())}));
   if(nb.size&&!c.demo){ko=1;console.log('CHIFFRES SANS SOURCE : '+[...nb].join(' · '))}
   if(info.alertes.length)ko=1;console.log(ko?'À CORRIGER':'PASSE');process.exitCode=ko}
+ const sonoriser=(muet,out)=>{fs.writeFileSync(tr+'/plan.json',JSON.stringify({total:T,temps:info.temps,sons:info.sons,musique:c.musique??(c.voix?'aucune':'calme'),voix_dossier:path.join(dos,base+'-voix'),camera:c.camera?path.resolve(dos,c.camera):null,seme:base}));execFileSync('python3',['-I',path.join(ICI,'son.py'),tr+'/plan.json',muet,out],{stdio:'inherit'});};
+ // son : refait seulement la bande son d'une vidéo déjà rendue (images inchangées)
+ if(mode=='son'){const v=path.join(dos,base+'.mp4'),x=path.join(tr,'avant.mp4');log();fs.copyFileSync(v,x);sonoriser(x,v);console.log('son refait',v)}
  if(mode=='video'){const fps=+arg('fps',30),N=Math.round(T*fps),P=+arg('processus',3),out=sortie||path.join(dos,base+'.mp4');log();const segs=[];
   await Promise.all(Array.from({length:P},async(_,k)=>{const pg=k==0?p:(await ouvrir(b)).p;const a=Math.floor(N*k/P),z=Math.floor(N*(k+1)/P),f=path.join(tr,`s${k}.mp4`);segs[k]=f;const ff=spawn('ffmpeg',['-v','error','-y','-f','image2pipe','-c:v','mjpeg','-framerate',fps,'-i','-','-c:v','libx264','-preset','medium','-crf','17','-pix_fmt','yuv420p','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-vf','scale=out_color_matrix=bt709:out_range=tv','-r',fps,f],{stdio:['pipe','inherit','inherit']});for(let i=a;i<z;i++){const im=await snap(pg,i/fps);if(!ff.stdin.write(im))await new Promise(r=>ff.stdin.once('drain',r))}ff.stdin.end();await new Promise(r=>ff.on('close',r))}));
   fs.writeFileSync(tr+'/l.txt',segs.map(s=>`file '${s}'`).join('\n'));const muet=path.join(tr,'muet.mp4');execFileSync('ffmpeg',['-v','error','-y','-f','concat','-safe','0','-i',tr+'/l.txt','-c','copy',muet]);
-  fs.writeFileSync(tr+'/plan.json',JSON.stringify({total:T,temps:info.temps,sons:info.sons,musique:c.musique??'calme',voix_dossier:path.join(dos,base+'-voix'),camera:c.camera?path.resolve(dos,c.camera):null,seme:base}));execFileSync('python3',['-I',path.join(ICI,'son.py'),tr+'/plan.json',muet,out],{stdio:'inherit'});console.log('vidéo',out)}
+  sonoriser(muet,out);console.log('vidéo',out)}
  await b.close();fs.rmSync(tr,{recursive:true,force:true})})().catch(e=>{console.error(e);process.exit(1)});
