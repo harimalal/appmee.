@@ -65,7 +65,8 @@ Décortiquer avant de produire. Si le moule existe, adapter. Sinon, créer le mo
 - L'accroche est tenue par la vidéo. « 8 agents ont fait… » seulement si c'est vrai.
 - On reprend une **mécanique**, jamais un texte, une image, un visage ou une marque.
 - Planche avant voix et vidéo. Rien n'est publié sans l'accord de Hari.
-- Public : indépendants, petites entreprises, bâtisseurs IA non développeurs.
+- Public : entrepreneurs en ligne, solos, startups, bâtisseurs IA non développeurs.
+- **Univers des exemples (Hari, 26/12)** : business en ligne, grand public et intemporel (e-commerce, coaching, formation en ligne, solo-entrepreneur, créateur, SaaS, startup). Jamais artisan, chantier, commerce de quartier ou métier manuel. Le cas se reconnaît en une seconde.
 - Dépenses : voix Google (1 appel par vidéo parlée). Tout autre crédit se demande.
 
 ## Coût constaté (26/12/2026)
