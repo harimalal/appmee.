@@ -1,0 +1,141 @@
+{
+ "modele": "mecanismes",
+ "theme": "indigo",
+ "demo": true,
+ "titre": "*Garder la main* sur l’IA",
+ "sous_titre": "quatre garde-fous, et où ils se placent",
+ "cartes": [
+  {
+   "icone": "pen-line",
+   "titre": "Le brouillon",
+   "role": "Valider",
+   "schema": "ligne",
+   "noeuds": [
+    {
+     "texte": "Demande",
+     "icone": "mail"
+    },
+    {
+     "texte": "IA",
+     "icone": "claude"
+    },
+    {
+     "texte": "Brouillon",
+     "icone": "file-text"
+    },
+    {
+     "texte": "Toi",
+     "icone": "user"
+    }
+   ],
+   "etapes": [
+    "Un client écrit",
+    "L’IA prépare la réponse",
+    "Elle reste en brouillon",
+    {
+     "texte": "Tu relis, tu envoies",
+     "ton": "ok"
+    }
+   ],
+   "resultat": "Rien ne part sans toi"
+  },
+  {
+   "icone": "scale",
+   "titre": "Le seuil",
+   "role": "Trier",
+   "schema": "controle",
+   "noeuds": [
+    {
+     "texte": "Demande",
+     "icone": "mail"
+    },
+    {
+     "texte": "IA",
+     "icone": "claude"
+    },
+    "Risqué ?",
+    {
+     "texte": "Elle répond",
+     "icone": "check"
+    },
+    {
+     "texte": "Tu décides",
+     "icone": "user"
+    }
+   ],
+   "etapes": [
+    "Une demande arrive",
+    "L’IA estime le risque",
+    "Remboursement : risqué",
+    {
+     "texte": "Elle te passe la main",
+     "noeud": 4,
+     "ton": "ko"
+    }
+   ],
+   "resultat": "Le risqué passe toujours par toi"
+  },
+  {
+   "icone": "refresh-cw",
+   "titre": "La correction",
+   "role": "Apprendre",
+   "schema": "boucle",
+   "noeuds": [
+    {
+     "texte": "IA",
+     "icone": "claude"
+    },
+    {
+     "texte": "Réponse",
+     "icone": "message-square"
+    },
+    {
+     "texte": "Ta note",
+     "icone": "star"
+    }
+   ],
+   "etapes": [
+    "L’IA rédige",
+    "Tu lis la réponse",
+    "Tu notes ce qui cloche",
+    "La note nourrit la suivante"
+   ],
+   "resultat": "Chaque semaine, moins à corriger"
+  },
+  {
+   "icone": "hand",
+   "titre": "Le bouton stop",
+   "role": "Couper",
+   "schema": "fourche",
+   "noeuds": [
+    {
+     "texte": "IA",
+     "icone": "claude"
+    },
+    {
+     "texte": "Compteur",
+     "icone": "gauge"
+    },
+    {
+     "texte": "Continue",
+     "icone": "play"
+    },
+    {
+     "texte": "Coupée",
+     "icone": "power"
+    }
+   ],
+   "etapes": [
+    "Elle enchaîne les actions",
+    "On compte chaque dépense",
+    {
+     "texte": "Limite atteinte : coupée",
+     "noeud": 3,
+     "ton": "ko"
+    }
+   ],
+   "resultat": "Aucune facture surprise"
+  }
+ ],
+ "en_bref": "Une IA sans garde-fou, c’est *un pari*"
+}

@@ -1,0 +1,139 @@
+{
+ "modele": "schema-vivant",
+ "forme": "arbre",
+ "theme": "nuit",
+ "demo": true,
+ "titre": "CRÉER AVEC [L’IA]",
+ "sous_titre": "15 outils · du brouillon au client · à garder",
+ "racine": {
+  "icone": "sparkles",
+  "texte": "TON IDÉE"
+ },
+ "branches": [
+  {
+   "nom": "Écrire",
+   "rameaux": [
+    {
+     "icone": "pen-line",
+     "nom": "Textes",
+     "feuilles": [
+      {
+       "icone": "claude",
+       "nom": "Claude",
+       "note": "rédige et relit"
+      },
+      {
+       "icone": "openai",
+       "nom": "ChatGPT",
+       "note": "idées en vrac"
+      }
+     ]
+    },
+    {
+     "icone": "search",
+     "nom": "Recherche",
+     "feuilles": [
+      {
+       "icone": "perplexity",
+       "nom": "Perplexity",
+       "note": "cite ses sources"
+      },
+      {
+       "icone": "gemini",
+       "nom": "Gemini",
+       "note": "lit tes fichiers"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nom": "Montrer",
+   "rameaux": [
+    {
+     "icone": "image",
+     "nom": "Images",
+     "feuilles": [
+      {
+       "icone": "midjourney",
+       "nom": "Midjourney",
+       "note": "univers visuel"
+      },
+      {
+       "icone": "ideogram",
+       "nom": "Ideogram",
+       "note": "texte dans l’image"
+      },
+      {
+       "icone": "recraft",
+       "nom": "Recraft",
+       "note": "icônes et logos"
+      }
+     ]
+    },
+    {
+     "icone": "video",
+     "nom": "Vidéo",
+     "feuilles": [
+      {
+       "icone": "runway",
+       "nom": "Runway",
+       "note": "plans animés"
+      },
+      {
+       "icone": "kling",
+       "nom": "Kling",
+       "note": "image vers vidéo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nom": "Livrer",
+   "rameaux": [
+    {
+     "icone": "app-window",
+     "nom": "Applis",
+     "feuilles": [
+      {
+       "icone": "lovable",
+       "nom": "Lovable",
+       "note": "une app en parlant"
+      },
+      {
+       "icone": "replit",
+       "nom": "Replit",
+       "note": "code et mise en ligne"
+      }
+     ]
+    },
+    {
+     "icone": "workflow",
+     "nom": "Relier",
+     "feuilles": [
+      {
+       "icone": "make",
+       "nom": "Make",
+       "note": "scénarios visuels"
+      },
+      {
+       "icone": "n8n",
+       "nom": "n8n",
+       "note": "chez toi"
+      },
+      {
+       "icone": "zapier",
+       "nom": "Zapier",
+       "note": "le plus rapide"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "icone": "bookmark",
+  "texte": "Enregistre la carte"
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "modele": "camera-devant",
+ "mode": "classement",
+ "demo": true,
+ "camera": "ma-video.mp4",
+ "titre": "6 outils pour créer une app|*notés sur 20*",
+ "categorie": "Créer une app",
+ "critere_court": "note du comparatif",
+ "critere": "Note",
+ "unite": "/ 20",
+ "rangs": [
+  {
+   "nom": "Base44",
+   "icone": "boxes",
+   "valeur": 12,
+   "note": "Facile, mais tes données restent chez eux"
+  },
+  {
+   "nom": "Bolt",
+   "icone": "bolt",
+   "valeur": 12,
+   "note": "Rapide pour une démo"
+  },
+  {
+   "nom": "Emergent",
+   "icone": "layers",
+   "valeur": 13,
+   "note": "Vise les vraies applis avec paiement"
+  },
+  {
+   "nom": "v0",
+   "icone": "v0",
+   "valeur": 13,
+   "note": "Les plus beaux écrans"
+  },
+  {
+   "nom": "Replit",
+   "icone": "replit",
+   "valeur": 15,
+   "note": "Le plus complet, facture à surveiller"
+  },
+  {
+   "nom": "Lovable",
+   "icone": "lovable",
+   "valeur": 15,
+   "note": "Le plus simple quand tu ne codes pas"
+  }
+ ],
+ "cta": {
+  "texte": "Commente APP pour le tableau"
+ }
+}

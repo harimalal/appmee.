@@ -4,7 +4,7 @@ Règle : **aucune valeur « non vérifiée » ne s'écrit dans un reel ou une l�
 
 | Affirmation | Statut | Source retrouvée |
 |---|---|---|
-| 46 605 hooks TikTok analysés | partiellement vérifié (étude existante, lue en fragments) | Shruti Mishra, *The Science of the First Three Seconds* (≈ 1 950 comptes de marques, fin 2019 → début 2025) |
+| 46 605 hooks TikTok analysés | **RETIRÉE de PsyArXiv** (constaté le 26/12/2026, raison non trouvée) : ne plus s'en servir comme preuve | Shruti Mishra, *The Science of the First Three Seconds* (≈ 1 950 comptes de marques, fin 2019 → début 2025) |
 | Curiosity gap et urgence > adresse directe / instruction | rapporté par blog | Klap, *8 Hook Examples for Short-Form Video in 2026* (https://klap.app/blog/social-media-hooks) |
 | Hooks émotionnels ≈ 3,2 % des posts, plus de commentaires et de partages | rapporté par blog | non vérifié sur le papier |
 | « you » vs « I » | corrélationnel, vues relatives (pas de rétention) | The Content Labs, 14 424 vidéos : « you » 9,62× vs « I » 6,18× les vues habituelles du compte (https://thecontentlabs.app/blog/you-vs-i-hooks-data-study) |

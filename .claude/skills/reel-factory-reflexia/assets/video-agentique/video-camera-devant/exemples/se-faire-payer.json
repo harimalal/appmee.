@@ -1,0 +1,35 @@
+{
+ "modele": "camera-devant",
+ "mode": "colonnes",
+ "camera": "ma-video.mp4",
+ "gauche": "Tu *dis*",
+ "droite": "Dis *plutôt*",
+ "lignes": [
+  [
+   "Quand vous pouvez",
+   "Avant vendredi"
+  ],
+  [
+   "Désolé d’insister",
+   "Je fais le point"
+  ],
+  [
+   "Petit rappel",
+   "La date est passée"
+  ],
+  [
+   "Ça ira ?",
+   "On cale une date ?"
+  ]
+ ],
+ "voix": {
+  "l1": "Tu dis : quand vous pouvez. Dis plutôt : avant vendredi.",
+  "l2": "Tu dis : désolé d'insister. Dis plutôt : je fais le point.",
+  "l3": "Tu dis : petit rappel. Dis plutôt : la date est passée.",
+  "l4": "Tu dis : ça ira ? Dis plutôt : on cale une date ?"
+ },
+ "soustitres": false,
+ "cta": {
+  "texte": "Garde ces 4 phrases"
+ }
+}

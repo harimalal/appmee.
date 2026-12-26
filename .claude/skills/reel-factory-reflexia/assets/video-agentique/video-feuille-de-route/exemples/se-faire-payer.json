@@ -1,0 +1,113 @@
+{
+ "modele": "feuille-de-route",
+ "theme": "corail",
+ "titre": "Être payé à temps|en *6 réflexes*",
+ "sous_titre": "du premier échange au virement",
+ "etiquette_livrable": "CE SOIR",
+ "etapes": [
+  {
+   "icone": "handshake",
+   "role": "Avant de dire oui",
+   "titre": "Poser le cadre",
+   "points": [
+    {
+     "icone": "calendar",
+     "texte": "Une date de paiement écrite"
+    },
+    {
+     "icone": "user",
+     "texte": "Le nom de qui paie"
+    },
+    {
+     "icone": "percent",
+     "texte": "Un acompte, toujours"
+    }
+   ],
+   "livrable": "Trois lignes à coller partout"
+  },
+  {
+   "icone": "file-text",
+   "role": "Le devis",
+   "titre": "Le rendre signable",
+   "points": [
+    {
+     "icone": "list-checks",
+     "texte": "Ce qui est inclus"
+    },
+    {
+     "icone": "ban",
+     "texte": "Ce qui ne l’est pas"
+    },
+    {
+     "icone": "signature",
+     "texte": "Une case à signer"
+    }
+   ]
+  },
+  {
+   "icone": "claude",
+   "role": "La facture",
+   "titre": "L’envoyer le jour même",
+   "points": [
+    {
+     "icone": "zap",
+     "texte": "Claude la prépare"
+    },
+    {
+     "icone": "eye",
+     "texte": "Tu relis le montant"
+    },
+    {
+     "icone": "send",
+     "texte": "Elle part avant ce soir"
+    }
+   ],
+   "livrable": "Un modèle de message"
+  },
+  {
+   "icone": "bell",
+   "role": "Le rappel",
+   "titre": "Prévenir avant la date",
+   "points": [
+    {
+     "icone": "heart",
+     "texte": "Un mot aimable"
+    },
+    {
+     "icone": "link",
+     "texte": "Le lien de paiement"
+    },
+    {
+     "icone": "paperclip",
+     "texte": "La facture jointe"
+    }
+   ]
+  },
+  {
+   "icone": "phone",
+   "role": "Le retard",
+   "titre": "Appeler, pas écrire",
+   "points": [
+    "Tu demandes ce qui bloque",
+    "Tu proposes une date",
+    "Tu confirmes par écrit"
+   ]
+  },
+  {
+   "icone": "chart-line",
+   "role": "Chaque mois",
+   "titre": "Regarder qui traîne",
+   "points": [
+    "Trier par retard",
+    "Revoir leurs conditions",
+    "Dire non au prochain"
+   ],
+   "livrable": "Une liste de trois noms"
+  }
+ ],
+ "cta": {
+  "icone": "gift",
+  "haut": "Les messages prêts à copier",
+  "texte": "Commente *PAYÉ*"
+ }
+}

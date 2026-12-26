@@ -1,0 +1,41 @@
+{
+ "modele": "camera-devant",
+ "mode": "colonnes",
+ "demo": true,
+ "camera": "ma-video.mp4",
+ "gauche": "Tu *veux*",
+ "droite": "Il te *faut*",
+ "lignes": [
+  [
+   "Des clients",
+   "Une offre claire"
+  ],
+  [
+   "Du temps",
+   "Un système"
+  ],
+  [
+   "De meilleurs prix",
+   "Des preuves"
+  ],
+  [
+   "De la régularité",
+   "Une date fixe"
+  ],
+  [
+   "Une IA utile",
+   "De bons exemples"
+  ]
+ ],
+ "voix": {
+  "l1": "Tu veux des clients ? Il te faut une offre claire.",
+  "l2": "Tu veux du temps ? Il te faut un système.",
+  "l3": "Tu veux de meilleurs prix ? Il te faut des preuves.",
+  "l4": "Tu veux de la régularité ? Il te faut une date fixe.",
+  "l5": "Tu veux une IA utile ? Il te faut de bons exemples."
+ },
+ "soustitres": false,
+ "cta": {
+  "texte": "Enregistre et refais-la lundi"
+ }
+}

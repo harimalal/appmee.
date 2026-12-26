@@ -262,7 +262,7 @@ Source : 2e document collé par Hari le 16/12 (30 hooks classés par mécanique)
 
 | Affirmation du document | Statut | Ce qu'on a retrouvé |
 |---|---|---|
-| 46 605 hooks TikTok analysés | **partiellement vérifié** | L'étude existe : Shruti Mishra, *The Science of the First Three Seconds* (≈ 1 950 comptes de marques, fin 2019 → début 2025). Lue seulement en fragments. |
+| 46 605 hooks TikTok analysés | **retirée de PsyArXiv (vu le 26/12/2026)** | L'étude existe : Shruti Mishra, *The Science of the First Three Seconds* (≈ 1 950 comptes de marques, fin 2019 → début 2025). Lue seulement en fragments. |
 | Curiosity gap et urgence battent l'adresse directe et l'instruction dans la plupart des catégories | rapporté par un blog (Klap) | Va **contre** une lecture trop forte de « tu bat je » : la curiosité compte autant que le « tu ». |
 | Hooks émotionnels ≈ 3,2 % des posts, plus de commentaires et de partages | rapporté par un blog | Non vérifié sur le papier. |
 | « Tu/votre » retient presque 2× plus que « je » | **non vérifié, non retrouvé** | Le plus proche : The Content Labs, 14 424 vidéos TikTok + Instagram : « you » = 9,62× les vues habituelles du compte, « I » = 6,18× (≈ +56 %). C'est du **corrélationnel sur les vues**, pas de la rétention. OverseerOS (4 784 hooks YouTube) : 32,5 % des hooks en 2e personne, **ne mesure pas la rétention**. |
@@ -275,7 +275,7 @@ Source : 2e document collé par Hari le 16/12 (30 hooks classés par mécanique)
 Conséquence : aucune de ces valeurs n'entre dans un reel ou une légende. Elles servent d'**hypothèses à tester** avec la règle des 3 ouvertures rivales.
 
 ### 8.2 Les 3 principes du document = règles dures (voir section 2, points 8 à 10)
-1. **« Tu » avant « je »** dans la 1re phrase, sauf exception justifiée. À combiner avec une boucle de curiosité (l'étude Mishra rapportée pèse pour la curiosité).
+1. **« Tu » avant « je »** dans la 1re phrase, sauf exception justifiée. À combiner avec une boucle de curiosité (preuve solide sur la curiosité : voir HOOKS_RETENTION_2026.md).
 2. **Chiffre exact** dans la promesse (jamais « plein de », « beaucoup »). Un chiffre non sourcé est interdit.
 3. **Boucle finale** : la dernière phrase ou image renvoie à la première (rejeu). Ouverture et fermeture en miroir.
 

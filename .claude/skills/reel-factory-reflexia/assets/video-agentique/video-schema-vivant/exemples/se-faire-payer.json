@@ -1,0 +1,78 @@
+{
+ "modele": "schema-vivant",
+ "theme": "nuit",
+ "surtitre": "Pendant que tu travailles",
+ "titre": "Le trajet d’une *facture*",
+ "sous_titre": "quatre relais, un seul te demande du temps",
+ "moyeu": "wallet",
+ "lignes": [
+  {
+   "icone": "file-text",
+   "titre": "Préparer",
+   "cases": [
+    "Mission finie",
+    "Montant",
+    "Facture",
+    "Relecture"
+   ],
+   "exemple": [
+    "livré",
+    "vérifié",
+    "prête",
+    "ton œil"
+   ]
+  },
+  {
+   "icone": "gmail",
+   "titre": "Envoyer",
+   "cases": [
+    "Message",
+    "Pièce jointe",
+    "Lien",
+    "Accusé"
+   ],
+   "exemple": [
+    "court",
+    "ajoutée",
+    "testé",
+    "bien reçu"
+   ]
+  },
+  {
+   "icone": "bell",
+   "titre": "Rappeler",
+   "cases": [
+    "Avant la date",
+    "Le jour même",
+    "Après",
+    "Stop si payé"
+   ],
+   "exemple": [
+    "petit mot",
+    "rappel",
+    "tu appelles",
+    "on arrête"
+   ]
+  },
+  {
+   "icone": "stripe",
+   "titre": "Encaisser",
+   "cases": [
+    "Virement",
+    "Pointage",
+    "Merci",
+    "Avis client"
+   ],
+   "exemple": [
+    "arrivé",
+    "rapproché",
+    "envoyé",
+    "demandé"
+   ]
+  }
+ ],
+ "cta": {
+  "icone": "bookmark",
+  "texte": "Enregistre le trajet"
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "modele": "concept",
+ "theme": "nuit",
+ "zones": [
+  {
+   "nom": "J’espère",
+   "note": "tu attends"
+  },
+  {
+   "nom": "Je réclame",
+   "note": "tu t’excuses"
+  },
+  {
+   "nom": "Je préviens",
+   "note": "tu poses la date"
+  }
+ ],
+ "arrivee": {
+  "nom": "C’est payé",
+  "note": "sans y penser"
+ }
+}

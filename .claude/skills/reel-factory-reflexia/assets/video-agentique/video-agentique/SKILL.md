@@ -1,0 +1,63 @@
+---
+name: video-agentique
+description: Système agentique vidéo de Reflex IA. À utiliser dès que Hari donne une thématique et veut une ou plusieurs vidéos (« fais-moi des vidéos sur X », « produis à la volée », « décline ce sujet », « un lot sur… »), ou envoie des vidéos de référence à reproduire. Choisit parmi 9 modèles vidéo, fait travailler les agents hook, script, adaptateur et critique, montre une planche à valider, puis produit.
+---
+
+# Système agentique vidéo
+
+**Une thématique entre, plusieurs vidéos très différentes sortent.** Le sujet change le contenu, jamais le code.
+
+## L'équipe
+| Étape | Qui | Rend |
+|---|---|---|
+| 0 Référence nouvelle | agent `video-decortiqueur` | fiche, modèle existant ou à créer |
+| 1 Matière | agent `reel-veilleur` ou recherche directe | faits sourcés dans `FAITS.md`, angles |
+| 2 Accroche | agent **`expert-hook`** (obligatoire) | 10 hooks à partir des 12 moules reproductibles de `CONTENT/REELS_COMMUN/HOOKS_RETENTION_2026.md` → 3 rivales → 1 |
+| 3 Choix des modèles | toi, avec la table ci-dessous | 3 modèles au plus différents |
+| 4 Script | agent `expert-script` (modèles avec voix) | un des 5 scripts reproductibles, minuté, deux retournements, fin en boucle |
+| 5 Contenu | agent **`video-adaptateur`**, un par vidéo, en parallèle | `contenu.json` + planche |
+| 6 Critique | agent `reel-critique`, qui ne connaît pas les intentions | ce qui ferait partir quelqu'un |
+| **Porte** | **Hari valide la planche du lot** | ses mots dans `VALIDE` |
+| 7 Production | `atelier.py videos` | mp4 contrôlés |
+| 8 Légende | agent `reel-legende` | légende, mot-clé, ressource |
+
+## Choisir le modèle : la forme du sujet décide
+| Le sujet est… | Modèle | Preuve |
+|---|---|---|
+| une progression, une méthode | `feuille-de-route` | 2 références du même auteur |
+| un domaine à résumer | `une-page` | 1 |
+| un processus, une carte d'outils | `schema-vivant` | 2 |
+| plusieurs « comment ça marche » | `mecanismes` | 1 |
+| une idée, un cap à passer | `concept` | 1 |
+| quelque chose qui se fabrique | `ecran-agents` | 2 |
+| une explication à défendre | `camera-tableau` | 3 |
+| une opposition, un classement mesuré | `camera-devant` | 2 |
+| des phrases ou listes à recopier | `stylo` | 2 |
+
+Pour un lot : pas deux modèles dont le but est le même (`enregistrer`, `partager`, `commenter`, `revoir`), un clair et un sombre au moins, un avec voix et un muet. `atelier.py modeles` montre ce qui a déjà servi récemment.
+
+## Dérouler un lot
+```bash
+cd .claude/skills/video-agentique
+python3 atelier.py modeles
+python3 atelier.py lot "<thématique>" <modele> <modele> <modele>
+# accroches, puis un video-adaptateur par fichier
+python3 atelier.py verifier CONTENT/<date>_lot-<thematique>
+python3 atelier.py planches CONTENT/<date>_lot-<thematique>   # envoyer planche-lot.jpg à Hari et s'arrêter
+python3 atelier.py videos   CONTENT/<date>_lot-<thematique>   # après son accord seulement
+```
+Ensuite : copie dans `CONTENT/REELS_INSTAGRAM/`, `INDEX.md`, registre (`CONTENT/REELS_FILE/`), commit, envoi.
+
+## Quand Hari envoie des références
+Décortiquer avant de produire. Si le moule existe, adapter. Sinon, créer le modèle (procédure dans `video-moteur`), le prouver sur deux sujets sans rapport, puis l'ajouter à `catalogue.json` et à la table ci-dessus.
+
+## Règles qui ne bougent pas
+- Aucune donnée inventée ; un chiffre sans source fait échouer le contrôle.
+- L'accroche est tenue par la vidéo. « 8 agents ont fait… » seulement si c'est vrai.
+- On reprend une **mécanique**, jamais un texte, une image, un visage ou une marque.
+- Planche avant voix et vidéo. Rien n'est publié sans l'accord de Hari.
+- Public : indépendants, petites entreprises, bâtisseurs IA non développeurs.
+- Dépenses : voix Google (1 appel par vidéo parlée). Tout autre crédit se demande.
+
+## Coût constaté (26/12/2026)
+Rendu d'une vidéo de 8 à 17 s : moins de 30 s de calcul. Vidéo muette : 0. Vidéo parlée : 1 appel de voix + les transcriptions de contrôle.

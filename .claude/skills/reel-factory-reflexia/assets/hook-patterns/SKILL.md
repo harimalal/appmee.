@@ -8,6 +8,7 @@ description: À utiliser ABSOLUMENT avant d'écrire le hook, le script ou la str
 Contexte : nos premiers reels font 500–1 000 vues avec une rétention très mauvaise (swipe à 3–5 s). Le reel n°26 (tier list des agents de code) a été jugé « exceptionnel » par Hari : il fixe le niveau (`CONTENT/REELS_COMMUN/NIVEAU_EXIGENCE_N26.md`). Ce skill sert à **trouver le hook avant de produire quoi que ce soit**.
 
 Fichiers de référence :
+- **À lire en premier : `CONTENT/REELS_COMMUN/HOOKS_RETENTION_2026.md`** (recherche du 26/12/2026 : preuves, 12 hooks reproductibles, 5 scripts, contrôle en 6 questions). Il prime en cas de désaccord.
 - Détail de chaque formule : `CONTENT/REELS_COMMUN/HOOKS_ET_STRUCTURES.md` (sections 3, 7, 8)
 - Ce que valent les « études » : `references/etudes-et-sources.md`
 - Procédure complète : `CONTENT/REELS_COMMUN/PROTOCOLE_EXPERTS.md`

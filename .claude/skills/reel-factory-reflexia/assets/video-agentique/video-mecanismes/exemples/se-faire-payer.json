@@ -1,0 +1,99 @@
+{
+ "modele": "mecanismes",
+ "theme": "blanc",
+ "titre": "Trois façons d’être *payé*",
+ "sous_titre": "et ce qui se passe quand ça coince",
+ "cartes": [
+  {
+   "icone": "percent",
+   "titre": "L’acompte",
+   "role": "Avant",
+   "schema": "ligne",
+   "noeuds": [
+    {
+     "texte": "Devis",
+     "icone": "file-text"
+    },
+    {
+     "texte": "Acompte",
+     "icone": "coins"
+    },
+    {
+     "texte": "Tu démarres",
+     "icone": "play"
+    }
+   ],
+   "etapes": [
+    "Le client signe",
+    "Il verse l’acompte",
+    {
+     "texte": "Là, tu commences",
+     "ton": "ok"
+    }
+   ],
+   "resultat": "Personne ne disparaît en route"
+  },
+  {
+   "icone": "bell",
+   "titre": "Le rappel",
+   "role": "Pendant",
+   "schema": "fourche",
+   "noeuds": [
+    {
+     "texte": "Facture",
+     "icone": "send"
+    },
+    {
+     "texte": "La veille",
+     "icone": "calendar"
+    },
+    {
+     "texte": "Payé",
+     "icone": "check"
+    },
+    {
+     "texte": "Tu appelles",
+     "icone": "phone"
+    }
+   ],
+   "etapes": [
+    "La facture est partie",
+    "Un mot la veille de la date",
+    {
+     "texte": "Toujours rien ? Tu appelles",
+     "noeud": 3,
+     "ton": "ko"
+    }
+   ],
+   "resultat": "Le retard dure un jour, pas un mois"
+  },
+  {
+   "icone": "refresh-cw",
+   "titre": "L’abonnement",
+   "role": "Toujours",
+   "schema": "boucle",
+   "noeuds": [
+    {
+     "texte": "Service",
+     "icone": "wrench"
+    },
+    {
+     "texte": "Prélèvement",
+     "icone": "credit-card"
+    },
+    {
+     "texte": "Bilan",
+     "icone": "chart-line"
+    }
+   ],
+   "etapes": [
+    "Tu rends service",
+    "Le paiement part seul",
+    "Tu montres le résultat",
+    "Et le mois recommence"
+   ],
+   "resultat": "Plus rien à réclamer"
+  }
+ ],
+ "en_bref": "Le bon moment pour réclamer, c’est *avant*"
+}

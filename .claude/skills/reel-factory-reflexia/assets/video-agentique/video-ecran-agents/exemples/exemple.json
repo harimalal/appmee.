@@ -1,0 +1,77 @@
+{
+ "modele": "ecran-agents",
+ "demo": true,
+ "decor": "bureau-jour",
+ "accroche": "8 agents Claude|montent une vidéo",
+ "logos": [
+  "claude",
+  "film"
+ ],
+ "atelier": "atelier vidéo",
+ "fichier": "devis-sans-reponse.mp4",
+ "bouton": "Exporter",
+ "titre_plan": "consignes",
+ "agents": [
+  "hook",
+  "script",
+  "images",
+  "rythme",
+  "voix",
+  "son",
+  "relecture",
+  "chef"
+ ],
+ "plan": [
+  "# reel : le devis",
+  "hook = \"Pas de réponse ?\"",
+  "  duree: 2.4 s",
+  "  visuel: boite vide",
+  "scene 1 : la pile",
+  "  voix: \"il croule\"",
+  "  image: 27 dossiers",
+  "scene 2 : jour 5",
+  "  agent: relance",
+  "  ton: court, utile",
+  "# verifier",
+  "  sous-titres: oui",
+  "  volume: -14",
+  "  chiffres: sources",
+  "scene 3 : reponse",
+  "  image: signature",
+  "  son: carillon",
+  "# fin",
+  "  mot: DEVIS",
+  "  exporter: 9:16"
+ ],
+ "objets": [
+  "sous-titres",
+  "rythme",
+  "pile",
+  "jour 5"
+ ],
+ "creations": [
+  {
+   "surtitre": "Ton devis est parti.",
+   "mot": "Pas de réponse ?",
+   "icone": "mail-question-mark"
+  },
+  {
+   "surtitre": "Chez ton client,",
+   "mot": "27 dossiers",
+   "icone": "files"
+  },
+  {
+   "surtitre": "Au bout de cinq jours,",
+   "mot": "il part seul",
+   "icone": "send"
+  },
+  {
+   "surtitre": "Et là, enfin :",
+   "mot": "il signe.",
+   "icone": "signature"
+  }
+ ],
+ "cta": {
+  "texte": "Commente ATELIER, je t’envoie l’équipe"
+ }
+}

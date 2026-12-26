@@ -1,0 +1,63 @@
+{
+ "modele": "une-page",
+ "theme": "papier",
+ "demo": true,
+ "titre": "Toute la [prospection] sur une page",
+ "racine": {
+  "icone": "target"
+ },
+ "sections": [
+  {
+   "titre": "Cibler",
+   "points": [
+    "Un seul métier à la fois",
+    "Une ville ou un réseau",
+    "Un signal récent"
+   ]
+  },
+  {
+   "titre": "Écrire",
+   "points": [
+    "Une phrase sur eux",
+    "Une phrase sur le problème",
+    "Une question, pas une offre"
+   ]
+  },
+  {
+   "titre": "Envoyer",
+   "points": [
+    "Le bon canal",
+    "Dix messages, pas mille",
+    "Toujours signés"
+   ]
+  },
+  {
+   "titre": "Relancer",
+   "points": [
+    "Au bout de cinq jours",
+    "Avec une info nouvelle",
+    "Trois fois maximum"
+   ]
+  },
+  {
+   "titre": "Suivre",
+   "points": [
+    "Qui a ouvert la porte",
+    "Ce qu’ils ont répondu",
+    "La date du prochain pas"
+   ]
+  },
+  {
+   "titre": "Avec l’IA",
+   "points": [
+    "Elle cherche les signaux",
+    "Elle prépare le brouillon",
+    "Toi, tu envoies"
+   ]
+  }
+ ],
+ "cta": {
+  "icone": "bookmark",
+  "texte": "Enregistre cette page"
+ }
+}

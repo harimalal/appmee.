@@ -1,0 +1,155 @@
+{
+ "modele": "feuille-de-route",
+ "theme": "nuit",
+ "demo": true,
+ "titre": "Créer son premier|*assistant IA* en _7 étapes_",
+ "sous_titre": "zéro code · un week-end · un vrai résultat",
+ "etapes": [
+  {
+   "icone": "target",
+   "role": "Commence ici",
+   "titre": "Choisir la bonne tâche",
+   "points": [
+    {
+     "icone": "repeat",
+     "texte": "Elle revient chaque semaine"
+    },
+    {
+     "icone": "clock",
+     "texte": "Elle te prend plus de 20 min"
+    },
+    {
+     "icone": "list-checks",
+     "texte": "Tu sais dire quand c’est réussi"
+    },
+    {
+     "icone": "shield-check",
+     "texte": "Une erreur ne coûte pas cher"
+    }
+   ],
+   "livrable": "Une phrase : « il doit… »"
+  },
+  {
+   "icone": "folder-open",
+   "role": "Donne-lui ta matière",
+   "titre": "Réunir tes exemples",
+   "points": [
+    {
+     "icone": "file-text",
+     "texte": "3 réponses dont tu es fier"
+    },
+    {
+     "icone": "file-x",
+     "texte": "1 réponse ratée, expliquée"
+    },
+    {
+     "icone": "drive",
+     "texte": "Tes tarifs et conditions"
+    },
+    {
+     "icone": "users",
+     "texte": "Qui sont tes clients"
+    }
+   ],
+   "livrable": "Un dossier de 5 fichiers"
+  },
+  {
+   "icone": "claude",
+   "role": "Installe-le",
+   "titre": "Créer un projet Claude",
+   "points": [
+    {
+     "icone": "plus",
+     "texte": "Nouveau projet"
+    },
+    {
+     "icone": "upload",
+     "texte": "Dépose tes 5 fichiers"
+    },
+    {
+     "icone": "pen-line",
+     "texte": "Écris son rôle en 3 lignes"
+    },
+    {
+     "icone": "ban",
+     "texte": "Écris ce qu’il ne fait jamais"
+    }
+   ],
+   "livrable": "Un assistant qui te connaît"
+  },
+  {
+   "icone": "flask-conical",
+   "role": "Mets-le à l’épreuve",
+   "titre": "Tester 10 vrais cas",
+   "points": [
+    {
+     "icone": "mail",
+     "texte": "5 demandes faciles"
+    },
+    {
+     "icone": "triangle-exclamation-point",
+     "texte": "3 demandes piégées"
+    },
+    {
+     "icone": "message-square-x",
+     "texte": "2 clients mécontents"
+    },
+    {
+     "icone": "pencil",
+     "texte": "Corrige la consigne, pas la réponse"
+    }
+   ]
+  },
+  {
+   "icone": "make",
+   "role": "Branche-le",
+   "titre": "Le relier à tes outils",
+   "points": [
+    {
+     "icone": "gmail",
+     "texte": "Lire les demandes"
+    },
+    {
+     "icone": "notion",
+     "texte": "Noter dans ton suivi"
+    },
+    {
+     "icone": "agenda",
+     "texte": "Proposer un créneau"
+    },
+    {
+     "icone": "slack",
+     "texte": "Te prévenir"
+    }
+   ],
+   "livrable": "Il prépare, tu valides"
+  },
+  {
+   "icone": "eye",
+   "role": "Garde la main",
+   "titre": "Valider avant d’envoyer",
+   "points": [
+    "Brouillon, jamais envoi direct",
+    "Tu relis pendant 2 semaines",
+    "Tu notes chaque correction",
+    "Il apprend de la note"
+   ]
+  },
+  {
+   "icone": "rocket",
+   "role": "Passe à la suite",
+   "titre": "Dupliquer la méthode",
+   "points": [
+    "Même dossier, autre tâche",
+    "Un assistant par métier",
+    "Une revue par mois",
+    "Supprime ce qui ne sert pas"
+   ]
+  }
+ ],
+ "cta": {
+  "icone": "gift",
+  "haut": "Les 7 étapes, prêtes à copier",
+  "texte": "Commente *ASSISTANT*"
+ }
+}

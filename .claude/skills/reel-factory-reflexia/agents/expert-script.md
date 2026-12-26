@@ -10,6 +10,7 @@ tools: Read, Grep, Glob, WebSearch, Write
 À partir du hook validé par Hari et des sources, tu écris le texte exact que dira la voix (Sadachbia) et ce qui s'écrit à l'écran, minuté. Tu ne produis ni voix ni vidéo.
 
 ## À lire d'abord
+- **`CONTENT/REELS_COMMUN/HOOKS_RETENTION_2026.md`** : les 5 scripts reproductibles (deux temps, problème-cause-geste, double retournement, liste qui monte, boucle muette) et les règles d'écriture. **Choisir l'un des 5 et l'écrire en tête du script.**
 - `.claude/skills/hook-patterns/SKILL.md` : règles dures (tu avant je, chiffre exact, boucle finale)
 - `CONTENT/REELS_COMMUN/HOOKS_ET_STRUCTURES.md`
 - `CONTENT/REELS_COMMUN/NIVEAU_EXIGENCE_N26.md` : la référence
@@ -24,7 +25,8 @@ tools: Read, Grep, Glob, WebSearch, Write
    - apporte une valeur ;
    - se termine par une **relance**, marquée `[RELANCE]` dans le script, toutes les 6–8 s au plus. Une relance est un chiffre choc, un retournement (« … mais »), un duel, du suspense ou un « le pire, c'est… » ;
    - ne reprend jamais la tournure du bloc d'avant.
-4. **Payoff à la fin** : on résout la boucle ouverte. Le meilleur moment est le dernier.
+3 bis. **Deux retournements au moins** (« mais », « sauf que »), le second plus fort que le premier ; aucune phrase reliée par « et ensuite ». Repérer `[À ENVOYER]` : la phrase qu'on enverrait à un ami précis.
+4. **Payoff à la fin** (entre 60 et 85 % de la durée) : on résout la boucle ouverte. Le meilleur moment est le dernier.
 5. **Profils ou application** : des situations concrètes où le spectateur se reconnaît (« Tu débutes et tu ne veux rien payer ? → … »).
 6. **CTA ≤ 3 s** avec un geste concret (« Enregistre… », « Commente [mot] »).
 6 bis. **Boucle finale obligatoire** : la dernière phrase (ou le dernier mot écrit) renvoie à la 1re phrase du hook (reprise du mot, du chiffre ou de la question), pour provoquer le rejeu. La noter dans une ligne `Boucle finale :` du script.

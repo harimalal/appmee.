@@ -1,0 +1,68 @@
+{
+ "modele": "ecran-agents",
+ "decor": "bureau-jour",
+ "accroche": "5 agents préparent|ma facture",
+ "logos": [
+  "claude"
+ ],
+ "atelier": "facturation",
+ "fichier": "mission-mars",
+ "bouton": "Envoyer",
+ "accent": "#7FD1FF",
+ "titre_plan": "consignes",
+ "agents": [
+  "devis",
+  "montant",
+  "message",
+  "relance",
+  "relecture"
+ ],
+ "plan": [
+  "# facture de mars",
+  "lire le devis signe",
+  "  verifier les options",
+  "calculer le montant",
+  "  comparer au devis",
+  "ecrire le message",
+  "  ton: simple",
+  "  date en gros",
+  "prevoir le rappel",
+  "  la veille",
+  "  stop si paye",
+  "# relecture",
+  "  un oeil humain",
+  "  puis envoyer"
+ ],
+ "pistes": [
+  "lire",
+  "calculer",
+  "écrire",
+  "prévoir",
+  "vérifier"
+ ],
+ "creations": [
+  {
+   "surtitre": "D’abord,",
+   "mot": "le devis",
+   "icone": "file-text"
+  },
+  {
+   "surtitre": "Ensuite,",
+   "mot": "le bon montant",
+   "icone": "calculator"
+  },
+  {
+   "surtitre": "Puis,",
+   "mot": "une vraie date",
+   "icone": "calendar"
+  },
+  {
+   "surtitre": "Et toi,",
+   "mot": "tu relis.",
+   "icone": "eye"
+  }
+ ],
+ "cta": {
+  "texte": "Commente PAYÉ"
+ }
+}

@@ -1,0 +1,122 @@
+{
+ "modele": "camera-tableau",
+ "theme": "papier",
+ "demo": true,
+ "camera": "ma-video.mp4",
+ "jalons": [
+  "Le résultat",
+  "Tes exemples",
+  "Les questions"
+ ],
+ "scenes": [
+  {
+   "id": "s1",
+   "type": "duel",
+   "a": {
+    "nom": "Eux",
+    "icone": "building",
+    "blocs": 8
+   },
+   "b": {
+    "nom": "Toi",
+    "icone": "user",
+    "blocs": 1
+   }
+  },
+  {
+   "id": "s2",
+   "type": "chat",
+   "titre": "Réponse client",
+   "question": "Tu es un expert. Fais-moi une réponse très professionnelle, courte, chaleureuse, mais pas trop…",
+   "reponse": [
+    "Voici une réponse professionnelle :",
+    "« Bonjour, nous accusons réception… »"
+   ]
+  },
+  {
+   "id": "s3",
+   "jalon": 0,
+   "blocs": [
+    {
+     "type": "paliers",
+     "items": [
+      "Le résultat",
+      "Tes exemples",
+      "Les questions"
+     ],
+     "niveau": 1
+    },
+    {
+     "type": "chat",
+     "part": 1.1,
+     "titre": "Réponse client",
+     "question": "Je veux que ce client rappelle aujourd’hui."
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "jalon": 1,
+   "blocs": [
+    {
+     "type": "paliers",
+     "items": [
+      "Le résultat",
+      "Tes exemples",
+      "Les questions"
+     ],
+     "niveau": 2
+    },
+    {
+     "type": "liste",
+     "part": 1.1,
+     "items": [
+      {
+       "icone": "file-text",
+       "texte": "3 réponses dont tu es fier"
+      },
+      {
+       "icone": "file-x",
+       "texte": "1 réponse ratée, expliquée"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "jalon": 2,
+   "type": "flux",
+   "noeuds": [
+    {
+     "icone": "message-square",
+     "texte": "Ta demande"
+    },
+    {
+     "icone": "claude",
+     "texte": "Ses questions"
+    },
+    {
+     "icone": "user",
+     "texte": "Tes réponses"
+    },
+    {
+     "icone": "send",
+     "texte": "Le message"
+    }
+   ]
+  }
+ ],
+ "voix": {
+  "s1": "Pourquoi leurs réponses d'IA sont bonnes, et pas les tiennes ?",
+  "s2": "Toi, tu empiles les consignes. Et tu reçois du vide.",
+  "s3": "Commence par le résultat que tu veux.",
+  "s4": "Donne-lui trois exemples dont tu es fier. Et un raté.",
+  "s5": "Puis laisse-la te poser ses questions avant d'écrire.",
+  "cta": "Commente exemple, et je t'envoie le modèle à copier."
+ },
+ "cta": {
+  "mot": "EXEMPLE",
+  "promesse": "Le modèle à copier est là"
+ }
+}

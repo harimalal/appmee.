@@ -1,0 +1,27 @@
+{
+ "modele": "concept",
+ "theme": "encre",
+ "demo": true,
+ "zones": [
+  {
+   "nom": "Tout faire seul",
+   "note": "tu tiens"
+  },
+  {
+   "nom": "Demander à l’IA",
+   "note": "tu testes"
+  },
+  {
+   "nom": "Lui confier",
+   "note": "tu relis"
+  },
+  {
+   "nom": "Lui déléguer",
+   "note": "tu valides"
+  }
+ ],
+ "arrivee": {
+  "nom": "Du temps",
+  "note": "pour ton métier"
+ }
+}

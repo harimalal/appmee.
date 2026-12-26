@@ -1,0 +1,83 @@
+{
+ "modele": "camera-tableau",
+ "theme": "ciel",
+ "sans_camera": true,
+ "jalons": [
+  "La date",
+  "Le lien",
+  "L’appel"
+ ],
+ "scenes": [
+  {
+   "id": "s1",
+   "type": "titre",
+   "texte": "Il paiera|*quand ?*",
+   "note": "si ta facture ne le dit pas, lui non plus"
+  },
+  {
+   "id": "s2",
+   "jalon": 0,
+   "type": "page",
+   "url": "facture-mars.pdf",
+   "icone": "file-text",
+   "titre": "Facture",
+   "lignes": [
+    "Mission livrée le 12 mars",
+    "Montant à régler",
+    "À payer avant le 26 mars",
+    "Merci !"
+   ],
+   "surligne": 2
+  },
+  {
+   "id": "s3",
+   "jalon": 1,
+   "type": "flux",
+   "noeuds": [
+    {
+     "icone": "mail",
+     "texte": "Le message"
+    },
+    {
+     "icone": "link",
+     "texte": "Un clic"
+    },
+    {
+     "icone": "credit-card",
+     "texte": "C’est réglé"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "jalon": 2,
+   "type": "liste",
+   "titre": "S’il est en retard",
+   "items": [
+    {
+     "icone": "phone",
+     "texte": "Demande ce qui bloque"
+    },
+    {
+     "icone": "calendar",
+     "texte": "Propose une date"
+    },
+    {
+     "icone": "mail",
+     "texte": "Confirme par écrit"
+    }
+   ]
+  }
+ ],
+ "voix": {
+  "s1": "Ton client ne paie pas ? Relis ta facture.",
+  "s2": "Un : la date. Pas trente jours. Une vraie date, écrite en gros.",
+  "s3": "Deux : un lien. Moins il cherche, plus vite il paie.",
+  "s4": "Trois : en retard ? Tu appelles. Tu proposes une date, et tu l'écris.",
+  "cta": "Commente payé, et je t'envoie les messages."
+ },
+ "cta": {
+  "mot": "PAYÉ",
+  "promesse": "Tes messages sont là"
+ }
+}

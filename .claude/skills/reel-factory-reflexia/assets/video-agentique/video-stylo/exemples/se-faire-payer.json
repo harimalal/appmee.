@@ -1,0 +1,61 @@
+{
+ "modele": "stylo",
+ "papier": "cahier",
+ "pages": [
+  {
+   "type": "couverture",
+   "titre": "Être payé",
+   "surligne": "sans courir après",
+   "note": "(5 minutes par facture)",
+   "dessins": [
+    "file-text",
+    "calendar",
+    "phone",
+    "wallet"
+   ]
+  },
+  {
+   "type": "liste",
+   "titre": "Sur la facture",
+   "points": [
+    "Une date : à payer avant le [jour].",
+    "Un seul montant, *en gros*.",
+    "Un lien pour payer en un clic.",
+    "Le nom de qui valide chez [client]."
+   ]
+  },
+  {
+   "type": "schema",
+   "titre": "Le bon ordre",
+   "noeuds": [
+    "Acompte",
+    "Livraison",
+    "Facture",
+    "Rappel la veille"
+   ],
+   "retour": "mois suivant"
+  },
+  {
+   "type": "tableau",
+   "titre": "Quoi écrire ?",
+   "colonnes": [
+    "Au lieu de",
+    "Écris"
+   ],
+   "lignes": [
+    [
+     "quand vous pouvez",
+     "avant vendredi"
+    ],
+    [
+     "désolé d’insister",
+     "je fais le point"
+    ],
+    [
+     "petit rappel",
+     "la date est passée"
+    ]
+   ]
+  }
+ ]
+}

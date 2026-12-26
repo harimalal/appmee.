@@ -1,0 +1,123 @@
+{
+ "modele": "schema-vivant",
+ "theme": "blanc",
+ "demo": true,
+ "surtitre": "De la demande au paiement",
+ "titre": "Une demande, *5 relais*",
+ "sous_titre": "ce qui se passe pendant que tu travailles",
+ "moyeu": "zap",
+ "lignes": [
+  {
+   "icone": "gmail",
+   "titre": "Recevoir",
+   "cases": [
+    "Lire le mail",
+    "Trier",
+    "Repérer l’urgence",
+    "Classer"
+   ],
+   "exemple": [
+    "devis cuisine",
+    "urgent ? non",
+    "rangé"
+   ]
+  },
+  {
+   "icone": "claude",
+   "titre": "Comprendre",
+   "cases": [
+    "Besoin",
+    "Budget",
+    "Délai",
+    "Questions à poser"
+   ],
+   "exemple": [
+    "budget absent",
+    "1 question"
+   ]
+  },
+  {
+   "icone": "file-text",
+   "titre": "Préparer",
+   "cases": [
+    "Devis",
+    "Conditions",
+    "Message",
+    "Relecture"
+   ],
+   "exemple": [
+    "brouillon prêt",
+    "à valider"
+   ]
+  },
+  {
+   "icone": "agenda",
+   "titre": "Relancer",
+   "cases": [
+    "Jour 5",
+    "Jour 10",
+    "Jour 20",
+    "Stop si réponse"
+   ],
+   "exemple": [
+    "jour 5 : envoyé",
+    "a répondu"
+   ]
+  },
+  {
+   "icone": "stripe",
+   "titre": "Encaisser",
+   "cases": [
+    "Facture",
+    "Lien de paiement",
+    "Rappel",
+    "Archivage"
+   ],
+   "exemple": [
+    "facture envoyée",
+    "payée"
+   ]
+  }
+ ],
+ "panneau": {
+  "apres": 3,
+  "blocs": [
+   {
+    "titre": "Règle",
+    "forme": "file",
+    "icones": [
+     "mail",
+     "funnel",
+     "check"
+    ],
+    "legende": "toujours pareil"
+   },
+   {
+    "titre": "Assistant",
+    "forme": "etoile",
+    "icones": [
+     "claude",
+     "search",
+     "file-text",
+     "calendar"
+    ],
+    "legende": "choisit la suite"
+   },
+   {
+    "titre": "Équipe",
+    "forme": "equipe",
+    "icones": [
+     "users",
+     "pen-line",
+     "eye",
+     "send"
+    ],
+    "legende": "se passe le relais"
+   }
+  ]
+ },
+ "cta": {
+  "icone": "bookmark",
+  "texte": "Enregistre le schéma"
+ }
+}

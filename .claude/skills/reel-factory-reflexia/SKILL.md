@@ -22,6 +22,12 @@ Validé « excellent » par Hari. C'est une **palette de procédés**, pas un fo
 
 Détail, rejets de Hari et sources : `references/niveau-rendu-n31-n33.md` ; scènes : `assets/reference-n31-n33/`.
 
+## Vidéos à la volée sur une thématique (26/12)
+Neuf modèles paramétrables, un moteur commun, une porte d'entrée : `assets/video-agentique/video-agentique/SKILL.md` (copier les dossiers `assets/video-agentique/video-*` dans `.claude/skills/` du projet). On change le sujet dans un fichier de contenu, jamais le code. Planche validée par Hari avant toute vidéo.
+
+## Hooks et rétention 2026 (à lire avant tout hook)
+`assets/v7-commun/HOOKS_RETENTION_2026.md` : preuves triées par force, 12 hooks et 5 scripts reproductibles sur n'importe quel sujet, contrôle en 6 questions. Prime sur les autres fichiers en cas de désaccord.
+
 ## Orchestrateur de lots (26/12)
 Demande de plusieurs reels, « lance un batch », ou idées en continu : suivre `references/orchestrateur/ORCHESTRATEUR.md`. Un lot = 3 reels qui diffèrent par la source (site, livrable ou masterclass, tendance), le format, le style, la structure et le son ; `file.py verifier` refuse le lot sinon. Fiches des 6 rôles dans `references/orchestrateur/agents/`, formats qui surperforment avec leur preuve dans `FORMATS.md`, consignes à donner à chaque réalisateur dans `BRIEF_COMMUN.md`. Deux portes : la planche avant tout rendu, un critique indépendant après.
 

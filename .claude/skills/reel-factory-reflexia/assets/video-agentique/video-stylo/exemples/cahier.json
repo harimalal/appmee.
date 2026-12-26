@@ -1,0 +1,67 @@
+{
+ "modele": "stylo",
+ "papier": "cahier",
+ "demo": true,
+ "pages": [
+  {
+   "type": "couverture",
+   "titre": "20 demandes",
+   "surligne": "à recopier dans Claude",
+   "note": "(pour gagner ta matinée)",
+   "dessins": [
+    "mail",
+    "calendar",
+    "file-text",
+    "coins"
+   ]
+  },
+  {
+   "type": "liste",
+   "titre": "Tes mails",
+   "points": [
+    "Réponds à ce mail en [ton], sans promettre [délai].",
+    "Résume ces [nombre] mails : qui attend quoi ?",
+    "Écris le refus que je n’ose pas envoyer à [client].",
+    "Relance [nom] sans avoir l’air de réclamer."
+   ]
+  },
+  {
+   "type": "schema",
+   "titre": "La méthode",
+   "texte": "Une bonne demande suit toujours *le même chemin*.",
+   "noeuds": [
+    "Le résultat que tu veux",
+    "Trois exemples à toi",
+    "Ses questions",
+    "Le premier jet"
+   ],
+   "retour": "tu corriges"
+  },
+  {
+   "type": "tableau",
+   "titre": "Vague ou précis ?",
+   "colonnes": [
+    "Avant",
+    "Après"
+   ],
+   "lignes": [
+    [
+     "un mail pro",
+     "un mail pour qu’il rappelle ce soir"
+    ],
+    [
+     "fais court",
+     "5 lignes maximum"
+    ],
+    [
+     "sois créatif",
+     "donne 3 pistes opposées"
+    ],
+    [
+     "aide-moi",
+     "pose-moi 4 questions"
+    ]
+   ]
+  }
+ ]
+}

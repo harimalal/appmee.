@@ -1,0 +1,20 @@
+@font-face{font-family:Jakarta;src:url(fonts/plus-jakarta-sans-latin-wght-normal.woff2);font-weight:200 800}
+@font-face{font-family:Schib;src:url(fonts/schibsted-grotesk-latin-wght-normal.woff2);font-weight:400 900}
+@font-face{font-family:Mono;src:url(fonts/jetbrains-mono-latin-wght-normal.woff2);font-weight:100 800}
+@font-face{font-family:Stylo;src:url(fonts/caveat-latin-wght-normal.woff2);font-weight:400 700}
+@font-face{font-family:Feutre;src:url(fonts/patrick-hand-latin-400-normal.woff2)}
+@font-face{font-family:Shantell;src:url(fonts/shantell-latin.woff2);font-weight:300 800}
+@font-face{font-family:Archi;src:url(fonts/architects-daughter-latin-400-normal.woff2)}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#000}
+#R{position:relative;width:1080px;height:1920px;overflow:hidden;background:var(--fond);color:var(--texte);font-family:var(--police),Inter,sans-serif;font-weight:600;letter-spacing:-.012em;-webkit-font-smoothing:antialiased}
+#R>*{position:absolute}
+.abs{position:absolute}
+.a1{color:var(--a1);font-weight:inherit}.a2{color:var(--a2);font-weight:inherit}
+.boite1{background:var(--a1);color:var(--sura1);border-radius:.2em;padding:.02em .2em .06em;font-weight:inherit}
+.mono{font-family:Mono,monospace;letter-spacing:0}
+.fondu{position:absolute;inset:0}
+.ico{display:grid;place-items:center;flex:none}.ico svg{display:block}
+.st{position:absolute;left:60px;right:60px;text-align:center;font-weight:800;font-size:58px;line-height:1.12}
+.st span{display:inline-block;background:var(--stfond);color:var(--sttexte);border-radius:16px;padding:12px 26px 16px}
+.st i{font-style:normal;opacity:.45}.st i.dit{opacity:1}.st i.cle{color:var(--a1)}

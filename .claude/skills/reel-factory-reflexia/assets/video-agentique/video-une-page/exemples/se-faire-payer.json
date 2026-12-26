@@ -1,0 +1,59 @@
+{
+ "modele": "une-page",
+ "theme": "ciel",
+ "titre": "[Se faire payer] en une page",
+ "racine": {
+  "icone": "wallet"
+ },
+ "sections": [
+  {
+   "titre": "Avant",
+   "points": [
+    "Un acompte à la commande",
+    "Une date écrite"
+   ]
+  },
+  {
+   "titre": "Devis",
+   "points": [
+    "Ce qui est inclus",
+    "Ce qui est en plus",
+    "Une signature"
+   ]
+  },
+  {
+   "titre": "Facture",
+   "points": [
+    "Le jour de la livraison",
+    "Un seul montant en gros",
+    "Le lien pour payer"
+   ]
+  },
+  {
+   "titre": "Rappel",
+   "points": [
+    "Avant la date, gentiment",
+    "Le lendemain, simplement"
+   ]
+  },
+  {
+   "titre": "Retard",
+   "points": [
+    "Un appel, pas un mail",
+    "Une nouvelle date",
+    "Un écrit derrière"
+   ]
+  },
+  {
+   "titre": "Après",
+   "points": [
+    "Merci, en une ligne",
+    "Un avis, tout de suite"
+   ]
+  }
+ ],
+ "cta": {
+  "icone": "bookmark",
+  "texte": "Garde-la près de ta facture"
+ }
+}
