@@ -109,6 +109,16 @@
    "son": "pouls",
    "but": "commenter",
    "elements": "6-12 scènes"
+  },
+  {
+   "nom": "papier",
+   "forme": "intrigue en papier découpé",
+   "duree": "30-40 s",
+   "voix": "oui",
+   "camera": "non",
+   "son": "papier, sans musique",
+   "but": "commenter",
+   "elements": "8-11 scènes"
   }
  ]
 }

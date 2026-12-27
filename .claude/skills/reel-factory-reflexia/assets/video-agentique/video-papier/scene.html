@@ -1,0 +1,8 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><style>@font-face{font-family:Frappe;src:url(/moteur/fonts/special-elite-latin-400-normal.woff2)}
+html,body{margin:0;background:#f6eedd}#st{position:relative;width:1080px;height:1920px;overflow:hidden}canvas{display:block;width:1080px;height:1920px}
+#sub{position:absolute;left:0;width:1040px;top:1512px;transform:translateY(-50%);text-align:center;font:54px/1.32 Frappe;color:#1e1a17}
+#sub span.l{display:inline-block;background:#fbf6ea;padding:10px 24px 3px;margin:-1px 0;white-space:nowrap;filter:drop-shadow(0 4px 6px #1e1a1766)}
+#sub b{font-weight:400;background:#ffd9c2;box-shadow:0 0 0 5px #ffd9c2}</style>
+<div id="st"><canvas id="c"></canvas><div id="sub"></div></div>
+<script type="importmap">{"imports":{"three":"/moteur/lib/three.module.js","papier":"/moteur/troupe.js"}}</script>
+<script type="module">import {jouer} from 'papier';const T=await(await fetch('/temps.json')).json();jouer(null,T).catch(e=>{console.error(e.stack);window.ERR=e.message})</script></html>

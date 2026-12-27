@@ -1,6 +1,6 @@
 ---
 name: video-agentique
-description: Système agentique vidéo de Reflex IA. À utiliser dès que Hari donne une thématique et veut une ou plusieurs vidéos (« fais-moi des vidéos sur X », « produis à la volée », « décline ce sujet », « un lot sur… »), ou envoie des vidéos de référence à reproduire. Choisit parmi 11 modèles vidéo, fait travailler les agents hook, script, adaptateur et critique, montre une planche à valider, puis produit.
+description: Système agentique vidéo de Reflex IA. À utiliser dès que Hari donne une thématique et veut une ou plusieurs vidéos (« fais-moi des vidéos sur X », « produis à la volée », « décline ce sujet », « un lot sur… »), ou envoie des vidéos de référence à reproduire. Choisit parmi 12 modèles vidéo, fait travailler les agents hook, script, adaptateur et critique, montre une planche à valider, puis produit.
 ---
 
 # Système agentique vidéo
@@ -35,6 +35,7 @@ description: Système agentique vidéo de Reflex IA. À utiliser dès que Hari d
 | une explication à défendre | `camera-tableau` | 3 |
 | une opposition, un classement mesuré | `camera-devant` | 2 |
 | des phrases ou listes à recopier | `stylo` | 2 |
+| **un vrai test raconté comme une enquête**, avec surprise et chute (signature Reflex IA) | **`papier`** (skill `video-papier`, films écrits à la main, hors `atelier.py`) | demande du 27/12, n°50 à 54 |
 
 Pour un lot : pas deux modèles dont le but est le même (`enregistrer`, `partager`, `commenter`, `revoir`), un clair et un sombre au moins, un avec voix et un muet. `atelier.py modeles` montre ce qui a déjà servi récemment.
 
