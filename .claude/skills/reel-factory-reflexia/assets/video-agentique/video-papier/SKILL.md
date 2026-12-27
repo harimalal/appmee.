@@ -22,7 +22,26 @@ Demande de Hari (27/12/2026) : « surprends-moi », style carton ou journal déc
 4. Le retournement, avec un geste physique et un son.
 5. Le résultat du vrai test, puis ce qu'il faut vérifier soi-même.
 6. Le mot à commenter.
-Une métaphore ne passe que si elle **montre le mécanisme** : la tour du n°54 est à l'échelle (1 jour = 24 px), l'escalier du n°53 aussi (12, 19, 29 €).
+Une métaphore ne passe que si elle **montre le mécanisme** : la tour du n°54 est à l'échelle (1 jour = 23 px), l'escalier du n°53 aussi (12, 19, 29 €).
+
+## Choisir le sujet
+Il faut les quatre, sinon prendre un autre modèle (`video-ecran-biais` pour une démonstration à l'écran) :
+1. Un coupable, un départ, un oubli ou un compte à rebours : quelque chose **manque ou s'enfuit**.
+2. Une fausse piste que le spectateur croit aussi.
+3. Un vrai test faisable avec Claude, sur des données inventées et signalées comme telles.
+4. Un objet qui peut jouer le rôle principal.
+Exemples de Hari : business en ligne, coaching, formation, e-commerce, freelance, startup solo. **Jamais** artisan, chantier ni commerce de quartier. Sujets faits et réserve : `references/sujets.md`.
+
+## Du sujet à la livraison
+1. **Test d'abord** : faire la demande à Claude pour de vrai, garder l'entrée et la réponse dans `preuves/`. Tout chiffre à l'écran vient de là.
+2. **Texte** : voix ≤ 38 s, accroche ≤ 2,5 s, « tu » avant « je », onze phrases courtes au plus.
+3. **Voix** : voix A (Sadachbia enjouée), une prise. Pas de musique. Fin coupée sur un vrai silence.
+4. **Planche** 12 à 18 images : la relire avant le rendu, chaque image doit se comprendre sans le son.
+5. **Rendu**, puis `controle-reel.sh` = PASSE (−14 LUFS, aucun gel de plus de 3 s).
+6. **Critique** : agent `reel-critique`, qui reçoit le film sans les intentions. Corriger une fois ce qu'il signale.
+7. **Livraison** : MP4 et couverture dans `CONTENT/REELS_INSTAGRAM/`, `INDEX.md`, `registre.json` (modèle : `work/livrer.py` du lot témoin).
+8. **Légende** courte : accroche, ce qu'on apprend, « Commente X, je t'envoie la phrase », précision « inventé, vrai test », 3 autres premières lignes, 5 hashtags. Page ressource promise dans `ressources/`.
+9. **Rangement** : Notion « Publications réseaux Reflex IA » (statut « À valider », jamais « Validé ») et cockpit, projet « Création de contenu ». Rien n'est publié sans l'accord de Hari.
 
 ## Produire
 ```bash
@@ -51,3 +70,13 @@ Troupe : colis, appareil, oeil, telephone, combine, portefeuille, piece, reveil,
 - Feuille de largeur fixe = texte coupé : laisser la largeur libre, `white-space:nowrap`, et donner `w` dans `obj`.
 - Un trait posé sur une feuille part avec elle (`dy`, `dx`).
 - Une étiquette ne cache jamais la valeur qu'elle commente.
+
+## Ce que les critiques ont fait corriger (n°51 à 54)
+- **Phrase à recopier** : complète et immobile 2,5 à 3 s ; taper plus vite plutôt que rester moins longtemps.
+- **La main du spectateur coche**, pas Claude : la vérification lui appartient.
+- **Unités écrites** : « jours ouvrés », « par mois », « il en faut 39, il en reste 35 ». Un nombre seul ne se comprend pas.
+- **Étiquettes et personnages à côté** de la pile ou de la page, jamais dessus.
+- Quand une feuille quitterait le cadre en passant sur les sous-titres, la faire entrer ou sortir **par le côté**.
+- Les 220 px du haut sont couverts par Instagram : ni titre ni chiffre là.
+- Un personnage qui s'en va sort **vraiment** du cadre.
+- Pas de « déjà », « juste », « enfin » que l'image contredit.
