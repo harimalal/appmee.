@@ -14,7 +14,7 @@ description: Système agentique vidéo de Reflex IA. À utiliser dès que Hari d
 | 1 Matière | agent `reel-veilleur` ou recherche directe | faits sourcés dans `FAITS.md`, angles |
 | 2 Accroche | agent **`expert-hook`** (obligatoire) | 10 hooks à partir des 12 moules reproductibles de `CONTENT/REELS_COMMUN/HOOKS_RETENTION_2026.md` → 3 rivales → 1 |
 | 3 Choix des modèles | toi, avec la table ci-dessous | 3 modèles au plus différents |
-| 4 Script | agent `expert-script` (modèles avec voix) | un des 5 scripts reproductibles, minuté, deux retournements, fin en boucle |
+| 4 Script | agent `expert-script` avec le skill `script-ami` (modèles avec voix) | comme à un ami, compréhensible les yeux fermés ; un des 5 scripts reproductibles, minuté, deux retournements, fin en boucle |
 | 5 Contenu | agent **`video-adaptateur`**, un par vidéo, en parallèle | `contenu.json` + planche |
 | 6 Critique | agent `reel-critique`, qui ne connaît pas les intentions | ce qui ferait partir quelqu'un |
 | **Porte** | **Hari valide la planche du lot** | ses mots dans `VALIDE` |
