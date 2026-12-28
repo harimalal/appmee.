@@ -36,6 +36,7 @@ description: Système agentique vidéo de Reflex IA. À utiliser dès que Hari d
 | une opposition, un classement mesuré | `camera-devant` | 2 |
 | des phrases ou listes à recopier | `stylo` | 2 |
 | **un vrai test raconté comme une enquête**, avec surprise et chute (signature Reflex IA) | **`papier`** (skill `video-papier`, films écrits à la main, hors `atelier.py`) | demande du 27/12, n°50 à 54 |
+| **un univers entier inventé pour un seul film** (jeu en pixels, foule miniature, tableau de gare, affiche qui bouge, radiographie), quand Hari demande un style différent | **`libre`** (skill `video-libre`, films écrits à la main, hors `atelier.py`) | demande du 27/12, n°55 à 59 |
 
 Pour un lot : pas deux modèles dont le but est le même (`enregistrer`, `partager`, `commenter`, `revoir`), un clair et un sombre au moins, un avec voix et un muet. `atelier.py modeles` montre ce qui a déjà servi récemment.
 
