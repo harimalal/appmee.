@@ -15,7 +15,7 @@ STYLE = "Dis ce texte de façon très enjouée, pleine d'énergie, avec le souri
 # le cache est lié au texte, pas au ton : si le ton change, on met l'ancienne prise de côté
 if os.path.exists(D + '/story.json') and json.load(open(D + '/story.json')).get('style') != C.get('voix_style', STYLE) and os.path.isdir(D + '/audio/voice-raw'):
     shutil.rmtree(D + '/audio/voice-raw-avant', ignore_errors=True); os.rename(D + '/audio/voice-raw', D + '/audio/voice-raw-avant')
-json.dump({'model': 'gemini-3.8-flash-tts', 'voice': C.get('voix_nom', 'Sadachbia'), 'asr_model': 'gemini-3.5-flash', 'une_prise': True, 'force_end': C.get('force_end', {}),
+json.dump({'model': 'gemini-3.8-flash-tts', 'voice': C.get('voix_nom', 'Sadachbia'), 'asr_model': 'gemini-3.5-flash', 'une_prise': True, 'tempo': C.get('voix_tempo'), 'force_end': C.get('force_end', {}),
            'style': C.get('voix_style', STYLE),
            'scenes': [{'id': k, 'sentences': [{'id': k, 'voice': v, 'cap': v}]} for k, v in C['voix'].items()]}, open(D + '/story.json', 'w'), ensure_ascii=False, indent=1)
 if subprocess.run([sys.executable, '-I', D + '/tts.py', D + '/work']).returncode: sys.exit(1)

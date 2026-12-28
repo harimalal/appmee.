@@ -47,3 +47,23 @@ bash CONTENT/REELS_COMMUN/controle-reel.sh $D/film.mp4
 3. Il a son propre mouvement, sa propre matière, son propre bruit. Changer les couleurs ne suffit pas.
 4. Fond coloré : ni tout blanc, ni tout noir.
 5. Des chiffres à l'échelle : 23 personnes = 23 silhouettes.
+
+## Texte oral (retours de Hari, 28/12/2026)
+« Les animations sont géniales, mais à l'oral on ne comprend rien du sujet. » La voix se comprend **les yeux fermés**, comme si on parlait à un ami, **et** garde la structure de rétention (`HOOKS_RETENTION_2026.md`, script C « double retournement »).
+
+| Moment | Rôle | Exemple (n°58) |
+|---|---|---|
+| 0–2,5 s | accroche : le problème, sujet nommé | Ton client ne te paie pas ? Regarde ton mail. |
+| 2,5–9 s | la situation, puis « mais / sauf que » | Tu écris : désolé, pas urgent. Mais le pire, c'est ce que tu oublies : combien il te doit ! |
+| 9–15 s | ce qu'on donne à Claude, ce qu'on lui demande | Donne ce mail à Claude. Dis-lui : enlève les excuses… |
+| milieu | **relance** : une question qui rouvre la boucle | Mais du coup, est-ce que ton mail devient trop sec ? |
+| 60–85 % | la réponse, avec une petite surprise | Non ! Il est presque deux fois plus court… |
+| ensuite | le piège ou le geste | Un seul piège : vérifie que l'argent n'est pas déjà arrivé ! |
+| fin | appel | Commente PAYÉ, je t'envoie le système à copier-coller. |
+
+- Chaque plan est raconté : on dit ce qu'on est en train de voir.
+- Phrases complètes, mots de tous les jours. Pas de mots isolés (« Dehors. », « Absent ! ») ni de formule qui suppose l'image vue.
+- Même voix, même ton enjoué, même vitesse : seul le texte change.
+- Montrer ce qu'on peut **créer ou faire** avec l'IA.
+
+Refaire la voix d'un film fini sans toucher aux images : écrire `contenu-oral.json` (`voix`, `sous`, `debuts` en secondes, `role`), lancer `voix.py` dessus, puis `rendre.cjs … video`. Le minutage des images reste celui de `contenu.json`. Marche aussi avec video-papier.

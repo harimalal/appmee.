@@ -63,6 +63,8 @@ bash CONTENT/REELS_COMMUN/controle-reel.sh $D/film.mp4
 - Accordéon : `fn:(o,s)=>o.f.accordeon(6,s.a,'y')`.
 Troupe : colis, appareil, oeil, telephone, combine, portefeuille, piece, reveil, sac, main_g, main_d, doigt, geste, tasse. Nouvelle pièce : `src-images/gen-img.py` puis `decoupe.py`.
 
+**Le texte dit** suit la section « Texte oral » de `video-libre/SKILL.md` : parler comme à un ami, structure de rétention, chaque plan raconté, fin « Commente X, je t'envoie le système à copier-coller ».
+
 ## Pièges déjà payés
 - `rang` explicite dès que deux feuilles se croisent, 31 rangs au plus à l'image.
 - Les bras entrent par un bord et leur manche reste hors cadre.
