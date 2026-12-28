@@ -57,8 +57,8 @@ Réécrits le 28/12/2026 pour des vidéos déjà animées. Exemples inventés, t
 | 19.8 s | ça monte | L'essai gratuit, lui, tu ne l'as jamais arrêté ! |
 | 23.1 s | retournement 2 | Mais le pire, c'est ta newsletter : elle est passée de douze à vingt-neuf euros par mois, et tu n'as rien vu ! |
 | 28.4 s | réponse | Au total, cinq cent cinquante-trois euros en un an ! |
-| 31.4 s | piège | Avant de couper, vérifie : Claude ne sait pas si tu t'en sers encore. |
-| 35.9 s | appel | Commente TICKET, je t'envoie le système à copier-coller. |
+| 31.6 s | piège | Avant de couper, vérifie : Claude ne sait pas si tu t'en sers encore. |
+| 35.4 s | appel | Commente TICKET, je t'envoie le système à copier-coller. |
 
 ## N°54 · rebours (c’est perdu ? non !)
 
@@ -89,8 +89,8 @@ Réécrits le 28/12/2026 pour des vidéos déjà animées. Exemples inventés, t
 | 22.6 s | retournement | Deux cents abonnés, trois posts chacun : ça fait cent heures de travail par semaine ! Impossible. |
 | 28.4 s | geste | Alors change l'offre : quatre posts par mois, à soixante-dix-neuf euros, pour quarante-huit clients. |
 | 33.4 s | réponse | Tu gagnes presque pareil, en moins de huit heures par semaine ! |
-| 36.5 s | piège | Mais avant tout ça, trouve cinq vrais clients. |
-| 39.4 s | appel | Commente BOSS, je t'envoie le système à copier-coller. |
+| 36.3 s | piège | Mais avant tout ça, trouve cinq vrais clients. |
+| 38.9 s | appel | Commente BOSS, je t'envoie le système à copier-coller. |
 
 ## N°56 · file (enquête)
 
