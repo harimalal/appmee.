@@ -82,6 +82,7 @@ python3 -I .claude/skills/video-moteur/voix.py <dossier>/contenu-oral.json     #
 node .claude/skills/video-libre/rendre.cjs <dossier> planche p.jpg --t 1 5 10  # ou video-papier : RETARD / TROP LONG s'affichent
 ```
 - Réécouter par transcription : chaque phrase doit être reconnue mot pour mot. Un mot mal compris se **reformule**, on n'insiste pas.
+- Se méfier de « pas ce que » (s’entend « parce que ») et d’un mot seul en début de segment (« Un : », « Regarde, ») : la voix l’avale ou le colle à la phrase d’avant.
 - `RETARD` au-dessus de 0,8 s : raccourcir la phrase d'avant. Prise trop lente partout : `"voix_tempo": 1.1` dans le fichier.
 - Ne pas changer la voix ni le ton pour rendre un texte plus clair : c'est le texte qu'on change.
 

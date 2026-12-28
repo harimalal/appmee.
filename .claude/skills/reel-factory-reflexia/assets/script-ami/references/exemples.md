@@ -36,14 +36,14 @@ Réécrits le 28/12/2026 pour des vidéos déjà animées. Exemples inventés, t
 | 0.1 s | accroche | Ta cliente était prête à acheter. Tu l'as raté ! |
 | 3.0 s | situation | Vous parlez vingt et une minutes, et elle finit par : je vais y réfléchir. |
 | 7.4 s | solution, boucle ouverte | Donne le texte de l'appel à Claude, et demande-lui à quel moment elle voulait dire oui. |
-| 12.3 s | suspense | Regarde, à onze minutes quarante-deux. |
+| 12.6 s | suspense | C'était à onze minutes quarante-deux. |
 | 14.8 s | indice | Elle demande : le premier appel tombe quel jour ? |
 | 17.9 s | réponse | C'était ça, son oui ! |
 | 19.6 s | retournement 1 | Sauf que toi, tu pars dans tes explications. |
 | 22.1 s | ça empire | Tu lui parles de quarante-deux fiches, et même d'une remise ! |
-| 25.5 s | relance + retournement 2 | C'est perdu ? Non ! Claude t'écrit un message qui répond enfin à sa question. |
-| 30.2 s | geste | Tu ajoutes la bonne date, tu relis, et tu envoies. |
-| 33.5 s | appel | Commente OUI, je t'envoie le système à copier-coller. |
+| 25.1 s | relance + retournement 2 | C'est perdu ? Non ! Claude t'écrit un message qui répond enfin à sa question. |
+| 29.9 s | geste | Tu ajoutes la bonne date, tu relis, et tu envoies. |
+| 32.7 s | appel | Commente OUI, je t'envoie le système à copier-coller. |
 
 ## N°53 · ticket (enquête)
 
@@ -54,10 +54,10 @@ Réécrits le 28/12/2026 pour des vidéos déjà animées. Exemples inventés, t
 | 6.2 s | solution, boucle ouverte | Enlève ton nom et ton numéro de compte, donne-le à Claude, et demande ce que tu paies en double, et ce qui a augmenté. |
 | 13.5 s | fausse piste | La pub, c'est le plus gros. Mais ça, tu le savais. |
 | 16.6 s | retournement 1 | Par contre, le même outil, tu le paies deux fois ! |
-| 19.8 s | ça monte | Et cet essai gratuit, tu ne l'as jamais arrêté. |
-| 23.1 s | retournement 2 | Et le pire : ta newsletter est passée de douze à vingt-neuf euros par mois, et tu n'as rien vu ! |
+| 19.8 s | ça monte | L'essai gratuit, lui, tu ne l'as jamais arrêté ! |
+| 23.1 s | retournement 2 | Mais le pire, c'est ta newsletter : elle est passée de douze à vingt-neuf euros par mois, et tu n'as rien vu ! |
 | 28.4 s | réponse | Au total, cinq cent cinquante-trois euros en un an ! |
-| 31.4 s | piège | Avant de couper, vérifie : Claude voit ce que tu paies, pas ce que tu utilises. |
+| 31.4 s | piège | Avant de couper, vérifie : Claude ne sait pas si tu t'en sers encore. |
 | 35.9 s | appel | Commente TICKET, je t'envoie le système à copier-coller. |
 
 ## N°54 · rebours (c’est perdu ? non !)
@@ -80,12 +80,12 @@ Réécrits le 28/12/2026 pour des vidéos déjà animées. Exemples inventés, t
 
 | Début | Rôle | Texte dit |
 |---|---|---|
-| 0.1 s | accroche | Ton idée de business est-elle solide ? |
-| 2.5 s | situation | Tu vends un abonnement à dix-neuf euros : tu relis des posts en illimité. Tu vises deux cents abonnés. |
+| 0.1 s | accroche | Est-ce que ton idée de business est solide ? |
+| 2.5 s | situation | Tu proposes un abonnement à dix-neuf euros : tu corriges des posts en illimité. Tu vises deux cents abonnés. |
 | 8.0 s | solution, boucle ouverte | Avant de te lancer, demande à Claude d'attaquer ton idée trois fois, du plus faible au plus mortel. |
-| 13.7 s | coup 1 | Un : une IA fait ça gratuitement. Tu tiens bon. |
-| 16.9 s | coup 2 | Deux : tes abonnés s'en vont. Ça fait mal. |
-| 20.0 s | relance | Et trois : tu réussis. Où est le problème ? |
+| 13.7 s | coup 1 | Premier coup : une IA fait ça gratuitement. Mais tu résistes. |
+| 16.9 s | coup 2 | Deuxième coup : tes abonnés s'en vont. Ça fait mal. |
+| 20.0 s | relance | Troisième coup : tu réussis. Où est le problème ? |
 | 22.6 s | retournement | Deux cents abonnés, trois posts chacun : ça fait cent heures de travail par semaine ! Impossible. |
 | 28.4 s | geste | Alors change l'offre : quatre posts par mois, à soixante-dix-neuf euros, pour quarante-huit clients. |
 | 33.4 s | réponse | Tu gagnes presque pareil, en moins de huit heures par semaine ! |
@@ -113,12 +113,12 @@ Réécrits le 28/12/2026 pour des vidéos déjà animées. Exemples inventés, t
 | 0.1 s | accroche | Ta réunion est finie, mais qui fait quoi ? |
 | 2.5 s | situation | Vingt-six minutes, quatre personnes, et tout le monde dit : super, tout est calé ! |
 | 7.2 s | solution, boucle ouverte | Donne tes notes à Claude, et demande-lui la liste : quoi faire, qui le fait, et pour quand. Et si personne ne s'en occupe, il écrit : sans conducteur. |
-| 15.9 s | ça va | Pour six tâches, c'est clair : Marco fait les témoignages pour jeudi, Sami fait la vidéo pour mercredi. |
-| 22.4 s | retournement 1 | Mais trois tâches n'ont personne ! |
-| 24.8 s | retournement 2 | Tester le paiement : tout le monde a dit oui, personne n'a dit moi ! |
+| 15.9 s | ça va | Six tâches sont claires : Marco fait les témoignages pour jeudi, Sami fait la vidéo pour mercredi. |
+| 22.3 s | retournement 1 | Mais pour trois tâches, il n'y a personne ! |
+| 24.6 s | retournement 2 | Le test du paiement ? Tout le monde a dit oui, mais personne n'a dit moi ! |
 | 28.6 s | ça continue | Prévenir les anciens élèves ? On devrait. Répondre aux questions ? On verra. |
 | 33.2 s | geste | Donc renvoie la liste, avec un prénom sur chaque ligne. |
-| 36.4 s | piège | Et vérifie les dates : le quinze, mais de quel mois ? |
+| 36.4 s | piège | Et vérifie bien les dates : le quinze, mais de quel mois ? |
 | 39.6 s | appel | Commente DÉPART, je t'envoie le système à copier-coller. |
 
 ## N°58 · paye (problème, cause, geste)
