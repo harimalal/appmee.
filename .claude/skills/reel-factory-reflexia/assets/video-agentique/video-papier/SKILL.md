@@ -5,6 +5,8 @@ description: Modèle vidéo « papier découpé » : un petit film en collage an
 
 # Vidéo papier : une intrigue, une troupe, une vraie démonstration
 
+> **Un style parmi d'autres, jamais celui par défaut** (Hari, 28/12/2026) : à prendre seulement quand Hari le demande ou que le sujet l'impose.
+
 Demande de Hari (27/12/2026) : « surprends-moi », style carton ou journal découpé, plus de mouvement et d'histoire, **« il faut que tu gardes une signature visuelle »**, ni tout blanc ni tout noir. Lot témoin : `CONTENT/2026-12-27_lot-papier-intrigues/` (n°50 à 54).
 
 ## La signature (ne change jamais)
