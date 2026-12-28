@@ -55,13 +55,17 @@ bash CONTENT/REELS_COMMUN/controle-reel.sh $D/film.mp4
 ```
 « À VÉRIFIER » dans le journal de voix : `force_end` dans `contenu.json` (instant du silence), sans nouvel appel.
 
+## Couverture seule, pour n'importe quel reel
+Fond uni en deux tons, un titre, une image qui montre le concept. Plusieurs couvertures dans un même `film.js`, une par seconde : `CONTENT/2026-12-28_couvertures-papier/`.
+Vérifier : titre au-dessus de l'image sans la toucher, jambes accrochées au corps (`ecart`, `enfonce`), rien de coupé dans le recadrage 3:4 (y de 240 à 1680).
+
 ## Écrire un film
 `film.js` exporte `fond` et une fonction `(S,T)` ; `S.scene` et `S.scene_f` donnent début et fin de chaque phrase. Coordonnées en pixels d'écran.
 - `obj(nom,{x,y,w,r,z,rang,entre:[t,dx,dy,durée,son],sort:[…],k:[[t,durée,{props},allure]]})` : une feuille.
 - `perso(nom,{w,hj,sol,k})` : la même sur jambes ; `trepigne`, `saut`, `tete`, `sens`. Le `reveil` a ses aiguilles.
 - `lettres:true` + `p` : texte tapé. `souligne`, `fil` : traits. `aplat` : sol, décor. `camera`, `son`.
 - Accordéon : `fn:(o,s)=>o.f.accordeon(6,s.a,'y')`.
-Troupe : colis, appareil, oeil, telephone, combine, portefeuille, piece, reveil, sac, main_g, main_d, doigt, geste, tasse. Nouvelle pièce : `src-images/gen-img.py` puis `decoupe.py`.
+Troupe : colis, appareil, oeil, telephone, combine, portefeuille, piece, reveil, sac, main_g, main_d, doigt, geste, tasse, ordi, perroquet, rouleau, presse. Nouvelle pièce : `src-images/gen-img.py` puis `decoupe.py`.
 
 **Le texte dit** s'écrit avec le skill `script-ami` : parler comme à un ami, structure de rétention, chaque plan raconté, fin « Commente X, je t'envoie le système à copier-coller ».
 

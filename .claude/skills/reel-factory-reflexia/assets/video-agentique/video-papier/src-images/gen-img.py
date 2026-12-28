@@ -15,6 +15,10 @@ P = {
  'portefeuille': ("a single open brown leather wallet standing upright, front view, wide open at the top like a mouth, empty, no cards, no writing", '1:1'),
  'piece': ("a single large plain metal coin, front view, perfectly round, raised rim, smooth completely blank centre", '1:1'),
  'reveil': ("a single vintage twin bell alarm clock, front view, round completely blank white dial without hands and without digits, two bells on top, no feet", '1:1'),
+ 'ordi': ("a single silver laptop computer almost completely closed, lid lowered with only a narrow gap open like a clam shell, seen from the front three-quarter view slightly above, a row of keyboard keys and the edge of the screen visible inside the gap, thick recognisable laptop body with ports on the side, plain lid without any logo", '4:3'),
+ 'perroquet': ("a single large macaw parrot, side view facing right, beak wide open as if talking loudly, full body with tail, no perch, no branch, no green feathers, red and blue and yellow feathers only", '3:4'),
+ 'rouleau': ("a single paint roller tool with a thick cream wool roller sleeve on top held horizontally and a dark handle going straight down, front view, clean, no paint", '3:4'),
+ 'presse': ("a single vintage cast iron tabletop letterpress printing machine with a big flywheel on its side, front view, sturdy, no paper, no lettering", '1:1'),
  'sac': ("a single elegant beige leather tote handbag, front view, two handles standing up, plain, no logo, soft studio light", '1:1'),
 }
 n = int(open(CNT).read()) if os.path.exists(CNT) else 0
