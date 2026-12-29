@@ -8,3 +8,7 @@
 /os-ia/*     /cockpit/  302
 /.claude/*   /cockpit/  302
 /reports/*   /cockpit/  302
+/Notes/*          /cockpit/  302
+/research_notes/* /cockpit/  302
+/README.md        /cockpit/  302
+/wrangler.toml    /cockpit/  302
