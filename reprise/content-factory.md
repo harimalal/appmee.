@@ -9,7 +9,7 @@ Source de la page : `reprise/content-factory/index.html`. Les données sont dans
 - Jamais de doublon : une fiche par contenu, un sujet une seule fois par compte.
 - Pas d'anciennes versions : une modification remplace, puis repasse « À valider ».
 - Textes prêts tels qu'ils sont publiés (titre compris), structure compatible Buffer.
-- Style Reflex IA, contours noirs. Une page par compte, avec mission et piliers, sans menu déroulant.
+- Style Reflex IA, contours noirs, finition premium (demande 10/10). Réseau montré par son logo seul. Pages de carrousel numérotées. Libellés sur une ligne. Une page par compte, sans menu déroulant.
 
 ## Base de l'artefact
 - `accounts` : brand, network ('' = à définir), order, mission, pillars[].
