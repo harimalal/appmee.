@@ -4,3 +4,7 @@
 # Dossiers de travail : présents dans le dépôt, pas servis sur le site
 /PLAYBOOK/*  /cockpit/  302
 /reprise/*   /cockpit/  302
+/CLAUDE.md   /cockpit/  302
+/os-ia/*     /cockpit/  302
+/.claude/*   /cockpit/  302
+/reports/*   /cockpit/  302
