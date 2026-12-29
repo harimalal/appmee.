@@ -93,63 +93,55 @@ S = [
   "Prochain épisode : la publication."),
 ]
 
-slides = "".join(
- f'<section class="slide {th}" aria-label="Diapo {k+1}"><div class="in"><div class="eye">{html.escape(e)}</div><h2>{html.escape(t)}</h2>{body}<p class="vo">{html.escape(vo)}</p><div class="loop">{html.escape(nxt)}</div></div></section>'
- for k,(th,e,t,body,vo,nxt) in enumerate(S))
 
-page = """<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Playbook Content Factory</title>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
-<style>
-*{box-sizing:border-box}html,body{margin:0;height:100%;font-family:'IBM Plex Sans',system-ui,sans-serif}
-body{background:#0E1B2C}
-.slide{display:none;position:fixed;inset:0;overflow-y:auto;padding:34px clamp(18px,7vw,110px) 90px}
-.slide.on{display:flex}.in{margin:auto;width:100%;max-width:1120px}
-.light{--bg:#F6F9FC;--ink:#0F1B2A;--soft:#53677C;--card:#fff;--line:#D7E2EE;--acc:#1F63B5;--hl:#CFE2FA}
-.dark{--bg:#0E1B2C;--ink:#F1F6FC;--soft:#A7BCD3;--card:#16273D;--line:#2B4260;--acc:#6FB1FF;--hl:#2A5A94}
-.slide{background:var(--bg);color:var(--ink)}
-.eye{font:600 12px 'IBM Plex Mono',monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--acc);margin-bottom:10px}
-h2{font:700 clamp(1.7rem,3.6vw,3rem)/1.08 Fraunces,Georgia,serif;margin:0 0 20px;text-wrap:balance}
-blockquote{margin:0 0 16px;padding:14px 18px;border-left:4px solid var(--acc);background:var(--card);border-radius:0 14px 14px 0;font-size:clamp(1rem,1.5vw,1.2rem);line-height:1.6}
-mark{background:var(--hl);color:inherit;font-weight:700;padding:0 4px;border-radius:5px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
-.vo{color:var(--soft);max-width:70ch;line-height:1.6;margin:16px 0}
-.loop{border-left:3px solid var(--acc);padding-left:12px;color:var(--acc);font:600 14px 'IBM Plex Mono',monospace}
-.lab{font:600 11px 'IBM Plex Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--soft);margin-bottom:6px}
-.list{margin:0;padding-left:18px;line-height:1.8}
-.split{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:34px;align-items:center}
-.shots{display:flex;align-items:center;gap:14px}.arrow{font-style:normal;font-size:28px;color:var(--acc)}
-figure{margin:0;text-align:center}figcaption{font:600 12px 'IBM Plex Mono',monospace;margin-top:8px;color:var(--soft)}
-.ph div{width:230px;aspect-ratio:390/844;border:6px solid #0A0F17;border-radius:30px;overflow:hidden;background:#fff;box-shadow:0 18px 40px rgba(5,15,30,.28)}
-.ph.sm div{width:155px;border-width:4px;border-radius:22px}.ph img{width:100%;display:block}
-.shots .ph.sm{opacity:.75}
-.five{display:flex;justify-content:center;gap:14px;margin:4px 0}.five .ph div{width:min(15vw,160px)}.five.big .ph div{width:min(16vw,196px)}
-.wide img{max-width:100%;max-height:56vh;border-radius:16px;border:1px solid var(--line)}
-.grid{display:grid;gap:12px;grid-template-columns:repeat(2,minmax(0,1fr))}
-.box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}.box b{display:block;margin-bottom:4px}.box span{color:var(--soft);font-size:14.5px;line-height:1.5}
-.chips{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:10px}.chips li{border:1.5px solid var(--acc);border-radius:99px;padding:8px 16px;font-weight:700;font-size:clamp(.95rem,1.6vw,1.25rem)}
-pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;margin:0 0 12px;font:500 clamp(12px,1.2vw,14.5px)/1.7 'IBM Plex Mono',monospace}
-button{font:600 13px 'IBM Plex Mono',monospace;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:9px 16px;cursor:pointer}
-.go a{display:inline-block;margin-top:14px;background:var(--acc);color:#08131F;font-weight:700;text-decoration:none;border-radius:99px;padding:11px 20px}
-.nav{position:fixed;bottom:16px;right:16px;display:flex;gap:8px;z-index:5}
-.nav button,#n{background:#1F63B5;color:#fff;border:0}
-#n{position:fixed;bottom:18px;left:16px;z-index:5;border-radius:99px;padding:6px 12px;font:600 12px 'IBM Plex Mono',monospace}
-#bar{position:fixed;top:0;left:0;height:4px;background:#3D8BE8;z-index:6;transition:width .3s}
-@media (min-width:821px){.ph div{width:min(230px,27vh)}.ph.sm div{width:min(155px,18vh)}.slide{padding-top:26px;padding-bottom:74px}.vo{margin:10px 0}h2{margin-bottom:14px}.five.big .ph div{width:min(16vw,26vh)}.five .ph div{width:min(15vw,22vh)}}
-@media (max-width:820px){.split{grid-template-columns:minmax(0,1fr)}.shots{justify-content:center}.ph div{width:min(52vw,230px)}.ph.sm div{width:min(30vw,155px)}
-.five{flex-wrap:wrap}.five .ph div,.five.big .ph div{width:27vw}.grid{grid-template-columns:minmax(0,1fr)}}
-</style></head><body><div id="bar"></div>""" + slides + """
-<div id="n"></div><div class="nav"><button id="prev" aria-label="Diapo précédente">← préc.</button><button id="next" aria-label="Diapo suivante">suiv. →</button></div>
-<script>
-const s=[...document.querySelectorAll('.slide')];let i=0;
-function go(k){i=Math.max(0,Math.min(s.length-1,k));s.forEach((e,j)=>e.classList.toggle('on',j===i));s[i].scrollTop=0;
-  document.getElementById('n').textContent=(i+1)+' / '+s.length;document.getElementById('bar').style.width=(i+1)/s.length*100+'%'}
-document.getElementById('prev').onclick=()=>go(i-1);document.getElementById('next').onclick=()=>go(i+1);
-addEventListener('keydown',e=>{if(['ArrowRight','PageDown',' '].includes(e.key)){e.preventDefault();go(i+1)}if(['ArrowLeft','PageUp'].includes(e.key))go(i-1)});
-let x=null;addEventListener('touchstart',e=>x=e.touches[0].clientX,{passive:true});
-addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-x;if(Math.abs(d)>60)go(i+(d<0?1:-1))},{passive:true});
-document.getElementById('copy').onclick=async e=>{try{await navigator.clipboard.writeText(document.getElementById('p').textContent);e.target.textContent='Copié'}catch(_){e.target.textContent='Sélectionnez le texte'}};
-go(0);
-</script></body></html>"""
-(D/"SLIDES.html").write_text(page)
+def esc(x): return html.escape(x)
+pg=(D/"gabarit-page.html").read_text(); dk=(D/"gabarit-slides.html").read_text()
+head=pg[:pg.index('<div class="wrap">')].replace("La Reel Factory","Playbook Content Factory")
+head=re.sub(r'<meta name="claude:search" content="[^"]*">','<meta name="claude:search" content="Playbook Content Factory : page de validation des contenus, cinq versions comparées, consignes mot pour mot, consigne réutilisable.">',head)
+tail=pg[pg.index('<dialog id="vue">'):]
+def thumb(src,cap): return f'<li><button class="thumb" type="button" data-src="img/{src}" data-cap="{esc(cap)}"><img src="img/{src}" alt="{esc(cap)}" loading="lazy"></button><span>{esc(cap)}</span></li>'
+def car(n,when,title,q,chips_,pics,note):
+    return (f'<article class="car"><header><div class="car-head"><p class="when">{esc(when)}</p><h3>{esc(title)}</h3><p class="src">« {m(q)} »</p></div><ul class="chips">'
+      + "".join(f"<li>{esc(c)}</li>" for c in chips_) + '</ul></header><p class="bt-t">À l\'écran</p><ul class="strip">' + "".join(thumb(*p) for p in pics) + f'</ul><p class="regle"><b>Règle</b>{esc(note)}</p></article>')
+VERS=[
+ ("Version 1 · la maquette","Cinq vrais contenus, un statut sur chacun","**5 contenus**, différents formats et comptes. Savoir **ce qui est validé**, un **commentaire** pour les changements, **pas d'anciennes versions**.",["Reel, carrousel, PDF, image, texte","Valider ou modifier","Plein écran"],[("ver1.png","V1 · une liste, un filtre par compte")],"Demander une maquette avec cinq cas réels et différents."),
+ ("Version 2 · les comptes","Une page précise par compte","**Séparer les comptes**. **Pas de listes déroulantes**, rien à cacher, tout **en un clic**. Les **piliers** et les **sujets**.",["Une page par compte","Contenus, Semaine, Sujets","Sujet ajouté à la main"],[("ver1.png","Avant · V1"),("ver2.png","Après · V2")],"Dire ce qu'on ne veut jamais voir : listes déroulantes, éléments cachés."),
+ ("Version 3 · le style","On choisit en regardant","Garde le style **Reflex IA** avec **les contours** du style orange, **pas ses couleurs**.",["4 styles dans la page","1 seul gardé"],[("ver2.png","Avant · V2"),("ver3.png","Après · V3")],"Comparer des variantes dans la vraie page, pas en les décrivant."),
+ ("Version 4 · l'échelle","Sept marques, zéro doublon","Toujours le principe **pas de doublon**. Garder la **trace de tous les sujets**. Les **visuels** ici, les **fiches texte** dans Notion.",["7 marques, 9 pages","Mission et piliers","Doublon refusé","Note : 7 sur 10"],[("ver3.png","Avant · V3"),("ver4.png","Après · V4")],"Valider le fond (missions, piliers) avant de le faire écrire."),
+ ("Version 5 · la finition","De 7 à 9 sur 10","**Le logo suffit**. Voir les pages des carrousels, **1, 2, 3, 4**. « À valider » **sur une seule ligne**. Encore **plus premium**.",["Logos à la place des noms","Une seule ligne","Pages numérotées","Note : 9 sur 10"],[("ver4.png","Avant · 7 sur 10"),("ver5.png","Après · 9 sur 10"),("v4-ecrans.png","Accueil, carrousel, semaine, sujets")],"Noter sur 10 et citer des défauts précis."),
+]
+page=head+'<div class="wrap"><p class="eyebrow">Reflex IA · Playbook</p><h1>De «&nbsp;liste-moi mes réseaux&nbsp;» à une page notée <mark>9 sur 10</mark>.</h1><p class="lead">Comment Content Factory a été construite, le 29 décembre 2026 : les consignes mot pour mot, ce que chacune a changé à l\'écran, et comment refaire la même chose.</p>'
+page+='<nav aria-label="Sections"><a href="#chaine">La chaîne</a><a href="#versions">Les cinq versions</a><a href="#cote">Côte à côte</a><a href="#faits">Le raté</a><a href="#mots">Les mots</a><a href="#copier">À copier</a><a class="sl" href="slides.html" target="_blank" rel="noopener">Voir les slides</a></nav>'
+page+='<ul class="totals"><li><b>5</b><span>versions de la page</span></li><li><b>9 sur 10</b><span>note finale (7 avant la finition)</span></li><li><b>7</b><span>marques dans l\'atelier</span></li><li><b>0</b><span>publication sans ton accord</span></li></ul>'
+steps=[("1. État des lieux","dire où dorment les contenus."),("2. Le déclic","le besoin : revoir et valider, pas publier."),("3. Maquette","cinq contenus réels."),("4. Structure","une page par compte."),("5. Style","choisi sur pièces."),("6. Échelle","sept marques, sans doublons."),("7. Note","des défauts précis, puis la finition.")]
+page+='<section id="chaine"><h2>La chaîne</h2><p class="sec-lead">Sept temps, dans cet ordre.</p><div class="two"><ol class="steps">'+"".join(f"<li><b>{esc(a_[3:])}</b><span>{esc(b_)}</span></li>" for a_,b_ in steps)+'</ol><div class="card"><h3>Les quatre réflexes</h3><ul class="checks"><li>Construire dans le produit, à la même adresse.</li><li>Tester sur téléphone et ordinateur avant de montrer.</li><li>Chercher dans les dépôts avant de proposer.</li><li>Demander avant ce qui engage.</li></ul></div></div></section>'
+page+='<section id="versions"><h2>Les cinq versions</h2><p class="sec-lead">La consigne, ce qu\'elle a changé, l\'écran avant et après. Touche une image pour l\'agrandir.</p>'+"".join(car(k,*v) for k,v in enumerate(VERS,1))+'</section>'
+page+='<section id="cote"><h2>Côte à côte</h2><p class="sec-lead">De la maquette à la note de 9 sur 10.</p><ul class="strip">'+"".join(thumb(f"ver{n}.png",f"V{n}") for n in range(1,6))+'</ul></section>'
+page+='<section id="faits"><h2>Le raté : des piliers faux</h2><p class="sec-lead">« Revois dans mes dépôts ou le cockpit. Donne-les-moi ici avant. »</p><div class="tw"><table class="stack"><thead><tr><th>Ce qui était affiché</th><th>La correction</th></tr></thead><tbody><tr><th scope="row">Des principes de voix pris pour des piliers</th><td data-l="La correction">Piliers validés repris des dépôts.</td></tr><tr><th scope="row">Une proposition inexacte pour LinkedIn ArtEasy</th><td data-l="La correction">Retrouvés, affichés ici, validés, puis enregistrés.</td></tr></tbody></table></div></section>'
+words=["pas dans Claude Code","en une fois","galerie","swiper","ce qui est validé","pas d'anciennes versions","une page précise","en un clic","donne-les-moi ici avant","pas de doublon","le logo suffit","une seule ligne","7 sur 10"]
+page+='<section id="mots"><h2>Les mots qui ont compté</h2><p class="sec-lead">Aucun n\'est technique : ils disent ce qu\'on doit voir ou ne jamais voir.</p><ul class="chips">'+"".join(f"<li>{esc(w)}</li>" for w in words)+'</ul></section>'
+page+=f'<section id="copier"><h2>À copier</h2><p class="sec-lead">Remplace les crochets par ton sujet.</p><div class="card"><h3>La consigne pour refaire ça avec n\'importe quoi</h3><pre>{esc(GENERIC)}</pre><button class="copy" type="button">Copier</button></div><p class="links"><a href="{URL}" target="_blank" rel="noopener">Ouvrir Content Factory</a></p></section>'
+page+='<p class="foot">Sources : la conversation du 29 décembre 2026 et les captures de chaque version. Script vidéo dans <code>PLAYBOOK/2026-12-content-factory/SCRIPT_VIDEO.md</code>.</p></div>'+tail
+(D/"index.html").write_text(page)
+
+# slides : moteur classique, repris tel quel
+top=dk[:dk.index('<div class="deck">')].replace("La Reel Factory","Content Factory")
+top=top.replace("</style>",".shots2{display:flex;gap:16px;align-items:flex-end;margin:14px 0 4px;flex-wrap:wrap}.shots2 img{height:min(44vh,400px);max-width:100%;object-fit:contain;border-radius:14px;border:1px solid rgba(128,128,128,.35)}pre.c{white-space:pre-wrap;font:500 13px/1.6 'IBM Plex Mono',monospace;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:14px;max-width:90ch;margin:0 0 12px}@media(max-width:700px){.shots2 img{height:auto;width:28%}.shots2 img:only-child{width:60%}}\n</style>",1)
+end=dk[dk.index('<div class="rail" id="rail">'):]
+def img(*ns): return '<div class="shots2">'+"".join(f'<img src="img/ver{n}.png" alt="Version {n}">' for n in ns)+'</div>'
+def q(x): return f'<p class="vo ink-soft">« {esc(x.replace("**",""))} »</p>'
+def sl(cls,eye,h,body,loop,tag="h2"): return f'<section class="slide {cls}"><p class="eyebrow">{esc(eye)}</p><{tag} class="display">{esc(h)}</{tag}>{body}<p class="loop">{esc(loop)}</p></section>'
+deck=[sl("title-slide dark active","Playbook · Content Factory","De « liste-moi mes réseaux » à 9 sur 10",'<p class="vo ink-soft">Cinq versions d\'une page, en une journée.</p>',"Tout est parti de quoi ?","h1"),
+ sl("light","La demande","« Pas dans Claude Code. Je veux les revoir en une fois »",'<p class="vo ink-soft">Une galerie, à faire défiler, pour décider en regardant.</p>',"Première version ?")]
+loops=["Qu'est-ce qui manquait ?","Et le style ?","Et pour toutes les marques ?","Quelle note ?","Les cinq d'un coup d'œil ?"]
+pics=[(1,),(1,2),(2,3),(3,4),(4,5)]
+for k,(v,p,l) in enumerate(zip(VERS,pics,loops)):
+    deck.append(sl("dark" if k%2==0 else "light",v[0],v[1],q(v[2])+img(*p),l))
+deck+=[sl("dark","L'évolution","Cinq versions côte à côte",img(1,2,3,4,5),"Et le raté ?"),
+ sl("light","Le grain de sable","Les piliers affichés étaient faux",'<p class="vo ink-soft">La correction : les retrouver dans les dépôts, les montrer, les faire valider.</p>',"Comment le refaire ?"),
+ sl("dark","À copier","La consigne pour refaire ça avec n'importe quoi",f'<pre class="c">{esc(GENERIC)}</pre>',"Et maintenant ?"),
+ sl("title-slide dark","Et maintenant","Ouvre la page, valide les cinq premiers contenus",'<p class="vo ink-soft">Ensuite : relier Notion, puis brancher Buffer.</p>',"Prochain épisode : la publication.")]
+(D/"SLIDES.html").write_text(top+'<div class="deck">'+"".join(deck)+'</div>'+end)
 md = ["# Content Factory — script pour vidéo", "", "Une section par diapo de SLIDES.html : titre à l'écran, voix off, question qui relance.", ""]
 for k,(th,e,t,body,vo,nxt) in enumerate(S,1): md += [f"## {k}. {t}", "", f"Sur-titre : {e}", "", f"Voix off : {vo}", "", f"Relance : {nxt}", ""]
 md += ["## Consigne réutilisable", "", "```", GENERIC, "```", ""]
