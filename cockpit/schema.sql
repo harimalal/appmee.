@@ -59,4 +59,10 @@ CREATE TABLE IF NOT EXISTS tasks (
   brief TEXT DEFAULT '', status TEXT NOT NULL DEFAULT 'new', claude_note TEXT DEFAULT '', created_at TEXT NOT NULL
 );
 
+-- Parking : idées et choses à faire dites par Hari, hors projets (les projets montrent le travail). status : todo | done | archived.
+CREATE TABLE IF NOT EXISTS parking (
+  id TEXT PRIMARY KEY, project_id TEXT NOT NULL DEFAULT 'unclassified', text TEXT NOT NULL, plan TEXT DEFAULT '',
+  status TEXT NOT NULL DEFAULT 'todo', created_at TEXT NOT NULL, done_at TEXT DEFAULT ''
+);
+
 CREATE TABLE IF NOT EXISTS settings (key TEXT PRIMARY KEY, value TEXT NOT NULL);

@@ -26,6 +26,7 @@ cosmétique), `turf` (analyse des courses de trot : Vincennes, Caen ; dossier `t
 - `deliverables (id, project_id, kind, title, url, note, created_at)` — `kind` : `artefact` | `article` | `doc`.
   `created_at` au format `AAAA-MM-JJ`. id = l'id de l'artefact, ou `art-<slug>` pour un article.
 - `ideas (id, project_id, text, status, claude_note, created_at)` — écrites par Hari. `status` : `new` | `triaged`.
+- `parking (id, project_id, text, plan, status, created_at, done_at)` — idées et choses à faire, onglet « Parking » ; `status` : `todo` | `done` | `archived` (règle dans `os-ia/CLAUDE-general.md`).
 - `substeps (id, step_id, section, title, status, position)` — le plan pas-à-pas d'une étape, ouvert depuis le bouton
   « Plan » de la ligne. `status` : `todo` | `done`. `section` groupe les actions (ex. « Préparer », « Soumettre », « Suivre »).
   Quand Hari demande de détailler une étape, ou quand on scanne/analyse un dépôt pour en tirer un plan d'action,

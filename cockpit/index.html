@@ -161,6 +161,7 @@
 
   /* idées */
   .idea-box{display:flex; gap:8px; margin-top:18px; background:var(--accent-soft); border-radius:12px; padding:10px;}
+  #pk-text{flex-basis:100%;} #pk-project{flex:1; border:1px solid var(--line); background:var(--surface); color:var(--ink); border-radius:9px; padding:0 8px; min-height:42px; font:inherit; font-size:.85rem; min-width:0;}
   .idea-box textarea{
     flex:1; min-width:0; border:1px solid var(--line); background:var(--surface); color:var(--ink); border-radius:9px;
     padding:9px 11px; font:inherit; font-size:.9rem; resize:vertical; height:42px; min-height:42px;
@@ -327,7 +328,7 @@
   var root = document.getElementById('root'), ptabs = document.getElementById('ptabs'), fresh = document.getElementById('fresh');
   var token = read(TOKEN_KEY) || '';
   var D = null, lastSig = '';
-  var ui = { launch:false, skillsOpen:false, ld:{ text:'', project:'', skill:'', pm:false, sm:false }, q:'', scopes:['goals','todo','done','deliv','ideas'], project:null, view:{}, axis:{}, open:{}, fold:{}, filter:'all', archived:{}, confirm:null, draft:{}, editGoal:{} };
+  var ui = { parking:false, pk:{ text:'', project:'', done:false }, launch:false, skillsOpen:false, ld:{ text:'', project:'', skill:'', pm:false, sm:false }, q:'', scopes:['goals','todo','done','deliv','ideas'], project:null, view:{}, axis:{}, open:{}, fold:{}, filter:'all', archived:{}, confirm:null, draft:{}, editGoal:{} };
   try { var s = JSON.parse(read(UI_KEY) || '{}'); ui.project = s.project || null; ui.view = s.view || {}; ui.axis = s.axis || {}; if (Array.isArray(s.scopes)) ui.scopes = s.scopes; if (s.fold && typeof s.fold === 'object') ui.fold = s.fold; } catch(e){}
 
   function read(k){ try { return localStorage.getItem(k); } catch(e){ return null; } }
@@ -379,7 +380,7 @@
   }
   function load(force){
     return api('GET', 'state').then(function(data){
-      var sig = JSON.stringify([data.projects, data.axes, data.goals, data.steps, data.deliverables, data.ideas, data.substeps, data.skills, data.tasks]);
+      var sig = JSON.stringify([data.projects, data.axes, data.goals, data.steps, data.deliverables, data.ideas, data.substeps, data.skills, data.tasks, data.parking]);
       note('Synchro : ' + new Date().toLocaleTimeString('fr-FR', { hour:'2-digit', minute:'2-digit' }));
       if (!force && sig === lastSig) return;
       lastSig = sig; D = data;
@@ -415,14 +416,16 @@
     if (!ps.length){ root.innerHTML = '<div class="empty">Aucun projet.</div>'; return; }
     if (!ui.project || !ps.some(function(p){ return p.id === ui.project; })) ui.project = ps[0].id;
 
-    ptabs.innerHTML = '<button class="ptab launch" role="tab" data-launchmode="1" aria-selected="' + ui.launch + '" style="--pc:var(--accent)"><span class="dot"></span>⚡ Lancer</button>' + ps.map(function(p){
+    ptabs.innerHTML = '<button class="ptab launch" role="tab" data-launchmode="1" aria-selected="' + ui.launch + '" style="--pc:var(--accent)"><span class="dot"></span>⚡ Lancer</button>' +
+      '<button class="ptab" role="tab" data-parkingmode="1" aria-selected="' + ui.parking + '" style="--pc:var(--amber)"><span class="dot"></span>🅿️ Parking' + (openParking().length ? ' <span class="n">' + openParking().length + '</span>' : '') + '</button>' + ps.map(function(p){
       var n = stepsOf(p.id).filter(function(s){ return s.status === 'todo' || s.status === 'doing'; }).length;
-      return '<button class="ptab" role="tab" draggable="true" data-project="' + esc(p.id) + '" aria-selected="' + (p.id === ui.project && !ui.launch) + '" style="--pc:' + esc(p.color || 'var(--accent)') + '">' +
+      return '<button class="ptab" role="tab" draggable="true" data-project="' + esc(p.id) + '" aria-selected="' + (p.id === ui.project && !ui.launch && !ui.parking) + '" style="--pc:' + esc(p.color || 'var(--accent)') + '">' +
         '<span class="dot"></span>' + esc(p.icon || '') + ' ' + esc(p.name) + (n ? ' <span class="n">' + n + '</span>' : '') + '</button>';
     }).join('');
 
     var focusId = document.activeElement && document.activeElement.id;
     if (terms().length){ root.innerHTML = searchHtml(ps); restoreFocus(focusId); return; }
+    if (ui.parking){ root.innerHTML = parkingHtml(); restoreFocus(focusId); return; }
     if (ui.launch){ root.innerHTML = launchHtml(); restoreFocus(focusId); return; }
     var p = project(ui.project);
     var view = ui.view[p.id] || 'plan';
@@ -577,6 +580,49 @@
     api('POST', 'tasks', { text:t, project_id:ui.ld.project, skill_id:ui.ld.skill, brief:briefOf(t, ui.ld.project, ui.ld.skill), status: ui.ld.project ? 'routed' : 'new' }).then(function(row){
       if (!D.tasks) D.tasks = [];
       D.tasks.unshift(row); ui.ld = { text:'', project:'', skill:'', pm:false, sm:false }; sending = false; lastSig = ''; render(); note('Tâche envoyée au dispatch.');
+    }).catch(function(e){ sending = false; if (e.message !== '401') note('Envoi impossible : ' + e.message); });
+  }
+  // ------------------------------------------------------------ vue « Parking » : idées et choses à faire, par dépôt puis projet
+  function parkingList(){ return (D && D.parking) || []; }
+  function openParking(){ return parkingList().filter(function(x){ return x.status === 'todo'; }); }
+  function parkingRow(x){
+    var id = esc(x.id), done = x.status === 'done';
+    return '<div class="row' + (done ? ' done' : '') + '"><div class="row-line"><button class="check" data-pkcheck="' + id + '" aria-label="' + (done ? 'Remettre à faire' : 'Marquer fait') + '">✓</button>' +
+      '<span class="t" style="flex:1;min-width:0;white-space:normal;font-size:.92rem">' + esc(x.text) + '</span><span class="date">' + day(x.created_at) + '</span>' +
+      (ui.confirm === x.id ? '<button class="act warn" data-pkdel="' + id + '">Confirmer</button>' : '<button class="act" data-askdel="' + id + '" aria-label="Supprimer">✕</button>') + '</div>' +
+      (x.plan && !done ? '<div class="tasknote">Plan : ' + esc(x.plan) + '</div>' : '') + '</div>';
+  }
+  function parkingHtml(){
+    var all = parkingList().filter(function(x){ return x.status !== 'archived'; });
+    var shown = all.filter(function(x){ return ui.pk.done || x.status === 'todo'; });
+    var nDone = all.length - openParking().length;
+    var h = '<div class="phead"><h2>🅿️ Parking</h2><span class="repo">idées et choses à faire</span></div>' +
+      '<div class="idea-box" style="margin-top:0;flex-wrap:wrap"><textarea id="pk-text" maxlength="4000" aria-label="Nouvelle idée ou chose à faire" placeholder="Une idée, une chose à faire…">' + esc(ui.pk.text) + '</textarea>' +
+      '<select id="pk-project" aria-label="Projet">' + opt('', 'À classer', ui.pk.project) + visibleProjects().map(function(p){ return opt(p.id, p.name, ui.pk.project); }).join('') + '</select>' +
+      '<button class="btn" data-pksend="1">Ajouter</button></div>';
+    var repos = {}, order = [];
+    D.projects.slice().sort(function(a,b){ return (a.position || 0) - (b.position || 0); }).forEach(function(p){
+      var items = shown.filter(function(x){ return x.project_id === p.id; });
+      if (!items.length) return;
+      var r = p.repo || 'Sans dépôt';
+      if (!repos[r]){ repos[r] = []; order.push(r); }
+      repos[r].push({ name:p.name, items:items });
+    });
+    var orphans = shown.filter(function(x){ return !project(x.project_id); });
+    if (orphans.length){ if (!repos['Sans dépôt']){ repos['Sans dépôt'] = []; order.push('Sans dépôt'); } repos['Sans dépôt'].push({ name:'À classer', items:orphans }); }
+    h += order.map(function(r){
+      return '<div class="lsec"><div class="lsec-head"><span>' + esc(r) + '</span><span class="rule"></span></div><div class="list">' +
+        repos[r].map(function(g){ return '<div class="month">' + esc(g.name) + '</div>' + g.items.map(parkingRow).join(''); }).join('') + '</div></div>';
+    }).join('') || '<div class="empty">Parking vide.</div>';
+    if (nDone) h += '<p style="text-align:center"><button class="linkbtn" data-pkdone="1">' + (ui.pk.done ? 'Masquer' : 'Voir') + ' les faits (' + nDone + ')</button></p>';
+    return h;
+  }
+  function sendParking(){
+    var t = ui.pk.text.trim(); if (!t || sending) return;
+    sending = true;
+    api('POST', 'parking', { text:t, project_id: ui.pk.project || 'unclassified' }).then(function(row){
+      if (!D.parking) D.parking = [];
+      D.parking.unshift(row); ui.pk.text = ''; sending = false; lastSig = ''; render(); note('Ajouté au parking.');
     }).catch(function(e){ sending = false; if (e.message !== '401') note('Envoi impossible : ' + e.message); });
   }
   function vtab(id, label, n, cur){
@@ -838,7 +884,19 @@
     }
     var b = e.target.closest('button'); if (!b || !D) return;
     var d = b.dataset;
-    if (d.launchmode){ ui.launch = true; setQuery(''); closeDrawer(); render(); var lt = document.getElementById('launch-text'); if (lt) lt.focus(); return; }
+    if (d.parkingmode){ ui.parking = true; ui.launch = false; setQuery(''); closeDrawer(); render(); return; }
+    if (d.pksend){ sendParking(); return; }
+    if (d.pkdone){ ui.pk.done = !ui.pk.done; render(); return; }
+    if (d.pkcheck){
+      var pk = parkingList().find(function(x){ return x.id === d.pkcheck; }); if (!pk) return;
+      pk.status = pk.status === 'done' ? 'todo' : 'done'; render();
+      send('PATCH', 'parking/' + encodeURIComponent(pk.id), { status: pk.status }); return;
+    }
+    if (d.pkdel){
+      ui.confirm = null; D.parking = parkingList().filter(function(x){ return x.id !== d.pkdel; }); render();
+      send('DELETE', 'parking/' + encodeURIComponent(d.pkdel)); return;
+    }
+    if (d.launchmode){ ui.parking = false; ui.launch = true; setQuery(''); closeDrawer(); render(); var lt = document.getElementById('launch-text'); if (lt) lt.focus(); return; }
     if (d.sendtask){ sendTask(); return; }
     if (d.copy){ copyBrief(d.copy); return; }
     if (d.toggleskills){ ui.skillsOpen = !ui.skillsOpen; render(); return; }
@@ -856,7 +914,7 @@
       ui.confirm = null; D.tasks = tasks().filter(function(x){ return x.id !== d.deltask; }); render();
       send('DELETE', 'tasks/' + encodeURIComponent(d.deltask)); return;
     }
-    if (d.project){ ui.project = d.project; ui.launch = false; setQuery(''); save(); closeDrawer(); render(); return; }
+    if (d.project){ ui.project = d.project; ui.launch = false; ui.parking = false; setQuery(''); save(); closeDrawer(); render(); return; }
     if (d.view){ ui.view[ui.project] = d.view; save(); closeDrawer(); render(); return; }
     if (d.axis !== undefined){ ui.axis[ui.project] = d.axis; save(); render(); return; }
     if (d.filter){ ui.filter = d.filter; render(); return; }
@@ -888,6 +946,8 @@
     }
     if (d.send){ sendIdea(d.send); return; }
   });
+  root.addEventListener('input', function(e){ if (e.target.id === 'pk-text') ui.pk.text = e.target.value; });
+  root.addEventListener('change', function(e){ if (e.target.id === 'pk-project') ui.pk.project = e.target.value; });
   root.addEventListener('input', function(e){ if (e.target.dataset.draft) ui.draft[e.target.dataset.draft] = e.target.value; });
   root.addEventListener('keydown', function(e){
     if (e.key === 'Enter' && (e.metaKey || e.ctrlKey) && e.target.dataset.draft){ e.preventDefault(); sendIdea(e.target.dataset.draft); }
@@ -955,7 +1015,7 @@
   // ------------------------------------------------------------ réordonner les projets (glisser-déposer)
   var dragProjectId = null;
   ptabs.addEventListener('dragstart', function(e){
-    var b = e.target.closest('.ptab'); if (!b) return;
+    var b = e.target.closest('.ptab'); if (!b || !b.dataset.project) return;
     dragProjectId = b.dataset.project; b.classList.add('dragging');
     e.dataTransfer.effectAllowed = 'move';
   });
@@ -966,7 +1026,7 @@
   ptabs.addEventListener('dragover', function(e){ if (dragProjectId) e.preventDefault(); });
   ptabs.addEventListener('drop', function(e){
     e.preventDefault();
-    var b = e.target.closest('.ptab'); if (!b || !dragProjectId || !D) return;
+    var b = e.target.closest('.ptab'); if (!b || !b.dataset.project || !dragProjectId || !D) return;
     var targetId = b.dataset.project;
     if (targetId !== dragProjectId) reorderProjects(dragProjectId, targetId);
     dragProjectId = null;
