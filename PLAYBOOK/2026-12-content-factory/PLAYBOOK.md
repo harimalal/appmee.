@@ -32,7 +32,7 @@ Une journée de consignes dictées, quatre versions de l'interface et deux notes
 
 **Ce qui a compté** : Cinq exigences concrètes et vérifiables ont donné une première version utilisable, pas une image.
 
-![Version 1 : la galerie et la vue plein écran.](img/v1.png)
+![Version 1 : la galerie et la vue plein écran.](img/ver1.png)
 
 ## 4. Version 2 : une page par compte, les piliers et les sujets
 

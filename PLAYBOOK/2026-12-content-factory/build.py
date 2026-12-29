@@ -1,5 +1,5 @@
-"""Une seule source pour PLAYBOOK.md et index.html : python3 build.py"""
-import html, re, pathlib
+"""PLAYBOOK.md : python3 build.py (le diaporama vient de slides.py)"""
+import pathlib
 D = pathlib.Path(__file__).parent
 TITLE = "Content Factory : de la liste des réseaux à un atelier noté 9 sur 10"
 INTRO = ("Une journée de consignes dictées, quatre versions de l'interface et deux notes : **7 sur 10**, puis **9 sur 10**. "
@@ -17,7 +17,7 @@ STEPS = [
  ("Version 1 : la maquette",
   "Crée la maquette avec **5 contenus**, différents formats et **différents comptes**. Une **vue d'ensemble** à faire défiler. Savoir **ce qui est validé**, un encart **commentaire** pour les changements. **Pas d'anciennes versions**. On **maintient Notion**. Des textes **prêts à copier** pour Buffer. Une interface **vendable**.",
   "Page privée avec base de données : reel, carrousel, PDF, image et texte. Statuts À valider, Modifs demandées, Validé. Plein écran, balayage, texte à copier. Structure des fiches calquée sur les champs de Buffer. Style bleu atelier.",
-  "Cinq exigences concrètes et vérifiables ont donné une première version utilisable, pas une image.", "img/v1.png", "Version 1 : la galerie et la vue plein écran."),
+  "Cinq exigences concrètes et vérifiables ont donné une première version utilisable, pas une image.", "img/ver1.png", "Version 1 : la galerie et la vue plein écran."),
  ("Version 2 : une page par compte, les piliers et les sujets",
   "**Séparer les comptes**, une **page précise** par compte, comme pour des clients. **Pas de listes déroulantes**, rien de caché, tout **cliquable en un clic**. La semaine, les **piliers de contenu** et les **sujets**, alimentés par Claude ou **à la main**. […] Propose des **variantes graphiques**, dont une dans l'esprit Reflex IA.",
   "Navigation par compte, onglets Contenus, Semaine et Sujets, ajout de sujet et demande de recherche. Quatre styles à comparer sur la vraie page.",
@@ -78,34 +78,3 @@ md += ["", "## À refaire sur un autre projet", ""] + [f"{i}. {x}" for i, x in e
 md += ["", "### Consigne de départ à réutiliser", "", f"> {PROMPT}", "", "## Reprendre ici", "", RESUME, ""] + [f"- {x}" for x in NEXT] + [""] + [f"- [{a}]({b})" for a, b in LINKS]
 (D / "PLAYBOOK.md").write_text("\n".join(md) + "\n")
 
-m = lambda s: re.sub(r"\*\*(.+?)\*\*", r"<mark>\1</mark>", html.escape(s, quote=False))
-li = lambda xs, tag="ul": f"<{tag}>" + "".join(f"<li>{x}</li>" for x in xs) + f"</{tag}>"
-steps = "".join(
-    f'<section id="e{k}"><div class="num">{k}</div><h2>{m(t)}</h2><div class="lab">La consigne</div><blockquote>{m(q)}</blockquote>'
-    f'<div class="lab">Le résultat</div><p>{m(r)}</p><p class="why">{m(w)}</p>'
-    + (f'<figure><a href="{img}" target="_blank"><img src="{img}" alt="{html.escape(cap)}" loading="lazy"></a><figcaption>{html.escape(cap)}</figcaption></figure>' if img else "")
-    + "</section>" for k, (t, q, r, w, img, cap) in enumerate(STEPS, 1))
-page = f"""<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Playbook Content Factory</title>
-<style>
-:root{{--bg:#F5F7FA;--card:#fff;--ink:#14202B;--soft:#56687A;--blue:#2F5D8A;--deep:#12273B;--line:#D9E2EC;--mark:#CFE3F7}}
-*{{box-sizing:border-box}}body{{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,sans-serif;overflow-wrap:anywhere}}
-header{{background:var(--deep);color:#fff;padding:40px 20px}}.w{{max-width:780px;margin:0 auto}}
-h1{{font:700 2rem/1.15 Georgia,serif;margin:0 0 14px}}header p{{color:#C3D6E8;margin:0}}header mark{{background:#2F5D8A;color:#fff}}
-.score{{display:flex;gap:8px;margin-top:20px;flex-wrap:wrap}}.score b{{border:1px solid #4A6A8A;border-radius:99px;padding:5px 14px;font-size:13px}}
-main{{padding:24px 16px 60px}}section{{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;margin-bottom:18px}}
-.num{{width:34px;height:34px;border-radius:10px;background:var(--blue);color:#fff;display:grid;place-items:center;font-weight:700}}
-h2{{font:700 1.35rem/1.25 Georgia,serif;margin:12px 0}}.lab{{font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--blue);margin-top:14px}}
-blockquote{{margin:8px 0;padding:14px 16px;border-left:4px solid var(--blue);background:var(--bg);border-radius:0 12px 12px 0}}
-mark{{background:var(--mark);color:inherit;font-weight:700;padding:0 3px;border-radius:4px}}p{{margin:8px 0}}
-.why{{border:1px dashed var(--blue);border-radius:12px;padding:12px 14px}}
-figure{{margin:16px 0 0}}img{{max-width:100%;border:1px solid var(--line);border-radius:12px;display:block}}figcaption{{font-size:13px;color:var(--soft);margin-top:6px}}
-li{{margin-bottom:8px}}a{{color:var(--blue);font-weight:700}}
-</style></head><body>
-<header><div class="w"><h1>{html.escape(TITLE)}</h1><p>{m(INTRO)}</p><div class="score"><b>Version 1 : la maquette</b><b>7 sur 10</b><b>9 sur 10</b></div></div></header>
-<main class="w">{steps}
-<section><h2>La méthode</h2>{li([f"<b>{html.escape(a)}.</b> {m(b)}" for a,b in METHOD])}</section>
-<section><h2>Les ratés</h2>{li([m(x) for x in ERRORS])}</section>
-<section><h2>À refaire sur un autre projet</h2>{li([m(x) for x in REUSE],"ol")}<div class="lab">Consigne de départ à réutiliser</div><blockquote>{m(PROMPT)}</blockquote></section>
-<section><h2>Reprendre ici</h2><p>{m(RESUME)}</p>{li([m(x) for x in NEXT])}<p>{" ".join(f'<a href="{b}" target="_blank" rel="noopener">Ouvrir {a}</a>' for a,b in LINKS)}</p></section>
-</main></body></html>"""
-(D / "index.html").write_text(page)
