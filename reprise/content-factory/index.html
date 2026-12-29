@@ -133,6 +133,7 @@ header .sub{color:#6C5CE7}
 .pill[data-s="valide"]{background:var(--good-bg);color:#06261D}
 .mission{margin:10px 0 0;font-size:14px;line-height:1.45;max-width:640px;color:var(--soft)}
 .mission:empty{display:none}
+.av[data-net="Facebook"]{background:#1877F2}
 </style>
 </head>
 <body>
@@ -185,7 +186,7 @@ const account=i=>(i.network?i.network+' · ':'')+i.brand;
 const accId=i=>(i.brand+'-'+i.network).toLowerCase().replace(/[^a-z]+/g,'-');
 const st=i=>STAT[i.status]?i.status:'a_valider';
 const kind=i=>({reel:'Reel vidéo',carousel:'Carrousel · '+(i.media||[]).length+' pages',document:'PDF LinkedIn · '+(i.media||[]).length+' pages',image:'Post image',text:'Post texte'})[i.format]||i.format;
-function avatar(i){const a=el('div','av',i.network==='LinkedIn'?'in':i.network?'IG':i.brand.slice(0,2).toUpperCase());a.dataset.net=i.network||'';return a}
+function avatar(i){const a=el('div','av',i.network==='LinkedIn'?'in':i.network==='Facebook'?'f':i.network?'IG':i.brand.slice(0,2).toUpperCase());a.dataset.net=i.network||'';return a}
 function pill(i){const p=el('span','pill',STAT[st(i)]);p.dataset.s=st(i);return p}
 
 const norm=s=>s.normalize('NFD').replace(/[^a-z0-9]+/gi,'').toLowerCase();
@@ -239,23 +240,24 @@ function weekView(view){
 const SRC={stock:'Déjà produit ou prévu',manuel:'Ajouté à la main',recherche:'Recherche Claude'};
 async function write(fn){if(!db)return false;try{await fn();return true}catch(e){$('empty').textContent='Non enregistré. Réessayez.';return false}}
 function topicsView(view){
-  accounts.filter(a=>fAcc==='all'||a.id===fAcc).forEach(a=>{
-    if(fAcc==='all')view.append(el('div','group',account(a)));
+  accounts.filter(a=>fAcc==='all'?!a.topicsOf:a.id===fAcc).forEach(a=>{
+    const tk=a.topicsOf||a.id;
+    if(fAcc==='all')view.append(el('div','group',accounts.some(x=>x.topicsOf===a.id)?a.brand+' · tous réseaux':account(a)));
     (a.pillars||[]).forEach((pl,k)=>{
-      const box=el('section','pillar'),h=el('h3',null,pl),list=topics.filter(t=>t.account===a.id&&t.pillar===pl);
+      const box=el('section','pillar'),h=el('h3',null,pl),list=topics.filter(t=>t.account===tk&&t.pillar===pl);
       h.append(el('span','tagp',list.length+' sujets'));box.append(h);
       list.forEach(t=>{const r=el('div','topic'),w=el('div',null,t.title),go=press(el('button','mini',t.wanted?'✓ À produire':'À produire'),!!t.wanted);
         w.append(el('small',null,SRC[t.source]||''));go.onclick=()=>write(()=>db.doc('topics/'+t.id).update({wanted:!t.wanted}));r.append(w,go);box.append(r)});
-      const key=a.id+'-'+k,f=el('form','add'),inp=el('input'),ok=el('button','mini','Ajouter'),rs=el('button','mini');
+      const key=tk+'-'+k,f=el('form','add'),inp=el('input'),ok=el('button','mini','Ajouter'),rs=el('button','mini');
       inp.id='new-'+key;inp.placeholder='Nouveau sujet';inp.setAttribute('aria-label','Nouveau sujet : '+pl);inp.value=drafts[key]||'';inp.oninput=()=>{inp.setCustomValidity('');drafts[key]=inp.value};
       f.onsubmit=async e=>{e.preventDefault();const t=inp.value.trim();if(!t)return;
-        const dup=topics.find(x=>x.account===a.id&&norm(x.title)===norm(t));
+        const dup=topics.find(x=>x.account===tk&&norm(x.title)===norm(t));
         if(dup){$('empty').textContent='Déjà dans la liste : « '+dup.title+' » ('+dup.pillar+').';inp.setCustomValidity('Sujet déjà dans la liste ('+dup.pillar+')');inp.reportValidity();return}
         drafts[key]='';
-        if(!await write(()=>db.collection('topics').add({account:a.id,pillar:pl,title:t,source:'manuel',wanted:false,createdAt:new Date().toISOString()})))drafts[key]=t};
+        if(!await write(()=>db.collection('topics').add({account:tk,pillar:pl,title:t,source:'manuel',wanted:false,createdAt:new Date().toISOString()})))drafts[key]=t};
       const asked=requests.some(r=>r.id===key&&r.pillar===pl&&r.status==='a_faire');
       rs.type='button';rs.textContent=asked?'✓ Recherche demandée':'Chercher avec Claude';press(rs,asked);
-      rs.onclick=()=>write(()=>db.doc('requests/'+key).set({account:a.id,pillar:pl,status:asked?'annulee':'a_faire',askedAt:new Date().toISOString()}));
+      rs.onclick=()=>write(()=>db.doc('requests/'+key).set({account:tk,pillar:pl,status:asked?'annulee':'a_faire',askedAt:new Date().toISOString()}));
       f.append(inp,ok,rs);box.append(f);view.append(box)});
   });
 }
