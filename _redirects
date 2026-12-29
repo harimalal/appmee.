@@ -1,3 +1,6 @@
 # Cloudflare Pages — la racine du site ouvre le Cockpit Projets
 /          /cockpit/   302
 /login     /cockpit/   302
+# Dossiers de travail : présents dans le dépôt, pas servis sur le site
+/PLAYBOOK/*  /cockpit/  302
+/reprise/*   /cockpit/  302
