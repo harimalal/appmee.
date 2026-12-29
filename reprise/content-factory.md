@@ -20,5 +20,5 @@ Source de la page : `reprise/content-factory/index.html`. Les données sont dans
 ## À faire
 - Relier Notion (bases « Publications réseaux Reflex IA » et « Contenus Arteasy ») : un identifiant de page Notion par fiche pour éviter les doublons. Importer ensuite les sujets existants.
 - Brancher Buffer (pas connecté).
-- Réseaux de Novolens, EndoReconversion et CosmeticMania à définir.
+- Réseau d'EndoReconversion à définir. Novolens : LinkedIn (carrousels, posts ; vidéos courtes plus tard). CosmeticMania : Instagram (carrousels, posts image).
 - Piliers de Novolens et CosmeticMania : propositions de Claude, acceptées le 29/12/2026.

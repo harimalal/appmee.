@@ -195,7 +195,7 @@ const mine=()=>items.filter(i=>of(i,fAcc));
 function render(){
   const acc=accounts.find(a=>a.id===fAcc);
   $('title').textContent=acc?account(acc):'Tous les comptes';
-  $('mission').textContent=acc?(acc.mission||'')+(acc.network?'':' Réseau à définir.'):'';
+  $('mission').textContent=acc?(acc.mission||'')+(acc.network?'':' Réseau à définir.')+(acc.formats?' Formats : '+acc.formats+'.':''):'';
   const nav=$('accounts');nav.replaceChildren();
   [{id:'all'},...accounts].forEach(a=>{
     const b=press(el('button','acc'),fAcc===a.id),list=items.filter(i=>of(i,a.id)),n=list.filter(i=>st(i)==='a_valider').length;
