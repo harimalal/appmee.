@@ -1,6 +1,6 @@
 // Cockpit Projets — API (Cloudflare Pages Functions + D1)
 // Liaison requise dans le projet Pages : D1, nom de variable "DB" → base "cockpit-db".
-// Toutes les routes exigent  Authorization: Bearer <jeton>  (settings.token_hash = SHA-256 du jeton).
+// Accès ouvert : plus de jeton exigé (décision du propriétaire).
 //
 // GET    /api/state                     → tout (projets, axes, objectifs, étapes, livrables, idées)
 // POST   /api/{projects|axes|steps|deliverables|ideas}          crée
@@ -118,7 +118,6 @@ export async function onRequest({ request, env, params }) {
   const db = env.DB;
   if (!db) return fail(503, 'Liaison D1 « DB » absente : Pages → Settings → Bindings → D1 → DB = cockpit-db, puis redéployer.');
   try {
-    if (!(await authorized(request, db))) return fail(401, 'Jeton invalide');
     const [resource, id, extra] = (params.route || []).filter(Boolean);
     const method = request.method;
     const body = ['POST', 'PATCH', 'PUT'].includes(method) ? await request.json().catch(() => ({})) : {};
