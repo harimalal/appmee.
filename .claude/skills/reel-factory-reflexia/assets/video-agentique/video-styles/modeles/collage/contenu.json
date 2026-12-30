@@ -1,0 +1,38 @@
+{
+ "voix": {
+  "hook": "Trente secondes d'audio, et une IA copie ta voix !",
+  "parle": "Tu t'enregistres au calme, sans musique, et tu donnes le fichier à ElevenLabs.",
+  "ecrit": "Après, tu écris ton texte, et c'est ta voix qui le lit. Plus besoin de micro !",
+  "prix": "Le prix ? La copie de ta voix commence à six dollars par mois. Pas besoin de l'offre à vingt-deux !",
+  "gratuit": "Et le gratuit, alors ? Tu essaies l'outil, mais tu n'as pas le droit de vendre tes vidéos.",
+  "test": "Pour savoir si c'est bon, fais écouter à un ami, sans rien lui dire. Il ne remarque rien ? Publie.",
+  "pire": "Sauf que tes trente secondes, tout le monde peut les prendre : tes stories, tes vocaux…",
+  "mot": "Alors, choisis un mot secret avec tes proches. Ta voix réclame de l'argent, sans le mot secret ? Ils raccrochent !",
+  "cta": "Commente VOIX, je t'envoie le comparatif complet."
+ },
+ "sous": {
+  "hook": "30 secondes d’audio, et une IA copie ta voix !",
+  "parle": "Tu t’enregistres au calme, sans musique, et tu donnes le fichier à ElevenLabs.",
+  "ecrit": "Après, tu écris ton texte, et c’est ta voix qui le lit. Plus besoin de micro !",
+  "prix": "Le prix ? La copie de ta voix commence à 6 $ par mois. Pas besoin de l’offre à 22 $ !",
+  "gratuit": "Et le gratuit, alors ? Tu essaies l’outil, mais tu n’as pas le droit de vendre tes vidéos.",
+  "test": "Pour savoir si c’est bon, fais écouter à un ami, sans rien lui dire. Il ne remarque rien ? Publie.",
+  "pire": "Sauf que tes 30 secondes, tout le monde peut les prendre : tes stories, tes vocaux…",
+  "mot": "Alors, choisis un mot secret avec tes proches. Ta voix réclame de l’argent, sans le mot secret ? Ils raccrochent !",
+  "cta": "Commente VOIX, je t’envoie le comparatif complet."
+ },
+ "fin": 0.9,
+ "force_end": {
+  "hook": 2.06,
+  "parle": 5.73,
+  "ecrit": 9.54,
+  "prix": 14.19,
+  "gratuit": 18.29,
+  "test": 23.59,
+  "pire": [
+   27.5,
+   27.63
+  ],
+  "mot": 32.61
+ }
+}

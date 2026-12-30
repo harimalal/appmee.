@@ -1,0 +1,3 @@
+// Titres en lignes masquées : titres(h1, [[début, fin, "ligne|*orange*"], …]) → (t)=>…
+import {seg,out,fr} from '/libre/libre.js';
+export const titres=(e,L)=>t=>{const T=L.find(z=>t<z[1])||L.at(-1);let ou=false;const p=T[0]>0;e.innerHTML=T[2].split('|').map((l,i)=>{let h=fr(l),r=ou?'<b>':'';for(const s of h.split(/(\*)/))if(s=='*'){r+=ou?'</b>':'<b>';ou=!ou}else r+=s;if(ou)r+='</b>';return `<span class="l"><span style="transform:translateY(${((1-(p?out(seg(t,T[0]+i*.08,T[0]+.33+i*.08)):1))*118).toFixed(1)}%)">${r}</span></span>`}).join('')};

@@ -1,0 +1,27 @@
+{
+ "voix": {
+  "hook": "Avec l'outil Make, ta facture part toute seule !",
+  "avant": "D'habitude, ta mission est finie, et la facture part trois semaines plus tard.",
+  "cout": "Devis, factures, relances : ça mange presque cinq heures par semaine !",
+  "agenda": "Là, l'outil surveille ton agenda. Le rendez-vous se termine ? Ton logiciel de facturation crée la facture, et l'outil l'envoie.",
+  "oubli": "Sauf que ton client oublie de payer. Au bout de sept jours de retard, une relance part. Puis à quinze, puis à trente.",
+  "pire": "Le pire, ce serait de relancer quelqu'un qui a déjà payé !",
+  "case": "Donc, dans ton tableau, ajoute une case : payé. Elle est cochée ? La relance s'arrête.",
+  "prix": "Le prix ? Zéro pour commencer : le gratuit te donne deux automatismes, un pour la facture, un pour la relance.",
+  "garde": "Seule règle : garde ton logiciel de facturation, c'est lui qui met le bon numéro.",
+  "cta": "Commente SYSTÈME, je t'envoie le système à copier-coller."
+ },
+ "sous": {
+  "hook": "Avec l’outil Make, ta facture part toute seule !",
+  "avant": "D’habitude, ta mission est finie, et la facture part 3 semaines plus tard.",
+  "cout": "Devis, factures, relances : ça mange presque 5 heures par semaine !",
+  "agenda": "Là, l’outil surveille ton agenda. Le rendez-vous se termine ? Ton logiciel de facturation crée la facture, et l’outil l’envoie.",
+  "oubli": "Sauf que ton client oublie de payer. Au bout de 7 jours de retard, une relance part. Puis à 15, puis à 30.",
+  "pire": "Le pire, ce serait de relancer quelqu’un qui a déjà payé !",
+  "case": "Donc, dans ton tableau, ajoute une case : payé. Elle est cochée ? La relance s’arrête.",
+  "prix": "Le prix ? 0 € pour commencer : le gratuit te donne 2 automatismes, 1 pour la facture, 1 pour la relance.",
+  "garde": "Seule règle : garde ton logiciel de facturation, c’est lui qui met le bon numéro.",
+  "cta": "Commente SYSTÈME, je t’envoie le système à copier-coller."
+ },
+ "fin": 0.9
+}

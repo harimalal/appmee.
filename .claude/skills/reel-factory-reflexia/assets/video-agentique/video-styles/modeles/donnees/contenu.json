@@ -1,0 +1,27 @@
+{
+ "voix": {
+  "hook": "Et si ton IA te coûtait quarante fois trop cher ?",
+  "test": "On a fait trier vingt mails à deux versions de Claude : Haiku, la petite, et Opus, la grosse.",
+  "egal": "Résultat : vingt sur vingt, pour les deux !",
+  "prix": "Sauf que, si tu paies à l'usage, sur treize mille mails, la petite te coûte cinquante centimes, et la grosse, vingt dollars !",
+  "contrat": "Alors, la grosse ne sert à rien ? On leur a donné un contrat plein de pièges.",
+  "mieux": "Les deux trouvent les pièges. Mais la grosse te dit aussi par quoi les remplacer.",
+  "regle": "Donc, pour trier et ranger, prends la petite. Pour signer ou négocier, prends la grosse.",
+  "geste": "Ce soir, ouvre ton automatisme, celui qui trie tes mails, et change juste le nom du modèle.",
+  "verif": "Refais l'essai avec tes propres mails. C'est pareil ? Tu gardes la petite !",
+  "cta": "Commente CLAUDE, je t'envoie le comparatif complet."
+ },
+ "sous": {
+  "hook": "Et si ton IA te coûtait 40 fois trop cher ?",
+  "test": "On a fait trier 20 mails à 2 versions de Claude : Haiku, la petite, et Opus, la grosse.",
+  "egal": "Résultat : 20 sur 20, pour les 2 !",
+  "prix": "Sauf que, si tu paies à l’usage, sur 13 000 mails, la petite te coûte 50 centimes, et la grosse, 20 $ !",
+  "contrat": "Alors, la grosse ne sert à rien ? On leur a donné un contrat plein de pièges.",
+  "mieux": "Les 2 trouvent les pièges. Mais la grosse te dit aussi par quoi les remplacer.",
+  "regle": "Donc, pour trier et ranger, prends la petite. Pour signer ou négocier, prends la grosse.",
+  "geste": "Ce soir, ouvre ton automatisme, celui qui trie tes mails, et change juste le nom du modèle.",
+  "verif": "Refais l’essai avec tes propres mails. C’est pareil ? Tu gardes la petite !",
+  "cta": "Commente CLAUDE, je t’envoie le comparatif complet."
+ },
+ "fin": 0.9
+}

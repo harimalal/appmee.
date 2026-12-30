@@ -1,0 +1,10 @@
+@font-face{font-family:Shan;font-weight:700;src:url(/o/polices/shantell-sans-latin-700-normal.woff2)}
+@font-face{font-family:Shan;font-weight:800;src:url(/o/polices/shantell-sans-latin-800-normal.woff2)}
+@font-face{font-family:Cav;font-weight:700;src:url(/o/polices/caveat-latin-700-normal.woff2)}
+@font-face{font-family:Lil;font-weight:400;src:url(/o/polices/lilita-one-latin-400-normal.woff2)}
+@font-face{font-family:Unb;font-weight:900;src:url(/o/polices/unbounded-latin-900-normal.woff2)}
+@font-face{font-family:Bar;font-weight:900;src:url(/o/polices/barlow-condensed-latin-900-normal.woff2)}
+@font-face{font-family:Bri;font-weight:800;src:url(/o/polices/bricolage-grotesque-latin-800-normal.woff2)}
+*{box-sizing:border-box;margin:0;padding:0}html,body{width:1080px;height:1920px;overflow:hidden}body{position:relative;font-family:'Inter Display',Inter;color:#0F1020;background:#fff;word-spacing:.14em}
+.a,.scn,.fd{position:absolute}.scn,.fd{inset:0;transform-origin:540px 700px}svg{position:absolute;overflow:visible}
+h1{position:absolute;left:0;right:0;top:104px;font:900 94px/1.06 'Inter Display',Inter;letter-spacing:-.045em;word-spacing:.06em;text-align:center;z-index:90}h1 .l{display:block;overflow:hidden;padding:.05em .2em .12em;margin:0 -.2em -.08em}h1 .l span{display:inline-block}h1 b{display:inline-block;background:#F6CDBB;border-radius:.2em;padding:0 .16em .06em;margin:0 -.04em;transform:rotate(-1.2deg);line-height:1.02}

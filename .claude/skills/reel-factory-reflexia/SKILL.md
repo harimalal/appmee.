@@ -25,6 +25,8 @@ Détail, rejets de Hari et sources : `references/niveau-rendu-n31-n33.md` ; scè
 ## Vidéos à la volée sur une thématique (26/12)
 Dix modèles paramétrables, un moteur commun, une porte d'entrée : `assets/video-agentique/video-agentique/SKILL.md` (copier les dossiers `assets/video-agentique/video-*` dans `.claude/skills/` du projet). On change le sujet dans un fichier de contenu, jamais le code. Planche validée par Hari avant toute vidéo.
 
+**Les 7 styles animés gardés par Hari (30/12/2026)** : `assets/video-agentique/video-styles/SKILL.md` (typographie, petits écrans, boucle, collage, dessin, verre, données : table de choix, moteur, un film complet par style). À copier avec `video-libre`, `video-moteur` et `presentateur-reflexia`.
+
 **Texte parlé** : `assets/script-ami/SKILL.md` (copier le dossier dans `.claude/skills/`). Comme à un ami, compréhensible les yeux fermés, chaque plan raconté, structure de rétention ; dix scripts de référence et un contrôle automatique.
 
 ## Hooks et rétention 2026 (à lire avant tout hook)

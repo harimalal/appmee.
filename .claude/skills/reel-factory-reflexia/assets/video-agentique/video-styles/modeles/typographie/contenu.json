@@ -1,0 +1,30 @@
+{
+ "voix": {
+  "hook": "Tu paies ChatGPT vingt dollars par mois ? Attends !",
+  "an": "Sur un an, ça fait deux cent quarante dollars !",
+  "gratuit": "Alors que le gratuit écrit déjà, il cherche sur le web, et il lit tes images.",
+  "limite": "Sauf qu'au bout d'un certain nombre de messages, il te fait attendre.",
+  "test": "Donc, une seule question. Tu l'ouvres plus de trente minutes par jour ?",
+  "non": "Non ? Garde le gratuit, et garde ton argent.",
+  "oui": "Oui ? Là, ça vaut le coup, surtout pour la recherche approfondie : il fouille le web à ta place, et il te rend un rapport avec ses sources.",
+  "piege": "Mais le piège, c'est l'offre du milieu, à huit dollars. Toujours des limites : saute-la !",
+  "geste": "Tu ne sais pas répondre ? Pendant une semaine, note chaque fois qu'il te bloque. Jamais bloqué ? Ne paie pas !",
+  "cta": "Commente CHATGPT, je t'envoie le comparatif complet."
+ },
+ "sous": {
+  "hook": "Tu paies ChatGPT 20 $ par mois ? Attends !",
+  "an": "Sur 1 an, ça fait 240 $ !",
+  "gratuit": "Alors que le gratuit écrit déjà, il cherche sur le web, et il lit tes images.",
+  "limite": "Sauf qu’au bout d’un certain nombre de messages, il te fait attendre.",
+  "test": "Donc, une seule question. Tu l’ouvres plus de 30 minutes par jour ?",
+  "non": "Non ? Garde le gratuit, et garde ton argent.",
+  "oui": "Oui ? Là, ça vaut le coup, surtout pour la recherche approfondie : il fouille le web à ta place, et il te rend un rapport avec ses sources.",
+  "piege": "Mais le piège, c’est l’offre du milieu, à 8 $. Toujours des limites : saute-la !",
+  "geste": "Tu ne sais pas répondre ? Pendant 1 semaine, note chaque fois qu’il te bloque. Jamais bloqué ? Ne paie pas !",
+  "cta": "Commente CHATGPT, je t’envoie le comparatif complet."
+ },
+ "fin": 0.9,
+ "force_end": {
+  "test": 16.19
+ }
+}

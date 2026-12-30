@@ -1,0 +1,25 @@
+{
+ "voix": {
+  "hook": "Prompt, skill, agent : tu confonds encore ?",
+  "prompt": "Un prompt, c'est une demande. Tu veux un mail après ton appel client ? Tu expliques tout, à chaque fois.",
+  "test": "On a essayé six fois avec Claude : six mails trop longs, avec quatre ou cinq questions dedans.",
+  "skill": "Un skill, c'est ta méthode, écrite une seule fois. Claude la relit tout seul.",
+  "mieux": "Même demande, six fois : des mails presque deux fois plus courts, et une seule question !",
+  "agent": "Et l'agent ? Tu lui donnes un but, et il enchaîne les étapes sans toi.",
+  "cher": "Sauf qu'il peut coûter jusqu'à cent fois plus cher qu'une simple demande !",
+  "regle": "Alors, retiens ça. Une seule fois ? Un prompt. Toutes les semaines ? Un skill. Plusieurs étapes à enchaîner ? Un agent.",
+  "cta": "Commente SKILL, je t'envoie le système à copier-coller."
+ },
+ "sous": {
+  "hook": "Prompt, skill, agent : tu confonds encore ?",
+  "prompt": "Un prompt, c’est une demande. Tu veux un mail après ton appel client ? Tu expliques tout, à chaque fois.",
+  "test": "On a essayé 6 fois avec Claude : 6 mails trop longs, avec 4 ou 5 questions dedans.",
+  "skill": "Un skill, c’est ta méthode, écrite une seule fois. Claude la relit tout seul.",
+  "mieux": "Même demande, 6 fois : des mails presque 2 fois plus courts, et 1 seule question !",
+  "agent": "Et l’agent ? Tu lui donnes un but, et il enchaîne les étapes sans toi.",
+  "cher": "Sauf qu’il peut coûter jusqu’à 100 fois plus cher qu’une simple demande !",
+  "regle": "Alors, retiens ça. 1 seule fois ? Un prompt. Toutes les semaines ? Un skill. Plusieurs étapes à enchaîner ? Un agent.",
+  "cta": "Commente SKILL, je t’envoie le système à copier-coller."
+ },
+ "fin": 0.9
+}
