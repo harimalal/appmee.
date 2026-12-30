@@ -36,3 +36,13 @@ Aucun conseil médical, aucune marque, aucun médicament.
 - `plans/`, `decors/`, `personnages/` : images sans texte (Gemini via Picsart).
 - `generateur/` : texte et montage. Polices Figtree, Bricolage Grotesque et Nothing You Could Do
   (paquets npm `@fontsource/*`) à copier dans ce dossier en `.woff2`, puis `node render.js && python3 anim.py`.
+
+## Dessin animé sonorisé (`douleur-au-travail-dessin-anime.mp4`, 1 min 12)
+Mêmes plans, avec voix, bouche calée sur la voix, clignements, petits gestes, caméra, effets, bruitages et sous-titres.
+Deux répliques diffèrent du tableau : plan 1 « Mardi, 14 h 12. Une journée ordinaire. » ; plan 3 « Oh non… ça recommence. »
+
+Voix : `edge-tts` (service Microsoft gratuit). Licence incertaine pour une publication : remplacer par de vraies voix
+ou une voix sous licence avant diffusion (déposer les nouveaux `.wav` dans `film/voix/`).
+
+Refaire (dans `film/`) : `python3 tts.py` (voix et minutage), `python3 film.py`, `python3 son.py`, puis
+`ffmpeg -i muet.mp4 -i mix.wav -c:v copy -af loudnorm=I=-15 -ar 48000 -c:a aac final.mp4`. Police : Inter.
