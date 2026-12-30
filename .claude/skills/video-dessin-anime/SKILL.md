@@ -30,13 +30,16 @@ Rendu de référence, validé « excellent » par Hari le 30/12/2026 :
   `"carte_fin": {"image": "<plan du kit ou du personnage>", "lignes": ["Le même problème ?", "Kit complet en bio"],
   "sous": "<titre du sujet>", "bouton": "Lien en bio"}` ; dernier plan : `"fin": true`.
 
-## 3. Images
-- Consignes prêtes et méthode : `references/images.md`. Réutiliser fiches personnages et décors (0 image à repayer).
-- Une image 9:16 par plan, **sans texte dans l'image** (le texte est ajouté au montage). Bouche entière et dégagée
-  (ni main ni tasse devant), visage de face ou trois quarts, grand à l'écran, quart haut calme.
-- Charte : crème, vert, jaune ; **ni rose ni rouge**.
-- Nouveaux décors (souhait de Hari) : dessinés, à-plats francs, contours nets, couleurs vives de bande dessinée,
-  pas peints ni semi-réalistes. Changer de style = refaire aussi les personnages : le signaler et chiffrer.
+## 3. Images (règle de Hari : décors neufs à chaque vidéo, le moins d'images possible)
+- **2 décors neufs par vidéo** (3 seulement si le texte l'impose), choisis d'après les lieux du texte.
+- **8 à 10 images de personnages**, pas une par réplique : la même image sert à plusieurs plans (autre cadrage, saut sur
+  le visage, lumière du soir par `humeur`). Une phrase qui se répète (les excuses) garde la même image exprès.
+- Avant le devis, écrire dans `texte.md` la table « image → plans ». Repère : 11 images, 14 avec les retouches.
+- Fiches personnages réutilisées (0 image). Consignes prêtes : `references/images.md`.
+- Une image 9:16 par cadrage, **sans texte dans l'image**. Bouche entière et dégagée (ni main ni tasse devant), visage
+  de face ou trois quarts, grand à l'écran, quart haut calme. Prévoir large pour pouvoir recadrer.
+- Charte : crème, vert, jaune ; **ni rose ni rouge**. Même trait que le rendu de référence, couleurs vives de bande
+  dessinée, pas peint. Changer de trait = refaire aussi les personnages : le signaler et chiffrer.
 
 ## 4. Voix (le point le plus jugé)
 - Google Gemini TTS (`gemini-3.1-flash-tts-preview`, clé `GOOGLE_API_KEY`, quelques centimes par épisode),

@@ -11,8 +11,8 @@
 Refaire le devis à chaque épisode : les prix changent. Premier épisode : 34 images demandées, environ 68 crédits.
 
 ## Méthode
-1. Décors (`v2-gemini/decors/`) et fiches personnages (`v2-gemini/personnages/`) de « douleur-au-travail » : les
-   mettre en ligne (`picsart_drive_upload` / `picsart_upload_local_files`) et les passer en `imageUrls`.
+1. Générer les 2 décors neufs. Les passer, avec les fiches personnages (`douleur-au-travail/v2-gemini/personnages/`,
+   à mettre en ligne (`picsart_drive_upload` / `picsart_upload_local_files`) et les passer en `imageUrls`.
 2. Tester 2 plans avant de lancer le lot ; générer en lot (`items`, `async:false`) ; télécharger avec `curl`.
 3. Regarder chaque image ; retoucher seulement ce qui ne va pas, avec une image déjà réussie en 3e référence.
 
