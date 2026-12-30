@@ -98,7 +98,7 @@ class Bouche:
         self.M = (np.abs(self.rot.astype(int) - self.peau.astype(int)).max(axis=2) > 24) & dans
         self.dil = np.array(Image.fromarray((self.M*255).astype(np.uint8)).filter(ImageFilter.MaxFilter(9))) > 0
         self.M = principale(self.M, c)
-        self.dil = np.array(Image.fromarray((self.M*255).astype(np.uint8)).filter(ImageFilter.MaxFilter(11))) > 0
+        self.dil = np.array(Image.fromarray((self.M*255).astype(np.uint8)).filter(ImageFilter.MaxFilter(m.get('marge', 11)))) > 0
         sombres = self.rot[self.M]; lum = sombres.sum(axis=1)
         self.encre = tuple(int(v) for v in np.median(sombres[lum <= np.percentile(lum, 30)], axis=0))
         xs = np.where(self.M.any(axis=0))[0]

@@ -16,7 +16,7 @@ Rendu de référence, validé « excellent » par Hari le 30/12/2026 :
 ## 1. Sujet
 - Prendre un sujet qui a déjà son carrousel (`studio-contenu/clients/coach-endo/carrousels/<sujet>/carrousel.json`) :
   le texte en vient, et le CTA renvoie vers un contenu qui existe.
-- Faits : déjà fait → `douleur-au-travail`.
+- Déjà faits : `douleur-au-travail`, `excuses-douleur`.
 
 ## 2. Texte
 - **Toujours commencer par la situation ET l'état de la personne**, dès la première seconde, à la voix et à l'écran.
@@ -30,16 +30,20 @@ Rendu de référence, validé « excellent » par Hari le 30/12/2026 :
   `"carte_fin": {"image": "<plan du kit ou du personnage>", "lignes": ["Le même problème ?", "Kit complet en bio"],
   "sous": "<titre du sujet>", "bouton": "Lien en bio"}` ; dernier plan : `"fin": true`.
 
-## 3. Images (règle de Hari : décors neufs à chaque vidéo, le moins d'images possible)
-- **2 décors neufs par vidéo** (3 seulement si le texte l'impose), choisis d'après les lieux du texte.
-- **8 à 10 images de personnages**, pas une par réplique : la même image sert à plusieurs plans (autre cadrage, saut sur
-  le visage, lumière du soir par `humeur`). Une phrase qui se répète (les excuses) garde la même image exprès.
-- Avant le devis, écrire dans `texte.md` la table « image → plans ». Repère : 11 images, 14 avec les retouches.
-- Fiches personnages réutilisées (0 image). Consignes prêtes : `references/images.md`.
-- Une image 9:16 par cadrage, **sans texte dans l'image**. Bouche entière et dégagée (ni main ni tasse devant), visage
-  de face ou trois quarts, grand à l'écran, quart haut calme. Prévoir large pour pouvoir recadrer.
-- Charte : crème, vert, jaune ; **ni rose ni rouge**. Même trait que le rendu de référence, couleurs vives de bande
-  dessinée, pas peint. Changer de trait = refaire aussi les personnages : le signaler et chiffrer.
+## 3. Images : d'abord la bibliothèque, ensuite seulement ce qui manque
+- **Lire `videos/bibliotheque/planche.jpg` et `catalogue.json` avant tout devis** (description, lien hébergé, réglages
+  bouche/yeux/sourcils déjà relevés). Après chaque épisode :
+  `python3 $S/bibliotheque.py studio-contenu/clients/coach-endo/videos` puis compléter les descriptions.
+- **Bureau, couloir, salle calme, rue : réutiliser les images existantes** (règle de Hari). Chaque vidéo apporte un
+  décor neuf pour les scènes qui ne sont pas au bureau ; on ne génère que les plans qui manquent.
+- **Mêmes personnages d'un épisode à l'autre** (Léa, Sofia, Marc, Karim) ; un nouveau rôle = une nouvelle fiche,
+  ajoutée à la bibliothèque.
+- Une image sert à plusieurs plans (autre cadrage, saut sur le visage, lumière par `humeur`) ; une phrase qui se répète
+  (les excuses) garde exprès la même image. Repère de l'épisode 2 : 17 plans pour 3 images neuves (3 crédits).
+- Écrire dans `texte.md` la table « image → plans » avant de générer. Consignes prêtes : `references/images.md`.
+- **Sans texte dans l'image**, bouche entière et dégagée, visage de face ou trois quarts, quart haut calme.
+  Charte : crème, vert, jaune ; ni rose ni rouge. Même trait que le rendu de référence, pas peint.
+- Recadrer toute image neuve en **768×1376** avant de relever les coordonnées.
 
 ## 4. Voix (le point le plus jugé)
 - Google Gemini TTS (`gemini-3.1-flash-tts-preview`, clé `GOOGLE_API_KEY`, quelques centimes par épisode),
@@ -68,9 +72,10 @@ python3 $S/voix.py <dossier>/episode.json <dossier>   # payant à la réplique, 
 python3 $S/film.py <dossier>/episode.json <dossier>   # image (ajouter des numéros pour refaire des plans)
 python3 $S/son.py  <dossier>/episode.json <dossier>   # son et montage -> final.mp4
 ```
-`episode.json` : `titre`, `images` (dossier), `accroche`, `modele_voix`, `tempo`, `personnages` (nom, voix, jeu),
+`episode.json` : `titre`, `images` (dossier ; `".."` permet de piocher dans tous les épisodes), `accroche`, `modele_voix`, `tempo`, `personnages` (nom, voix, jeu),
 `carte_fin`, `plans` : `img`, `repliques` (`qui`, `jeu`, `st` = sous-titres, `pensee`), `cam` (2 cadrages `[zoom, x, y]`,
-ou 4 avec `saut` = mot), `bouche` (`c`, `er`, `a`, `type` ; `g` pour une ligne ; `min`/`max` pour un sourire), `yeux`,
+ou 4 avec `saut` = mot), `bouche` (`c`, `er`, `a`, `type` ; `g` pour une ligne ; `min`/`max` pour un sourire ; `marge` 25 si le contour
+de l'ancienne bouche reste visible à la fermeture), `yeux`,
 `sourcils`, `effets`, `bulles`, `tag` (`vis`/`voit`), `amb`, `musique`, `humeur`. Coordonnées en pixels de l'image (768×1376).
 
 ## 7. Contrôles avant livraison

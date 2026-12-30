@@ -4,17 +4,17 @@
 | Modèle | Crédits / image | Références | Remarque |
 |---|---|---|---|
 | `gemini-3.1-flash-lite-image` (Nano Banana 2 Lite) | 2 | 14 | utilisé pour le rendu de référence |
-| `seedream-5.0-flash` | 1 (en 1K) | 10 | pas encore testé |
+| **`seedream-5.0-flash`** (à utiliser) | 1 (en 1K) | 10 | testé le 30/12/2026 : personnages fidèles, décor net |
 | `flux-3-image-klein` | 1 (en 1k) | 10 | pas encore testé |
 | `picsart-flux-2-klein` | 0 | 3 | pas encore testé ; pas de 9:16 (3:5 à recadrer) |
 
 Refaire le devis à chaque épisode : les prix changent. Premier épisode : 34 images demandées, environ 68 crédits.
 
 ## Méthode
-1. Générer les 2 décors neufs. Les passer, avec les fiches personnages (`douleur-au-travail/v2-gemini/personnages/`,
-   à mettre en ligne (`picsart_drive_upload` / `picsart_upload_local_files`) et les passer en `imageUrls`.
-2. Tester 2 plans avant de lancer le lot ; générer en lot (`items`, `async:false`) ; télécharger avec `curl`.
-3. Regarder chaque image ; retoucher seulement ce qui ne va pas, avec une image déjà réussie en 3e référence.
+1. Références = le `url` du catalogue (images déjà hébergées chez Picsart) : rien à envoyer. L'envoi de fichiers
+   (`upload.picsart.com`) est refusé par le réseau de l'environnement. Un lien mort se repère au devis, gratuit.
+2. Dans `imageUrls` : 1. le décor, 2. la fiche du personnage, 3. un plan réussi du même personnage (trait).
+3. Décor d'abord, puis les plans ; télécharger avec `curl`, recadrer en 768×1376, regarder chaque image.
 
 ## Consigne d'un plan
 ```
