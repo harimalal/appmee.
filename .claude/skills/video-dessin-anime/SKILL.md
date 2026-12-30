@@ -21,11 +21,13 @@ Exemple complet : `studio-contenu/clients/coach-endo/videos/douleur-au-travail/v
 ## 2. Voix (le point le plus jugé)
 - Voix Google Gemini TTS, **une consigne de jeu par réplique** (champ `jeu` : émotion, intention, rythme).
 - Posée mais avec de l'intonation, débit vif (`tempo` 1.06). Jamais `edge-tts` (jugée lente et sans émotion).
-- Une voix fixe par personnage, pour toute la série. Reflexia : Zubenelgenubi (homme), ici pour Marc ; Karim : Charon.
-  **Léa : à choisir par Hari** (`casting/`, Aoede en attendant). Toutes les voix Reflexia sont des voix d'homme.
-- Choix d'une voix : `python3 voix.py casting <dossier> "<phrase>" Aoede,Autonoe,Leda,Sulafat`. Je ne peux pas écouter :
-  ne jamais affirmer qu'une voix sonne bien.
-- Chaque prise est transcrite en retour ; corriger toute « ALERTE » avant de livrer.
+- **Voix de Léa : Autonoe (choisie par Hari le 30/12/2026).** « Intonation et émotion au maximum, mais pas exagérées,
+  pas surjouées » : la consigne demande une confidence sincère, jamais théâtrale, pas enjouée, sans mot ni cri ajouté.
+- Autres voix fixes : Sofia Kore, Marc Zubenelgenubi, Karim Charon. Toutes les voix Reflexia sont des voix d'homme.
+- Autre voix à choisir : `python3 voix.py casting <dossier> "<phrase>" Aoede,Autonoe,Leda,Sulafat`. Je ne peux pas
+  écouter : ne jamais affirmer qu'une voix sonne bien.
+- Les pauses de plus de 0,4 s sont raccourcies ; une réplique qui traîne encore : `tempo` 1.12 à 1.22 sur le plan.
+- Le son **tel qu'il est monté** est transcrit en retour ; corriger toute « ALERTE » avant de livrer.
 
 ## 3. Images
 - Style des **prochains épisodes** : dessiné, à-plats francs, contours nets, couleurs vives de bande dessinée.

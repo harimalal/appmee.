@@ -10,9 +10,23 @@ def nu(s):
     for a, b in (('16', 'seize'), ('10', 'dix'), ('5', 'cinq')): s = s.replace(a, b)
     return ' '.join(re.sub(r'[^a-z0-9]+', ' ', s).split())
 
-def nettoie(src, dst, tempo):
-    f = 'silenceremove=start_periods=1:start_threshold=-42dB,areverse,silenceremove=start_periods=1:start_threshold=-42dB,areverse'
+def raccourcit_pauses(path, maxi):
+    """Plafonne les silences au milieu d'une phrase (la synthèse en met parfois d'une seconde et plus)."""
+    with wave.open(path) as w: a = np.frombuffer(w.readframes(w.getnframes()), np.int16); sr = w.getframerate()
+    pas = sr//100; e = np.array([np.sqrt(np.mean(a[i:i+pas].astype(np.float32)**2)) for i in range(0, len(a), pas)])
+    muet = e < 0.025*np.percentile(e, 95); garde = np.ones(len(a), bool); i = 0
+    while i < len(muet):
+        j = i
+        while j < len(muet) and muet[j]: j += 1
+        if (j - i)*0.01 > maxi:
+            d, f = i*pas + int(maxi*sr/2), j*pas - int(maxi*sr/2); garde[d:f] = False
+        i = j + 1
+    with wave.open(path, 'wb') as w: w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr); w.writeframes(a[garde].tobytes())
+
+def nettoie(src, dst, tempo, pause_max=0.4):
+    f = 'silenceremove=start_periods=1:start_threshold=-48dB,areverse,silenceremove=start_periods=1:start_threshold=-48dB,areverse'
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', src, '-af', f + f',atempo={tempo}', '-ar', '48000', '-ac', '1', '-c:a', 'pcm_s16le', dst], check=True)
+    raccourcit_pauses(dst, pause_max)
 
 def minutage(path, texte):
     """Instant de chaque mot, estimé : au prorata des lettres sur le temps réellement parlé."""
@@ -34,13 +48,14 @@ def main(ep_path, work):
         brut = f'{work}/brut/{n:02d}-{h}.wav'
         if not os.path.exists(brut):
             gem.tts(consigne, p['voix'], brut, ep['modele_voix'])
-            entendu = gem.heard(brut)
-            open(brut + '.txt', 'w').write(entendu)
-        entendu = open(brut + '.txt').read()
+        out = f'{work}/voix/{n:02d}.wav'
+        nettoie(brut, out, plan.get('tempo', ep.get('tempo', 1.0)), plan.get('pause_max', ep.get('pause_max', 0.4)))
+        cle = hashlib.sha1(open(out, 'rb').read()).hexdigest()[:10]
+        note = f'{brut}.{cle}.txt'
+        if not os.path.exists(note): open(note, 'w').write(gem.heard(out))
+        entendu = open(note).read()
         sim = difflib.SequenceMatcher(None, nu(texte), nu(entendu)).ratio()
         if sim < 0.85: alertes.append((n, round(sim, 2), entendu))
-        out = f'{work}/voix/{n:02d}.wav'
-        nettoie(brut, out, plan.get('tempo', ep.get('tempo', 1.0)))
         mots, dur = minutage(out, texte)
         res.append({'n': n, 'mots': mots, 'duree': round(dur, 2)})
         print(f'{n:02d} {dur:5.2f}s {entendu}', flush=True)
