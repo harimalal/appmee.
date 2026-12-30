@@ -20,7 +20,7 @@ const TABLES = {
   parking: ['project_id', 'text', 'plan', 'status'],
 };
 const STAMPED = new Set(['projects', 'steps']); // tables avec created_at / updated_at
-const PARKING_STATUSES = ['todo', 'done', 'archived'];
+const PARKING_STATUSES = ['todo', 'doing', 'done', 'archived'];
 const HORIZONS = ['court', 'moyen', 'long'];
 const STATUSES = ['todo', 'doing', 'done', 'archived'];
 const SUB_STATUSES = ['todo', 'done'];

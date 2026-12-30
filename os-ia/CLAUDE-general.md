@@ -26,7 +26,7 @@ Ce fichier est la source des règles générales. Les `CLAUDE.md` de chaque proj
 
 ## Parking (idées et choses à faire)
 - Dès que Hari lance une idée ou une chose à faire sans demander de l'exécuter, l'ajouter à la table `parking` de `cockpit-db` (`project_id` = projet le plus probable, sinon `unclassified` ; `text` = une ligne ; `plan` = la prochaine action en une phrase). Confirmer en une ligne, sans poser de question.
-- Ne pas la transformer en étapes, en code ni en fichier tant que Hari ne demande pas de la faire. Quand elle est faite : `status='done'`, `done_at`.
+- Ne pas la transformer en étapes, en code ni en fichier tant que Hari ne demande pas de la faire. Le Parking s'affiche en Kanban : quand le travail commence, `status='doing'` ; quand il est fait, `status='done'`, `done_at`.
 
 ## Mode hub : on lance tout depuis ce chat
 Hari donne une instruction brute dans le chat hub, sans choisir le projet, le skill ni le dépôt. Claude répond toujours dans ce format court :

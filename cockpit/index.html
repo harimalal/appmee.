@@ -159,6 +159,17 @@
   a.row-line{text-decoration:none; color:inherit;}
   .list{background:var(--surface); border:1px solid var(--line); border-radius:14px; padding:6px; box-shadow:var(--shadow-sm);}
 
+  /* kanban du parking */
+  .kanban{display:grid; grid-auto-flow:column; grid-auto-columns:minmax(min(78%,240px),1fr); gap:10px; overflow-x:auto; scroll-snap-type:x mandatory; margin-top:14px; padding-bottom:8px;}
+  .kcol{scroll-snap-align:start; background:var(--accent-soft); border-radius:12px; padding:8px; display:flex; flex-direction:column; gap:8px; min-height:140px; min-width:0;}
+  .kcol h3{margin:2px 4px; font-size:.82rem; display:flex; justify-content:space-between;}
+  .kcard{background:var(--surface); border:1px solid var(--line); border-left:4px solid var(--pc); border-radius:10px; padding:9px 10px; box-shadow:var(--shadow-sm); cursor:grab; overflow-wrap:anywhere;}
+  .kcard.done .ktext{color:var(--ink-faint); text-decoration:line-through;}
+  .kmeta{display:flex; justify-content:space-between; gap:6px; font-size:.7rem; color:var(--ink-faint);}
+  .ktext{font-size:.9rem; font-weight:600; margin-top:4px;}
+  .kplan{font-size:.8rem; color:var(--ink-soft); margin-top:4px;}
+  .kbtns{display:flex; gap:6px; justify-content:flex-end; margin-top:8px;}
+
   /* idées */
   .idea-box{display:flex; gap:8px; margin-top:18px; background:var(--accent-soft); border-radius:12px; padding:10px;}
   #pk-text{flex-basis:100%;} #pk-project{flex:1; border:1px solid var(--line); background:var(--surface); color:var(--ink); border-radius:9px; padding:0 8px; min-height:42px; font:inherit; font-size:.85rem; min-width:0;}
@@ -328,7 +339,7 @@
   var root = document.getElementById('root'), ptabs = document.getElementById('ptabs'), fresh = document.getElementById('fresh');
   var token = read(TOKEN_KEY) || '';
   var D = null, lastSig = '';
-  var ui = { parking:false, pk:{ text:'', project:'', done:false }, launch:false, skillsOpen:false, ld:{ text:'', project:'', skill:'', pm:false, sm:false }, q:'', scopes:['goals','todo','done','deliv','ideas'], project:null, view:{}, axis:{}, open:{}, fold:{}, filter:'all', archived:{}, confirm:null, draft:{}, editGoal:{} };
+  var ui = { parking:false, pk:{ text:'', project:'' }, launch:false, skillsOpen:false, ld:{ text:'', project:'', skill:'', pm:false, sm:false }, q:'', scopes:['goals','todo','done','deliv','ideas'], project:null, view:{}, axis:{}, open:{}, fold:{}, filter:'all', archived:{}, confirm:null, draft:{}, editGoal:{} };
   try { var s = JSON.parse(read(UI_KEY) || '{}'); ui.project = s.project || null; ui.view = s.view || {}; ui.axis = s.axis || {}; if (Array.isArray(s.scopes)) ui.scopes = s.scopes; if (s.fold && typeof s.fold === 'object') ui.fold = s.fold; } catch(e){}
 
   function read(k){ try { return localStorage.getItem(k); } catch(e){ return null; } }
@@ -584,38 +595,33 @@
   }
   // ------------------------------------------------------------ vue « Parking » : idées et choses à faire, par dépôt puis projet
   function parkingList(){ return (D && D.parking) || []; }
-  function openParking(){ return parkingList().filter(function(x){ return x.status === 'todo'; }); }
-  function parkingRow(x){
-    var id = esc(x.id), done = x.status === 'done';
-    return '<div class="row' + (done ? ' done' : '') + '"><div class="row-line"><button class="check" data-pkcheck="' + id + '" aria-label="' + (done ? 'Remettre à faire' : 'Marquer fait') + '">✓</button>' +
-      '<span class="t" style="flex:1;min-width:0;white-space:normal;font-size:.92rem">' + esc(x.text) + '</span><span class="date">' + day(x.created_at) + '</span>' +
-      (ui.confirm === x.id ? '<button class="act warn" data-pkdel="' + id + '">Confirmer</button>' : '<button class="act" data-askdel="' + id + '" aria-label="Supprimer">✕</button>') + '</div>' +
-      (x.plan && !done ? '<div class="tasknote">Plan : ' + esc(x.plan) + '</div>' : '') + '</div>';
+  function openParking(){ return parkingList().filter(function(x){ return x.status === 'todo' || x.status === 'doing'; }); }
+  var PK_COLS = [['todo','À faire'],['doing','En cours'],['done','Fait']];
+  function pkCard(x){
+    var id = esc(x.id), p = project(x.project_id), k = PK_COLS.findIndex(function(c){ return c[0] === x.status; });
+    var move = function(n, sign, label){ return PK_COLS[n] ? '<button class="act" data-pkmove="' + PK_COLS[n][0] + '" data-pkid="' + id + '" aria-label="' + label + ' : ' + PK_COLS[n][1] + '">' + sign + '</button>' : ''; };
+    return '<div class="kcard' + (x.status === 'done' ? ' done' : '') + '" draggable="true" data-pkcard="' + id + '" style="--pc:' + esc((p && p.color) || 'var(--ink-faint)') + '">' +
+      '<div class="kmeta"><span>' + esc(p ? p.name + (p.repo ? ' · ' + p.repo.split('/').pop() : '') : 'À classer') + '</span><span>' + day(x.created_at) + '</span></div>' +
+      '<div class="ktext">' + esc(x.text) + '</div>' + (x.plan && x.status !== 'done' ? '<div class="kplan">' + esc(x.plan) + '</div>' : '') +
+      '<div class="kbtns">' + move(k - 1, '←', 'Reculer') + move(k + 1, '→', 'Avancer') +
+      (ui.confirm === x.id ? '<button class="act warn" data-pkdel="' + id + '">Confirmer</button>' : '<button class="act" data-askdel="' + id + '" aria-label="Supprimer">✕</button>') + '</div></div>';
   }
   function parkingHtml(){
     var all = parkingList().filter(function(x){ return x.status !== 'archived'; });
-    var shown = all.filter(function(x){ return ui.pk.done || x.status === 'todo'; });
-    var nDone = all.length - openParking().length;
-    var h = '<div class="phead"><h2>🅿️ Parking</h2><span class="repo">idées et choses à faire</span></div>' +
+    var rank = function(x){ var p = project(x.project_id); return p ? (p.position || 0) : 999; };
+    return '<div class="phead"><h2>🅿️ Parking</h2><span class="repo">idées et choses à faire</span></div>' +
       '<div class="idea-box" style="margin-top:0;flex-wrap:wrap"><textarea id="pk-text" maxlength="4000" aria-label="Nouvelle idée ou chose à faire" placeholder="Une idée, une chose à faire…">' + esc(ui.pk.text) + '</textarea>' +
       '<select id="pk-project" aria-label="Projet">' + opt('', 'À classer', ui.pk.project) + visibleProjects().map(function(p){ return opt(p.id, p.name, ui.pk.project); }).join('') + '</select>' +
-      '<button class="btn" data-pksend="1">Ajouter</button></div>';
-    var repos = {}, order = [];
-    D.projects.slice().sort(function(a,b){ return (a.position || 0) - (b.position || 0); }).forEach(function(p){
-      var items = shown.filter(function(x){ return x.project_id === p.id; });
-      if (!items.length) return;
-      var r = p.repo || 'Sans dépôt';
-      if (!repos[r]){ repos[r] = []; order.push(r); }
-      repos[r].push({ name:p.name, items:items });
-    });
-    var orphans = shown.filter(function(x){ return !project(x.project_id); });
-    if (orphans.length){ if (!repos['Sans dépôt']){ repos['Sans dépôt'] = []; order.push('Sans dépôt'); } repos['Sans dépôt'].push({ name:'À classer', items:orphans }); }
-    h += order.map(function(r){
-      return '<div class="lsec"><div class="lsec-head"><span>' + esc(r) + '</span><span class="rule"></span></div><div class="list">' +
-        repos[r].map(function(g){ return '<div class="month">' + esc(g.name) + '</div>' + g.items.map(parkingRow).join(''); }).join('') + '</div></div>';
-    }).join('') || '<div class="empty">Parking vide.</div>';
-    if (nDone) h += '<p style="text-align:center"><button class="linkbtn" data-pkdone="1">' + (ui.pk.done ? 'Masquer' : 'Voir') + ' les faits (' + nDone + ')</button></p>';
-    return h;
+      '<button class="btn" data-pksend="1">Ajouter</button></div>' +
+      '<div class="kanban">' + PK_COLS.map(function(c){
+        var items = all.filter(function(x){ return x.status === c[0]; }).sort(function(a,b){ return rank(a) - rank(b); });
+        return '<section class="kcol" data-pkcol="' + c[0] + '"><h3>' + c[1] + ' <span>' + items.length + '</span></h3>' + items.map(pkCard).join('') + '</section>';
+      }).join('') + '</div>';
+  }
+  function setPkStatus(id, status){
+    var x = parkingList().find(function(y){ return y.id === id; }); if (!x || x.status === status) return;
+    x.status = status; render();
+    send('PATCH', 'parking/' + encodeURIComponent(id), { status: status });
   }
   function sendParking(){
     var t = ui.pk.text.trim(); if (!t || sending) return;
@@ -886,12 +892,7 @@
     var d = b.dataset;
     if (d.parkingmode){ ui.parking = true; ui.launch = false; setQuery(''); closeDrawer(); render(); return; }
     if (d.pksend){ sendParking(); return; }
-    if (d.pkdone){ ui.pk.done = !ui.pk.done; render(); return; }
-    if (d.pkcheck){
-      var pk = parkingList().find(function(x){ return x.id === d.pkcheck; }); if (!pk) return;
-      pk.status = pk.status === 'done' ? 'todo' : 'done'; render();
-      send('PATCH', 'parking/' + encodeURIComponent(pk.id), { status: pk.status }); return;
-    }
+    if (d.pkmove){ setPkStatus(d.pkid, d.pkmove); return; }
     if (d.pkdel){
       ui.confirm = null; D.parking = parkingList().filter(function(x){ return x.id !== d.pkdel; }); render();
       send('DELETE', 'parking/' + encodeURIComponent(d.pkdel)); return;
@@ -948,6 +949,11 @@
   });
   root.addEventListener('input', function(e){ if (e.target.id === 'pk-text') ui.pk.text = e.target.value; });
   root.addEventListener('change', function(e){ if (e.target.id === 'pk-project') ui.pk.project = e.target.value; });
+  var pkDrag = null;
+  root.addEventListener('dragstart', function(e){ var c = e.target.closest && e.target.closest('[data-pkcard]'); if (!c) return; pkDrag = c.dataset.pkcard; e.dataTransfer.setData('text/plain', pkDrag); });
+  root.addEventListener('dragend', function(){ pkDrag = null; });
+  root.addEventListener('dragover', function(e){ if (pkDrag && e.target.closest('[data-pkcol]')) e.preventDefault(); });
+  root.addEventListener('drop', function(e){ var col = e.target.closest('[data-pkcol]'); if (!pkDrag || !col) return; e.preventDefault(); var id = pkDrag; pkDrag = null; setPkStatus(id, col.dataset.pkcol); });
   root.addEventListener('input', function(e){ if (e.target.dataset.draft) ui.draft[e.target.dataset.draft] = e.target.value; });
   root.addEventListener('keydown', function(e){
     if (e.key === 'Enter' && (e.metaKey || e.ctrlKey) && e.target.dataset.draft){ e.preventDefault(); sendIdea(e.target.dataset.draft); }
