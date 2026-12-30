@@ -11,6 +11,14 @@ Source de la page : `reprise/content-factory/index.html`. Les données sont dans
 - Textes prêts tels qu'ils sont publiés (titre compris), structure compatible Buffer.
 - Style Reflex IA, contours noirs, finition premium (demande 10/10). Réseau montré par son logo seul. Pages de carrousel numérotées. Libellés sur une ligne. Une page par compte, sans menu déroulant.
 
+## Import du 30/12/2026 (219 contenus, tous « À valider »)
+- Reflex IA Instagram : 86 reels, 5 carrousels (+ le reel 40 déjà en place). ArtEasy : 67 carrousels et 12 images Instagram, 32 PDF et 17 textes LinkedIn.
+- Écartés : reels 35 et 36 (refusés), 10 contenus ArtEasy déjà publiés sur Instagram, brouillons incomplets.
+- Sans date (140) : date passée dans Notion, à replanifier.
+- À régler : 20 contenus ArtEasy (séries N09 à N29, pubs, lifestyle) sans légende ; `ae-li43` et `ae-li55` commencent par la même phrase ; piliers et sujets non renseignés sur les contenus importés.
+- Carrousels 22 et 29 : dernière version des slides Picsart retenue.
+- Images de carrousel : une planche JPEG par contenu, référencée `<asset>#page/total/largeur/hauteur`.
+
 ## Base de l'artefact
 - `accounts` : brand, network ('' = à définir), order, mission, pillars[].
 - `topics` : account, pillar, title, source (stock|manuel|recherche), wanted, createdAt.
