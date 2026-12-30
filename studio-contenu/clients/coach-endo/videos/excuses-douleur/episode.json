@@ -32,7 +32,7 @@
    "Le même problème ?",
    "Kit complet en bio"
   ],
-  "sous": "Les excuses qu'on s'invente",
+  "sous": "Pour mieux gérer l'endométriose au quotidien",
   "bouton": "Lien en bio"
  },
  "plans": [
@@ -891,9 +891,11 @@
     "jeu": "chaleureuse et simple, comme un conseil à une amie",
     "st": [
      "Le même problème ?",
-     "Le kit complet est en bio."
+     "Le kit complet est en bio,",
+     "pour mieux gérer l'endométriose au quotidien."
     ]
-   }
+   },
+   "tempo": 1.12
   }
  ]
 }

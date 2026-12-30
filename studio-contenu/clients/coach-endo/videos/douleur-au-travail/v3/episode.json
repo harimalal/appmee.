@@ -29,10 +29,10 @@
  "carte_fin": {
   "image": "P12",
   "lignes": [
-   "Douleur au travail :",
-   "que faire sur le moment ?"
+   "Le même problème ?",
+   "Kit complet en bio"
   ],
-  "sous": "Le carrousel complet + le kit de poche",
+  "sous": "Pour mieux gérer l'endométriose au quotidien",
   "bouton": "Lien en bio"
  },
  "plans": [
@@ -1141,8 +1141,9 @@
     "qui": "lea",
     "jeu": "chaleureuse et simple, comme un conseil à une amie",
     "st": [
-     "Douleur au travail : que faire sur le moment ?",
-     "Le carrousel complet est en lien, dans la bio."
+     "Le même problème ?",
+     "Le kit complet est en bio,",
+     "pour mieux gérer l'endométriose au quotidien."
     ]
    },
    "tempo": 1.12

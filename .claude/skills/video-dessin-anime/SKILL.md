@@ -26,9 +26,10 @@ Rendu de référence, validé « excellent » par Hari le 30/12/2026 :
   → ⑥ la phrase qui change la suite → ⑦ soulagement → ⑧ CTA.
 - Une émotion par réplique, 12 mots au plus, du parlé, pas de phrase descriptive.
 - Un personnage par plan, nouveau plan à chaque réplique. 45 à 60 s. Aucune promesse de santé ni chiffre sans source.
-- **CTA (choisi par Hari)**, dit par Léa et affiché : « Le même problème ? Le kit complet est en bio. »
-  `"carte_fin": {"image": "<plan du kit ou du personnage>", "lignes": ["Le même problème ?", "Kit complet en bio"],
-  "sous": "<titre du sujet>", "bouton": "Lien en bio"}` ; dernier plan : `"fin": true`.
+- **CTA (choisi par Hari)**, dit par Léa et affiché : « Le même problème ? Le kit complet est en bio, pour mieux gérer
+  l'endométriose au quotidien. » `"carte_fin": {"image": "<plan du kit ou du personnage>", "lignes":
+  ["Le même problème ?", "Kit complet en bio"], "sous": "Pour mieux gérer l'endométriose au quotidien",
+  "bouton": "Lien en bio"}` ; dernier plan : `"fin": true`.
 
 ## 3. Images : d'abord la bibliothèque, ensuite seulement ce qui manque
 - **Lire `videos/bibliotheque/planche.jpg` et `catalogue.json` avant tout devis** (description, lien hébergé, réglages
