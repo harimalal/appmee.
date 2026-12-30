@@ -10,6 +10,7 @@ from commun import Episode, FPS, W, H, K
 E = None
 INK = (30, 38, 28)
 YELLOW, CREAM, WHITE = (255, 216, 74), (250, 244, 232), (255, 255, 255)
+FONCE, PALE = (18, 48, 31), (207, 232, 214)     # remplacés par « couleurs » de l'épisode s'il y en a
 S = 2                                     # suréchantillonnage de la bouche
 
 # ---------- polices ----------
@@ -94,7 +95,8 @@ class Bouche:
         c = self.rot.shape[0]//2
         self.peau = self.rot.copy(); inpaint(self.peau, c, c, rx*F, ry*F)
         yy, xx = np.mgrid[0:self.rot.shape[0], 0:self.rot.shape[1]]
-        dans = ((xx-c)/(rx*F))**2 + ((yy-c)/(ry*F))**2 <= 1
+        fo = m.get('forme', 2); dans = np.abs((xx-c)/(rx*F))**fo + np.abs((yy-c)/(ry*F))**fo <= 1     # forme 6 : presque un rectangle
+        if m.get('peau'): self.peau[dans] = m['peau']                 # bouche entourée de barbe : la teinte de peau est donnée
         self.M = (np.abs(self.rot.astype(int) - self.peau.astype(int)).max(axis=2) > 24) & dans
         self.dil = np.array(Image.fromarray((self.M*255).astype(np.uint8)).filter(ImageFilter.MaxFilter(9))) > 0
         self.M = principale(self.M, c)
@@ -138,8 +140,9 @@ class Bouche:
                 milieu = np.polyval(np.polyfit(x, t + (b - t)*0.45, 2), x)
                 im = Image.fromarray(out); d = ImageDraw.Draw(im)
                 pts = list(zip(x.tolist(), milieu.tolist()))
-                d.line(pts, fill=self.encre, width=15, joint='curve')
-                for px, py in (pts[0], pts[-1]): d.ellipse((px-7, py-7, px+7, py+7), fill=self.encre)
+                ep = 15 + int(1.7*m.get('trait', 0)*K*S); q = ep//2
+                d.line(pts, fill=self.encre, width=ep, joint='curve')
+                for px, py in (pts[0], pts[-1]): d.ellipse((px-q, py-q, px+q, py+q), fill=self.encre)
                 out = np.array(im)
             else:
                 bord = 12.0
@@ -166,10 +169,10 @@ class Bouche:
 def bez(p0, p1, p2, n=30):
     return [((1-t)**2*p0[0] + 2*(1-t)*t*p1[0] + t*t*p2[0], (1-t)**2*p0[1] + 2*(1-t)*t*p1[1] + t*t*p2[1]) for t in (i/n for i in range(n+1))]
 
-def lid_layer(rx, ry):
-    q = 4; w, h = int(rx*2.6*K*q), int(ry*2.4*K*q)
+def lid_layer(rx, ry, trait=0):
+    q = 4; w, h = int((rx*2.6+2*trait)*K*q), int((ry*2.4+2*trait)*K*q)
     im = Image.new('RGBA', (w, h), (0,0,0,0)); d = ImageDraw.Draw(im)
-    lw = int(3.2*K*q); pts = bez((w/2-rx*K*q, h/2), (w/2, h/2+ry*K*q*0.75), (w/2+rx*K*q, h/2))
+    lw = int((3.2+1.3*trait)*K*q); pts = bez((w/2-rx*K*q, h/2), (w/2, h/2+ry*K*q*0.75), (w/2+rx*K*q, h/2))
     d.line(pts, fill=INK+(255,), width=lw, joint='curve')
     for p in (pts[0], pts[-1]): d.ellipse((p[0]-lw/2, p[1]-lw/2, p[0]+lw/2, p[1]+lw/2), fill=INK+(255,))
     return im.resize((w//q, h//q), Image.LANCZOS)
@@ -181,6 +184,49 @@ def sourcil(arr, x, y, dy):
     w = np.clip((1 - ((xx-cx)/rx)**2 - ((yy-cy)/ry)**2)/0.65, 0, 1); w = w*w*(3-2*w)
     sy = yy + w*dy*K; iy = sy.astype(int); f = (sy - iy)[..., None]
     arr[cy-ry:cy+ry, cx-rx:cx+rx] = (arr[iy, xx]*(1-f) + arr[iy+1, xx]*f).astype(np.uint8)
+
+def masque(img):
+    f = E.image(img); m = os.path.join(os.path.dirname(os.path.dirname(f)), 'masques', os.path.basename(img)+'.png')
+    return Image.open(m).convert('L') if os.path.exists(m) else None
+
+def reteinte(im, vers, marge=22, M=None):
+    """Change la couleur du pull marine de Léa (même ombrage, même trait) : une tenue par épisode, sans nouvelle image."""
+    from scipy import ndimage
+    a = np.asarray(im).astype(np.float32); r, g, b = a[..., 0], a[..., 1], a[..., 2]
+    lum = a @ np.array([.3, .59, .11], np.float32); part = (b - r)/(lum + 4)     # saturation du bleu, même dans l'ombre
+    m = (part > .52) & (b - r > 14) & (b < 150)
+    lab, k = ndimage.label(ndimage.binary_opening(m, iterations=1))
+    if not k: return im
+    aires = ndimage.sum(m, lab, range(1, k+1))
+    teinte = ndimage.mean(part, lab, range(1, k+1)); clair = ndimage.median(b, lab, range(1, k+1))
+    m = np.isin(lab, [i+1 for i, v in enumerate(aires) if v > 500 and teinte[i] > .56 and clair[i] > 80])     # le pull, pas un siège gris bleu
+    m = ndimage.binary_dilation(m, iterations=marge, mask=(part > .33) & (b - r > 12) & ((marge > 15) | (lum > 58)))   # reflets et ombres au bord
+    if M is not None: m &= ndimage.binary_dilation(np.asarray(M) > 127, iterations=3)       # jamais le décor
+    if m.sum() < 3000: return im
+    ref = np.median(lum[m])
+    doux = ndimage.gaussian_filter(ndimage.binary_dilation(m, iterations=3).astype(np.float32), 0.8)[..., None]
+    bleu = np.clip((part - .1)/.2, 0, 1)[..., None]                # le contour noir garde sa couleur
+    neuf = np.array(vers, np.float32)*(lum/ref)[..., None]**0.85
+    return Image.fromarray(np.clip(a*(1-doux*bleu) + neuf*doux*bleu, 0, 255).astype(np.uint8))
+
+def epaissit(base, p):
+    """Épaissit le trait du personnage (`trait` = pixels ajoutés, à l'échelle de l'image source), jamais celui du décor."""
+    from scipy import ndimage
+    px = p.get('trait', E.ep.get('trait', 0)); m = masque(p['img'])
+    if not px or m is None: return base
+    disque = lambda r: np.hypot(*np.mgrid[-r:r+1, -r:r+1]) <= r+.3
+    lum = base.astype(np.float32) @ np.array([.3, .59, .11], np.float32)
+    creux = ndimage.grey_closing(lum, footprint=disque(6*K)) - lum                   # traits fins et sombres seulement
+    trait = np.clip((creux-14)/26, 0, 1)*np.clip((84-lum)/30, 0, 1)
+    for x, y, rx, ry in p.get('yeux', []):                                          # les yeux gardent leur taille
+        yy, xx = np.ogrid[:trait.shape[0], :trait.shape[1]]
+        trait[((xx-x*K)/((rx+5)*K))**2 + ((yy-y*K)/((ry+5)*K))**2 <= 1] = 0
+    M = np.asarray(m.resize((base.shape[1], base.shape[0]))) > 127
+    trait *= ndimage.binary_dilation(M, iterations=3*K)
+    lab, k = ndimage.label(trait > .25, np.ones((3, 3)))                             # points isolés : grain, reflets
+    if k: trait *= np.append(0, ndimage.sum(trait > .25, lab, range(1, k+1)) > 40*K*K)[lab] > 0
+    a = ndimage.gaussian_filter(ndimage.grey_dilation(trait, footprint=disque(int(round(px*K)))), .9)[..., None]
+    return np.clip(base*(1-a) + np.array([26, 28, 30], np.float32)*a, 0, 255).astype(np.uint8)
 
 # ---------- synchro labiale ----------
 def niveaux(n):
@@ -224,9 +270,9 @@ def subtitle(text, lab, pensee):
     lines = wrap(text, ft, 900)
     lh = 70; bw = int(max(ft.getlength(l) for l in lines)) + 64; bh = lh*len(lines) + 34
     im = Image.new('RGBA', (W, bh+56), (0,0,0,0)); d = ImageDraw.Draw(im)
-    d.rounded_rectangle(((W-bw)//2, 52, (W+bw)//2, 52+bh), radius=20, fill=(12,18,14,205))
+    d.rounded_rectangle(((W-bw)//2, 52, (W+bw)//2, 52+bh), radius=20, fill=tuple(int(v*.55) for v in FONCE)+(212,))
     for i, l in enumerate(lines): d.text((W/2, 52+17+lh*i+lh/2), l, font=ft, fill=WHITE, anchor='mm')
-    p = pill(lab, fl, (18,48,31), (207,232,214,255) if pensee else YELLOW+(255,), 18, 6, 10)
+    p = pill(lab, fl, FONCE, PALE+(255,) if pensee else YELLOW+(255,), 18, 6, 10)
     im.alpha_composite(p, ((W-p.width)//2, 0))
     return im
 
@@ -302,7 +348,7 @@ def effets(n, img, t):
             x0, y0 = a
             for i in range(3):
                 al = int(200*ease((t-0.2-0.2*i)/0.35))
-                rond(x0+30*i, y0-14*i+4*math.sin(t*3+i), 7+i*2, fill=(207,232,214,al))
+                rond(x0+30*i, y0-14*i+4*math.sin(t*3+i), 7+i*2, fill=PALE+(al,))
         elif nom == 'horloge':                     # l'horloge file
             cx, cy, r = a
             face = img.getpixel((k(cx-36), k(cy+24)))
@@ -380,22 +426,24 @@ def habillage(n, fr, t, subs):
     if p.get('tag'):
         voit = p['tag'] == 'voit'
         tag = cached(('tag', voit), lambda: pill("Ce qu'ils voient" if voit else 'Ce que je vis', font('Bold', 36),
-                     (18,48,31) if voit else CREAM, YELLOW+(255,) if voit else (18,48,31,235), 30, 14))
+                     FONCE if voit else CREAM, YELLOW+(255,) if voit else FONCE+(235,), 30, 14))
         place(fr, tag, W/2, 170, alpha=ease(t/0.2))
     if n == 1:                                   # l'accroche : la question que se pose le personnage
-        lignes = wrap(E.ep['accroche'], font('ExtraBold', 92), 860)
-        a = ease((t-0.1)/0.35)
+        acc = E.ep['accroche']; corps = 92         # « | » impose le saut de ligne
+        lignes = acc.split('|') if '|' in acc else wrap(acc, font('ExtraBold', corps), 860)
+        while max(font('ExtraBold', corps).getlength(l) for l in lignes) > 960: corps -= 2
+        a = 1 if E.ep.get('couleurs') else ease((t-0.1)/0.35)      # lisible dès la première image
         for i, l in enumerate(lignes):
-            place(fr, cached(('accroche', i), lambda: shadow_text(l, font('ExtraBold', 92))), W/2, 290 + 112*i + 30*(1-a), alpha=a)
+            place(fr, cached(('accroche', i), lambda: shadow_text(l, font('ExtraBold', corps))), W/2, 290 + 112*i + 30*(1-a), alpha=a)
     for i, (texte, x, y, ref, taille) in enumerate(p.get('bulles', [])):
         t0 = E.instant(n, ref)
         if t >= t0:
-            place(fr, cached(('bulle', n, i), lambda: pill(texte, font('Bold', taille), (18,48,31), YELLOW+(255,), 34, 18)), x, y, scale=pop(t, t0))
+            place(fr, cached(('bulle', n, i), lambda: pill(texte, font('Bold', taille), FONCE, YELLOW+(255,), 34, 18)), x, y, scale=pop(t, t0))
     for a, b, im in subs:
         if a <= t < b: fr.alpha_composite(im, (0, int(1540 - im.height + 12*(1-ease((t-a)/0.15)))))
 
 def carte_fin(n, t):
-    c = E.ep['carte_fin']; ink = (18,48,31)
+    c = E.ep['carte_fin']; ink = FONCE
     fr = Image.new('RGBA', (W, H), CREAM+(255,))
     def ligne(y, text, ft, t0):
         a = ease((t-t0)/0.35)
@@ -409,7 +457,7 @@ def carte_fin(n, t):
         im = Image.open(E.image(c['image'])).convert('RGB').crop((40, 340, 728, 1028)).resize((700,700), Image.LANCZOS).convert('RGBA')
         m = Image.new('L', (2800,2800), 0); ImageDraw.Draw(m).ellipse((0,0,2799,2799), fill=255)
         im.putalpha(m.resize((700,700), Image.LANCZOS))
-        ring = Image.new('RGBA', (2912,2912), (0,0,0,0)); ImageDraw.Draw(ring).ellipse((0,0,2911,2911), fill=(207,232,214,255))
+        ring = Image.new('RGBA', (2912,2912), (0,0,0,0)); ImageDraw.Draw(ring).ellipse((0,0,2911,2911), fill=PALE+(255,))
         ring = ring.resize((728,728), Image.LANCZOS); ring.alpha_composite(im, (14,14)); return ring
     place(fr, cached('disque', disque), W/2, 850, scale=(0.9 + 0.1*ease(t/0.5))*(1+0.015*t/E.DUR[n]))
     ligne(1300, c['sous'], font('Medium', 44), 0.8)
@@ -430,16 +478,19 @@ def rendu(n):
         for f in range(total): enc.stdin.write(np.asarray(carte_fin(n, f/FPS)).tobytes())
         enc.stdin.close(); enc.wait(); return
     src = Image.open(E.image(p['img'])).convert('RGB')
+    if E.ep.get('pull') and os.path.basename(p['img']).startswith(('lea-', 'carnet', 'calendrier')): src = reteinte(src, E.ep['pull'], p.get('pull_marge', 22), masque(p['img']))
     base = np.array(src.resize((src.width*K, src.height*K), Image.LANCZOS).filter(ImageFilter.UnsharpMask(1.6, 60, 2)))
+    base = epaissit(base, p)
+    if p.get('bouche') and E.ep.get('trait'): p['bouche'] = {**p['bouche'], 'trait': E.ep['trait'], 'er': [v + int(E.ep['trait']+1) for v in p['bouche']['er']]}
     bouche = Bouche(base, p['bouche']) if p.get('bouche') else None
     niv = niveaux(n) if bouche else None
     yeux = p.get('yeux', []); sans, paupieres = None, []
     if yeux:
         sans = base.copy()
         for x, y, rx, ry in yeux: inpaint(sans, x*K, y*K, (rx+3)*K, (ry+3)*K)
-        paupieres = [lid_layer(rx, ry) for x, y, rx, ry in yeux]
+        paupieres = [lid_layer(rx, ry, p.get('trait', E.ep.get('trait', 0))) for x, y, rx, ry in yeux]
     rnd = random.Random(n); clins = []; tb = rnd.uniform(0.4, 1.0)
-    while tb < E.DUR[n]: clins.append(tb); tb += rnd.uniform(1.8, 3.0)
+    while tb < E.DUR[n] and p.get('clin', True): clins.append(tb); tb += rnd.uniform(1.8, 3.0)
     lab, pensee = E.qui(n)
     subs = [(a, b, subtitle(s, lab, pensee)) for a, b, s in morceaux(n)]
     for f in range(total):
@@ -468,8 +519,10 @@ def rendu(n):
     print('plan', n, 'ok', flush=True)
 
 def charge(chemin, travail):
-    global E
+    global E, YELLOW, FONCE, PALE, CREAM
     E = Episode(chemin, travail)
+    c = E.ep.get('couleurs')
+    if c: YELLOW, FONCE, PALE, CREAM = tuple(c['accent']), tuple(c['fonce']), tuple(c['clair']), tuple(c['clair'])
 
 if __name__ == '__main__':
     chemin, travail, *ids = sys.argv[1:]

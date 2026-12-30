@@ -63,6 +63,12 @@ for v, t0, d, _ in suites('amb'):
     elif v == 'bureau': bureau(t0, d, 1.0)
     elif v == 'bureau_sourd': bureau(t0, d, 0.35)
     elif v == 'couloir': add(amb, fade(noise(d, 60, 500)), t0, 0.008)
+    elif v == 'train':
+        add(amb, fade(noise(d, 35, 260), .3, .3), t0, 0.020)
+        t = 0.3
+        while t < d - 0.3:                    # joints de rail, très doux
+            for dl in (0, 0.13): add(amb, noise(0.09, 60, 420)*np.exp(-tt(0.09)*45), t0+t+dl, 0.022)
+            t += 1.15
     elif v == 'calme': add(amb, fade(noise(d, 50, 300), .4, .4), t0, 0.007); oiseaux(t0+0.3, d-0.5, 0.006)
 
 # --- bruitages ---

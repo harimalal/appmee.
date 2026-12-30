@@ -30,3 +30,12 @@ def heard(path, model='gemini-3.5-flash'):
     d = call(model, {'contents': [{'parts': [{'text': "Transcris exactement, en français, tout ce qui est dit. Réponds uniquement par la transcription."},
              {'inlineData': {'mimeType': 'audio/wav', 'data': base64.b64encode(open(path, 'rb').read()).decode()}}]}]})
     return d['candidates'][0]['content']['parts'][0]['text'].strip()
+
+
+def juge(path, model='gemini-3.5-flash'):
+    """Avis d'écoute automatique (indicatif) : souffle audible et surjeu, de 0 (aucun) à 10."""
+    q = ("Écoute cette réplique de dessin animé. Réponds en JSON strict : {\"souffle\": 0-10 (respirations, soupirs, voix soufflée), "
+         "\"surjeu\": 0-10 (émotion exagérée, théâtrale), \"naturel\": 0-10, \"defaut\": \"le défaut le plus gênant en 6 mots, ou vide\"}")
+    d = call(model, {'contents': [{'parts': [{'text': q}, {'inlineData': {'mimeType': 'audio/wav', 'data': base64.b64encode(open(path, 'rb').read()).decode()}}]}],
+                     'generationConfig': {'responseMimeType': 'application/json', 'temperature': 0}})
+    return json.loads(d['candidates'][0]['content']['parts'][0]['text'])

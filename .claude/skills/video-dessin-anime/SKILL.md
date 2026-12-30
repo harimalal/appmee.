@@ -5,7 +5,7 @@ description: Toute la chaîne d'une vidéo dessin animé 9:16 (Reel, TikTok) du 
 
 # Vidéo dessin animé, du sujet à la livraison (un épisode = un dossier + `episode.json`)
 
-Rendu de référence, validé « excellent » par Hari le 30/12/2026 :
+Animation, voix et montage de référence, validés « excellent » par Hari le 30/12/2026 :
 `studio-contenu/clients/coach-endo/videos/douleur-au-travail/v3/` (vidéo `…-v4.mp4`). Partir de ce dossier.
 
 ## Les deux arrêts obligatoires
@@ -13,10 +13,25 @@ Rendu de référence, validé « excellent » par Hari le 30/12/2026 :
    gratuit), le nombre d'images prévu, le total, et une alternative moins chère. Attendre le « go ».
 2. **Texte validé avant de générer images et voix.**
 
+## Rendu demandé par Hari (30/12/2026) : à appliquer à chaque épisode
+- **Réaliste, sans exagérer.** Pas de cernes ni de visage marqué (« on dirait qu'elle est battue »), expressions retenues.
+- **Un seul sujet par vidéo**, une vraie situation du quotidien, tenue du début à la fin. Pas toujours la fatigue.
+- **Couleurs naturelles et variées** : jamais du vert et du jaune partout, jamais de couleurs trop vives. La tenue et
+  l'accent changent à chaque épisode : `"pull": [r,g,b]` reteint le pull de Léa sans nouvelle image, `"couleurs"`
+  (`fonce`, `accent`, `clair`) règle l'habillage.
+- **Décors dessin animé**, au trait, pas peints.
+- **Trait épais sur les personnages** (demande de Hari), décor au trait fin : `"trait": 2.5`. Avant le rendu :
+  `python3 $S/masques.py <dossier>/images/plans`, regarder `masques/planche.jpg`, corriger `masques/modes.json`.
+  Personnage vu de loin : `trait` plus petit sur le plan (1.6 à 2.1). Gratuit, aucune image à regénérer.
+- **Trois accroches ensemble dès la première image** : ce qu'on voit (plan large, la main sur le ventre, le calendrier),
+  le texte à l'écran, la voix. Le premier plan part du plan large et avance vers le visage. `accroche` : `|` coupe la ligne.
+- Exemples : `fatigue`, `cycle-planning`, `deplacement-pro`, `open-space`, `on-ne-me-croit-pas`, écrits par
+  `serie-2/episodes.py` (textes) et `serie-2/visages.json` (réglages des visages).
+
 ## 1. Sujet
 - Prendre un sujet qui a déjà son carrousel (`studio-contenu/clients/coach-endo/carrousels/<sujet>/carrousel.json`) :
   le texte en vient, et le CTA renvoie vers un contenu qui existe.
-- Déjà faits : `douleur-au-travail`, `excuses-douleur`.
+- Déjà faits : `douleur-au-travail`, `excuses-douleur`, et les 5 de la série 2 ci-dessus. Suite : `sujets-a-venir.md`.
 
 ## 2. Texte
 - **Toujours commencer par la situation ET l'état de la personne**, dès la première seconde, à la voix et à l'écran.
@@ -26,9 +41,9 @@ Rendu de référence, validé « excellent » par Hari le 30/12/2026 :
   → ⑥ la phrase qui change la suite → ⑦ soulagement → ⑧ CTA.
 - Une émotion par réplique, 12 mots au plus, du parlé, pas de phrase descriptive.
 - Un personnage par plan, nouveau plan à chaque réplique. 45 à 60 s. Aucune promesse de santé ni chiffre sans source.
-- **CTA (choisi par Hari)**, dit par Léa et affiché : « Le même problème ? Le kit complet est en bio, pour mieux gérer
-  l'endométriose au quotidien. » `"carte_fin": {"image": "<plan du kit ou du personnage>", "lignes":
-  ["Le même problème ?", "Kit complet en bio"], "sous": "Pour mieux gérer l'endométriose au quotidien",
+- **CTA (Hari, 30/12/2026)** : plus de « Le même problème ? ». Affiché : « Endométriose / Kit complet en bio ». Dit par
+  Léa : « Le kit complet est en bio, pour mieux gérer l'endométriose au quotidien. » `"carte_fin": {"image": "<plan du
+  kit>", "lignes": ["Endométriose", "Kit complet en bio"], "sous": "Pour mieux gérer au quotidien",
   "bouton": "Lien en bio"}` ; dernier plan : `"fin": true`.
 
 ## 3. Images : d'abord la bibliothèque, ensuite seulement ce qui manque
@@ -43,7 +58,7 @@ Rendu de référence, validé « excellent » par Hari le 30/12/2026 :
   (les excuses) garde exprès la même image. Repère de l'épisode 2 : 17 plans pour 3 images neuves (3 crédits).
 - Écrire dans `texte.md` la table « image → plans » avant de générer. Consignes prêtes : `references/images.md`.
 - **Sans texte dans l'image**, bouche entière et dégagée, visage de face ou trois quarts, quart haut calme.
-  Charte : crème, vert, jaune ; ni rose ni rouge. Même trait que le rendu de référence, pas peint.
+  Ni rose ni rouge ; tons naturels (voir « Rendu demandé »). Même trait que le rendu de référence, pas peint.
 - Recadrer toute image neuve en **768×1376** avant de relever les coordonnées.
 
 ## 4. Voix (le point le plus jugé)
@@ -52,11 +67,15 @@ Rendu de référence, validé « excellent » par Hari le 30/12/2026 :
 - **Léa : Autonoe.** « Intonation et émotion au maximum, mais pas exagérées, pas surjouées » : confidence sincère,
   jamais théâtrale, pas enjouée, sans mot ni cri ajouté. Reprendre le `jeu` de `personnages.lea` du rendu de référence.
   Pour les répliques : « inquiète et découragée, sans crier », jamais « paniquée » ni « très enthousiaste ».
-- Sofia Kore, Marc Zubenelgenubi, Karim Charon. Autre voix : `voix.py casting <dossier> "<phrase>" Aoede,Autonoe,Leda`.
+- **Pas de voix surjouée ni de souffle** : écrire `jeu` avec des mots neutres (« d'un ton neutre et calme, comme un simple
+  constat dit à une amie »). « Tendue », « blessée », « soulagée », « touchée » font surjouer. `"prises": 5` génère jusqu'à
+  cinq prises, les fait noter (souffle, surjeu, fidélité au texte) et garde la meilleure ; reformuler une phrase qui
+  reste mauvaise après cinq prises. Si l'ouverture reste jouée, lier les deux phrases par une virgule.
+- Sofia Kore, Marc Zubenelgenubi, Karim Charon, médecins Algieba et Gacrux. Autre voix : `voix.py casting <dossier> "<phrase>" Aoede,Autonoe,Leda`.
 - `tempo` 1.06 ; les pauses de plus de 0,4 s sont raccourcies (`pause_max`) ; une réplique qui traîne : `tempo` 1.12 à
   1.22 sur le plan. Lire les durées affichées : plus de 0,5 s par mot = à reprendre.
 - Le son **tel qu'il est monté** est transcrit ; corriger toute « ALERTE » et tout mot ajouté (« Ah », « Hey »)
-  en supprimant la prise dans `brut/` pour la regénérer.
+  en supprimant la prise dans `brut/` (`NN-…-garde.wav` = prise retenue, seule committée) pour la regénérer.
 
 ## 5. Animation
 - **Ne jamais déformer le corps ni le décor** (mains, tête, respiration) : le décor bouge avec, et ça se voit.
@@ -75,9 +94,9 @@ python3 $S/son.py  <dossier>/episode.json <dossier>   # son et montage -> final.
 ```
 `episode.json` : `titre`, `images` (dossier ; `".."` permet de piocher dans tous les épisodes), `accroche`, `modele_voix`, `tempo`, `personnages` (nom, voix, jeu),
 `carte_fin`, `plans` : `img`, `repliques` (`qui`, `jeu`, `st` = sous-titres, `pensee`), `cam` (2 cadrages `[zoom, x, y]`,
-ou 4 avec `saut` = mot), `bouche` (`c`, `er`, `a`, `type` ; `g` pour une ligne ; `min`/`max` pour un sourire ; `marge` 25 si le contour
-de l'ancienne bouche reste visible à la fermeture), `yeux`,
-`sourcils`, `effets`, `bulles`, `tag` (`vis`/`voit`), `amb`, `musique`, `humeur`. Coordonnées en pixels de l'image (768×1376).
+ou 4 avec `saut` = mot), `bouche` (`c`, `er`, `a`, `type` ; `g` pour une ligne ; `peau` et `forme` 6 pour une bouche entourée de barbe ; `min`/`max` pour un sourire ; `marge` 25 si le contour
+de l'ancienne bouche reste visible à la fermeture), `yeux` (`clin: false` pour couper les clignements),
+`sourcils`, `effets`, `bulles`, `tag` (`vis`/`voit`), `amb` (dont `train`), `musique`, `humeur`. Coordonnées en pixels de l'image (768×1376).
 
 ## 7. Contrôles avant livraison
 1. Planche des bouches à tous les niveaux pour chaque plan qui parle : aucun trait parasite.

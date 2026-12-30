@@ -1,0 +1,10 @@
+seg/
+voix/
+voix.json
+list.txt
+muet.mp4
+mix.wav
+final.mp4
+brut/*
+!brut/*-garde.wav
+!brut/*-garde.wav.*.json

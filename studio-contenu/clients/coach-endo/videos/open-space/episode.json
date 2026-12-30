@@ -1,0 +1,713 @@
+{
+ "titre": "Open space : se préserver",
+ "couleurs": {
+  "fonce": [
+   30,
+   40,
+   58
+  ],
+  "accent": [
+   206,
+   210,
+   226
+  ],
+  "clair": [
+   246,
+   243,
+   238
+  ]
+ },
+ "images": "..",
+ "pull": [
+  128,
+  126,
+  132
+ ],
+ "trait": 2.5,
+ "accroche": "Mal au ventre.|En plein open space.",
+ "modele_voix": "gemini-3.1-flash-tts-preview",
+ "tempo": 1.06,
+ "prises": 5,
+ "personnages": {
+  "lea": {
+   "nom": "Léa",
+   "voix": "Autonoe",
+   "jeu": "Jeune femme française qui raconte sa journée à une personne proche. Voix claire, bien timbrée, naturelle et sincère, intonations vivantes, émotion juste et retenue, jamais théâtrale, jamais surjouée. Débit naturel et allant. Pas de soupir, pas de souffle audible, pas de chuchotement. N'ajoute aucun mot, ni cri, ni rire"
+  },
+  "sofia": {
+   "nom": "Sofia",
+   "voix": "Kore",
+   "jeu": "Collègue française, ton léger et familier, naturel, débit vif, sans surjouer, sans souffle audible"
+  },
+  "marc": {
+   "nom": "Marc",
+   "voix": "Zubenelgenubi",
+   "jeu": "Responsable français, posé, sympathique, naturel, débit vif, sans surjouer, sans souffle audible"
+  }
+ },
+ "carte_fin": {
+  "image": "serie-2/images/plans/kit",
+  "lignes": [
+   "Endométriose",
+   "Kit complet en bio"
+  ],
+  "sous": "Pour mieux gérer au quotidien",
+  "bouton": "Lien en bio"
+ },
+ "plans": [
+  {
+   "img": "serie-2/images/plans/lea-open-space",
+   "repliques": {
+    "qui": "lea",
+    "jeu": "d'un ton neutre et calme, comme un simple constat dit à une amie",
+    "st": [
+     "J'ai mal.",
+     "Et je suis au milieu de vingt personnes."
+    ],
+    "pensee": true
+   },
+   "cam": [
+    [
+     1.0,
+     384,
+     688
+    ],
+    [
+     1.2825,
+     384,
+     560
+    ]
+   ],
+   "lead": 0.1,
+   "queue": 0.3,
+   "musique": "douleur",
+   "amb": "bureau",
+   "humeur": {
+    "vig": 0.22
+   }
+  },
+  {
+   "img": "serie-2/images/plans/lea-open-space",
+   "repliques": {
+    "qui": "lea",
+    "jeu": "concentrée",
+    "st": [
+     "Alors je fixe mon écran,",
+     "et j'attends que ça passe."
+    ],
+    "pensee": true
+   },
+   "cam": [
+    [
+     1.5120000000000002,
+     384,
+     560
+    ],
+    [
+     1.7820000000000003,
+     384,
+     560
+    ]
+   ],
+   "queue": 0.3,
+   "tag": "vis",
+   "musique": "douleur",
+   "amb": "bureau",
+   "humeur": {
+    "vig": 0.22
+   }
+  },
+  {
+   "img": "serie-2/images/plans/sofia-parle",
+   "repliques": {
+    "qui": "sofia",
+    "jeu": "curieuse, amicale",
+    "st": [
+     "Ça va ?",
+     "Tu fais la tête ?"
+    ]
+   },
+   "cam": [
+    [
+     1.0,
+     384,
+     688
+    ],
+    [
+     1.21,
+     378,
+     664
+    ]
+   ],
+   "bouche": {
+    "c": [
+     388,
+     696
+    ],
+    "er": [
+     57,
+     33
+    ],
+    "a": -2,
+    "type": "ouverte",
+    "marge": 21
+   },
+   "yeux": [
+    [
+     306,
+     603,
+     21,
+     22
+    ],
+    [
+     450,
+     598,
+     21,
+     23
+    ]
+   ],
+   "sourcils": [
+    [
+     302,
+     552
+    ],
+    [
+     446,
+     546
+    ]
+   ],
+   "queue": 0.22,
+   "tag": "voit",
+   "musique": "tension",
+   "amb": "bureau",
+   "humeur": {
+    "vig": 0.06
+   }
+  },
+  {
+   "img": "serie-2/images/plans/lea-facade",
+   "repliques": {
+    "qui": "lea",
+    "jeu": "polie, elle esquive",
+    "st": [
+     "Non, non,",
+     "je suis concentrée !"
+    ]
+   },
+   "cam": [
+    [
+     1.08,
+     384,
+     660
+    ],
+    [
+     1.18,
+     395,
+     690
+    ]
+   ],
+   "bouche": {
+    "c": [
+     396,
+     724
+    ],
+    "er": [
+     53,
+     31
+    ],
+    "a": -1,
+    "type": "ouverte",
+    "marge": 21
+   },
+   "yeux": [
+    [
+     314,
+     618,
+     14,
+     21
+    ],
+    [
+     477,
+     616,
+     14,
+     21
+    ]
+   ],
+   "sourcils": [
+    [
+     303,
+     564
+    ],
+    [
+     487,
+     562
+    ]
+   ],
+   "queue": 0.22,
+   "tag": "voit",
+   "musique": "tension",
+   "amb": "bureau",
+   "humeur": {
+    "vig": 0.06
+   }
+  },
+  {
+   "img": "serie-2/images/plans/lea-pensive",
+   "repliques": {
+    "qui": "lea",
+    "jeu": "d'un ton neutre et calme, comme un simple constat dit à une amie",
+    "st": [
+     "Concentrée, oui.",
+     "À ne rien laisser paraître."
+    ],
+    "pensee": true
+   },
+   "cam": [
+    [
+     1.0,
+     384,
+     688
+    ],
+    [
+     1.18,
+     378,
+     753
+    ]
+   ],
+   "yeux": [
+    [
+     274,
+     660,
+     26,
+     28
+    ],
+    [
+     483,
+     659,
+     27,
+     29
+    ]
+   ],
+   "sourcils": [
+    [
+     271,
+     596
+    ],
+    [
+     489,
+     595
+    ]
+   ],
+   "clin": false,
+   "queue": 0.3,
+   "tag": "vis",
+   "musique": "douleur",
+   "amb": "bureau_sourd",
+   "humeur": {
+    "vig": 0.22
+   }
+  },
+  {
+   "img": "serie-2/images/plans/lea-bruit",
+   "repliques": {
+    "qui": "lea",
+    "jeu": "tendue, sans crier",
+    "st": [
+     "Le bruit, la lumière, les passages :",
+     "aujourd'hui, c'est trop."
+    ],
+    "pensee": true
+   },
+   "cam": [
+    [
+     1.323,
+     384,
+     560
+    ],
+    [
+     1.04,
+     384,
+     688
+    ]
+   ],
+   "queue": 0.3,
+   "tag": "vis",
+   "musique": "douleur",
+   "amb": "bureau",
+   "humeur": {
+    "vig": 0.22
+   }
+  },
+  {
+   "img": "serie-2/images/plans/lea-escalier",
+   "repliques": {
+    "qui": "lea",
+    "jeu": "triste, simple",
+    "st": [
+     "Le seul endroit calme,",
+     "c'est l'escalier."
+    ],
+    "pensee": true
+   },
+   "cam": [
+    [
+     1.0,
+     384,
+     688
+    ],
+    [
+     1.84,
+     392,
+     687
+    ]
+   ],
+   "yeux": [
+    [
+     345,
+     647,
+     8,
+     11
+    ],
+    [
+     440,
+     644,
+     7,
+     10
+    ]
+   ],
+   "trait": 1.7,
+   "queue": 0.3,
+   "tag": "vis",
+   "musique": "douleur",
+   "amb": "couloir",
+   "humeur": {
+    "vig": 0.22
+   }
+  },
+  {
+   "img": "serie-2/images/plans/marc-parle",
+   "repliques": {
+    "qui": "marc",
+    "jeu": "surpris, cordial",
+    "st": [
+     "Ah, tu étais là ?",
+     "On te cherchait."
+    ]
+   },
+   "cam": [
+    [
+     1.08,
+     384,
+     660
+    ],
+    [
+     1.18,
+     396,
+     648
+    ]
+   ],
+   "bouche": {
+    "c": [
+     400,
+     701
+    ],
+    "er": [
+     80,
+     49
+    ],
+    "a": -1,
+    "type": "ouverte",
+    "marge": 27
+   },
+   "yeux": [
+    [
+     310,
+     572,
+     16,
+     25
+    ],
+    [
+     483,
+     570,
+     16,
+     25
+    ]
+   ],
+   "sourcils": [
+    [
+     297,
+     507
+    ],
+    [
+     489,
+     503
+    ]
+   ],
+   "queue": 0.22,
+   "tag": "voit",
+   "musique": "tension",
+   "amb": "bureau",
+   "humeur": {
+    "vig": 0.06
+   }
+  },
+  {
+   "img": "serie-2/images/plans/lea-parle",
+   "repliques": {
+    "qui": "lea",
+    "jeu": "claire et calme",
+    "st": [
+     "Marc, certains jours,",
+     "j'ai besoin d'un endroit calme."
+    ]
+   },
+   "cam": [
+    [
+     1.0,
+     384,
+     688
+    ],
+    [
+     1.18,
+     389,
+     569
+    ]
+   ],
+   "bouche": {
+    "c": [
+     387,
+     613
+    ],
+    "er": [
+     49,
+     27
+    ],
+    "a": 0,
+    "type": "ouverte",
+    "marge": 21
+   },
+   "yeux": [
+    [
+     306,
+     496,
+     14,
+     22
+    ],
+    [
+     472,
+     495,
+     14,
+     22
+    ]
+   ],
+   "sourcils": [
+    [
+     294,
+     442
+    ],
+    [
+     484,
+     439
+    ]
+   ],
+   "queue": 0.22,
+   "musique": "apaise",
+   "amb": "calme",
+   "humeur": {
+    "vig": 0.06
+   }
+  },
+  {
+   "img": "serie-2/images/plans/marc-doux",
+   "repliques": {
+    "qui": "marc",
+    "jeu": "simple, arrangeant",
+    "st": [
+     "La petite salle est souvent libre.",
+     "Prends-la."
+    ]
+   },
+   "cam": [
+    [
+     1.08,
+     384,
+     660
+    ],
+    [
+     1.18,
+     353,
+     753
+    ]
+   ],
+   "bouche": {
+    "c": [
+     371,
+     833
+    ],
+    "er": [
+     106,
+     54
+    ],
+    "a": 0,
+    "type": "ouverte",
+    "marge": 27
+   },
+   "yeux": [
+    [
+     228,
+     645,
+     27,
+     38
+    ],
+    [
+     478,
+     643,
+     28,
+     38
+    ]
+   ],
+   "sourcils": [
+    [
+     215,
+     546
+    ],
+    [
+     487,
+     539
+    ]
+   ],
+   "queue": 0.22,
+   "tag": "voit",
+   "musique": "chaud",
+   "amb": "calme",
+   "humeur": {
+    "vig": 0.06
+   }
+  },
+  {
+   "img": "serie-2/images/plans/lea-petite-salle",
+   "repliques": {
+    "qui": "lea",
+    "jeu": "soulagée, simple",
+    "st": [
+     "Rien d'extraordinaire.",
+     "Juste une porte qui ferme."
+    ],
+    "pensee": true
+   },
+   "cam": [
+    [
+     1.0,
+     384,
+     688
+    ],
+    [
+     1.49,
+     401,
+     690
+    ]
+   ],
+   "yeux": [
+    [
+     343,
+     639,
+     10,
+     15
+    ],
+    [
+     460,
+     638,
+     10,
+     15
+    ]
+   ],
+   "sourcils": [
+    [
+     327,
+     599
+    ],
+    [
+     475,
+     599
+    ]
+   ],
+   "trait": 2.1,
+   "queue": 0.3,
+   "tag": "vis",
+   "musique": "chaud",
+   "amb": "calme",
+   "humeur": {
+    "vig": 0.06
+   }
+  },
+  {
+   "img": "serie-2/images/plans/lea-apaisee",
+   "repliques": {
+    "qui": "lea",
+    "jeu": "sincère",
+    "st": [
+     "Je n'ai plus besoin",
+     "de me cacher."
+    ],
+    "pensee": true
+   },
+   "cam": [
+    [
+     1.1563999999999999,
+     344,
+     704
+    ],
+    [
+     1.04,
+     384,
+     688
+    ]
+   ],
+   "yeux": [
+    [
+     240,
+     618,
+     16,
+     28
+    ],
+    [
+     448,
+     604,
+     17,
+     29
+    ]
+   ],
+   "sourcils": [
+    [
+     223,
+     542
+    ],
+    [
+     453,
+     527
+    ]
+   ],
+   "queue": 0.3,
+   "tag": "vis",
+   "musique": "chaud",
+   "amb": "calme",
+   "humeur": {
+    "vig": 0.06
+   }
+  },
+  {
+   "fin": true,
+   "musique": "chaud",
+   "queue": 1.0,
+   "tempo": 1.12,
+   "repliques": {
+    "qui": "lea",
+    "jeu": "simple et chaleureuse, comme un conseil",
+    "st": [
+     "Le kit complet est en bio,",
+     "pour mieux gérer l'endométriose au quotidien."
+    ]
+   }
+  }
+ ]
+}
