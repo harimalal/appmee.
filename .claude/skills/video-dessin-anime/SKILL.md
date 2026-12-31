@@ -17,6 +17,15 @@ et l'ancien CTA : ne pas les copier.
 **Nouvel épisode, le plus court chemin** : ajouter l'épisode dans `serie-2/episodes.py` (textes, plans, tenue, couleurs) →
 devis et « go » pour les images manquantes → `python3 serie-2/episodes.py` (écrit les `episode.json`) → étapes 3 à 8.
 
+## Consignes de mise en scène (Hari, 31/12/2026) : elles priment sur les règles plus bas qui disent le contraire
+Le dessin et la durée courte sont validés. À changer dès le prochain épisode :
+- **Une image neuve par plan.** Aucune image ne revient deux fois dans une vidéo, ni recyclage visible d'un épisode à
+  l'autre (la carte de fin reste). Devis et « go » comme d'habitude.
+- **Beaucoup d'échanges, les personnages ensemble dans le cadre** : on se répond, on se voit, pas un visage seul par réplique.
+- **Plusieurs lieux** : l'histoire se déplace ; dans chaque scène, ceux qui se parlent sont au même endroit, ensemble.
+- **Une histoire qui tourne** : des rebondissements, du mouvement. Sortir du schéma « elle a mal au travail, le travail
+  ralentit, le responsable comprend » : famille, proches, amis, soin, hors du bureau.
+
 ## Les deux arrêts obligatoires
 1. **Avant toute génération d'image** (demande de Hari) : annoncer le modèle, le coût unitaire (`picsart_preflight`,
    gratuit), le nombre d'images prévu, le total, et une alternative moins chère. Attendre le « go ».
