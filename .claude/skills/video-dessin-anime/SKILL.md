@@ -119,6 +119,15 @@ de l'ancienne bouche reste visible à la fermeture), `yeux` (`clin: false` pour 
 Envoyer le `.mp4` (`SendUserFile`), committer le dossier (le `.gitignore` de la référence écarte les fichiers de travail),
 pousser, puis cockpit (`cockpit-db`) : ligne `deliverables` (`project_id = 'endoreconversion'`) et étapes faites.
 
+**Puis Content Factory** (artefact `fa69a704-b068-4038-a6aa-cb99bfb5f612`, base `contents`), une fiche par réseau :
+Instagram, Facebook, LinkedIn, TikTok, YouTube.
+1. Légendes dans `serie-2/legendes.py` (modèle à copier) : texte écrit pour chaque réseau, au « vous », avec le geste ou la
+   phrase à retenir, une question, le kit, la mention « Informations générales… », 3 à 5 mots-dièse. `legendes.md` pour relire.
+   Lien du kit : en bio (Instagram, TikTok), en premier commentaire (Facebook, LinkedIn), page de la chaîne (YouTube, avec titre).
+2. Couverture : `crop=1080:1350:0:200` sur une image du début, accroche entière et yeux ouverts.
+3. Copier vidéos et couvertures dans le scratchpad (l'envoi refuse le chemin du dépôt), `upload_asset`, noter les identifiants
+   dans `medias.json`, `legendes.py medias.json <dossier>`, puis `db_write_files`. Statut `a_valider`, `dueAt` vide sans date donnée.
+
 ## 9. Passer à l'échelle (à valider par Hari)
 Fiches personnages en calques (4 bouches, 3 expressions, décor à part) ; bibliothèque de décors (bureau, repos, chambre,
 salon, rue, transports, cabinet, cuisine) ; textes validés par lots de 5 ; mesurer la rétention après 3 publications.
