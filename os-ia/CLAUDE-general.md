@@ -47,6 +47,10 @@ Puis il attend un seul « go » ou des corrections. Une tâche petite et révers
 - Résumer au lieu de recopier ; ne pas relire un fichier déjà lu dans la conversation.
 - Un skill ne se charge que s'il est utile à la tâche.
 
+## Voix
+- Le catalogue des voix (homme, femme, classées par préférence, avec échantillons) est dans `voix/CATALOGUE.md` du dépôt
+  appmee. Quand Hari demande les voix : envoyer les échantillons demandés, sans rien rechercher.
+
 ## Fin de tâche
 - Mettre à jour le cockpit (étape faite, livrable ajouté).
 - Dire en une ou deux phrases ce qui a été fait et ce qui reste à valider.
