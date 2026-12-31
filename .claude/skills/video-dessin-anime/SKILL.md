@@ -92,7 +92,8 @@ devis et « go » pour les images manquantes → `python3 serie-2/episodes.py` (
   reformuler en phrase simple (sans question, liste ni pause dramatique), et ne refaire que celle-là.
 - **Une voix fixe par personnage, du bon sexe** (Hari, 31/12/2026) : voix d'homme pour un homme, de femme pour une femme,
   une voix différente par personne, la même d'un épisode à l'autre. Hommes : les voix de Reflex IA (Charon, Zubenelgenubi,
-  Sadachbia, Umbriel). `voix.py` affiche la hauteur en Hz et signale une voix du mauvais sexe (homme > 175, femme < 145).
+  Sadachbia, Umbriel). `voix.py` affiche la hauteur en Hz et signale une voix du mauvais sexe (homme > 175, femme < 145). Pour un même personnage,
+  comparer les hauteurs d'une réplique à l'autre (écart visé < 30 Hz) et reprendre la prise qui sort du lot.
 - Femmes : Léa Autonoe, Sofia Kore, Nadia Sulafat. Hommes : Marc Zubenelgenubi, Karim Charon, Thomas Sadachbia, Hugo Umbriel.
   Médecins Algieba et Gacrux. Autre voix : `voix.py casting <dossier> "<phrase>" Aoede,Autonoe,Leda`.
 - `tempo` 1.06 ; les pauses de plus de 0,4 s sont raccourcies (`pause_max`) ; une réplique qui traîne : `tempo` 1.12 à
