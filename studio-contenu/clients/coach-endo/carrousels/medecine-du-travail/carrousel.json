@@ -1,0 +1,165 @@
+{
+  "client": "coach-endo",
+  "template": "clair-droits",
+  "fruit": "vert",
+  "titre_interne": "La médecine du travail, mode d'emploi (pilier Droits, photos légendées)",
+  "legende": "Une salariée peut demander une visite avec la médecine du travail à tout moment. Ce qu'on peut y dire, ce qui reste confidentiel, comment préparer l'échange. Recevez le kit gratuit « Carrière en cycles » : [[lien à mettre en bio]]. Informations d'ordre général sur le droit français, ni avis médical, ni avis juridique. [[Contenu à faire relire par un juriste en droit du travail et un professionnel de santé.]] #médecinedutravail #endométriose #droitsdessalariés",
+  "slides": [
+    {
+      "layout": "clair-photo",
+      "pos": "bas",
+      "grand": true,
+      "eyebrow": "Vous avez cette possibilité",
+      "titre": "La médecine du travail, *mode d'emploi*",
+      "texte": "Quand la contacter, ce qui reste confidentiel, comment préparer la visite.",
+      "legende_photo": "Un coin calme pour préparer la visite.",
+      "image": {
+        "fichier": "mt-nook.jpg",
+        "pos": "50% 60%"
+      },
+      "manuscrit": "nothing"
+    },
+    {
+      "layout": "typo",
+      "fond": "encre",
+      "kicker": "Vous l'avez déjà entendu",
+      "titre": "« Encore un *rendez-vous* ? »",
+      "texte": "Demander une visite, c'est possible, à tout moment.",
+      "manuscrit": "nothing"
+    },
+    {
+      "layout": "clair-photo",
+      "pos": "haut",
+      "eyebrow": "Quand ?",
+      "titre": "Une visite *à tout moment*",
+      "texte": "Vous pouvez demander une visite avec la médecine du travail, sans attendre une convocation.",
+      "legende_photo": "Un rendez-vous se demande, il ne se subit pas.",
+      "image": {
+        "fichier": "mt-calendrier.jpg",
+        "pos": "50% 35%"
+      },
+      "manuscrit": "nothing"
+    },
+    {
+      "layout": "clair",
+      "eyebrow": "La visite",
+      "titre": "Un échange *sur votre poste*",
+      "texte": "[[À compléter : déroulé d'une visite, avec la source du service de santé au travail.]]",
+      "manuscrit": "nothing",
+      "blocs": [
+        {
+          "type": "schema",
+          "fichier": "mt-frise-visite.svg"
+        }
+      ]
+    },
+    {
+      "layout": "clair",
+      "eyebrow": "Confidentialité",
+      "titre": "Le secret *médical* s'applique",
+      "texte": "Vous n'êtes pas obligée de nommer votre maladie à votre employeur.",
+      "manuscrit": "nothing",
+      "blocs": [
+        {
+          "type": "schema",
+          "fichier": "mt-secret.svg"
+        }
+      ]
+    },
+    {
+      "layout": "clair",
+      "eyebrow": "Après la visite",
+      "titre": "Un avis *écrit*",
+      "texte": "[[À compléter : contenu de l'avis du médecin du travail.]]",
+      "blocs": [],
+      "arche": {
+        "fichier": "mt-avis.jpg",
+        "pos": "45% 50%"
+      },
+      "etroit": true,
+      "manuscrit": "nothing"
+    },
+    {
+      "layout": "clair-photo",
+      "eyebrow": "Préparer",
+      "titre": "Noter *avant d'y aller*",
+      "legende_photo": "Un carnet : vos horaires difficiles, ce qui vous aiderait.",
+      "texte": "Quelques lignes suffisent : les moments de la journée difficiles, ce qui vous aiderait au poste.",
+      "pos": "haut",
+      "image": {
+        "fichier": "mt-carnet.jpg",
+        "pos": "50% 50%"
+      },
+      "manuscrit": "nothing"
+    },
+    {
+      "layout": "clair",
+      "eyebrow": "Au bureau",
+      "titre": "Et ensuite, *côté entreprise*",
+      "texte": "Un aménagement de poste peut être demandé, selon votre situation : horaires, pauses, télétravail.",
+      "legende_photo": "Le couloir qui mène au bureau : on peut en parler sans nommer la maladie.",
+      "manuscrit": "nothing",
+      "arche": {
+        "fichier": "mt-couloir.jpg",
+        "pos": "50% 50%"
+      },
+      "etroit": true
+    },
+    {
+      "layout": "clair",
+      "eyebrow": "À garder sous la main",
+      "titre": "Trois *repères*",
+      "blocs": [
+        {
+          "type": "liste",
+          "mode": "coche",
+          "items": [
+            {
+              "t": "Une visite se demande",
+              "d": "À tout moment."
+            },
+            {
+              "t": "Le secret médical s'applique",
+              "d": "Pas besoin de nommer la maladie."
+            },
+            {
+              "t": "Un aménagement se discute",
+              "d": "Selon votre situation."
+            }
+          ]
+        }
+      ],
+      "manuscrit": "nothing",
+      "texte": "Enregistrez ce carrousel : vous le relirez avant votre visite."
+    },
+    {
+      "layout": "clair-photo",
+      "pos": "centre",
+      "eyebrow": "Et maintenant ?",
+      "titre": "Un kit pour *avancer à votre rythme*",
+      "legende_photo": "Un coin calme pour préparer la suite.",
+      "image": {
+        "fichier": "m-carnet-stylo.jpg",
+        "pos": "50% 50%"
+      },
+      "blocs": [
+        {
+          "type": "bouton",
+          "texte": "Recevoir mon kit gratuit"
+        },
+        {
+          "type": "garanties",
+          "items": [
+            "Gratuit",
+            "Sans carte bancaire",
+            "Confidentiel",
+            "Désinscription en 1 clic"
+          ]
+        }
+      ],
+      "mention": "Les informations de ce contenu sont d'ordre général. Elles ne constituent ni un avis médical, ni un avis juridique.",
+      "texte": "Le kit gratuit « Carrière en cycles » vous aide à repérer vos cycles d'énergie. [[Lien à mettre en bio.]]",
+      "manuscrit": "nothing"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "statut": "photos d'illustration libres de droits, ne représentent pas la coach, à remplacer par ses photos",
+  "photos": {
+    "dt-reunion.jpg": {
+      "auteur": "NEW DATA SERVICES",
+      "id": "nZ50HrjAFNc",
+      "url": "https://unsplash.com/photos/nZ50HrjAFNc"
+    },
+    "dt-porte-fermee.jpg": {
+      "auteur": "Jakub Żerdzicki",
+      "id": "sv4t9zo-W3k",
+      "url": "https://unsplash.com/photos/sv4t9zo-W3k"
+    },
+    "dt-porte-entrouverte.jpg": {
+      "auteur": "Lan Gao",
+      "id": "KBuWjEVavM8",
+      "url": "https://unsplash.com/photos/KBuWjEVavM8"
+    },
+    "dt-porte-ouverte.jpg": {
+      "auteur": "Connie de Vries",
+      "id": "piU592i7ocY",
+      "url": "https://unsplash.com/photos/piU592i7ocY"
+    },
+    "dt-carnet.jpg": {
+      "auteur": "Kelly Sikkema",
+      "id": "9OGNpJPVMZ8",
+      "url": "https://unsplash.com/photos/9OGNpJPVMZ8"
+    },
+    "dt-bureau-maison.jpg": {
+      "auteur": "Greg Rosenke",
+      "id": "iZ4QZFbQ2S8",
+      "url": "https://unsplash.com/photos/iZ4QZFbQ2S8"
+    },
+    "dt-cafe-ordi.jpg": {
+      "auteur": "ian dooley",
+      "id": "DJ7bWa-Gwks",
+      "url": "https://unsplash.com/photos/DJ7bWa-Gwks"
+    },
+    "dt-tasse-matin.jpg": {
+      "auteur": "Luke Oslizlo",
+      "id": "eCo4KaFd_jQ",
+      "url": "https://unsplash.com/photos/eCo4KaFd_jQ"
+    },
+    "dt-enveloppe.jpg": {
+      "auteur": "Brando Makes Branding",
+      "id": "xRuyevrHBf0",
+      "url": "https://unsplash.com/photos/xRuyevrHBf0"
+    }
+  },
+  "note": "dt-porte-entrouverte.jpg éclaircie (gamma) pour la lisibilité"
+}

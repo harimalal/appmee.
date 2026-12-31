@@ -47,6 +47,10 @@ Puis il attend un seul « go » ou des corrections. Une tâche petite et révers
 - Résumer au lieu de recopier ; ne pas relire un fichier déjà lu dans la conversation.
 - Un skill ne se charge que s'il est utile à la tâche.
 
+## Voix
+- Le catalogue des voix (homme, femme, classées par préférence, avec échantillons) est dans `voix/CATALOGUE.md` du dépôt
+  appmee. Quand Hari demande les voix : envoyer les échantillons demandés, sans rien rechercher.
+
 ## Fiche de reprise (livrables longs)
 - Tout livrable long (vidéos, site, kit de contenus, dossier, app) a une fiche `reprise/<slug>.md` dans le dépôt du projet : décisions validées, paramètres techniques, avancement, prochaines étapes, skills nécessaires. Skill : `reprise-livrable`.
 - La tenir à jour à chaque validation de Hari et en fin de session, puis commit et push de la branche (pas de PR sans demande).

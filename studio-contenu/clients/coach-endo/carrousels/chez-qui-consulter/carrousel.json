@@ -1,0 +1,178 @@
+{
+  "client": "coach-endo",
+  "template": "clair-signes",
+  "fruit": "vert",
+  "titre_interne": "Chez qui consulter ? Médecin traitant, gynécologue, centres spécialisés",
+  "legende": "Médecin traitant, gynécologue, centres spécialisés : quelques repères pour savoir vers qui se tourner, préparer ses questions, venir accompagnée et garder une trace. Recevez le kit gratuit « Carrière en cycles » : [[lien à mettre en bio]]. Informations d'ordre général, ni avis médical, ni avis juridique. [[Contenu à faire relire par un professionnel de santé ; liste des centres et filières à compléter.]] #endométriose #santé #consultation",
+  "slides": [
+    {
+      "layout": "clair-photo",
+      "pos": "bas",
+      "grand": true,
+      "eyebrow": "Vous ne savez pas par où commencer ?",
+      "titre": "Chez qui *consulter* ?",
+      "texte": "Quelques repères sur les professionnels et les lieux que l'on peut rencontrer.",
+      "legende_photo": "Un chemin, un pas après l'autre.",
+      "image": {
+        "fichier": "cq-chemin.jpg",
+        "pos": "50% 55%"
+      },
+      "manuscrit": "nothing"
+    },
+    {
+      "layout": "typo",
+      "fond": "encre",
+      "kicker": "Vous l'avez déjà entendu",
+      "titre": "« Ça va *passer* »",
+      "texte": "Une douleur qui revient mérite pourtant d'être écoutée.",
+      "manuscrit": "nothing"
+    },
+    {
+      "layout": "clair",
+      "eyebrow": "Le premier pas",
+      "titre": "Le médecin *traitant*",
+      "texte": "Souvent le premier rendez-vous : il écoute, examine, et peut vous orienter.",
+      "source": "[[À sourcer : Assurance maladie.]]",
+      "legende_photo": "Il écoute, examine et peut orienter.",
+      "bande": {
+        "fichier": "mi-stetho.jpg",
+        "pos": "50% 60%",
+        "hauteur": 500,
+        "cote": "bas"
+      },
+      "manuscrit": "nothing"
+    },
+    {
+      "layout": "clair",
+      "eyebrow": "Un avis spécialisé",
+      "titre": "La *gynécologue*",
+      "texte": "Elle examine et suit les douleurs pelviennes. [[À valider.]]",
+      "arche": {
+        "fichier": "cq-porte-cabinet.jpg",
+        "pos": "50% 50%"
+      },
+      "etroit": true,
+      "manuscrit": "nothing"
+    },
+    {
+      "layout": "clair",
+      "eyebrow": "Selon les régions",
+      "titre": "Les centres *spécialisés*",
+      "texte": "Certains établissements proposent un parcours dédié. [[Liste des centres à compléter.]]",
+      "blocs": [
+        {
+          "type": "schema",
+          "fichier": "cq-carte.svg",
+          "largeur": 86
+        }
+      ],
+      "manuscrit": "nothing"
+    },
+    {
+      "layout": "clair",
+      "eyebrow": "Avant d'y aller",
+      "titre": "Préparez *vos questions*",
+      "texte": "Écrivez-les à l'avance : on les oublie vite en rendez-vous.",
+      "blocs": [
+        {
+          "type": "liste",
+          "mode": "coche",
+          "items": [
+            {
+              "t": "Quels examens sont utiles ?"
+            },
+            {
+              "t": "Que dois-je surveiller ?"
+            },
+            {
+              "t": "Quand reprendre rendez-vous ?"
+            }
+          ]
+        }
+      ],
+      "manuscrit": "nothing"
+    },
+    {
+      "layout": "clair-photo",
+      "pos": "centre",
+      "eyebrow": "Le jour J",
+      "titre": "Venez *accompagnée*",
+      "texte": "Une amie, un proche : une personne de confiance peut venir et prendre des notes.",
+      "legende_photo": "À deux, le chemin vers le rendez-vous est plus léger.",
+      "image": {
+        "fichier": "cq-amies.jpg",
+        "pos": "50% 60%"
+      },
+      "manuscrit": "nothing"
+    },
+    {
+      "layout": "clair",
+      "eyebrow": "Après le rendez-vous",
+      "titre": "Gardez *une trace*",
+      "texte": "Comptes rendus, ordonnances, examens : un dossier à vous, qui vous suit chez chaque professionnel.",
+      "blocs": [
+        {
+          "type": "schema",
+          "fichier": "cq-classeur.svg",
+          "largeur": 100
+        }
+      ],
+      "manuscrit": "nothing"
+    },
+    {
+      "layout": "clair",
+      "eyebrow": "À garder sous la main",
+      "titre": "Avant de *consulter*",
+      "texte": "Enregistrez ce carrousel.",
+      "blocs": [
+        {
+          "type": "liste",
+          "mode": "coche",
+          "items": [
+            {
+              "t": "Mes questions écrites",
+              "d": "Faciles à oublier."
+            },
+            {
+              "t": "Un proche à mes côtés",
+              "d": "Il prend des notes."
+            },
+            {
+              "t": "Mon dossier à jour",
+              "d": "Examens, ordonnances."
+            }
+          ]
+        }
+      ],
+      "manuscrit": "nothing"
+    },
+    {
+      "layout": "clair-photo",
+      "pos": "bas",
+      "eyebrow": "Et maintenant ?",
+      "titre": "Un kit pour *avancer à votre rythme*",
+      "texte": "Le kit gratuit « Carrière en cycles » vous aide à repérer vos cycles d'énergie. [[Lien à mettre en bio.]]",
+      "blocs": [
+        {
+          "type": "bouton",
+          "texte": "Recevoir mon kit gratuit"
+        },
+        {
+          "type": "garanties",
+          "items": [
+            "Gratuit",
+            "Sans carte bancaire",
+            "Confidentiel",
+            "Désinscription en 1 clic"
+          ]
+        }
+      ],
+      "mention": "Informations générales, elles ne remplacent pas un avis médical ou juridique.",
+      "image": {
+        "fichier": "journal-bougie.jpg",
+        "pos": "50% 50%"
+      },
+      "manuscrit": "nothing"
+    }
+  ]
+}

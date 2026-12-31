@@ -1,0 +1,185 @@
+{
+  "client": "coach-endo",
+  "template": "clair-vecu",
+  "fruit": "vert",
+  "titre_interne": "Dire ou ne pas dire à son manager (pilote v2)",
+  "legende": "Dire ou ne pas dire sa maladie à son manager ? Vous choisissez ce que vous partagez : secret médical, trois façons de faire, aménagements possibles, médecine du travail. Recevez le kit gratuit « Carrière en cycles » : [[lien à mettre en bio]]. Informations d'ordre général, ni avis médical, ni avis juridique. [[Contenu à faire valider par un juriste en droit du travail.]] #endométriose #travail #maladieinvisible",
+  "slides": [
+    {
+      "layout": "clair-photo",
+      "pos": "bas",
+      "eyebrow": "Personne ne vous le dit",
+      "titre": "Dire ou *ne pas dire* à son manager ?",
+      "texte": "Vous choisissez ce que vous partagez. Voici de quoi décider sereinement.",
+      "legende_photo": "Un moment pour réfléchir à ce que vous voulez partager.",
+      "image": {
+        "fichier": "dt-fenetre-the.jpg",
+        "pos": "50% 40%"
+      },
+      "grand": true,
+      "manuscrit": "nothing"
+    },
+    {
+      "layout": "typo",
+      "fond": "encre",
+      "kicker": "Vous l'avez déjà entendu",
+      "titre": "« Tu *exagères* un peu, non ? »",
+      "texte": "Ces phrases pèsent. Vous n'avez pas à tout justifier.",
+      "manuscrit": "nothing"
+    },
+    {
+      "layout": "clair",
+      "eyebrow": "Votre droit",
+      "titre": "Pas obligée de *nommer la maladie*",
+      "texte": "Vous n'êtes pas obligée de dire le nom de votre maladie : le secret médical s'applique.",
+      "blocs": [
+        {
+          "type": "carte",
+          "texte": "Le secret médical s'applique."
+        },
+        {
+          "type": "carte",
+          "fond": "band",
+          "texte": "Vous choisissez ce que vous partagez."
+        }
+      ],
+      "manuscrit": "nothing"
+    },
+    {
+      "layout": "clair",
+      "eyebrow": "Trois façons de faire",
+      "titre": "Un choix *qui vous appartient*",
+      "texte": "Aucune n'est meilleure : cela dépend de votre situation et de votre confiance.",
+      "blocs": [
+        {
+          "type": "schema",
+          "fichier": "dt-arbre.svg",
+          "largeur": 100
+        }
+      ],
+      "manuscrit": "nothing"
+    },
+    {
+      "layout": "clair",
+      "eyebrow": "Se préparer",
+      "titre": "Savoir *quoi dire*",
+      "texte": "Notez en trois lignes ce dont vous avez besoin, sans détail médical. Une demande claire se discute plus facilement.",
+      "manuscrit": "nothing",
+      "blocs": [
+        {
+          "type": "schema",
+          "fichier": "dt-carnet.svg",
+          "largeur": 72
+        }
+      ]
+    },
+    {
+      "layout": "clair",
+      "eyebrow": "Ce que vous pouvez demander",
+      "titre": "Des ajustements *concrets*",
+      "blocs": [
+        {
+          "type": "liste",
+          "mode": "num",
+          "items": [
+            {
+              "t": "Les horaires",
+              "d": "Des horaires adaptés selon la situation."
+            },
+            {
+              "t": "Les pauses",
+              "d": "Des pauses plus fréquentes."
+            },
+            {
+              "t": "Le télétravail",
+              "d": "Quelques jours à distance."
+            }
+          ]
+        }
+      ],
+      "manuscrit": "nothing"
+    },
+    {
+      "layout": "clair",
+      "eyebrow": "Un autre interlocuteur",
+      "titre": "La médecine *du travail*",
+      "blocs": [
+        {
+          "type": "carte",
+          "texte": "Vous pouvez demander une visite avec la médecine du travail à tout moment."
+        },
+        {
+          "type": "carte",
+          "fond": "band",
+          "texte": "Le secret médical s'applique aussi à cet échange."
+        }
+      ],
+      "manuscrit": "nothing"
+    },
+    {
+      "layout": "clair-photo",
+      "pos": "haut",
+      "eyebrow": "Le bon moment",
+      "titre": "Choisir *son moment*",
+      "texte": "Demandez un rendez-vous dédié plutôt qu'un échange rapide dans un couloir : la conversation sera plus sereine.",
+      "legende_photo": "Un créneau calme pour en parler.",
+      "image": {
+        "fichier": "dt-ordi-store.jpg",
+        "pos": "50% 40%"
+      },
+      "manuscrit": "nothing"
+    },
+    {
+      "layout": "clair",
+      "eyebrow": "À garder sous la main",
+      "titre": "Avant le *rendez-vous*",
+      "texte": "Enregistrez ce carrousel : vous le relirez juste avant d'en parler.",
+      "blocs": [
+        {
+          "type": "liste",
+          "mode": "coche",
+          "items": [
+            {
+              "t": "Ce que je veux partager"
+            },
+            {
+              "t": "Ce dont j'ai besoin"
+            },
+            {
+              "t": "Le bon moment"
+            }
+          ]
+        }
+      ],
+      "manuscrit": "nothing"
+    },
+    {
+      "layout": "clair-photo",
+      "pos": "haut",
+      "eyebrow": "Et maintenant ?",
+      "titre": "Un kit pour *en parler sereinement*",
+      "texte": "Le kit gratuit « Carrière en cycles » contient des trames de messages. [[Lien à mettre en bio.]]",
+      "image": {
+        "fichier": "dt-tasse-matin.jpg",
+        "pos": "50% 45%"
+      },
+      "blocs": [
+        {
+          "type": "bouton",
+          "texte": "Recevoir mon kit gratuit"
+        },
+        {
+          "type": "garanties",
+          "items": [
+            "Gratuit",
+            "Sans carte bancaire",
+            "Confidentiel",
+            "Désinscription en 1 clic"
+          ]
+        }
+      ],
+      "mention": "Informations générales : elles ne remplacent pas un avis médical ou juridique.",
+      "manuscrit": "nothing"
+    }
+  ]
+}

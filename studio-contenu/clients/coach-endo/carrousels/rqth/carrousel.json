@@ -1,0 +1,185 @@
+{
+  "client": "coach-endo",
+  "template": "clair-droits",
+  "fruit": "vert",
+  "titre_interne": "RQTH : ce qu'il faut savoir (photos légendées)",
+  "legende": "La RQTH, c'est quoi, où la demander, et qui décide de la communiquer ? Des repères généraux sur la reconnaissance de la qualité de travailleur handicapé : la demande se fait auprès de la MDPH, qui examine chaque dossier ; elle n'est jamais automatique, et vous choisissez de la communiquer ou non à votre employeur. Recevez le kit gratuit « Carrière en cycles » : [[lien à mettre en bio]]. Informations d'ordre général, ni avis médical, ni avis juridique. [[Règles à faire valider par un juriste en droit du travail.]] #RQTH #endométriose #droits #travail",
+  "slides": [
+    {
+      "layout": "clair-photo",
+      "grand": true,
+      "pos": "bas",
+      "eyebrow": "Une démarche qu'on remet à plus tard",
+      "titre": "RQTH : *ce qu'il faut savoir*",
+      "texte": "Une démarche administrative, souvent mal connue. Quelques repères généraux.",
+      "legende_photo": "Prendre le temps de comprendre avant de décider.",
+      "image": {
+        "fichier": "rq-fenetre.jpg",
+        "pos": "50% 40%"
+      },
+      "manuscrit": "nothing"
+    },
+    {
+      "layout": "typo",
+      "fond": "encre",
+      "kicker": "Vous l'avez déjà entendu",
+      "titre": "« Tu n'as pas *l'air* malade. »",
+      "texte": "Une démarche administrative ne dit rien de votre valeur.",
+      "manuscrit": "nothing"
+    },
+    {
+      "layout": "clair",
+      "eyebrow": "Les mots",
+      "titre": "Un sigle, *une reconnaissance*",
+      "blocs": [
+        {
+          "type": "carte",
+          "fond": "band",
+          "texte": "RQTH : reconnaissance de la qualité de travailleur handicapé. Une décision administrative, qui ne dit rien de votre valeur ni de vos compétences."
+        }
+      ],
+      "source": "[[À sourcer : service-public.fr.]]",
+      "manuscrit": "nothing"
+    },
+    {
+      "layout": "clair",
+      "eyebrow": "Où la demander ?",
+      "titre": "Auprès de *la MDPH*",
+      "bande": {
+        "fichier": "rq-accueil.jpg",
+        "pos": "50% 50%",
+        "hauteur": 520,
+        "cote": "haut"
+      },
+      "texte": "La maison départementale des personnes handicapées reçoit la demande et l'examine.",
+      "source": "[[À sourcer : service-public.fr.]]",
+      "manuscrit": "nothing"
+    },
+    {
+      "layout": "clair",
+      "eyebrow": "Pas automatique",
+      "titre": "Un dossier *examiné*",
+      "texte": "La MDPH étudie chaque dossier. La RQTH n'est jamais automatique : tout dépend de chaque situation.",
+      "manuscrit": "nothing",
+      "blocs": [
+        {
+          "type": "schema",
+          "fichier": "rq-ruban-dossier.svg"
+        }
+      ]
+    },
+    {
+      "layout": "clair",
+      "eyebrow": "Le dossier",
+      "titre": "Des pièces *à réunir*",
+      "blocs": [
+        {
+          "type": "photos",
+          "hauteur": 330,
+          "items": [
+            {
+              "fichier": "rq-dossiers.jpg",
+              "pos": "50% 50%",
+              "legende": "Dossier"
+            },
+            {
+              "fichier": "rq-enveloppe.jpg",
+              "pos": "50% 50%",
+              "legende": "Envoi"
+            },
+            {
+              "fichier": "rq-notes.jpg",
+              "pos": "50% 40%",
+              "legende": "Notes"
+            }
+          ]
+        }
+      ],
+      "texte": "Formulaire, certificat médical, justificatifs : [[à compléter : liste officielle des pièces]].",
+      "source": "[[À sourcer : MDPH.]]",
+      "manuscrit": "nothing"
+    },
+    {
+      "layout": "clair",
+      "eyebrow": "Votre choix",
+      "titre": "Vous *décidez* de la communiquer",
+      "texte": "La RQTH vous appartient : vous choisissez de la communiquer, ou non, à votre employeur.",
+      "manuscrit": "nothing",
+      "blocs": [
+        {
+          "type": "schema",
+          "fichier": "rq-choix-bifurcation.svg"
+        }
+      ]
+    },
+    {
+      "layout": "clair",
+      "eyebrow": "Du temps",
+      "titre": "Prévoir *un délai*",
+      "texte": "L'étude d'un dossier prend du temps. [[À compléter : délai moyen, à sourcer.]]",
+      "source": "[[À sourcer.]]",
+      "manuscrit": "nothing",
+      "arche": {
+        "fichier": "rq-calendrier.jpg",
+        "pos": "50% 45%"
+      },
+      "etroit": true
+    },
+    {
+      "layout": "clair",
+      "eyebrow": "À garder sous la main",
+      "titre": "Trois *réflexes*",
+      "blocs": [
+        {
+          "type": "liste",
+          "mode": "coche",
+          "items": [
+            {
+              "t": "Se renseigner",
+              "d": "MDPH, médecine du travail."
+            },
+            {
+              "t": "Faire relire son dossier",
+              "d": "Médecin, association de patientes."
+            },
+            {
+              "t": "Rester libre de décider",
+              "d": "Communiquer ou non : à votre rythme."
+            }
+          ]
+        }
+      ],
+      "source": "[[À faire valider par un juriste en droit du travail.]]",
+      "manuscrit": "nothing"
+    },
+    {
+      "layout": "clair-photo",
+      "pos": "bas",
+      "eyebrow": "Et maintenant ?",
+      "titre": "Un kit pour *avancer sereinement*",
+      "texte": "Le kit gratuit « Carrière en cycles » vous aide à repérer vos cycles d'énergie. [[Lien à mettre en bio.]]",
+      "legende_photo": "Noter, prévoir, avancer pas à pas.",
+      "image": {
+        "fichier": "rq-carnet-bleu.jpg",
+        "pos": "50% 50%"
+      },
+      "blocs": [
+        {
+          "type": "bouton",
+          "texte": "Recevoir mon kit gratuit"
+        },
+        {
+          "type": "garanties",
+          "items": [
+            "Gratuit",
+            "Sans carte bancaire",
+            "Confidentiel",
+            "Désinscription en 1 clic"
+          ]
+        }
+      ],
+      "mention": "Informations d'ordre général : elles ne remplacent pas un avis médical ou juridique.",
+      "manuscrit": "nothing"
+    }
+  ]
+}

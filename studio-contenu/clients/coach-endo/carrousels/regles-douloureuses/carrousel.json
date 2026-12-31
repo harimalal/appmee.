@@ -1,0 +1,184 @@
+{
+  "client": "coach-endo",
+  "template": "clair-signes",
+  "fruit": "vert",
+  "marque": "double",
+  "titre_interne": "Signes : règles douloureuses, normal ou pas ? (photos légendées)",
+  "legende": "Règles douloureuses : normal ou pas ? Quelques repères pour savoir quand en parler à un professionnel de santé. Aucun signe ne suffit à poser un diagnostic. Recevez le kit gratuit « Carrière en cycles » : [[lien à mettre en bio]]. Informations d'ordre général, ni avis médical, ni avis juridique. [[Contenu à faire relire par un professionnel de santé.]] #endométriose #règlesdouloureuses #santé",
+  "slides": [
+    {
+      "eyebrow": "Vous vous posez la question ?",
+      "titre": "Règles douloureuses : *normal ou pas ?*",
+      "texte": "Quelques repères pour ne pas rester seule avec la question.",
+      "legende_photo": "Une lumière de matin, et la question qui revient.",
+      "layout": "clair-photo",
+      "image": {
+        "fichier": "rd-mur-lumiere.jpg",
+        "pos": "50% 50%"
+      },
+      "grand": true,
+      "pos": "bas",
+      "manuscrit": "nothing"
+    },
+    {
+      "layout": "typo",
+      "fond": "encre",
+      "kicker": "Vous l'avez déjà entendu",
+      "titre": "« C'est *normal*, ça passe »",
+      "texte": "Une douleur qui revient mérite pourtant d'être écoutée.",
+      "manuscrit": "nothing"
+    },
+    {
+      "eyebrow": "Un premier repère",
+      "titre": "Quand on ne *peut plus se lever*",
+      "texte": "Des règles très douloureuses peuvent bloquer le quotidien : le lit, le travail, les sorties.",
+      "legende_photo": "Un matin où se lever est trop difficile.",
+      "layout": "clair-photo",
+      "image": {
+        "fichier": "rd-lit-clair.jpg",
+        "pos": "50% 50%"
+      },
+      "pos": "haut",
+      "manuscrit": "nothing"
+    },
+    {
+      "eyebrow": "Un deuxième repère",
+      "titre": "Des journées *qui sautent*",
+      "texte": "Absences, retards, projets annulés : quand la douleur désorganise le mois, c'est un signal à noter.",
+      "layout": "clair",
+      "legende_pos": "haut",
+      "blocs": [
+        {
+          "type": "schema",
+          "fichier": "rd-mois-semaines.svg",
+          "largeur": 100
+        }
+      ],
+      "manuscrit": "nothing"
+    },
+    {
+      "titre": "Des signes *qui reviennent*",
+      "blocs": [
+        {
+          "type": "liste",
+          "mode": "coche",
+          "items": [
+            {
+              "t": "Douleurs pendant les rapports"
+            },
+            {
+              "t": "Douleurs pelviennes hors des règles"
+            },
+            {
+              "t": "Troubles digestifs ou urinaires cycliques"
+            },
+            {
+              "t": "Fatigue persistante"
+            }
+          ]
+        }
+      ],
+      "source": "Signes fréquents, non exhaustifs. [[À faire relire par un professionnel de santé.]]",
+      "layout": "clair",
+      "manuscrit": "nothing"
+    },
+    {
+      "layout": "clair",
+      "eyebrow": "La fatigue",
+      "titre": "Une fatigue *qui s'installe*",
+      "blocs": [
+        {
+          "type": "carte",
+          "texte": "Nuits courtes, énergie en baisse."
+        },
+        {
+          "type": "carte",
+          "fond": "band",
+          "texte": "Le corps parle aussi par l'épuisement."
+        }
+      ],
+      "manuscrit": "nothing"
+    },
+    {
+      "eyebrow": "Se préparer",
+      "titre": "Noter *les dates*",
+      "texte": "Dates, intensité, effet sur votre travail : ces repères aident à décrire ce que vous vivez.",
+      "layout": "clair",
+      "legende_pos": "haut",
+      "blocs": [
+        {
+          "type": "schema",
+          "fichier": "rd-carnet.svg",
+          "largeur": 100
+        }
+      ],
+      "manuscrit": "nothing"
+    },
+    {
+      "eyebrow": "Consulter",
+      "titre": "Un seul signe *ne suffit pas*",
+      "texte": "Aucun signe ne permet de poser un diagnostic. Seul un professionnel de santé le peut : consultez-en un.",
+      "legende_photo": "Écrire ce qu'on ressent, pour mieux l'expliquer.",
+      "layout": "clair",
+      "bande": {
+        "fichier": "rd-stylo.jpg",
+        "pos": "50% 50%",
+        "hauteur": 520,
+        "cote": "haut"
+      },
+      "manuscrit": "nothing"
+    },
+    {
+      "layout": "clair",
+      "eyebrow": "À garder sous la main",
+      "titre": "Les trois *repères*",
+      "texte": "Enregistrez ce carrousel : vous le relirez avant d'en parler.",
+      "blocs": [
+        {
+          "type": "liste",
+          "mode": "coche",
+          "items": [
+            {
+              "t": "Un signe qui revient"
+            },
+            {
+              "t": "Des journées qui sautent"
+            },
+            {
+              "t": "Des dates notées"
+            }
+          ]
+        }
+      ],
+      "manuscrit": "nothing"
+    },
+    {
+      "eyebrow": "Et maintenant ?",
+      "titre": "Un kit pour *repérer vos cycles*",
+      "texte": "Le kit gratuit « Carrière en cycles » vous aide à repérer vos cycles d'énergie. [[Lien à mettre en bio.]]",
+      "blocs": [
+        {
+          "type": "bouton",
+          "texte": "Recevoir mon kit gratuit"
+        },
+        {
+          "type": "garanties",
+          "items": [
+            "Gratuit",
+            "Sans carte bancaire",
+            "Confidentiel",
+            "Désinscription en 1 clic"
+          ]
+        }
+      ],
+      "mention": "Informations générales : elles ne remplacent pas un avis médical ou juridique.",
+      "layout": "clair-photo",
+      "image": {
+        "fichier": "rd-fenetre.jpg",
+        "pos": "50% 50%"
+      },
+      "pos": "bas",
+      "manuscrit": "nothing"
+    }
+  ]
+}

@@ -1,0 +1,793 @@
+{
+ "titre": "Quand on ne vous croit pas",
+ "couleurs": {
+  "fonce": [
+   30,
+   40,
+   58
+  ],
+  "accent": [
+   222,
+   206,
+   192
+  ],
+  "clair": [
+   246,
+   243,
+   238
+  ]
+ },
+ "images": "..",
+ "pull": [
+  112,
+  84,
+  70
+ ],
+ "trait": 2.5,
+ "accroche": "3e médecin.|On va me croire ?",
+ "modele_voix": "gemini-3.1-flash-tts-preview",
+ "tempo": 1.06,
+ "prises": 11,
+ "avis": 3,
+ "sobre": true,
+ "personnages": {
+  "lea": {
+   "nom": "Léa",
+   "voix": "Autonoe",
+   "jeu": "Jeune femme française qui raconte sa journée à une personne proche. Voix claire, bien timbrée, naturelle et sincère, intonations vivantes, émotion juste et retenue, jamais théâtrale, jamais surjouée. Débit naturel et allant. Pas de soupir, pas de souffle audible, pas de chuchotement. N'ajoute aucun mot, ni cri, ni rire"
+  },
+  "karim": {
+   "nom": "Karim",
+   "voix": "Charon",
+   "jeu": "Collègue français, un peu taquin, naturel, débit vif, sans surjouer, sans souffle audible"
+  },
+  "docteur1": {
+   "nom": "Médecin",
+   "voix": "Algieba",
+   "jeu": "Médecin français d'une soixantaine d'années, voix posée et naturelle, débit normal, sans surjouer, sans souffle audible"
+  },
+  "docteur2": {
+   "nom": "Médecin",
+   "voix": "Gacrux",
+   "jeu": "Médecin française d'une quarantaine d'années, voix posée, chaleureuse et naturelle, débit normal, sans surjouer, sans souffle audible"
+  }
+ },
+ "carte_fin": {
+  "image": "serie-2/images/plans/kit",
+  "lignes": [
+   "Endométriose",
+   "Kit complet en bio"
+  ],
+  "sous": "Pour mieux gérer au quotidien",
+  "bouton": "Lien en bio"
+ },
+ "plans": [
+  {
+   "img": "serie-2/images/plans/lea-attente",
+   "repliques": {
+    "qui": "lea",
+    "jeu": "anxieuse, directe",
+    "st": [
+     "Troisième médecin.",
+     "Est-ce qu'on va me croire, cette fois ?"
+    ],
+    "pensee": true
+   },
+   "cam": [
+    [
+     1.0,
+     384,
+     688
+    ],
+    [
+     1.1875,
+     392,
+     615
+    ]
+   ],
+   "lead": 0.1,
+   "yeux": [
+    [
+     322,
+     552,
+     11,
+     18
+    ],
+    [
+     462,
+     552,
+     12,
+     17
+    ]
+   ],
+   "sourcils": [
+    [
+     312,
+     506
+    ],
+    [
+     469,
+     506
+    ]
+   ],
+   "queue": 0.3,
+   "musique": "douleur",
+   "amb": "calme",
+   "humeur": {
+    "vig": 0.2
+   }
+  },
+  {
+   "img": "serie-2/images/plans/docteur-doute",
+   "repliques": {
+    "qui": "docteur1",
+    "jeu": "poli, un peu pressé",
+    "st": [
+     "Vos examens sont normaux.",
+     "C'est peut-être le stress."
+    ]
+   },
+   "cam": [
+    [
+     1.08,
+     384,
+     660
+    ],
+    [
+     1.18,
+     386,
+     654
+    ]
+   ],
+   "bouche": {
+    "c": [
+     392,
+     732
+    ],
+    "er": [
+     66,
+     34
+    ],
+    "a": -1,
+    "type": "ouverte",
+    "marge": 21
+   },
+   "yeux": [
+    [
+     302,
+     580,
+     14,
+     21
+    ],
+    [
+     470,
+     578,
+     14,
+     22
+    ]
+   ],
+   "sourcils": [
+    [
+     286,
+     519
+    ],
+    [
+     479,
+     495
+    ]
+   ],
+   "queue": 0.22,
+   "tag": "voit",
+   "musique": "tension",
+   "amb": "calme",
+   "humeur": {
+    "vig": 0.06
+   }
+  },
+  {
+   "img": "serie-2/images/plans/lea-pensive",
+   "repliques": {
+    "qui": "lea",
+    "jeu": "d'un ton neutre et calme, comme un simple constat dit à une amie",
+    "st": [
+     "Tout est normal ?",
+     "Pourtant, chaque mois, je suis pliée en deux."
+    ],
+    "pensee": true
+   },
+   "cam": [
+    [
+     1.0,
+     384,
+     688
+    ],
+    [
+     1.18,
+     378,
+     753
+    ]
+   ],
+   "yeux": [
+    [
+     274,
+     660,
+     26,
+     28
+    ],
+    [
+     483,
+     659,
+     27,
+     29
+    ]
+   ],
+   "sourcils": [
+    [
+     271,
+     596
+    ],
+    [
+     489,
+     595
+    ]
+   ],
+   "clin": false,
+   "queue": 0.3,
+   "tag": "vis",
+   "musique": "douleur",
+   "amb": "bureau_sourd",
+   "humeur": {
+    "vig": 0.22
+   }
+  },
+  {
+   "img": "serie-2/images/plans/karim-parle",
+   "repliques": {
+    "qui": "karim",
+    "jeu": "léger, sans méchanceté",
+    "st": [
+     "En tout cas,",
+     "ça ne se voit pas !"
+    ]
+   },
+   "cam": [
+    [
+     1.08,
+     384,
+     660
+    ],
+    [
+     1.18,
+     395,
+     641
+    ]
+   ],
+   "bouche": {
+    "c": [
+     398,
+     690
+    ],
+    "er": [
+     63,
+     27
+    ],
+    "a": 0,
+    "type": "ouverte",
+    "marge": 13,
+    "peau": [
+     251,
+     230,
+     214
+    ],
+    "forme": 6
+   },
+   "yeux": [
+    [
+     308,
+     564,
+     16,
+     25
+    ],
+    [
+     482,
+     563,
+     16,
+     25
+    ]
+   ],
+   "sourcils": [
+    [
+     296,
+     499
+    ],
+    [
+     489,
+     497
+    ]
+   ],
+   "queue": 0.22,
+   "tag": "voit",
+   "musique": "tension",
+   "amb": "bureau",
+   "humeur": {
+    "vig": 0.06
+   }
+  },
+  {
+   "img": "serie-2/images/plans/lea-facade",
+   "repliques": {
+    "qui": "lea",
+    "jeu": "polie, elle encaisse",
+    "st": [
+     "Oui…",
+     "je le cache bien."
+    ]
+   },
+   "cam": [
+    [
+     1.0,
+     384,
+     688
+    ],
+    [
+     1.18,
+     395,
+     690
+    ]
+   ],
+   "bouche": {
+    "c": [
+     396,
+     724
+    ],
+    "er": [
+     53,
+     31
+    ],
+    "a": -1,
+    "type": "ouverte",
+    "marge": 21
+   },
+   "yeux": [
+    [
+     314,
+     618,
+     14,
+     21
+    ],
+    [
+     477,
+     616,
+     14,
+     21
+    ]
+   ],
+   "sourcils": [
+    [
+     303,
+     564
+    ],
+    [
+     487,
+     562
+    ]
+   ],
+   "queue": 0.22,
+   "tag": "voit",
+   "musique": "tension",
+   "amb": "bureau",
+   "humeur": {
+    "vig": 0.06
+   }
+  },
+  {
+   "img": "serie-2/images/plans/lea-attente",
+   "repliques": {
+    "qui": "lea",
+    "jeu": "fragile, sincère",
+    "st": [
+     "À force,",
+     "j'ai fini par douter de moi."
+    ],
+    "pensee": true
+   },
+   "cam": [
+    [
+     1.4000000000000001,
+     392,
+     615
+    ],
+    [
+     1.6500000000000001,
+     392,
+     615
+    ]
+   ],
+   "yeux": [
+    [
+     322,
+     552,
+     11,
+     18
+    ],
+    [
+     462,
+     552,
+     12,
+     17
+    ]
+   ],
+   "sourcils": [
+    [
+     312,
+     506
+    ],
+    [
+     469,
+     506
+    ]
+   ],
+   "queue": 0.3,
+   "tag": "vis",
+   "musique": "douleur",
+   "amb": "calme",
+   "humeur": {
+    "vig": 0.2
+   }
+  },
+  {
+   "img": "serie-2/images/plans/lea-ecrit",
+   "repliques": {
+    "qui": "lea",
+    "jeu": "calme, décidée",
+    "st": [
+     "Alors cette fois,",
+     "j'ai tout noté."
+    ],
+    "pensee": true
+   },
+   "cam": [
+    [
+     1.0,
+     384,
+     688
+    ],
+    [
+     1.18,
+     402,
+     695
+    ]
+   ],
+   "yeux": [
+    [
+     326,
+     627,
+     12,
+     18
+    ],
+    [
+     478,
+     628,
+     12,
+     18
+    ]
+   ],
+   "sourcils": [
+    [
+     312,
+     574
+    ],
+    [
+     491,
+     576
+    ]
+   ],
+   "queue": 0.3,
+   "tag": "vis",
+   "musique": "apaise",
+   "amb": "calme",
+   "humeur": {
+    "vig": 0.06
+   }
+  },
+  {
+   "img": "serie-2/images/plans/carnet",
+   "repliques": {
+    "qui": "lea",
+    "jeu": "d'un ton neutre et calme, comme un simple constat dit à une amie",
+    "st": [
+     "J'ai écrit les jours, les heures,",
+     "et ce que je n'ai pas pu faire."
+    ],
+    "pensee": true
+   },
+   "cam": [
+    [
+     1.323,
+     384,
+     560
+    ],
+    [
+     1.04,
+     384,
+     688
+    ]
+   ],
+   "queue": 0.3,
+   "tag": "vis",
+   "musique": "apaise",
+   "amb": "calme",
+   "humeur": {
+    "vig": 0.06
+   }
+  },
+  {
+   "img": "serie-2/images/plans/lea-cabinet",
+   "repliques": {
+    "qui": "lea",
+    "jeu": "un peu intimidée, claire",
+    "st": [
+     "Voilà.",
+     "Ça fait six mois."
+    ]
+   },
+   "cam": [
+    [
+     1.0,
+     384,
+     688
+    ],
+    [
+     1.18,
+     388,
+     597
+    ]
+   ],
+   "bouche": {
+    "c": [
+     388,
+     639
+    ],
+    "er": [
+     52,
+     30
+    ],
+    "a": -1,
+    "type": "ouverte",
+    "marge": 21
+   },
+   "yeux": [
+    [
+     296,
+     517,
+     15,
+     24
+    ],
+    [
+     480,
+     514,
+     15,
+     23
+    ]
+   ],
+   "sourcils": [
+    [
+     279,
+     456
+    ],
+    [
+     494,
+     453
+    ]
+   ],
+   "queue": 0.22,
+   "musique": "apaise",
+   "amb": "calme",
+   "humeur": {
+    "vig": 0.06
+   }
+  },
+  {
+   "img": "serie-2/images/plans/docteur-ecoute",
+   "repliques": {
+    "qui": "docteur2",
+    "jeu": "attentive, simple, sans se presser",
+    "st": [
+     "Je vous crois.",
+     "On va regarder ça ensemble."
+    ]
+   },
+   "cam": [
+    [
+     1.08,
+     384,
+     660
+    ],
+    [
+     1.18,
+     332,
+     612
+    ]
+   ],
+   "bouche": {
+    "c": [
+     360,
+     667
+    ],
+    "er": [
+     53,
+     38
+    ],
+    "a": -13,
+    "type": "ouverte",
+    "marge": 21
+   },
+   "yeux": [
+    [
+     253,
+     560,
+     16,
+     24
+    ],
+    [
+     412,
+     522,
+     16,
+     24
+    ]
+   ],
+   "sourcils": [
+    [
+     228,
+     499
+    ],
+    [
+     406,
+     451
+    ]
+   ],
+   "queue": 0.22,
+   "tag": "voit",
+   "musique": "chaud",
+   "amb": "calme",
+   "humeur": {
+    "vig": 0.06
+   }
+  },
+  {
+   "img": "serie-2/images/plans/lea-apaisee",
+   "repliques": {
+    "qui": "lea",
+    "jeu": "d'un ton neutre et calme, comme un simple constat dit à une amie",
+    "st": [
+     "« Je vous crois. »",
+     "Ça fait des années que j'attends ça."
+    ],
+    "pensee": true
+   },
+   "cam": [
+    [
+     1.0,
+     384,
+     688
+    ],
+    [
+     1.18,
+     344,
+     704
+    ]
+   ],
+   "yeux": [
+    [
+     240,
+     618,
+     16,
+     28
+    ],
+    [
+     448,
+     604,
+     17,
+     29
+    ]
+   ],
+   "sourcils": [
+    [
+     223,
+     542
+    ],
+    [
+     453,
+     527
+    ]
+   ],
+   "queue": 0.3,
+   "tag": "vis",
+   "musique": "chaud",
+   "amb": "calme",
+   "humeur": {
+    "vig": 0.06
+   }
+  },
+  {
+   "img": "serie-2/images/plans/lea-parle",
+   "repliques": {
+    "qui": "lea",
+    "jeu": "simple et sincère, elle s'adresse à la personne qui regarde",
+    "st": [
+     "Si on ne te croit pas : note tout,",
+     "et demande un autre avis."
+    ]
+   },
+   "cam": [
+    [
+     1.08,
+     384,
+     660
+    ],
+    [
+     1.18,
+     389,
+     569
+    ]
+   ],
+   "bouche": {
+    "c": [
+     387,
+     613
+    ],
+    "er": [
+     49,
+     27
+    ],
+    "a": 0,
+    "type": "ouverte",
+    "marge": 21
+   },
+   "yeux": [
+    [
+     306,
+     496,
+     14,
+     22
+    ],
+    [
+     472,
+     495,
+     14,
+     22
+    ]
+   ],
+   "sourcils": [
+    [
+     294,
+     442
+    ],
+    [
+     484,
+     439
+    ]
+   ],
+   "queue": 0.22,
+   "musique": "chaud",
+   "amb": "calme",
+   "humeur": {
+    "vig": 0.06
+   }
+  },
+  {
+   "fin": true,
+   "musique": "chaud",
+   "queue": 1.0,
+   "tempo": 1.12,
+   "repliques": {
+    "qui": "lea",
+    "jeu": "simple et chaleureuse, comme un conseil",
+    "st": [
+     "Le kit complet est en bio,",
+     "pour mieux gérer l'endométriose au quotidien."
+    ]
+   }
+  }
+ ]
+}

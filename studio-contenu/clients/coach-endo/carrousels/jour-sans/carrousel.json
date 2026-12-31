@@ -1,0 +1,192 @@
+{
+  "client": "coach-endo",
+  "template": "clair-vecu",
+  "fruit": "vert",
+  "marque": "souligne",
+  "titre_interne": "Vécu : le jour où l'on n'y arrive plus (photos légendées)",
+  "legende": "Une crise en pleine journée de travail : tenir, s'isoler cinq minutes, prévenir sans se justifier, rentrer, se poser. Et ce que vous pouvez demander en entreprise. Recevez le kit gratuit « Carrière en cycles » : [[lien à mettre en bio]]. Informations d'ordre général, ni avis médical, ni avis juridique. [[Contenu à faire relire par un professionnel de santé et par un juriste en droit du travail.]] #endométriose #maladiesinvisibles #travail",
+  "slides": [
+    {
+      "eyebrow": "Ça arrive en pleine journée",
+      "titre": "Le jour où *on n'y arrive plus*",
+      "texte": "Une crise en pleine journée de travail : ce que beaucoup vivent, sans toujours le dire.",
+      "legende_photo": "Fin de journée : on rentre, la douleur reste.",
+      "layout": "clair-photo",
+      "image": {
+        "fichier": "js-marche-soir.jpg",
+        "pos": "50% 40%"
+      },
+      "grand": true,
+      "pos": "bas",
+      "manuscrit": "nothing"
+    },
+    {
+      "layout": "typo",
+      "fond": "encre",
+      "kicker": "Vous l'avez déjà entendu",
+      "titre": "« Tu as *mauvaise mine*, non ? »",
+      "texte": "Vous tenez, et ça ne se voit pas toujours. Vous n'avez pas à tout expliquer.",
+      "manuscrit": "nothing"
+    },
+    {
+      "eyebrow": "Midi",
+      "titre": "La douleur *monte*",
+      "texte": "Une réunion à 14 h, un mail à finir, et ce signal du corps qui dit stop.",
+      "layout": "clair",
+      "legende_pos": "haut",
+      "blocs": [
+        {
+          "type": "schema",
+          "fichier": "js-courbe.svg",
+          "largeur": 100
+        }
+      ],
+      "manuscrit": "nothing"
+    },
+    {
+      "eyebrow": "Une pause",
+      "titre": "S'isoler *cinq minutes*",
+      "texte": "Quitter la pièce, respirer, revenir quand c'est possible : ce n'est pas de la faiblesse.",
+      "layout": "clair",
+      "blocs": [
+        {
+          "type": "schema",
+          "fichier": "js-minuteur.svg",
+          "largeur": 100
+        }
+      ],
+      "manuscrit": "nothing"
+    },
+    {
+      "eyebrow": "Prévenir",
+      "titre": "Sans *se justifier*",
+      "texte": "Un message court suffit. Vous n'avez pas à nommer la maladie : le secret médical s'applique.",
+      "blocs": [
+        {
+          "type": "liste",
+          "mode": "num",
+          "items": [
+            {
+              "t": "Un message court",
+              "d": "Quelques mots suffisent."
+            },
+            {
+              "t": "Noter ce qui s'est passé",
+              "d": "Pour vous en souvenir ensuite."
+            }
+          ]
+        }
+      ],
+      "layout": "clair",
+      "manuscrit": "nothing"
+    },
+    {
+      "eyebrow": "Le retour",
+      "titre": "Rentrer, *enfin*",
+      "texte": "Dans le train, la fatigue arrive d'un coup, après des heures à tenir.",
+      "legende_photo": "Le soir : la journée pèse d'un coup.",
+      "layout": "clair",
+      "bande": {
+        "fichier": "js-silhouette-soleil.jpg",
+        "pos": "50% 40%",
+        "hauteur": 520,
+        "cote": "haut"
+      },
+      "manuscrit": "nothing"
+    },
+    {
+      "eyebrow": "Vos droits en entreprise",
+      "titre": "Ce que vous *pouvez demander*",
+      "blocs": [
+        {
+          "type": "liste",
+          "mode": "coche",
+          "items": [
+            {
+              "t": "Une visite avec la médecine du travail",
+              "d": "À demander à tout moment."
+            },
+            {
+              "t": "Un aménagement de poste",
+              "d": "Horaires, pauses, télétravail : selon votre situation."
+            },
+            {
+              "t": "Garder le secret médical",
+              "d": "Vous choisissez ce que vous dites."
+            }
+          ]
+        }
+      ],
+      "layout": "clair",
+      "manuscrit": "nothing"
+    },
+    {
+      "eyebrow": "Ce soir",
+      "titre": "Se poser, *sans culpabiliser*",
+      "texte": "Une journée difficile n'est pas un échec : le repos fait aussi partie de votre rythme.",
+      "legende_photo": "Une tasse, un fauteuil près de la fenêtre : rien à prouver.",
+      "layout": "clair",
+      "bande": {
+        "fichier": "js-canape.jpg",
+        "pos": "50% 50%",
+        "hauteur": 520,
+        "cote": "bas"
+      },
+      "legende_pos": "haut",
+      "manuscrit": "nothing"
+    },
+    {
+      "layout": "clair",
+      "eyebrow": "À garder sous la main",
+      "titre": "Pour *le prochain jour sans*",
+      "texte": "Enregistrez ce carrousel : il sera là le jour où vous en aurez besoin.",
+      "blocs": [
+        {
+          "type": "liste",
+          "mode": "coche",
+          "items": [
+            {
+              "t": "Un message court, prêt"
+            },
+            {
+              "t": "Cinq minutes pour souffler"
+            },
+            {
+              "t": "Ce que je peux demander"
+            }
+          ]
+        }
+      ],
+      "manuscrit": "nothing"
+    },
+    {
+      "eyebrow": "Et maintenant ?",
+      "titre": "Un kit pour *prévoir vos jours difficiles*",
+      "texte": "Le kit gratuit « Carrière en cycles » vous aide à repérer vos cycles d'énergie. [[Lien à mettre en bio.]]",
+      "legende_photo": "Un café, un moment pour décider du rythme de la journée.",
+      "blocs": [
+        {
+          "type": "bouton",
+          "texte": "Recevoir mon kit gratuit"
+        },
+        {
+          "type": "garanties",
+          "items": [
+            "Gratuit",
+            "Sans carte bancaire",
+            "Confidentiel",
+            "Désinscription en 1 clic"
+          ]
+        }
+      ],
+      "mention": "Informations générales : elles ne remplacent pas un avis médical ou juridique.",
+      "layout": "clair-photo",
+      "image": {
+        "fichier": "js-clavier.jpg",
+        "pos": "50% 50%"
+      },
+      "pos": "bas",
+      "manuscrit": "nothing"
+    }
+  ]
+}

@@ -1,0 +1,221 @@
+[
+ {
+  "n": 1,
+  "src": "P01",
+  "d": 2.5,
+  "sc": "Ouverture",
+  "shot": "Plan d'ensemble, rue",
+  "type": "title",
+  "text": "Mardi, 14h12",
+  "sub": "Un open space. Une journée ordinaire."
+ },
+ {
+  "n": 2,
+  "src": "P02",
+  "d": 2.5,
+  "sc": "Ouverture",
+  "shot": "Plan large en plongée",
+  "type": "think",
+  "tag": "see",
+  "text": "Vu d'ici, je travaille.\nComme tout le monde."
+ },
+ {
+  "n": 3,
+  "src": "P04",
+  "d": 2,
+  "sc": "La crise",
+  "shot": "Gros plan, contre-plongée légère",
+  "type": "think",
+  "tag": "live",
+  "text": "14h12.\nÇa recommence."
+ },
+ {
+  "n": 4,
+  "src": "P05",
+  "d": 2,
+  "sc": "La crise",
+  "shot": "Insert sous le bureau",
+  "type": "think",
+  "tag": "live",
+  "text": "Comme un poing\nqui se referme."
+ },
+ {
+  "n": 5,
+  "src": "P06",
+  "d": 2,
+  "sc": "La collègue",
+  "shot": "Plan taille, contrechamp",
+  "type": "say",
+  "who": "Sofia",
+  "x": 50,
+  "text": "Tu as l'air fatiguée, toi."
+ },
+ {
+  "n": 6,
+  "src": "P07",
+  "d": 1.5,
+  "sc": "La collègue",
+  "shot": "Plan moyen, vu de debout",
+  "type": "say",
+  "who": "Léa",
+  "x": 66,
+  "tag": "see",
+  "text": "Ça va, merci !"
+ },
+ {
+  "n": 7,
+  "src": "P08",
+  "d": 2.5,
+  "sc": "La collègue",
+  "shot": "Très gros plan",
+  "type": "think",
+  "tag": "live",
+  "text": "Fatiguée…\nsi c'était que ça."
+ },
+ {
+  "n": 8,
+  "src": "P09",
+  "d": 2,
+  "sc": "La demande",
+  "shot": "Contre-plongée",
+  "type": "say",
+  "who": "Marc",
+  "x": 47,
+  "text": "Tu peux me finir ça\npour 16 h ?"
+ },
+ {
+  "n": 9,
+  "src": "P10",
+  "d": 1.5,
+  "sc": "La demande",
+  "shot": "Plongée",
+  "type": "say",
+  "who": "Léa",
+  "x": 45,
+  "tag": "see",
+  "text": "Oui, bien sûr !"
+ },
+ {
+  "n": 10,
+  "src": "P11",
+  "d": 2.5,
+  "sc": "La demande",
+  "shot": "Par-dessus l'épaule, l'horloge",
+  "type": "think",
+  "tag": "live",
+  "text": "Tenir jusqu'à 16 h.\nUne minute à la fois."
+ },
+ {
+  "n": 11,
+  "src": "P12",
+  "d": 2.5,
+  "sc": "Le kit",
+  "shot": "Insert tiroir, vu de dessus",
+  "type": "think",
+  "tag": "live",
+  "text": "Mon kit de poche.\nPersonne ne sait\nqu'il existe."
+ },
+ {
+  "n": 12,
+  "src": "P13",
+  "d": 1.5,
+  "sc": "La pause",
+  "shot": "Plan taille, angle 3/4",
+  "type": "say",
+  "who": "Karim",
+  "x": 48,
+  "text": "Encore une pause ?"
+ },
+ {
+  "n": 13,
+  "src": "P14",
+  "d": 1.5,
+  "sc": "La pause",
+  "shot": "Plan moyen de 3/4",
+  "type": "say",
+  "who": "Léa",
+  "x": 57,
+  "tag": "see",
+  "text": "Cinq minutes !"
+ },
+ {
+  "n": 14,
+  "src": "P15",
+  "d": 2,
+  "sc": "Le repli",
+  "shot": "De dos, couloir en perspective",
+  "type": "think",
+  "tag": "live",
+  "text": "Marcher droit.\nNe rien montrer."
+ },
+ {
+  "n": 15,
+  "src": "P16",
+  "d": 3,
+  "sc": "Le repli",
+  "shot": "Plan large, salle calme",
+  "type": "think",
+  "tag": "live",
+  "text": "Ici, personne ne regarde.\nJe peux respirer."
+ },
+ {
+  "n": 16,
+  "src": "P17",
+  "d": 2.5,
+  "sc": "Le déclic",
+  "shot": "Plan rapproché",
+  "type": "think",
+  "tag": "live",
+  "text": "Et si je le disais,\ntout simplement ?"
+ },
+ {
+  "n": 17,
+  "src": "P18",
+  "d": 3,
+  "sc": "La phrase",
+  "shot": "Plan taille face caméra",
+  "type": "say",
+  "who": "Léa",
+  "x": 47,
+  "text": "J'ai besoin de dix minutes.\nJe reprends à 15 h."
+ },
+ {
+  "n": 18,
+  "src": "P19",
+  "d": 2,
+  "sc": "La phrase",
+  "shot": "Plan rapproché",
+  "type": "say",
+  "who": "Marc",
+  "x": 49,
+  "text": "Pas de souci.\nPrends-les."
+ },
+ {
+  "n": 19,
+  "src": "P20",
+  "d": 2.5,
+  "sc": "Le soulagement",
+  "shot": "Très gros plan, lumière dorée",
+  "type": "think",
+  "tag": "live",
+  "text": "C'était juste\nune phrase à dire."
+ },
+ {
+  "n": 20,
+  "src": "P21",
+  "d": 3.5,
+  "sc": "Final",
+  "shot": "Regard caméra, fin de journée",
+  "type": "motto",
+  "text": "La douleur n'a pas besoin\nd'être visible\npour être réelle."
+ },
+ {
+  "n": 21,
+  "src": "P12",
+  "d": 3,
+  "sc": "Carton de fin",
+  "shot": "Carton",
+  "type": "end",
+  "text": "Douleur au travail :\nque faire sur le moment ?"
+ }
+]

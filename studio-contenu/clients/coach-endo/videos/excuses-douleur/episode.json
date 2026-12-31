@@ -1,0 +1,901 @@
+{
+ "titre": "Les excuses qu'on s'invente",
+ "images": "..",
+ "accroche": "Encore mal. Quelle excuse ?",
+ "modele_voix": "gemini-3.1-flash-tts-preview",
+ "tempo": 1.06,
+ "personnages": {
+  "lea": {
+   "nom": "Léa",
+   "voix": "Autonoe",
+   "jeu": "Jeune femme française qui se confie à une personne proche. Voix posée, naturelle et sincère, intonations riches et vivantes, émotion profonde et vraie, mais jamais théâtrale, jamais surjouée, pas enjouée. Débit naturel, sans traîner. N'ajoute aucun mot, ni cri, ni rire"
+  },
+  "sofia": {
+   "nom": "Sofia",
+   "voix": "Kore",
+   "jeu": "Collègue française, ton léger et familier, débit vif"
+  },
+  "marc": {
+   "nom": "Marc",
+   "voix": "Zubenelgenubi",
+   "jeu": "Responsable français, posé, pressé mais sympathique, débit vif"
+  },
+  "karim": {
+   "nom": "Karim",
+   "voix": "Charon",
+   "jeu": "Collègue français, un peu moqueur, débit vif"
+  }
+ },
+ "carte_fin": {
+  "image": "douleur-au-travail/v2-gemini/plans/P18",
+  "lignes": [
+   "Le même problème ?",
+   "Kit complet en bio"
+  ],
+  "sous": "Pour mieux gérer l'endométriose au quotidien",
+  "bouton": "Lien en bio"
+ },
+ "plans": [
+  {
+   "img": "douleur-au-travail/v2-gemini/plans/P08",
+   "musique": "douleur",
+   "amb": "bureau_sourd",
+   "lead": 0.35,
+   "queue": 0.35,
+   "humeur": {
+    "vig": 0.35,
+    "gris": 0.15
+   },
+   "repliques": {
+    "qui": "lea",
+    "jeu": "lasse et inquiète au réveil, à voix basse",
+    "st": [
+     "Encore mal ce matin.",
+     "Quelle excuse je vais inventer ?"
+    ],
+    "pensee": true
+   },
+   "cam": [
+    [
+     1.05,
+     400,
+     700
+    ],
+    [
+     1.45,
+     400,
+     705
+    ]
+   ]
+  },
+  {
+   "img": "douleur-au-travail/v2-gemini/plans/P04",
+   "saut": "Ça",
+   "tag": "vis",
+   "musique": "douleur",
+   "amb": "bureau_sourd",
+   "coeur": 0.22,
+   "secousse": true,
+   "humeur": {
+    "vig": 0.55,
+    "gris": 0.3,
+    "bat": true
+   },
+   "effets": [
+    [
+     "eclairs",
+     [
+      [
+       200,
+       285,
+       700
+      ],
+      [
+       228,
+       330,
+       650
+      ],
+      [
+       312,
+       560,
+       650
+      ],
+      [
+       340,
+       600,
+       710
+      ]
+     ]
+    ]
+   ],
+   "repliques": {
+    "qui": "lea",
+    "jeu": "inquiète et découragée, en articulant chaque mot, sans crier",
+    "st": [
+     "La voilà.",
+     "Ça serre, là, maintenant."
+    ],
+    "pensee": true
+   },
+   "cam": [
+    [
+     1.0,
+     384,
+     688
+    ],
+    [
+     1.12,
+     400,
+     720
+    ],
+    [
+     1.75,
+     420,
+     800
+    ],
+    [
+     1.9,
+     420,
+     805
+    ]
+   ]
+  },
+  {
+   "img": "douleur-au-travail/v2-gemini/plans/P09",
+   "tag": "voit",
+   "musique": "tension",
+   "amb": "bureau",
+   "bulles": [
+    [
+     "5 min",
+     810,
+     330,
+     "cinq",
+     56
+    ]
+   ],
+   "bouche": {
+    "c": [
+     401,
+     661
+    ],
+    "er": [
+     38,
+     19
+    ],
+    "a": 2,
+    "type": "ouverte"
+   },
+   "yeux": [
+    [
+     365,
+     595,
+     11,
+     14
+    ],
+    [
+     452,
+     597,
+     11,
+     14
+    ]
+   ],
+   "sourcils": [
+    [
+     352,
+     562
+    ],
+    [
+     468,
+     565
+    ]
+   ],
+   "repliques": {
+    "qui": "marc",
+    "jeu": "pressé et cordial",
+    "st": [
+     "Léa, réunion",
+     "dans cinq minutes !"
+    ]
+   },
+   "cam": [
+    [
+     1.05,
+     400,
+     710
+    ],
+    [
+     1.4,
+     415,
+     660
+    ]
+   ]
+  },
+  {
+   "img": "douleur-au-travail/v2-gemini/plans/P07",
+   "tag": "voit",
+   "musique": "tension",
+   "amb": "bureau",
+   "bulles": [
+    [
+     "Excuse n° 1",
+     760,
+     400,
+     "café",
+     48
+    ]
+   ],
+   "bouche": {
+    "c": [
+     446,
+     727
+    ],
+    "er": [
+     27,
+     12
+    ],
+    "a": -4,
+    "type": "sourire",
+    "min": 0.6,
+    "max": 1.7
+   },
+   "yeux": [
+    [
+     407,
+     686,
+     18,
+     11
+    ],
+    [
+     469,
+     684,
+     19,
+     11
+    ]
+   ],
+   "repliques": {
+    "qui": "lea",
+    "jeu": "avec un entrain de façade, léger, sans surjouer",
+    "st": [
+     "Je vais chercher",
+     "un café !"
+    ]
+   },
+   "cam": [
+    [
+     1.0,
+     384,
+     688
+    ],
+    [
+     1.25,
+     420,
+     740
+    ]
+   ]
+  },
+  {
+   "img": "excuses-douleur/plans/lea-seule-cafe",
+   "tag": "vis",
+   "musique": "douleur",
+   "amb": "bureau_sourd",
+   "coeur": 0.1,
+   "humeur": {
+    "vig": 0.45,
+    "gris": 0.2
+   },
+   "yeux": [
+    [
+     301,
+     686,
+     10,
+     13
+    ],
+    [
+     391,
+     686,
+     10,
+     13
+    ]
+   ],
+   "repliques": {
+    "qui": "lea",
+    "jeu": "à voix basse, fatiguée, le souffle un peu court",
+    "st": [
+     "Le café, je ne le boirai pas.",
+     "Je veux m'asseoir."
+    ],
+    "pensee": true
+   },
+   "cam": [
+    [
+     1.0,
+     384,
+     688
+    ],
+    [
+     1.35,
+     350,
+     740
+    ]
+   ]
+  },
+  {
+   "img": "excuses-douleur/plans/sofia-cafe",
+   "tag": "voit",
+   "musique": "tension",
+   "amb": "bureau",
+   "bouche": {
+    "c": [
+     413,
+     692
+    ],
+    "er": [
+     40,
+     25
+    ],
+    "a": -14,
+    "type": "ouverte",
+    "marge": 25
+   },
+   "sourcils": [
+    [
+     353,
+     601
+    ],
+    [
+     443,
+     590
+    ]
+   ],
+   "repliques": {
+    "qui": "sofia",
+    "jeu": "ton léger et familier, sourire dans la voix",
+    "st": [
+     "On déjeune",
+     "ensemble ?"
+    ]
+   },
+   "cam": [
+    [
+     1.0,
+     384,
+     688
+    ],
+    [
+     1.25,
+     400,
+     660
+    ]
+   ]
+  },
+  {
+   "img": "douleur-au-travail/v2-gemini/plans/P07",
+   "tag": "voit",
+   "musique": "tension",
+   "amb": "bureau",
+   "humeur": {
+    "vig": 0.2,
+    "gris": 0.12
+   },
+   "bulles": [
+    [
+     "Excuse n° 2",
+     790,
+     400,
+     "rendez",
+     48
+    ]
+   ],
+   "bouche": {
+    "c": [
+     446,
+     727
+    ],
+    "er": [
+     27,
+     12
+    ],
+    "a": -4,
+    "type": "sourire",
+    "min": 0.6,
+    "max": 1.7
+   },
+   "yeux": [
+    [
+     407,
+     686,
+     18,
+     11
+    ],
+    [
+     469,
+     684,
+     19,
+     11
+    ]
+   ],
+   "repliques": {
+    "qui": "lea",
+    "jeu": "avec un sourire de façade, un peu précipitée",
+    "st": [
+     "J'ai un rendez-vous !"
+    ]
+   },
+   "cam": [
+    [
+     1.6,
+     430,
+     710
+    ],
+    [
+     1.75,
+     435,
+     705
+    ]
+   ]
+  },
+  {
+   "img": "douleur-au-travail/v2-gemini/plans/P16",
+   "tag": "vis",
+   "musique": "douleur",
+   "amb": "calme",
+   "humeur": {
+    "vig": 0.4,
+    "gris": 0.2
+   },
+   "repliques": {
+    "qui": "lea",
+    "jeu": "avec une tristesse douce, simplement, sans ajouter un seul mot",
+    "st": [
+     "Mon rendez-vous ?",
+     "Moi, pliée en deux, seule."
+    ],
+    "pensee": true
+   },
+   "cam": [
+    [
+     1.5,
+     330,
+     800
+    ],
+    [
+     1.0,
+     384,
+     688
+    ]
+   ]
+  },
+  {
+   "img": "douleur-au-travail/v2-gemini/plans/P13",
+   "tag": "voit",
+   "musique": "tension",
+   "amb": "bureau",
+   "humeur": {
+    "vig": 0.3,
+    "couleur": [
+     120,
+     80,
+     20
+    ]
+   },
+   "bouche": {
+    "c": [
+     420,
+     816
+    ],
+    "er": [
+     33,
+     9
+    ],
+    "a": -4,
+    "type": "ligne",
+    "g": 12
+   },
+   "sourcils": [
+    [
+     405,
+     718
+    ],
+    [
+     480,
+     718
+    ]
+   ],
+   "repliques": {
+    "qui": "karim",
+    "jeu": "léger et taquin, sympathique",
+    "st": [
+     "Tu restes",
+     "pour le pot ?"
+    ]
+   },
+   "cam": [
+    [
+     1.2,
+     420,
+     840
+    ],
+    [
+     1.7,
+     430,
+     800
+    ]
+   ]
+  },
+  {
+   "img": "douleur-au-travail/v2-gemini/plans/P07",
+   "tag": "voit",
+   "musique": "tension",
+   "amb": "bureau",
+   "humeur": {
+    "vig": 0.35,
+    "gris": 0.3
+   },
+   "bulles": [
+    [
+     "Excuse n° 3",
+     800,
+     330,
+     "finis",
+     48
+    ]
+   ],
+   "bouche": {
+    "c": [
+     446,
+     727
+    ],
+    "er": [
+     27,
+     12
+    ],
+    "a": -4,
+    "type": "sourire",
+    "min": 0.6,
+    "max": 1.7
+   },
+   "yeux": [
+    [
+     407,
+     686,
+     18,
+     11
+    ],
+    [
+     469,
+     684,
+     19,
+     11
+    ]
+   ],
+   "repliques": {
+    "qui": "lea",
+    "jeu": "avec un sourire qui se force, en articulant bien chaque mot",
+    "st": [
+     "Non,",
+     "je finis chez moi !"
+    ]
+   },
+   "cam": [
+    [
+     2.0,
+     440,
+     700
+    ],
+    [
+     2.2,
+     440,
+     695
+    ]
+   ]
+  },
+  {
+   "img": "douleur-au-travail/v2-gemini/plans/P15",
+   "tag": "vis",
+   "musique": "douleur",
+   "amb": "couloir",
+   "son": [
+    "pas"
+   ],
+   "humeur": {
+    "vig": 0.55,
+    "gris": 0.25
+   },
+   "repliques": {
+    "qui": "lea",
+    "jeu": "fatiguée, à voix basse, en articulant bien chaque mot",
+    "st": [
+     "En vrai,",
+     "je ne tiens plus debout."
+    ],
+    "pensee": true
+   },
+   "cam": [
+    [
+     1.0,
+     384,
+     688
+    ],
+    [
+     1.45,
+     520,
+     850
+    ]
+   ]
+  },
+  {
+   "img": "douleur-au-travail/v2-gemini/plans/P11",
+   "tag": "vis",
+   "musique": "douleur",
+   "amb": "bureau_sourd",
+   "queue": 0.45,
+   "humeur": {
+    "vig": 0.45,
+    "gris": 0.3
+   },
+   "repliques": {
+    "qui": "lea",
+    "jeu": "avec une grande lassitude, sincère",
+    "st": [
+     "Mentir me fatigue",
+     "presque autant que la douleur."
+    ],
+    "pensee": true
+   },
+   "cam": [
+    [
+     1.35,
+     300,
+     900
+    ],
+    [
+     1.0,
+     384,
+     688
+    ]
+   ]
+  },
+  {
+   "img": "douleur-au-travail/v2-gemini/plans/P17",
+   "saut": "rien",
+   "tag": "vis",
+   "musique": "apaise",
+   "amb": "calme",
+   "queue": 0.45,
+   "yeux": [
+    [
+     382,
+     638,
+     10,
+     20
+    ],
+    [
+     481,
+     641,
+     11,
+     21
+    ]
+   ],
+   "sourcils": [
+    [
+     379,
+     600
+    ],
+    [
+     480,
+     600
+    ]
+   ],
+   "effets": [
+    [
+     "rayons",
+     425,
+     640,
+     205,
+     "rien"
+    ]
+   ],
+   "repliques": {
+    "qui": "lea",
+    "jeu": "en hésitant, puis avec une lueur d'espoir",
+    "st": [
+     "Et si, pour une fois,",
+     "je n'inventais rien ?"
+    ],
+    "pensee": true
+   },
+   "cam": [
+    [
+     1.15,
+     420,
+     720
+    ],
+    [
+     1.25,
+     425,
+     690
+    ],
+    [
+     1.7,
+     425,
+     660
+    ],
+    [
+     1.82,
+     425,
+     660
+    ]
+   ]
+  },
+  {
+   "img": "excuses-douleur/plans/lea-seule-cafe",
+   "musique": "apaise",
+   "amb": "calme",
+   "lead": 0.3,
+   "queue": 0.45,
+   "bouche": {
+    "c": [
+     346,
+     747
+    ],
+    "er": [
+     27,
+     10
+    ],
+    "a": 0,
+    "type": "ligne",
+    "g": 13
+   },
+   "yeux": [
+    [
+     301,
+     686,
+     10,
+     13
+    ],
+    [
+     391,
+     686,
+     10,
+     13
+    ]
+   ],
+   "sourcils": [
+    [
+     297,
+     655
+    ],
+    [
+     397,
+     655
+    ]
+   ],
+   "repliques": {
+    "qui": "lea",
+    "jeu": "émue et courageuse, la voix d'abord fragile",
+    "st": [
+     "Sofia… en vrai, j'ai mal.",
+     "Souvent."
+    ]
+   },
+   "cam": [
+    [
+     1.55,
+     346,
+     700
+    ],
+    [
+     1.8,
+     346,
+     700
+    ]
+   ]
+  },
+  {
+   "img": "excuses-douleur/plans/sofia-cafe",
+   "tag": "voit",
+   "musique": "chaud",
+   "amb": "calme",
+   "bouche": {
+    "c": [
+     413,
+     692
+    ],
+    "er": [
+     40,
+     25
+    ],
+    "a": -14,
+    "type": "ouverte",
+    "marge": 25
+   },
+   "sourcils": [
+    [
+     353,
+     601
+    ],
+    [
+     443,
+     590
+    ]
+   ],
+   "repliques": {
+    "qui": "sofia",
+    "jeu": "doux, attentionné, rassurant, sans se presser",
+    "st": [
+     "Viens t'asseoir.",
+     "Je suis là."
+    ]
+   },
+   "cam": [
+    [
+     1.25,
+     400,
+     660
+    ],
+    [
+     1.6,
+     412,
+     640
+    ]
+   ]
+  },
+  {
+   "img": "douleur-au-travail/v2-gemini/plans/P20",
+   "tag": "vis",
+   "musique": "chaud",
+   "amb": "bureau_sourd",
+   "queue": 0.45,
+   "humeur": {
+    "vig": 0.35,
+    "couleur": [
+     255,
+     214,
+     130
+    ]
+   },
+   "effets": [
+    [
+     "dorure"
+    ]
+   ],
+   "repliques": {
+    "qui": "lea",
+    "jeu": "soulagée et touchée, apaisée",
+    "st": [
+     "Une phrase vraie.",
+     "Et je respire."
+    ],
+    "pensee": true
+   },
+   "cam": [
+    [
+     1.0,
+     384,
+     688
+    ],
+    [
+     1.3,
+     400,
+     640
+    ]
+   ]
+  },
+  {
+   "fin": true,
+   "musique": "chaud",
+   "queue": 1.1,
+   "repliques": {
+    "qui": "lea",
+    "jeu": "chaleureuse et simple, comme un conseil à une amie",
+    "st": [
+     "Le même problème ?",
+     "Le kit complet est en bio,",
+     "pour mieux gérer l'endométriose au quotidien."
+    ]
+   },
+   "tempo": 1.12
+  }
+ ]
+}
