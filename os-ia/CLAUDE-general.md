@@ -51,6 +51,14 @@ Puis il attend un seul « go » ou des corrections. Une tâche petite et révers
 - Le catalogue des voix (homme, femme, classées par préférence, avec échantillons) est dans `voix/CATALOGUE.md` du dépôt
   appmee. Quand Hari demande les voix : envoyer les échantillons demandés, sans rien rechercher.
 
+## Fiche de reprise (livrables longs)
+- Tout livrable long (vidéos, site, kit de contenus, dossier, app) a une fiche `reprise/<slug>.md` dans le dépôt du projet : décisions validées, paramètres techniques, avancement, prochaines étapes, skills nécessaires. Skill : `reprise-livrable`.
+- La tenir à jour à chaque validation de Hari et en fin de session, puis commit et push de la branche (pas de PR sans demande).
+- Pour reprendre après `/compact`, `/clear` ou une nouvelle session : lire la fiche seule, charger seulement les skills listés, ne pas relire l'historique.
+
+## Playbooks
+- Format validé par Hari : le « playbook classique » (page en sections + slides), skill `playbook-classique` (dépôt `appmee.`, `.claude/skills/playbook-classique/`). Pas d'autre style sans demande.
+
 ## Fin de tâche
 - Mettre à jour le cockpit (étape faite, livrable ajouté).
 - Dire en une ou deux phrases ce qui a été fait et ce qui reste à valider.
