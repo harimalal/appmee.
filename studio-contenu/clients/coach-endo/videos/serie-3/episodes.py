@@ -1,4 +1,4 @@
-"""Écrit les episode.json de la série 3 (refuser-afterwork, dire-ou-taire), avec le constructeur de plans de la série 2.
+"""Écrit les episode.json de la série 3 (refuser-afterwork, dire-ou-taire, reprise-arret), avec le constructeur de plans de la série 2.
 Usage : python3 serie-3/episodes.py   (depuis videos/)"""
 import importlib.util, json, os
 ICI = os.path.dirname(os.path.abspath(__file__)); VIDEOS = os.path.dirname(ICI)
@@ -122,6 +122,8 @@ def mise_en_scene():
                   *etoiles('Pas', (120, 500), (960, 540), (100, 1000), (980, 1040))]),
     }
 
+BD_V3 = False   # version 3 (mise en scène BD) essayée et non retenue par Hari : gardée pour plus tard, pas appliquée
+
 def ecrit_dire():
     ancien = s2.V, s2.I
     s2.V, s2.I = V_DT, 'serie-2/images/plans/'
@@ -129,7 +131,7 @@ def ecrit_dire():
     plans[0]['img'] = 'serie-3/images/plans/' + NEUF
     plans[0]['pull_zone'] = [0, 0, 400, 1376]                  # la cravate de Marc reste bleu marine
     s2.V, s2.I = ancien
-    for i, mise_ in mise_en_scene().items():
+    for i, mise_ in (mise_en_scene().items() if BD_V3 else ()):
         plans[i-1].update(mise_); plans[i-1]['queue'] = .3 if i == 12 else .12   # moins de temps morts entre les répliques
     d = f'{VIDEOS}/dire-ou-taire'; os.makedirs(d, exist_ok=True)
     ep = {'titre': "Le dire ou non à son chef", 'couleurs': {'fonce': [30, 40, 58], 'accent': [184, 214, 208], 'clair': [246, 243, 238]}, 'images': '..', 'pull': [70, 108, 112], 'trait': 2.5,
@@ -140,6 +142,43 @@ def ecrit_dire():
     json.dump(ep, open(f'{d}/episode.json', 'w'), ensure_ascii=False, indent=1)
     print(len(plans), 'plans (dire-ou-taire)')
 
+# ---- Épisode « Reprendre après un arrêt maladie » (Sofia, Marc, Thomas, open space, un souvenir à la maison) ----
+S = lambda img, jeu, *st, **k: P(img, 'sofia', jeu, *st, tag=k.pop('tag', 'voit'), **k)
+T = lambda img, jeu, *st, **k: P(img, 'thomas', jeu, *st, tag=k.pop('tag', 'voit'), **k)
+RETOUR = 'sofia-bureau-retour'
+REPRISE = [
+ pense(RETOUR, CALME, 'Est-ce que je vais tenir,', 'ce premier jour ?', **m(DOUL, tag=None, amb='bureau')),
+ T('thomas-bureau', 'chaleureux, ravi de la revoir', 'Sofia ! Alors, ça y est,', 'tout va mieux ?', **BUR),
+ pense('sofia-bureau', CALME, 'Mieux, oui.', 'Guérie, non.', cadre=VISAGE, **m(DOUL, amb='bureau')),
+ S('sofia-parle', 'polie, elle minimise', 'Oui, oui…', 'ça va.', **BUR),
+ M('marc-parle', 'cordial et content, sans reproche', 'Parfait.', 'Je te rends tes cinq dossiers.', **BUR),
+ pense('sofia-maison', CALME, 'Il y a trois jours,', 'je ne quittais pas ma bouillotte.', **SOUVENIR),
+ pense('sofia-bureau', CALME, 'Si je dis oui à tout,', 'je ne tiendrai pas.', **m(DOUL, amb='bureau')),
+ S('sofia-parle', 'claire et calme', 'Marc, cette semaine,', "j'en reprends deux. Pas cinq.", **m(APAISE, tag=None)),
+ S('sofia-parle', 'simple, une vraie question', 'Et vendredi,', 'on fait le point ensemble ?', cadre=VISAGE, **m(APAISE, tag=None)),
+ M('marc-doux', 'simple, arrangeant', 'Ça me va.', 'Lesquels tu gardes ?', **CHAUD),
+ T('thomas-bureau', 'serviable et simple', "J'en prends un.", 'Montre-moi où tu en étais.', **CHAUD),
+ pense('sofia-parle', 'soulagée, sincère', 'Je reviens.', 'Une marche à la fois.', **CHAUD),
+ CTA]
+
+def ecrit_reprise():
+    ancien = s2.V, s2.I
+    s2.V, s2.I = V_DT, ''
+    plans = [s2.plan(q, i) for i, q in enumerate(REPRISE, 1)]
+    s2.V, s2.I = ancien
+    for p_ in plans:                                            # image de la série 3 si elle existe, sinon de la série 2
+        if 'img' in p_:
+            p_['img'] = ('serie-3' if os.path.exists(f"{VIDEOS}/serie-3/images/plans/{p_['img']}.jpg") else 'serie-2') + '/images/plans/' + p_['img']
+    plans[11]['bouche'] = V_DT['sofia-parle']['bouche']; plans[11]['bouche_fermee'] = True   # pensée : bouche close
+    d = f'{VIDEOS}/reprise-arret'; os.makedirs(d, exist_ok=True)
+    ep = {'titre': "Reprendre après un arrêt maladie", 'couleurs': {'fonce': [30, 40, 58], 'accent': [198, 204, 234], 'clair': [246, 243, 238]}, 'images': '..', 'pull': None, 'trait': 2.5,
+          'accroche': "Retour d'arrêt maladie.|On me croit guérie.", 'modele_voix': 'gemini-3.1-flash-tts-preview', 'tempo': 1.06, 'prises': 11, 'avis': 3, 'sobre': True, 'sous_titres': 'defile', 'vif': 1.0,
+          'personnages': {'sofia': PERSOS['sofia'], 'thomas': PERSOS['thomas'], 'marc': s2.PERSOS['marc']},
+          'carte_fin': {'image': 'serie-2/images/plans/kit', 'lignes': ['Endométriose', 'Kit complet en bio'], 'sous': 'Pour mieux gérer au quotidien', 'bouton': 'Lien en bio'},
+          'plans': plans}
+    json.dump(ep, open(f'{d}/episode.json', 'w'), ensure_ascii=False, indent=1)
+    print(len(plans), 'plans (reprise-arret)')
+
 if __name__ == '__main__':
     d = f'{VIDEOS}/refuser-afterwork'; os.makedirs(d, exist_ok=True)
     ep = {'titre': "Refuser l'afterwork sans s'excuser", 'couleurs': {'fonce': [30, 40, 58], 'accent': [236, 202, 168], 'clair': [246, 243, 238]}, 'images': '..', 'pull': None, 'trait': 2.5,
@@ -149,3 +188,4 @@ if __name__ == '__main__':
     json.dump(ep, open(f'{d}/episode.json', 'w'), ensure_ascii=False, indent=1)
     print(len(ep['plans']), 'plans')
     ecrit_dire()
+    ecrit_reprise()

@@ -618,6 +618,7 @@ def rendu(n):
     if p.get('bouche') and E.ep.get('trait'): p['bouche'] = {**p['bouche'], 'trait': E.ep['trait'], 'er': [v + int(E.ep['trait']+1) for v in p['bouche']['er']]}
     bouche = Bouche(base, p['bouche']) if p.get('bouche') else None
     niv = niveaux(n) if bouche else None
+    if niv and p.get('bouche_fermee'): niv = [0.0]*len(niv)   # pensée sur un dessin bouche ouverte : elle reste close
     yeux = p.get('yeux', []); sans, paupieres = None, []
     if yeux:
         sans = base.copy()
