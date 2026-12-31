@@ -51,7 +51,11 @@ devis et « go » pour les images manquantes → `python3 serie-2/episodes.py` (
 - Ordre : ① situation et état → ② le basculement → ③ ce que les autres voient → ④ ce qu'elle vit → ⑤ le geste ou l'outil
   → ⑥ la phrase qui change la suite → ⑦ soulagement → ⑧ CTA.
 - Une émotion par réplique, 12 mots au plus, du parlé, pas de phrase descriptive.
-- Un personnage par plan, nouveau plan à chaque réplique. 35 à 40 s, 11 à 14 plans. Aucune promesse de santé ni chiffre sans source.
+- **Planter le décor avec tout le monde** (Hari, 31/12/2026) : au début, et à chaque nouveau lieu, un **plan d'ensemble**
+  avec toutes les personnes qui interviennent (qui est là, où, comment c'est disposé : bureau, sortie dans la rue,
+  terrasse). Image générée avec les fiches en référence, petits personnages entiers ou à mi-corps, corps de la série 2.
+  Le montage gratuit à partir des plans serrés ne marche pas (essayé : l'héroïne écrase les autres).
+- Ensuite, un personnage par plan, nouveau plan à chaque réplique. 35 à 40 s, 11 à 14 plans. Aucune promesse de santé ni chiffre sans source.
 - **CTA (Hari, 30/12/2026)** : plus de « Le même problème ? ». Affiché : « Endométriose / Kit complet en bio ». Dit par
   Léa : « Le kit complet est en bio, pour mieux gérer l'endométriose au quotidien. » `"carte_fin": {"image": "<plan du
   kit>", "lignes": ["Endométriose", "Kit complet en bio"], "sous": "Pour mieux gérer au quotidien",
@@ -86,7 +90,11 @@ devis et « go » pour les images manquantes → `python3 serie-2/episodes.py` (
   surjeu ≤ 4 en moyenne ; mixage complet de la série 2 : souffle 3 à 6, surjeu 4 à 6. Ces notes varient d'une écoute à
   l'autre : elles servent à trier les prises, **c'est l'écoute de Hari qui valide**. Une réplique qui reste jouée : la
   reformuler en phrase simple (sans question, liste ni pause dramatique), et ne refaire que celle-là.
-- Sofia Kore, Marc Zubenelgenubi, Karim Charon, médecins Algieba et Gacrux. Autre voix : `voix.py casting <dossier> "<phrase>" Aoede,Autonoe,Leda`.
+- **Une voix fixe par personnage, du bon sexe** (Hari, 31/12/2026) : voix d'homme pour un homme, de femme pour une femme,
+  une voix différente par personne, la même d'un épisode à l'autre. Hommes : les voix de Reflex IA (Charon, Zubenelgenubi,
+  Sadachbia, Umbriel). `voix.py` affiche la hauteur en Hz et signale une voix du mauvais sexe (homme > 175, femme < 145).
+- Femmes : Léa Autonoe, Sofia Kore, Nadia Sulafat. Hommes : Marc Zubenelgenubi, Karim Charon, Thomas Sadachbia, Hugo Umbriel.
+  Médecins Algieba et Gacrux. Autre voix : `voix.py casting <dossier> "<phrase>" Aoede,Autonoe,Leda`.
 - `tempo` 1.06 ; les pauses de plus de 0,4 s sont raccourcies (`pause_max`) ; une réplique qui traîne : `tempo` 1.12 à
   1.22 sur le plan. Lire les durées affichées : plus de 0,5 s par mot = à reprendre.
 - Le son **tel qu'il est monté** est transcrit ; corriger toute « ALERTE » et tout mot ajouté (« Ah », « Hey »)

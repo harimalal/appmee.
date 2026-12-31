@@ -25,7 +25,25 @@ def raccourcit_pauses(path, maxi):
 
 SOBRES = ["{jeu}. Donne une information banale, voix claire et pleine, la phrase d'un trait, sans aucun effet. Ne dis que la réplique : {texte}",
           "{jeu}. Message vocal ordinaire à une amie, ton du quotidien, voix bien posée, sans dramatiser. Ne dis que la réplique : {texte}",
-          "Lis cette phrase simplement, voix claire de jeune femme française, ton de conversation, débit normal, sans émotion marquée ni souffle : {texte}"]
+          "Lis cette phrase simplement, {voix}, ton de conversation, débit normal, sans émotion marquée ni souffle : {texte}"]
+
+HOMMES = {'Puck', 'Orus', 'Charon', 'Zubenelgenubi', 'Algieba', 'Sadachbia', 'Umbriel', 'Fenrir', 'Enceladus', 'Iapetus',
+          'Algenib', 'Achird', 'Schedar', 'Rasalgethi', 'Alnilam', 'Sadaltager'}     # le sexe vient de la voix choisie
+FEMMES = {'Kore', 'Sulafat', 'Autonoe', 'Aoede', 'Leda', 'Gacrux', 'Zephyr'}
+
+def hauteur(path):
+    """Hauteur médiane de la voix en Hz (autocorrélation) : repère une voix de femme sur un homme, et l'inverse."""
+    with wave.open(path) as w: a = np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(np.float32); sr = w.getframerate()
+    n = int(sr*.04); r = []
+    for i in range(0, len(a) - n, n//2):
+        x = a[i:i+n] - a[i:i+n].mean()
+        if np.sqrt((x**2).mean()) < 800: continue
+        c = np.correlate(x, x, 'full')[n-1:]; lo, hi = sr//400, sr//60; k = lo + c[lo:hi].argmax()
+        if c[k] > .45*c[0]: r.append(sr/k)
+    return float(np.median(r)) if r else 0
+
+def mauvais_sexe(voix, hz):
+    return bool(hz) and (voix in HOMMES and hz > 175 or voix in FEMMES and hz < 145)
 
 def nettoie(src, dst, tempo, pause_max=0.4):
     f = 'silenceremove=start_periods=1:start_threshold=-48dB,areverse,silenceremove=start_periods=1:start_threshold=-48dB,areverse'
@@ -55,7 +73,7 @@ def main(ep_path, work):
         for k in range(1 if os.path.exists(garde) else ep.get('prises', 1)):           # plusieurs prises : on garde la plus sobre et la plus fidèle
             brut = f'{work}/brut/{n:02d}-{h}' + (f'-{k+1}' if k else '') + '.wav'
             if os.path.exists(garde): brut = garde
-            if not os.path.exists(brut): gem.tts(consigne if k == 0 else sobre if k < 5 else SOBRES[k % 3].format(jeu=p['jeu'], texte=texte), p['voix'], brut, ep['modele_voix'])
+            if not os.path.exists(brut): gem.tts(consigne if k == 0 else sobre if k < 5 else SOBRES[k % 3].format(jeu=p['jeu'], texte=texte, voix="voix claire d'homme français" if p['voix'] in HOMMES else 'voix claire de femme française'), p['voix'], brut, ep['modele_voix'])
             tmp = f'{work}/voix/{n:02d}-{k+1}.tmp.wav'
             nettoie(brut, tmp, plan.get('tempo', ep.get('tempo', 1.0)), plan.get('pause_max', ep.get('pause_max', 0.4)))
             cle = hashlib.sha1(open(tmp, 'rb').read()).hexdigest()[:10]; note = f'{brut}.{cle}.avis.json'
@@ -69,9 +87,10 @@ def main(ep_path, work):
             ajout = len(set(nu(entendu).split()) & {'ah', 'oh', 'hein', 'hey', 'he', 'bah', 'ben'} - set(nu(texte).split()))
             with wave.open(tmp) as w: d = w.getnframes()/w.getframerate()
             lent = max(0, d/max(1, len(texte.split())) - 0.42)*20      # secondes par mot
-            note_ = j['souffle'] + 1.2*j['surjeu'] + 30*max(0, 0.95 - sim) + 6*ajout + lent
+            hz = hauteur(tmp); faux = mauvais_sexe(p['voix'], hz)
+            note_ = j['souffle'] + 1.2*j['surjeu'] + 30*max(0, 0.95 - sim) + 6*ajout + lent + 100*faux
             prises.append((note_, k, tmp, j, sim, ajout, brut))
-            if j['souffle'] <= 2.7 and j['surjeu'] <= 3 and sim > 0.93 and not ajout and lent < 1.5: break
+            if j['souffle'] <= 2.7 and j['surjeu'] <= 3 and sim > 0.93 and not ajout and lent < 1.5 and not faux: break
         note_, k, tmp, j, sim, ajout, brut = min(prises, key=lambda x: x[:2])
         if ep.get('prises', 1) > 1 and brut != garde:
             shutil.copy(brut, garde)
@@ -80,10 +99,11 @@ def main(ep_path, work):
         for x in prises:
             if os.path.exists(x[2]): os.remove(x[2])
         if sim < 0.85 or ajout: alertes.append((n, round(sim, 2), entendu))
+        if mauvais_sexe(p['voix'], hauteur(out)): alertes.append((n, f"voix {r['qui']} à {hauteur(out):.0f} Hz : mauvais sexe, supprimer {os.path.basename(garde)} et relancer"))
         mots, dur = minutage(out, texte)
         res.append({'n': n, 'mots': mots, 'duree': round(dur, 2)})
         if j['souffle'] > 3 or j['surjeu'] > 3.5: jeu.append((n, j))
-        print(f"{n:02d} prise {k+1}/{len(prises)} {dur:5.2f}s souffle {j['souffle']} surjeu {j['surjeu']} | {entendu}", flush=True)
+        print(f"{n:02d} prise {k+1}/{len(prises)} {dur:5.2f}s souffle {j['souffle']} surjeu {j['surjeu']} {hauteur(out):3.0f} Hz {r['qui']} | {entendu}", flush=True)
     json.dump(res, open(f'{work}/voix.json', 'w'), ensure_ascii=False)
     print('ALERTES (texte entendu différent) :', alertes or 'aucune')
     print('À RÉÉCOUTER (souffle ou surjeu) :', jeu or 'aucune')

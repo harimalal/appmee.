@@ -11,8 +11,8 @@ CALME = "d'un ton neutre et calme, comme un simple constat dit à une amie"
 NAT = "naturel, débit vif, sans surjouer, sans souffle audible, sans ajouter un mot"
 PERSOS = {
  'sofia': {'nom': 'Sofia', 'voix': 'Kore', 'jeu': "Jeune femme française qui raconte sa journée à une personne proche. Voix claire, naturelle et sincère, émotion juste et retenue, jamais théâtrale. Pas de soupir, pas de souffle audible, pas de chuchotement. N'ajoute aucun mot"},
- 'thomas': {'nom': 'Thomas', 'voix': 'Puck', 'jeu': "Collègue français de 28 ans, commercial, chaleureux et insistant sans lourdeur, " + NAT},
- 'hugo': {'nom': 'Hugo', 'voix': 'Orus', 'jeu': "Chef d'équipe français de 40 ans, enthousiaste, un peu maladroit, " + NAT},
+ 'thomas': {'nom': 'Thomas', 'voix': 'Sadachbia', 'jeu': "Collègue français de 28 ans, voix d'homme, chaleureux et insistant sans lourdeur, " + NAT},
+ 'hugo': {'nom': 'Hugo', 'voix': 'Umbriel', 'jeu': "Chef d'équipe français de 40 ans, voix d'homme grave, enthousiaste, un peu maladroit, " + NAT},
  'nadia': {'nom': 'Nadia', 'voix': 'Sulafat', 'jeu': "Femme française de 52 ans, comptable, posée et bienveillante, " + NAT},
 }
 def pense(img, jeu, *st, **k): return P(img, 'sofia', jeu, *st, pensee=True, tag=k.pop('tag', 'vis'), **k)

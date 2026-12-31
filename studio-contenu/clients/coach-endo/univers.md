@@ -42,8 +42,8 @@ Deux femmes, deux vies, la même chose vécue. Elles ne se connaissent pas. Un m
 | Noé, 6 | fils | veut jouer maintenant | à créer | à tester |
 | Monique, 66 | belle-mère | « Tu te reposes beaucoup » | à créer | Despina |
 | Nadia, 52 | comptable, alliée | comprend sans poser de question | existe | Sulafat |
-| Thomas, 28 | commercial de son équipe | gentil, insistant, ne voit rien | existe | Puck |
-| Hugo, 40 | directeur | enthousiaste et maladroit, fixe les échéances | existe | Orus |
+| Thomas, 28 | commercial de son équipe | gentil, insistant, ne voit rien | existe | Sadachbia |
+| Hugo, 40 | directeur | enthousiaste et maladroit, fixe les échéances | existe | Umbriel |
 
 **Tenues** : travail (pull crème) · réunion client (blazer bleu nuit) · maison (cardigan vert sauge) · week-end (marinière).
 
