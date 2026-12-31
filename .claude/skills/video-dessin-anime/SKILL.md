@@ -5,8 +5,13 @@ description: Toute la chaîne d'une vidéo dessin animé 9:16 (Reel, TikTok) du 
 
 # Vidéo dessin animé, du sujet à la livraison (un épisode = un dossier + `episode.json`)
 
-Animation, voix et montage de référence, validés « excellent » par Hari le 30/12/2026 :
-`studio-contenu/clients/coach-endo/videos/douleur-au-travail/v3/` (vidéo `…-v4.mp4`). Partir de ce dossier.
+**Référence actuelle, validée par Hari (« très bien ») : la série 2**, dans `studio-contenu/clients/coach-endo/videos/` :
+`fatigue`, `cycle-planning`, `deplacement-pro`, `open-space`, `on-ne-me-croit-pas` (`<sujet>-v2.mp4`). Partir de là :
+rendu, trait, voix, mixage, CTA. Les deux premières vidéos (`douleur-au-travail`, `excuses-douleur`) ont l'ancien rendu
+et l'ancien CTA : ne pas les copier.
+
+**Nouvel épisode, le plus court chemin** : ajouter l'épisode dans `serie-2/episodes.py` (textes, plans, tenue, couleurs) →
+devis et « go » pour les images manquantes → `python3 serie-2/episodes.py` (écrit les `episode.json`) → étapes 3 à 8.
 
 ## Les deux arrêts obligatoires
 1. **Avant toute génération d'image** (demande de Hari) : annoncer le modèle, le coût unitaire (`picsart_preflight`,
@@ -25,13 +30,14 @@ Animation, voix et montage de référence, validés « excellent » par Hari le 
   Personnage vu de loin : `trait` plus petit sur le plan (1.6 à 2.1). Gratuit, aucune image à regénérer.
 - **Trois accroches ensemble dès la première image** : ce qu'on voit (plan large, la main sur le ventre, le calendrier),
   le texte à l'écran, la voix. Le premier plan part du plan large et avance vers le visage. `accroche` : `|` coupe la ligne.
-- Exemples : `fatigue`, `cycle-planning`, `deplacement-pro`, `open-space`, `on-ne-me-croit-pas`, écrits par
-  `serie-2/episodes.py` (textes) et `serie-2/visages.json` (réglages des visages).
+- Réglages des visages (bouche, yeux, sourcils, zoom) : `serie-2/visages.json`.
+- **Masques** : dans `modes.json`, `[x0,y0,x1,y1]` retire une zone, un 5e nombre (`1`) l'ajoute. Un coin du pull qui garde
+  l'ancienne couleur = un trou du masque : regarder le début ET la fin du plan, la caméra en montre plus ou moins.
 
 ## 1. Sujet
 - Prendre un sujet qui a déjà son carrousel (`studio-contenu/clients/coach-endo/carrousels/<sujet>/carrousel.json`) :
   le texte en vient, et le CTA renvoie vers un contenu qui existe.
-- Déjà faits : `douleur-au-travail`, `excuses-douleur`, et les 5 de la série 2 ci-dessus. Suite : `sujets-a-venir.md`.
+- Déjà faits : `douleur-au-travail`, `excuses-douleur`, et les 5 de la série 2 ci-dessus. Idées suivantes : `studio-contenu/moteur/carrousel/skill-v2/sujets-a-venir.md`.
 
 ## 2. Texte
 - **Toujours commencer par la situation ET l'état de la personne**, dès la première seconde, à la voix et à l'écran.
@@ -40,7 +46,7 @@ Animation, voix et montage de référence, validés « excellent » par Hari le 
 - Ordre : ① situation et état → ② le basculement → ③ ce que les autres voient → ④ ce qu'elle vit → ⑤ le geste ou l'outil
   → ⑥ la phrase qui change la suite → ⑦ soulagement → ⑧ CTA.
 - Une émotion par réplique, 12 mots au plus, du parlé, pas de phrase descriptive.
-- Un personnage par plan, nouveau plan à chaque réplique. 45 à 60 s. Aucune promesse de santé ni chiffre sans source.
+- Un personnage par plan, nouveau plan à chaque réplique. 35 à 40 s, 11 à 14 plans. Aucune promesse de santé ni chiffre sans source.
 - **CTA (Hari, 30/12/2026)** : plus de « Le même problème ? ». Affiché : « Endométriose / Kit complet en bio ». Dit par
   Léa : « Le kit complet est en bio, pour mieux gérer l'endométriose au quotidien. » `"carte_fin": {"image": "<plan du
   kit>", "lignes": ["Endométriose", "Kit complet en bio"], "sous": "Pour mieux gérer au quotidien",
@@ -55,7 +61,9 @@ Animation, voix et montage de référence, validés « excellent » par Hari le 
 - **Mêmes personnages d'un épisode à l'autre** (Léa, Sofia, Marc, Karim) ; un nouveau rôle = une nouvelle fiche,
   ajoutée à la bibliothèque.
 - Une image sert à plusieurs plans (autre cadrage, saut sur le visage, lumière par `humeur`) ; une phrase qui se répète
-  (les excuses) garde exprès la même image. Repère de l'épisode 2 : 17 plans pour 3 images neuves (3 crédits).
+  (les excuses) garde exprès la même image. Repères : 3 images neuves pour l'épisode 2,
+  environ 6 par vidéo pour la série 2 (30 images, 1 crédit pièce). **Valider le style sur 1 ou 2 images avant d'en lancer
+  une série** : 34 crédits perdus sur un style refusé.
 - Écrire dans `texte.md` la table « image → plans » avant de générer. Consignes prêtes : `references/images.md`.
 - **Sans texte dans l'image**, bouche entière et dégagée, visage de face ou trois quarts, quart haut calme.
   Ni rose ni rouge ; tons naturels (voir « Rendu demandé »). Même trait que le rendu de référence, pas peint.
@@ -65,13 +73,14 @@ Animation, voix et montage de référence, validés « excellent » par Hari le 
 - Google Gemini TTS (`gemini-3.1-flash-tts-preview`, clé `GOOGLE_API_KEY`, quelques centimes par épisode),
   **une consigne de jeu par réplique** (`jeu` : émotion, intention). Jamais `edge-tts` (lente, sans émotion).
 - **Léa : Autonoe.** « Intonation et émotion au maximum, mais pas exagérées, pas surjouées » : confidence sincère,
-  jamais théâtrale, pas enjouée, sans mot ni cri ajouté. Reprendre le `jeu` de `personnages.lea` du rendu de référence.
-  Pour les répliques : « inquiète et découragée, sans crier », jamais « paniquée » ni « très enthousiaste ».
+  jamais théâtrale, pas enjouée, sans mot ni cri ajouté. Reprendre le `jeu` de `personnages.lea` de la série 2.
 - **Pas de voix surjouée ni de souffle** : écrire `jeu` avec des mots neutres (« d'un ton neutre et calme, comme un simple
   constat dit à une amie »). « Tendue », « blessée », « soulagée », « touchée » font surjouer. Réglage : `"prises": 11, "avis": 3, "sobre": true`.
   Jusqu'à onze prises, chacune notée trois fois (un seul avis varie trop), la meilleure est gardée. `sobre` coupe l'écho des
   pensées et les bruits d'air du mixage, qui s'entendent comme un souffle. Repère sur les voix seules : souffle ≤ 3 et
-  surjeu ≤ 4 en moyenne ; comparer aussi le mixage à celui d'une vidéo validée. Si l'ouverture reste jouée, reformuler.
+  surjeu ≤ 4 en moyenne ; mixage complet de la série 2 : souffle 3 à 6, surjeu 4 à 6. Ces notes varient d'une écoute à
+  l'autre : elles servent à trier les prises, **c'est l'écoute de Hari qui valide**. Une réplique qui reste jouée : la
+  reformuler en phrase simple (sans question, liste ni pause dramatique), et ne refaire que celle-là.
 - Sofia Kore, Marc Zubenelgenubi, Karim Charon, médecins Algieba et Gacrux. Autre voix : `voix.py casting <dossier> "<phrase>" Aoede,Autonoe,Leda`.
 - `tempo` 1.06 ; les pauses de plus de 0,4 s sont raccourcies (`pause_max`) ; une réplique qui traîne : `tempo` 1.12 à
   1.22 sur le plan. Lire les durées affichées : plus de 0,5 s par mot = à reprendre.
@@ -103,7 +112,8 @@ de l'ancienne bouche reste visible à la fermeture), `yeux` (`clin: false` pour 
 1. Planche des bouches à tous les niveaux pour chaque plan qui parle : aucun trait parasite.
 2. Planche contact (`fps=1/2.4,tile=7x4`) : accroche, sous-titres, cadrages, CTA, rien de coupé.
 3. Transcriptions sans alerte ; volume autour de -15 LUFS.
-4. Dire à Hari ce qui n'a pas été écouté.
+4. Dire à Hari ce qui n'a pas été écouté, et nommer les répliques les plus faibles.
+5. Une fois une version validée, ne plus y toucher sans demande.
 
 ## 8. Livrer
 Envoyer le `.mp4` (`SendUserFile`), committer le dossier (le `.gitignore` de la référence écarte les fichiers de travail),
