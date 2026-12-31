@@ -48,6 +48,11 @@ devis et « go » pour les images manquantes → `python3 serie-2/episodes.py` (
   l'ancienne couleur = un trou du masque : regarder le début ET la fin du plan, la caméra en montre plus ou moins.
 
 ## 1. Sujet
+- **D'abord lire le registre Notion « Sujets vidéos endométriose (dessin animé) »** (Hari, 31/12/2026 : ne jamais
+  refaire un sujet ni une situation). Base https://app.notion.com/p/447212171e44819cb267f0020fbe57e2, source
+  `collection://44721217-1e44-8178-a9f0-000b9bd5941e`. Comparer la **situation** (lieu, déclencheur, demande, issue), pas
+  seulement le titre : un carrousel existant ne veut pas dire que la situation est neuve. Prendre une ligne « À faire »,
+  la passer « En cours » avec sa situation, puis « Fait » à la livraison.
 - Prendre un sujet qui a déjà son carrousel (`studio-contenu/clients/coach-endo/carrousels/<sujet>/carrousel.json`) :
   le texte en vient, et le CTA renvoie vers un contenu qui existe.
 - Déjà faits : `douleur-au-travail`, `excuses-douleur`, et les 5 de la série 2 ci-dessus. Idées suivantes : `studio-contenu/moteur/carrousel/skill-v2/sujets-a-venir.md`.

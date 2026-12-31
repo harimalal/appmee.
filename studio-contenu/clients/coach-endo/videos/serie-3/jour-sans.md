@@ -1,4 +1,4 @@
-# La crise juste avant la réunion (carrousel « jour-sans ») : texte À VALIDER
+# La crise juste avant la réunion : ÉCARTÉ (31/12/2026), même situation que « Douleur au travail »
 
 Héroïne : Sofia. Avec : Marc (responsable) et Thomas. Un seul lieu : l'open space ; un souvenir chez Sofia.
 À l'écran : « Réunion dans dix minutes. | Et la crise arrive. »
