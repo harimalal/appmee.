@@ -5,6 +5,10 @@ description: Toute la chaîne d'une vidéo dessin animé 9:16 (Reel, TikTok) du 
 
 # Vidéo dessin animé, du sujet à la livraison (un épisode = un dossier + `episode.json`)
 
+**Dernière validation de Hari (31/12/2026, « validé 100 % »)** : `serie-3`, épisode `refuser-afterwork`. À reprendre sur
+toutes les prochaines vidéos : première phrase, sous-titres qui défilent, voix fixes du bon sexe. Seul reproche, à corriger
+dès le prochain épisode : les lieux (voir « Un lieu par épisode »).
+
 **Référence actuelle, validée par Hari (« très bien ») : la série 2**, dans `studio-contenu/clients/coach-endo/videos/` :
 `fatigue`, `cycle-planning`, `deplacement-pro`, `open-space`, `on-ne-me-croit-pas` (`<sujet>-v2.mp4`). Partir de là :
 rendu, trait, voix, mixage, CTA. Les deux premières vidéos (`douleur-au-travail`, `excuses-douleur`) ont l'ancien rendu
@@ -50,6 +54,11 @@ devis et « go » pour les images manquantes → `python3 serie-2/episodes.py` (
   Jamais une date, un décor ou un titre neutre en ouverture.
 - Ordre : ① situation et état → ② le basculement → ③ ce que les autres voient → ④ ce qu'elle vit → ⑤ le geste ou l'outil
   → ⑥ la phrase qui change la suite → ⑦ soulagement → ⑧ CTA.
+- **La première phrase** (Hari, 31/12/2026) : une seule, courte, ce que pense le personnage principal face à la
+  situation (validée : « Quelle excuse je vais encore pouvoir trouver ? »). Le grand titre à l'écran plante la situation.
+- **Un lieu par épisode** (Hari, 31/12/2026) : tous les personnages sont dans le même espace, y évoluent et s'y
+  répondent. Pas une réplique au bureau et la réponse dehors. Changer de lieu seulement si tout le monde se déplace
+  ensemble, et que ça se voit (plan d'ensemble).
 - Une émotion par réplique, 12 mots au plus, du parlé, pas de phrase descriptive.
 - **Planter le décor avec tout le monde** (Hari, 31/12/2026) : au début, et à chaque nouveau lieu, un **plan d'ensemble**
   avec toutes les personnes qui interviennent (qui est là, où, comment c'est disposé : bureau, sortie dans la rue,
@@ -107,7 +116,7 @@ devis et « go » pour les images manquantes → `python3 serie-2/episodes.py` (
 - La bouche est le **dessin d'origine** resserré ou ouvert (`type` : `ouverte`, `sourire`, `ligne`), jamais une bouche collée.
 - Police Inter normale, sous-titres sur toute la voix avec le nom de qui parle, étiquettes « Ce que je vis » /
   « Ce qu'ils voient ».
-- **Sous-titres qui défilent** (Hari, 31/12/2026), à mettre sur tout nouvel épisode : `"sous_titres": "defile"`.
+- **Sous-titres qui défilent** (Hari, 31/12/2026), style par défaut de `film.py`.
   Une seule ligne, le mot prononcé en jaune avec un petit rebond. Les instants des mots viennent de `aligne.py`
   (`pip install pocketsphinx`, `apt-get install espeak-ng`) ; si `voix.py` écrit « alignement indisponible », le dire.
   Morceaux de `st` courts (≤ 35 caractères) pour tenir sur la ligne sans rapetisser.
@@ -116,6 +125,7 @@ devis et « go » pour les images manquantes → `python3 serie-2/episodes.py` (
 ```bash
 export PYTHONDONTWRITEBYTECODE=1
 S=.claude/skills/video-dessin-anime/scripts
+pip install -q pocketsphinx; which espeak-ng || apt-get install -y -q espeak-ng   # calage des sous-titres
 python3 $S/voix.py <dossier>/episode.json <dossier>   # payant à la réplique, en cache dans brut/
 python3 $S/film.py <dossier>/episode.json <dossier>   # image (ajouter des numéros pour refaire des plans)
 python3 $S/son.py  <dossier>/episode.json <dossier>   # son et montage -> final.mp4

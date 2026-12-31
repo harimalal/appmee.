@@ -280,7 +280,7 @@ def subtitle(text, lab, pensee):
 JAUNE = (255, 214, 10)
 
 class Defile:
-    """Sous-titre sur une seule ligne, le mot prononcé en jaune (ep['sous_titres'] = 'defile')."""
+    """Sous-titre sur une seule ligne, le mot prononcé en jaune (par défaut ; 'fixe' pour l'ancien style)."""
     def __init__(self, text, lab, pensee, instants):
         mots = re.sub(r'« +', '«\u00a0', re.sub(r' +([?!:;»])', '\u00a0\\1', text)).split(' ')
         corps = 60
@@ -539,7 +539,7 @@ def rendu(n):
     rnd = random.Random(n); clins = []; tb = rnd.uniform(0.4, 1.0)
     while tb < E.DUR[n] and p.get('clin', True): clins.append(tb); tb += rnd.uniform(1.8, 3.0)
     lab, pensee = E.qui(n)
-    subs = (defiles(n, lab, pensee) if E.ep.get('sous_titres') == 'defile'
+    subs = (defiles(n, lab, pensee) if E.ep.get('sous_titres', 'defile') == 'defile'
             else [(a, b, subtitle(s, lab, pensee)) for a, b, s in morceaux(n)])
     for f in range(total):
         t = f/FPS
