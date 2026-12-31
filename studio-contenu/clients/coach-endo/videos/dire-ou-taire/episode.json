@@ -31,6 +31,7 @@
  "avis": 3,
  "sobre": true,
  "sous_titres": "defile",
+ "vif": 1.0,
  "personnages": {
   "lea": {
    "nom": "Léa",
@@ -107,7 +108,13 @@
    "amb": "bureau",
    "humeur": {
     "vig": 0.22
-   }
+   },
+   "pull_zone": [
+    0,
+    0,
+    400,
+    1376
+   ]
   },
   {
    "img": "serie-2/images/plans/marc-parle",

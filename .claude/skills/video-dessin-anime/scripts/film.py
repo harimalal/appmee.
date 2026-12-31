@@ -190,6 +190,12 @@ def masque(img):
     f = E.image(img); m = os.path.join(os.path.dirname(os.path.dirname(f)), 'masques', os.path.basename(img)+'.png')
     return Image.open(m).convert('L') if os.path.exists(m) else None
 
+def masque_pull(p):
+    """Masque limité à `pull_zone` [x0,y0,x1,y1] quand un autre personnage porte du bleu (cravate, chemise) sur la même image."""
+    M = masque(p['img'])
+    if M is None or not p.get('pull_zone'): return M
+    z = Image.new('L', M.size, 0); z.paste(M.crop(p['pull_zone']), tuple(p['pull_zone'][:2])); return z
+
 def reteinte(im, vers, marge=22, M=None):
     """Change la couleur du pull marine de Léa (même ombrage, même trait) : une tenue par épisode, sans nouvelle image."""
     from scipy import ndimage
@@ -209,6 +215,18 @@ def reteinte(im, vers, marge=22, M=None):
     bleu = np.clip((part - .1)/.2, 0, 1)[..., None]                # le contour noir garde sa couleur
     neuf = np.array(vers, np.float32)*(lum/ref)[..., None]**0.85
     return Image.fromarray(np.clip(a*(1-doux*bleu) + neuf*doux*bleu, 0, 255).astype(np.uint8))
+
+def avive(im, M, f):
+    """Rendu BD plus vif (`vif` dans episode.json, 1 = dosage de référence) : couleurs et contraste relevés, décor pâle réchauffé.
+    Seules les couleurs changent, jamais le dessin ; `M` (masque des personnages) évite de teinter peau et vêtements clairs."""
+    from scipy import ndimage
+    a = np.asarray(im).astype(np.float32); poids = np.array([.3, .59, .11], np.float32)
+    fond = 0.0 if M is None else (1 - ndimage.gaussian_filter((np.asarray(M) > 127).astype(np.float32), 1.0))[..., None]
+    lum = (a @ poids)[..., None]
+    a = np.clip(lum + (a - lum)*(1 + f*(0.24 + 0.22*fond)), 0, 255)/255
+    a = a + f*0.55*(a - 0.5)*a*(1 - a)                                     # courbe en S : contraste sans boucher noirs ni blancs
+    a = a*(1 + fond*f*np.clip(lum/255, 0, 1)*(np.array([1.0, .95, .87], np.float32) - 1))
+    return Image.fromarray(np.clip(a*255, 0, 255).astype(np.uint8))
 
 def epaissit(base, p):
     """Épaissit le trait du personnage (`trait` = pixels ajoutés, à l'échelle de l'image source), jamais celui du décor."""
@@ -501,7 +519,8 @@ def carte_fin(n, t):
     ligne(300, c['lignes'][0], font('Bold', 70), 0.05)
     ligne(392, c['lignes'][1], font('Bold', 70), 0.25)
     def disque():
-        im = Image.open(E.image(c['image'])).convert('RGB').crop((40, 340, 728, 1028)).resize((700,700), Image.LANCZOS).convert('RGBA')
+        im = Image.open(E.image(c['image'])).convert('RGB')
+        im = im.crop((40, 340, 728, 1028)).resize((700,700), Image.LANCZOS).convert('RGBA')
         m = Image.new('L', (2800,2800), 0); ImageDraw.Draw(m).ellipse((0,0,2799,2799), fill=255)
         im.putalpha(m.resize((700,700), Image.LANCZOS))
         ring = Image.new('RGBA', (2912,2912), (0,0,0,0)); ImageDraw.Draw(ring).ellipse((0,0,2911,2911), fill=PALE+(255,))
@@ -525,7 +544,8 @@ def rendu(n):
         for f in range(total): enc.stdin.write(np.asarray(carte_fin(n, f/FPS)).tobytes())
         enc.stdin.close(); enc.wait(); return
     src = Image.open(E.image(p['img'])).convert('RGB')
-    if E.ep.get('pull') and os.path.basename(p['img']).startswith(('lea-', 'carnet', 'calendrier')): src = reteinte(src, E.ep['pull'], p.get('pull_marge', 22), masque(p['img']))
+    if E.ep.get('pull') and os.path.basename(p['img']).startswith(('lea-', 'carnet', 'calendrier')): src = reteinte(src, E.ep['pull'], p.get('pull_marge', 22), masque_pull(p))
+    if E.ep.get('vif'): src = avive(src, masque(p['img']), E.ep['vif'])
     base = np.array(src.resize((src.width*K, src.height*K), Image.LANCZOS).filter(ImageFilter.UnsharpMask(1.6, 60, 2)))
     base = epaissit(base, p)
     if p.get('bouche') and E.ep.get('trait'): p['bouche'] = {**p['bouche'], 'trait': E.ep['trait'], 'er': [v + int(E.ep['trait']+1) for v in p['bouche']['er']]}

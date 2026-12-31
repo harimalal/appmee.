@@ -16,7 +16,8 @@ Refaire le devis à chaque épisode : les prix changent. Premier épisode : 34 i
 2. Dans `imageUrls` : 1. le décor, 2. la fiche du personnage, 3. un plan réussi du même personnage (trait).
 3. Décor d'abord, puis les plans ; télécharger avec `curl`, recadrer en 768×1376, regarder chaque image.
 
-## Style actuel (série 2) : naturel, pas vif
+## Style actuel (série 2) : couleurs naturelles à la génération
+Le rendu BD plus vif demandé le 31/12/2026 se fait au montage (`"vif": 1.0`), sans regénérer d'image.
 Référence n° 1 = une image de Léa de `serie-2/images/plans/` (lien dans le catalogue). Consigne :
 ```
 Same animated series as IMAGE 1: exact same character LEA (face, hair, navy sweater), same bold thick outlines on the character, same natural

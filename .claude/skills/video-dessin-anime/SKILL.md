@@ -25,7 +25,11 @@ devis et « go » pour les images manquantes → `python3 serie-2/episodes.py` (
 ## Rendu demandé par Hari (30/12/2026) : à appliquer à chaque épisode
 - **Réaliste, sans exagérer.** Pas de cernes ni de visage marqué (« on dirait qu'elle est battue »), expressions retenues.
 - **Un seul sujet par vidéo**, une vraie situation du quotidien, tenue du début à la fin. Pas toujours la fatigue.
-- **Couleurs naturelles et variées** : jamais du vert et du jaune partout, jamais de couleurs trop vives. La tenue et
+- **Rendu BD, légèrement plus vif** (Hari, 31/12/2026, sur « dire-ou-taire ») : `"vif": 1.0` dans **chaque** nouvel
+  `episode.json` (couleurs et contraste relevés au montage, décor pâle réchauffé, dessin inchangé, carte de fin telle
+  quelle). Comparer avec `refuser-afterwork` avant de livrer : une vidéo pâle à côté est un échec.
+- **Deux personnages sur une image** : `pull_zone` sur le plan, sinon la tenue de Léa reteint aussi la cravate de Marc.
+- **Couleurs variées** : jamais du vert et du jaune partout, vif sans être criard. La tenue et
   l'accent changent à chaque épisode : `"pull": [r,g,b]` reteint le pull de Léa sans nouvelle image, `"couleurs"`
   (`fonce`, `accent`, `clair`) règle l'habillage.
 - **Décors dessin animé**, au trait, pas peints.

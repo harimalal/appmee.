@@ -61,10 +61,11 @@ def ecrit_dire():
     s2.V, s2.I = V_DT, 'serie-2/images/plans/'
     plans = [s2.plan(q, i) for i, q in enumerate(DIRE, 1)]
     plans[0]['img'] = 'serie-3/images/plans/' + NEUF
+    plans[0]['pull_zone'] = [0, 0, 400, 1376]                  # la cravate de Marc reste bleu marine
     s2.V, s2.I = ancien
     d = f'{VIDEOS}/dire-ou-taire'; os.makedirs(d, exist_ok=True)
     ep = {'titre': "Le dire ou non à son chef", 'couleurs': {'fonce': [30, 40, 58], 'accent': [184, 214, 208], 'clair': [246, 243, 238]}, 'images': '..', 'pull': [70, 108, 112], 'trait': 2.5,
-          'accroche': "Deux retards ce mois-ci.|Mon chef veut comprendre.", 'modele_voix': 'gemini-3.1-flash-tts-preview', 'tempo': 1.06, 'prises': 11, 'avis': 3, 'sobre': True, 'sous_titres': 'defile',
+          'accroche': "Deux retards ce mois-ci.|Mon chef veut comprendre.", 'modele_voix': 'gemini-3.1-flash-tts-preview', 'tempo': 1.06, 'prises': 11, 'avis': 3, 'sobre': True, 'sous_titres': 'defile', 'vif': 1.0,
           'personnages': {k: s2.PERSOS[k] for k in ('lea', 'marc')},
           'carte_fin': {'image': 'serie-2/images/plans/kit', 'lignes': ['Endométriose', 'Kit complet en bio'], 'sous': 'Pour mieux gérer au quotidien', 'bouton': 'Lien en bio'},
           'plans': plans}
