@@ -1469,25 +1469,19 @@
  "serie-3/images/personnages/ines": {
   "type": "fiche",
   "description": "Cousine Inès : longues tresses en queue de cheval, débardeur jaune",
-  "utilisee_dans": [
-   "c-est-pour-quand"
-  ],
+  "utilisee_dans": [],
   "url": "https://gcdn.picsart.com/editing-temp/5dba2c8d-088f-4151-a75b-5f23b13c2274.jpeg"
  },
  "serie-3/images/personnages/josy": {
   "type": "fiche",
   "description": "Tante Josy : cheveux blonds miel bouclés, haut vert d’eau",
-  "utilisee_dans": [
-   "c-est-pour-quand"
-  ],
+  "utilisee_dans": [],
   "url": "https://gcdn.picsart.com/editing-temp/9056a704-5856-4c6c-9057-1ef611407cba.jpeg"
  },
  "serie-3/images/personnages/mamie": {
   "type": "fiche",
   "description": "Mamie : chignon blanc, lunettes rondes, gilet lilas",
-  "utilisee_dans": [
-   "c-est-pour-quand"
-  ],
+  "utilisee_dans": [],
   "url": "https://gcdn.picsart.com/editing-temp/75bb47d9-226d-41bd-b4c1-4278d521a13c.jpeg"
  },
  "serie-3/images/personnages/mere": {
@@ -1499,9 +1493,7 @@
  "serie-3/images/personnages/patrick": {
   "type": "fiche",
   "description": "Oncle Patrick : chauve, moustache grise, chemisette bleu ciel",
-  "utilisee_dans": [
-   "c-est-pour-quand"
-  ],
+  "utilisee_dans": [],
   "url": "https://gcdn.picsart.com/editing-temp/d301721e-85e1-43ee-a4d1-43b42f6d6d75.jpeg"
  },
  "serie-3/images/plans/cpq-01": {
@@ -2193,6 +2185,513 @@
     469
    ]
   ]
+ },
+ "serie-3/images/plans/pm-01": {
+  "type": "plan",
+  "description": "Open space, Léa assise à son poste, Marc, Hugo et Karim debout derrière",
+  "utilisee_dans": [
+   "promotion-manquee"
+  ],
+  "yeux": [
+   [
+    344,
+    876,
+    8,
+    13
+   ],
+   [
+    443,
+    875,
+    8,
+    13
+   ]
+  ],
+  "sourcils": [
+   [
+    337,
+    842
+   ],
+   [
+    450,
+    842
+   ]
+  ],
+  "url": "https://gcdn.picsart.com/editing-temp/644d7256-fafc-4852-b172-a95cb9b20d37.jpeg"
+ },
+ "serie-3/images/plans/pm-02": {
+  "type": "plan",
+  "description": "Marc debout dans l’open space, bras ouverts, annonce joyeuse",
+  "utilisee_dans": [
+   "promotion-manquee"
+  ],
+  "bouche": {
+   "c": [
+    399,
+    678
+   ],
+   "er": [
+    65,
+    36
+   ],
+   "a": -2,
+   "type": "ouverte",
+   "marge": 17
+  },
+  "yeux": [
+   [
+    326,
+    574,
+    12,
+    20
+   ],
+   [
+    466,
+    573,
+    12,
+    20
+   ]
+  ],
+  "sourcils": [
+   [
+    317,
+    523
+   ],
+   [
+    473,
+    521
+   ]
+  ],
+  "url": "https://gcdn.picsart.com/editing-temp/b4e8f99b-fca3-4138-a58b-e43392106a8d.jpeg"
+ },
+ "serie-3/images/plans/pm-03": {
+  "type": "plan",
+  "description": "Hugo dans l’open space, deux mains sur la poitrine, ravi",
+  "utilisee_dans": [
+   "promotion-manquee"
+  ],
+  "bouche": {
+   "c": [
+    391,
+    643
+   ],
+   "er": [
+    74,
+    38
+   ],
+   "a": -3,
+   "type": "ouverte",
+   "marge": 17
+  },
+  "yeux": [
+   [
+    322,
+    501,
+    11,
+    20
+   ],
+   [
+    453,
+    497,
+    11,
+    20
+   ]
+  ],
+  "url": "https://gcdn.picsart.com/editing-temp/37afa33a-3d63-470c-9c70-5dc90cea3d6e.jpeg"
+ },
+ "serie-3/images/plans/pm-04": {
+  "type": "plan",
+  "description": "Karim penché vers Léa à son poste, gobelet à la main",
+  "utilisee_dans": [
+   "promotion-manquee"
+  ],
+  "bouche": {
+   "c": [
+    295,
+    723
+   ],
+   "er": [
+    34,
+    20
+   ],
+   "a": 8,
+   "type": "ouverte",
+   "forme": 6,
+   "marge": 11
+  },
+  "yeux": [
+   [
+    279,
+    612,
+    11,
+    18
+   ],
+   [
+    377,
+    628,
+    9,
+    17
+   ]
+  ],
+  "url": "https://gcdn.picsart.com/editing-temp/c9655fec-22b6-4545-b15b-b8694b455c75.jpeg"
+ },
+ "serie-3/images/plans/pm-05": {
+  "type": "plan",
+  "description": "Léa debout qui applaudit, sourire forcé, open space",
+  "utilisee_dans": [
+   "promotion-manquee"
+  ],
+  "yeux": [
+   [
+    312,
+    500,
+    13,
+    19
+   ],
+   [
+    473,
+    500,
+    13,
+    19
+   ]
+  ],
+  "sourcils": [
+   [
+    302,
+    449
+   ],
+   [
+    486,
+    447
+   ]
+  ],
+  "url": "https://gcdn.picsart.com/editing-temp/2781fc80-90aa-4748-8f65-0fc4800fd276.jpeg"
+ },
+ "serie-3/images/plans/pm-06": {
+  "type": "plan",
+  "description": "Léa dans l’embrasure de la porte du bureau de Marc, inquiète",
+  "utilisee_dans": [
+   "promotion-manquee"
+  ],
+  "bouche": {
+   "c": [
+    418,
+    612
+   ],
+   "er": [
+    41,
+    29
+   ],
+   "a": 0,
+   "type": "ouverte",
+   "marge": 17
+  },
+  "yeux": [
+   [
+    355,
+    498,
+    11,
+    16
+   ],
+   [
+    488,
+    498,
+    11,
+    16
+   ]
+  ],
+  "sourcils": [
+   [
+    347,
+    454
+   ],
+   [
+    492,
+    454
+   ]
+  ],
+  "url": "https://gcdn.picsart.com/editing-temp/0b3aac0d-0fa1-434c-a0a8-a0db72c311e2.jpeg"
+ },
+ "serie-3/images/plans/pm-07": {
+  "type": "plan",
+  "description": "Marc assis à son bureau, un peu gêné, stylo à la main",
+  "utilisee_dans": [
+   "promotion-manquee"
+  ],
+  "bouche": {
+   "c": [
+    390,
+    776
+   ],
+   "er": [
+    57,
+    32
+   ],
+   "a": -2,
+   "type": "ouverte",
+   "marge": 17
+  },
+  "yeux": [
+   [
+    311,
+    667,
+    12,
+    20
+   ],
+   [
+    461,
+    666,
+    12,
+    20
+   ]
+  ],
+  "sourcils": [
+   [
+    302,
+    613
+   ],
+   [
+    467,
+    612
+   ]
+  ],
+  "url": "https://gcdn.picsart.com/editing-temp/8a63cc1f-fa64-4a7f-b6c5-d2adc47c4916.jpeg"
+ },
+ "serie-3/images/plans/pm-08": {
+  "type": "plan",
+  "description": "Léa sur le canapé le soir, bouillotte et ordinateur",
+  "utilisee_dans": [
+   "promotion-manquee"
+  ],
+  "yeux": [
+   [
+    343,
+    629,
+    7,
+    10
+   ],
+   [
+    420,
+    628,
+    7,
+    10
+   ]
+  ],
+  "sourcils": [
+   [
+    333,
+    600
+   ],
+   [
+    427,
+    598
+   ]
+  ],
+  "url": "https://gcdn.picsart.com/editing-temp/b2eda919-9708-40d6-b037-bc53ad2e3df6.jpeg"
+ },
+ "serie-3/images/plans/pm-09": {
+  "type": "plan",
+  "description": "Léa assise face au bureau, mains jointes, parle calmement",
+  "utilisee_dans": [
+   "promotion-manquee"
+  ],
+  "bouche": {
+   "c": [
+    388,
+    715
+   ],
+   "er": [
+    44,
+    24
+   ],
+   "a": -3,
+   "type": "ouverte",
+   "marge": 17
+  },
+  "yeux": [
+   [
+    323,
+    614,
+    11,
+    16
+   ],
+   [
+    456,
+    612,
+    11,
+    16
+   ]
+  ],
+  "sourcils": [
+   [
+    312,
+    572
+   ],
+   [
+    465,
+    570
+   ]
+  ],
+  "url": "https://gcdn.picsart.com/editing-temp/4affc3f9-8010-4220-a51f-351e134abc51.jpeg"
+ },
+ "serie-3/images/plans/pm-10": {
+  "type": "plan",
+  "description": "Marc penché en avant sur son bureau, surpris",
+  "utilisee_dans": [
+   "promotion-manquee"
+  ],
+  "bouche": {
+   "c": [
+    386,
+    778
+   ],
+   "er": [
+    65,
+    35
+   ],
+   "a": -3,
+   "type": "ouverte",
+   "marge": 17
+  },
+  "yeux": [
+   [
+    287,
+    648,
+    14,
+    24
+   ],
+   [
+    469,
+    644,
+    14,
+    24
+   ]
+  ],
+  "url": "https://gcdn.picsart.com/editing-temp/dd056bad-c036-4332-a6b7-34ded03871c6.jpeg"
+ },
+ "serie-3/images/plans/pm-11": {
+  "type": "plan",
+  "description": "Léa assise au bureau avec un carnet et un stylo, assurée",
+  "utilisee_dans": [
+   "promotion-manquee"
+  ],
+  "bouche": {
+   "c": [
+    394,
+    737
+   ],
+   "er": [
+    50,
+    28
+   ],
+   "a": -4,
+   "type": "ouverte",
+   "marge": 17
+  },
+  "yeux": [
+   [
+    327,
+    633,
+    11,
+    16
+   ],
+   [
+    460,
+    633,
+    11,
+    16
+   ]
+  ],
+  "sourcils": [
+   [
+    319,
+    595
+   ],
+   [
+    469,
+    595
+   ]
+  ],
+  "url": "https://gcdn.picsart.com/editing-temp/ec3972cf-0d99-428f-a13c-1023d9724992.jpeg"
+ },
+ "serie-3/images/plans/pm-12": {
+  "type": "plan",
+  "description": "Marc note dans un agenda ouvert et regarde devant lui",
+  "utilisee_dans": [
+   "promotion-manquee"
+  ],
+  "bouche": {
+   "c": [
+    384,
+    764
+   ],
+   "er": [
+    57,
+    31
+   ],
+   "a": -5,
+   "type": "ouverte",
+   "marge": 17
+  },
+  "yeux": [
+   [
+    307,
+    653,
+    12,
+    20
+   ],
+   [
+    455,
+    649,
+    12,
+    20
+   ]
+  ],
+  "url": "https://gcdn.picsart.com/editing-temp/73f932e6-e782-4be6-8c30-5abebf660246.jpeg"
+ },
+ "serie-3/images/plans/pm-13": {
+  "type": "plan",
+  "description": "Léa avec son sac et Karim, open space au soleil couchant",
+  "utilisee_dans": [
+   "promotion-manquee"
+  ],
+  "bouche": {
+   "c": [
+    233,
+    751
+   ],
+   "er": [
+    35,
+    19
+   ],
+   "a": -5,
+   "type": "ouverte",
+   "marge": 17
+  },
+  "yeux": [
+   [
+    173,
+    668,
+    10,
+    15
+   ],
+   [
+    290,
+    657,
+    10,
+    15
+   ]
+  ],
+  "sourcils": [
+   [
+    161,
+    630
+   ],
+   [
+    293,
+    616
+   ]
+  ],
+  "url": "https://gcdn.picsart.com/editing-temp/572ab6bd-b2a7-469e-b6bd-c511586d9ffa.jpeg"
  },
  "serie-3/images/plans/regles-01": {
   "type": "plan",

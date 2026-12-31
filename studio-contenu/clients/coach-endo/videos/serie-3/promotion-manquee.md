@@ -1,6 +1,6 @@
-# « La promotion, c'est pour Hugo » (Léa) : texte À VALIDER
+# « La promotion, c'est pour Hugo » (Léa) : version 1 livrée, à valider
 
-Proposé le 31/12/2026. Demande de Hari : thème travail, promotion manquée (absent du registre Notion).
+Proposé et validé (« Go ») le 31/12/2026. Demande de Hari : thème travail, promotion manquée (absent du registre Notion).
 
 Héroïne : Léa. Avec : Marc (responsable), Hugo (promu), Karim. Lieu : open space, puis le bureau de Marc ; un souvenir
 chez Léa. À l'écran (encart noir) : « La promotion, c'est pour Hugo. | Moi, j'étais « trop absente ». »
@@ -25,3 +25,9 @@ Voix : Léa Autonoe, Marc Zubenelgenubi, Hugo Umbriel, Karim Charon.
 
 Images : 13 plans neufs, aucune fiche à créer, `seedream-5.0-flash`, 1 crédit pièce (vérifié) : 13 crédits, jusqu'à 17
 avec les reprises. Version moins chère : 9 crédits en réutilisant 4 plans existants. Voix : quelques centimes.
+
+## Version 1 (31/12/2026)
+- `../promotion-manquee/promotion-manquee.mp4`, 38 s, -15 LUFS. Voix non écoutées, aucune alerte de transcription.
+- Répliques les plus faibles (notées théâtrales) : 5 « Souris. Applaudis. » surtout, puis 1 et 3.
+- 15 crédits sur 17 (13 plans, 2 retouches). Script : `pm.py` ; repères : `visages-pm.json`.
+- Clignements coupés sur les plans 5, 6, 9 et 11 : avec des paupières dessinées, ils laissent des trous.

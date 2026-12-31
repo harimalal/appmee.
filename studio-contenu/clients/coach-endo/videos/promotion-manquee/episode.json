@@ -1,0 +1,911 @@
+{
+ "titre": "La promotion, c'est pour Hugo",
+ "couleurs": {
+  "fonce": [
+   30,
+   40,
+   58
+  ],
+  "accent": [
+   184,
+   214,
+   208
+  ],
+  "clair": [
+   246,
+   243,
+   238
+  ]
+ },
+ "images": "..",
+ "pull": null,
+ "trait": 2.3,
+ "accroche": "La promotion, c'est pour Hugo.|Moi, j'étais « trop absente ».",
+ "encart": "noir",
+ "modele_voix": "gemini-3.1-flash-tts-preview",
+ "tempo": 1.06,
+ "prises": 11,
+ "avis": 3,
+ "sobre": true,
+ "sous_titres": "defile",
+ "vif": 1.0,
+ "personnages": {
+  "lea": {
+   "nom": "Léa",
+   "voix": "Autonoe",
+   "jeu": "Jeune femme française, voix naturelle et sincère, ton de conversation ordinaire, voix pleine et claire, débit vif, sans jouer, sans monter dans l'aigu, sans soupir, sans souffle audible, sans ajouter un mot"
+  },
+  "marc": {
+   "nom": "Marc",
+   "voix": "Zubenelgenubi",
+   "jeu": "Responsable français de 40 ans, posé, ton de conversation ordinaire, voix pleine et claire, débit vif, sans jouer, sans monter dans l'aigu, sans soupir, sans souffle audible, sans ajouter un mot"
+  },
+  "hugo": {
+   "nom": "Hugo",
+   "voix": "Umbriel",
+   "jeu": "Homme français de 30 ans, ton de conversation ordinaire, voix pleine et claire, débit vif, sans jouer, sans monter dans l'aigu, sans soupir, sans souffle audible, sans ajouter un mot"
+  },
+  "karim": {
+   "nom": "Karim",
+   "voix": "Charon",
+   "jeu": "Homme français de 35 ans, voix grave, ton de conversation ordinaire, voix pleine et claire, débit vif, sans jouer, sans monter dans l'aigu, sans soupir, sans souffle audible, sans ajouter un mot"
+  }
+ },
+ "carte_fin": {
+  "image": "serie-2/images/plans/kit",
+  "lignes": [
+   "Endométriose",
+   "Kit complet en bio"
+  ],
+  "sous": "Pour mieux gérer au quotidien",
+  "bouton": "Lien en bio"
+ },
+ "plans": [
+  {
+   "img": "serie-3/images/plans/pm-01",
+   "repliques": {
+    "qui": "lea",
+    "jeu": "pensée, ton calme et simple",
+    "st": [
+     "Deux ans que j’attends ce poste.",
+     "C'est aujourd'hui ?"
+    ],
+    "pensee": true
+   },
+   "musique": "chaud",
+   "amb": "bureau",
+   "humeur": {
+    "vig": 0.05
+   },
+   "queue": 0.12,
+   "cam": [
+    [
+     1.0,
+     384,
+     688
+    ],
+    [
+     1.4,
+     393,
+     860
+    ]
+   ],
+   "yeux": [
+    [
+     344,
+     876,
+     8,
+     13
+    ],
+    [
+     443,
+     875,
+     8,
+     13
+    ]
+   ],
+   "sourcils": [
+    [
+     337,
+     842
+    ],
+    [
+     450,
+     842
+    ]
+   ]
+  },
+  {
+   "img": "serie-3/images/plans/pm-02",
+   "repliques": {
+    "qui": "marc",
+    "jeu": "une annonce simple, ton normal",
+    "st": [
+     "Le nouveau chef d'équipe,",
+     "c'est… Hugo !"
+    ]
+   },
+   "musique": "chaud",
+   "amb": "bureau",
+   "humeur": {
+    "vig": 0.05
+   },
+   "queue": 0.12,
+   "cam": [
+    [
+     1.16,
+     388,
+     620
+    ],
+    [
+     1.02,
+     384,
+     688
+    ],
+    [
+     1.5,
+     388,
+     600
+    ],
+    [
+     1.6,
+     388,
+     600
+    ]
+   ],
+   "bouche": {
+    "c": [
+     399,
+     678
+    ],
+    "er": [
+     65,
+     36
+    ],
+    "a": -2,
+    "type": "ouverte",
+    "marge": 17
+   },
+   "yeux": [
+    [
+     326,
+     574,
+     12,
+     20
+    ],
+    [
+     466,
+     573,
+     12,
+     20
+    ]
+   ],
+   "sourcils": [
+    [
+     317,
+     523
+    ],
+    [
+     473,
+     521
+    ]
+   ],
+   "secousse": true,
+   "saut": "Hugo"
+  },
+  {
+   "img": "serie-3/images/plans/pm-03",
+   "repliques": {
+    "qui": "hugo",
+    "jeu": "ton content et simple",
+    "st": [
+     "Moi ? Sérieux ?",
+     "Demain, je paie les croissants !"
+    ]
+   },
+   "musique": "chaud",
+   "amb": "bureau",
+   "humeur": {
+    "vig": 0.05
+   },
+   "queue": 0.12,
+   "cam": [
+    [
+     1.0,
+     384,
+     688
+    ],
+    [
+     1.14,
+     388,
+     575
+    ]
+   ],
+   "bouche": {
+    "c": [
+     391,
+     643
+    ],
+    "er": [
+     74,
+     38
+    ],
+    "a": -3,
+    "type": "ouverte",
+    "marge": 17
+   },
+   "yeux": [
+    [
+     322,
+     501,
+     11,
+     20
+    ],
+    [
+     453,
+     497,
+     11,
+     20
+    ]
+   ]
+  },
+  {
+   "img": "serie-3/images/plans/pm-04",
+   "repliques": {
+    "qui": "karim",
+    "jeu": "ton neutre, à mi-voix mais timbrée",
+    "st": [
+     "J'aurais parié sur toi, Léa."
+    ]
+   },
+   "musique": "tension",
+   "amb": "bureau",
+   "humeur": {
+    "vig": 0.14
+   },
+   "queue": 0.12,
+   "cam": [
+    [
+     1.12,
+     360,
+     660
+    ],
+    [
+     1.02,
+     384,
+     688
+    ]
+   ],
+   "bouche": {
+    "c": [
+     295,
+     723
+    ],
+    "er": [
+     34,
+     20
+    ],
+    "a": 8,
+    "type": "ouverte",
+    "forme": 6,
+    "marge": 11
+   },
+   "yeux": [
+    [
+     279,
+     612,
+     11,
+     18
+    ],
+    [
+     377,
+     628,
+     9,
+     17
+    ]
+   ]
+  },
+  {
+   "img": "serie-3/images/plans/pm-05",
+   "repliques": {
+    "qui": "lea",
+    "jeu": "pensée, ton neutre, un simple constat",
+    "st": [
+     "Souris. Applaudis.",
+     "Ne pleure pas ici."
+    ],
+    "pensee": true
+   },
+   "musique": "tension",
+   "amb": "bureau",
+   "humeur": {
+    "vig": 0.14
+   },
+   "queue": 0.12,
+   "cam": [
+    [
+     1.0,
+     384,
+     688
+    ],
+    [
+     1.2,
+     390,
+     540
+    ]
+   ],
+   "yeux": [
+    [
+     312,
+     500,
+     13,
+     19
+    ],
+    [
+     473,
+     500,
+     13,
+     19
+    ]
+   ],
+   "sourcils": [
+    [
+     302,
+     449
+    ],
+    [
+     486,
+     447
+    ]
+   ],
+   "clin": false
+  },
+  {
+   "img": "serie-3/images/plans/pm-06",
+   "repliques": {
+    "qui": "lea",
+    "jeu": "question simple et posée",
+    "st": [
+     "Tu as une minute ?",
+     "Pourquoi pas moi ?"
+    ]
+   },
+   "musique": "tension",
+   "amb": "calme",
+   "humeur": {
+    "vig": 0.1
+   },
+   "queue": 0.12,
+   "cam": [
+    [
+     1.14,
+     418,
+     560
+    ],
+    [
+     1.02,
+     384,
+     688
+    ]
+   ],
+   "bouche": {
+    "c": [
+     418,
+     612
+    ],
+    "er": [
+     41,
+     29
+    ],
+    "a": 0,
+    "type": "ouverte",
+    "marge": 17
+   },
+   "yeux": [
+    [
+     355,
+     498,
+     11,
+     16
+    ],
+    [
+     488,
+     498,
+     11,
+     16
+    ]
+   ],
+   "sourcils": [
+    [
+     347,
+     454
+    ],
+    [
+     492,
+     454
+    ]
+   ],
+   "clin": false
+  },
+  {
+   "img": "serie-3/images/plans/pm-07",
+   "repliques": {
+    "qui": "marc",
+    "jeu": "ton neutre, un peu gêné",
+    "st": [
+     "Franchement ?",
+     "Tu as souvent été absente."
+    ]
+   },
+   "musique": "tension",
+   "amb": "calme",
+   "humeur": {
+    "vig": 0.1
+   },
+   "queue": 0.12,
+   "cam": [
+    [
+     1.0,
+     384,
+     688
+    ],
+    [
+     1.14,
+     386,
+     710
+    ],
+    [
+     1.5,
+     386,
+     700
+    ],
+    [
+     1.6,
+     386,
+     700
+    ]
+   ],
+   "bouche": {
+    "c": [
+     390,
+     776
+    ],
+    "er": [
+     57,
+     32
+    ],
+    "a": -2,
+    "type": "ouverte",
+    "marge": 17
+   },
+   "yeux": [
+    [
+     311,
+     667,
+     12,
+     20
+    ],
+    [
+     461,
+     666,
+     12,
+     20
+    ]
+   ],
+   "sourcils": [
+    [
+     302,
+     613
+    ],
+    [
+     467,
+     612
+    ]
+   ],
+   "saut": "absente"
+  },
+  {
+   "img": "serie-3/images/plans/pm-08",
+   "repliques": {
+    "qui": "lea",
+    "jeu": "pensée, ton neutre, un simple constat",
+    "st": [
+     "Absente ? J’ai fini le dossier Durand",
+     "depuis mon canapé."
+    ],
+    "pensee": true
+   },
+   "musique": "douleur",
+   "amb": "calme",
+   "humeur": {
+    "vig": 0.22
+   },
+   "queue": 0.12,
+   "cam": [
+    [
+     1.5,
+     384,
+     660
+    ],
+    [
+     1.02,
+     384,
+     688
+    ]
+   ],
+   "yeux": [
+    [
+     343,
+     629,
+     7,
+     10
+    ],
+    [
+     420,
+     628,
+     7,
+     10
+    ]
+   ],
+   "sourcils": [
+    [
+     333,
+     600
+    ],
+    [
+     427,
+     598
+    ]
+   ],
+   "tag": "vis"
+  },
+  {
+   "img": "serie-3/images/plans/pm-09",
+   "repliques": {
+    "qui": "lea",
+    "jeu": "ton calme et simple, une information",
+    "st": [
+     "J'ai une endométriose.",
+     "Certains jours, la douleur me bloque."
+    ]
+   },
+   "musique": "tension",
+   "amb": "calme",
+   "humeur": {
+    "vig": 0.1
+   },
+   "queue": 0.12,
+   "cam": [
+    [
+     1.0,
+     384,
+     688
+    ],
+    [
+     1.14,
+     388,
+     660
+    ],
+    [
+     1.5,
+     388,
+     650
+    ],
+    [
+     1.6,
+     388,
+     650
+    ]
+   ],
+   "bouche": {
+    "c": [
+     388,
+     715
+    ],
+    "er": [
+     44,
+     24
+    ],
+    "a": -3,
+    "type": "ouverte",
+    "marge": 17
+   },
+   "yeux": [
+    [
+     323,
+     614,
+     11,
+     16
+    ],
+    [
+     456,
+     612,
+     11,
+     16
+    ]
+   ],
+   "sourcils": [
+    [
+     312,
+     572
+    ],
+    [
+     465,
+     570
+    ]
+   ],
+   "clin": false,
+   "saut": "endométriose"
+  },
+  {
+   "img": "serie-3/images/plans/pm-10",
+   "repliques": {
+    "qui": "marc",
+    "jeu": "ton calme et simple",
+    "st": [
+     "Je ne savais pas.",
+     "Je te croyais moins motivée."
+    ]
+   },
+   "musique": "apaise",
+   "amb": "calme",
+   "humeur": {
+    "vig": 0.06
+   },
+   "queue": 0.12,
+   "cam": [
+    [
+     1.14,
+     384,
+     710
+    ],
+    [
+     1.02,
+     384,
+     688
+    ]
+   ],
+   "bouche": {
+    "c": [
+     386,
+     778
+    ],
+    "er": [
+     65,
+     35
+    ],
+    "a": -3,
+    "type": "ouverte",
+    "marge": 17
+   },
+   "yeux": [
+    [
+     287,
+     648,
+     14,
+     24
+    ],
+    [
+     469,
+     644,
+     14,
+     24
+    ]
+   ]
+  },
+  {
+   "img": "serie-3/images/plans/pm-11",
+   "repliques": {
+    "qui": "lea",
+    "jeu": "ton assuré et posé",
+    "st": [
+     "Juge mon travail.",
+     "Les critères par écrit, et une date ?"
+    ]
+   },
+   "musique": "apaise",
+   "amb": "calme",
+   "humeur": {
+    "vig": 0.06
+   },
+   "queue": 0.12,
+   "cam": [
+    [
+     1.0,
+     384,
+     688
+    ],
+    [
+     1.14,
+     392,
+     690
+    ],
+    [
+     1.5,
+     392,
+     670
+    ],
+    [
+     1.6,
+     392,
+     670
+    ]
+   ],
+   "bouche": {
+    "c": [
+     394,
+     737
+    ],
+    "er": [
+     50,
+     28
+    ],
+    "a": -4,
+    "type": "ouverte",
+    "marge": 17
+   },
+   "yeux": [
+    [
+     327,
+     633,
+     11,
+     16
+    ],
+    [
+     460,
+     633,
+     11,
+     16
+    ]
+   ],
+   "sourcils": [
+    [
+     319,
+     595
+    ],
+    [
+     469,
+     595
+    ]
+   ],
+   "clin": false,
+   "saut": "travail"
+  },
+  {
+   "img": "serie-3/images/plans/pm-12",
+   "repliques": {
+    "qui": "marc",
+    "jeu": "ton calme, un engagement simple",
+    "st": [
+     "Critères vendredi.",
+     "On en reparle en mars. Promis."
+    ]
+   },
+   "musique": "apaise",
+   "amb": "calme",
+   "humeur": {
+    "vig": 0.06
+   },
+   "queue": 0.12,
+   "cam": [
+    [
+     1.14,
+     382,
+     710
+    ],
+    [
+     1.02,
+     384,
+     688
+    ]
+   ],
+   "bouche": {
+    "c": [
+     384,
+     764
+    ],
+    "er": [
+     57,
+     31
+    ],
+    "a": -5,
+    "type": "ouverte",
+    "marge": 17
+   },
+   "yeux": [
+    [
+     307,
+     653,
+     12,
+     20
+    ],
+    [
+     455,
+     649,
+     12,
+     20
+    ]
+   ]
+  },
+  {
+   "img": "serie-3/images/plans/pm-13",
+   "repliques": {
+    "qui": "lea",
+    "jeu": "ton calme et confiant",
+    "st": [
+     "Pas cette fois, Karim.",
+     "Mais j'ai une date."
+    ]
+   },
+   "musique": "apaise",
+   "amb": "bureau",
+   "humeur": {
+    "vig": 0.1
+   },
+   "queue": 0.12,
+   "cam": [
+    [
+     1.0,
+     384,
+     688
+    ],
+    [
+     1.12,
+     300,
+     700
+    ]
+   ],
+   "bouche": {
+    "c": [
+     233,
+     751
+    ],
+    "er": [
+     35,
+     19
+    ],
+    "a": -5,
+    "type": "ouverte",
+    "marge": 17
+   },
+   "yeux": [
+    [
+     173,
+     668,
+     10,
+     15
+    ],
+    [
+     290,
+     657,
+     10,
+     15
+    ]
+   ],
+   "sourcils": [
+    [
+     161,
+     630
+    ],
+    [
+     293,
+     616
+    ]
+   ]
+  },
+  {
+   "fin": true,
+   "musique": "chaud",
+   "queue": 1.0,
+   "tempo": 1.12,
+   "repliques": {
+    "qui": "lea",
+    "jeu": "simple et chaleureuse, comme un conseil",
+    "st": [
+     "Le kit complet est en bio,",
+     "pour mieux gérer l'endométriose au quotidien."
+    ]
+   }
+  }
+ ]
+}
