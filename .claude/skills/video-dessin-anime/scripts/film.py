@@ -348,6 +348,23 @@ def morceaux(n):
         i += len([m for m in s.split() if any(c.isalnum() for c in m)])
     return [(t, debuts[k+1][0] if k+1 < len(debuts) else E.DUR[n], s) for k, (t, s) in enumerate(debuts)]
 
+def encart(lignes, corps, noir):
+    """Titre façon Instagram (`encart` : 'blanc' ou 'noir') : un fond arrondi épouse chaque ligne, texte de la couleur inverse."""
+    ft = font('ExtraBold', corps); asc, desc = ft.getmetrics()
+    fond, encre = ((14, 14, 16), (255, 255, 255)) if noir else ((255, 255, 255), (14, 14, 16))
+    mx, my, ray = 36, 16, 28; h = asc + desc + 2*my; larg = [int(ft.getlength(l)) + 2*mx for l in lignes]
+    W_, H_ = max(larg) + 80, h*len(lignes) + 80
+    m = Image.new('L', (W_*3, H_*3), 0); d = ImageDraw.Draw(m)
+    for i, w in enumerate(larg):
+        d.rounded_rectangle([(W_ - w)*1.5, (40 + i*h - (ray if i else 0))*3, (W_ + w)*1.5, (40 + (i+1)*h)*3], ray*3, fill=255)
+    m = m.resize((W_, H_), Image.LANCZOS)
+    im = Image.new('RGBA', (W_, H_), (0,0,0,0))
+    om = Image.new('L', (W_, H_), 0); om.paste(m, (0, 8)); om = om.filter(ImageFilter.GaussianBlur(12)).point(lambda v: v*.32)
+    im.paste((0, 0, 0, 255), (0, 0), om); im.paste(fond + (255,), (0, 0), m)
+    d = ImageDraw.Draw(im)
+    for i, l in enumerate(lignes): d.text((W_/2, 40 + i*h + h/2), l, font=ft, fill=encre + (255,), anchor='mm')
+    return im
+
 def shadow_text(text, ft):
     bb = ft.getbbox(text); asc, desc = ft.getmetrics()
     w, h = int(bb[2]-bb[0])+60, asc+desc+60
@@ -493,11 +510,13 @@ def habillage(n, fr, t, subs):
                      FONCE if voit else CREAM, YELLOW+(255,) if voit else FONCE+(235,), 30, 14))
         place(fr, tag, W/2, 170, alpha=ease(t/0.2))
     if n == 1:                                   # l'accroche : la question que se pose le personnage
-        acc = E.ep['accroche']; corps = 92         # « | » impose le saut de ligne
+        style = E.ep.get('encart')
+        acc = E.ep['accroche']; corps = 68 if style else 92         # « | » impose le saut de ligne
         lignes = acc.split('|') if '|' in acc else wrap(acc, font('ExtraBold', corps), 860)
-        while max(font('ExtraBold', corps).getlength(l) for l in lignes) > 960: corps -= 2
-        a = 1 if E.ep.get('couleurs') else ease((t-0.1)/0.35)      # lisible dès la première image
-        for i, l in enumerate(lignes):
+        while max(font('ExtraBold', corps).getlength(l) for l in lignes) > (900 if style else 960): corps -= 2
+        a = 1 if style or E.ep.get('couleurs') else ease((t-0.1)/0.35)      # lisible dès la première image
+        if style: place(fr, cached(('encart', style), lambda: encart(lignes, corps, style == 'noir')), W/2, 340)
+        for i, l in enumerate([] if style else lignes):
             place(fr, cached(('accroche', i), lambda: shadow_text(l, font('ExtraBold', corps))), W/2, 290 + 112*i + 30*(1-a), alpha=a)
     for i, (texte, x, y, ref, taille) in enumerate(p.get('bulles', [])):
         t0 = E.instant(n, ref)

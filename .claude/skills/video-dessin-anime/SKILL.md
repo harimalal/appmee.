@@ -26,6 +26,9 @@ Le dessin et la durée courte sont validés. À changer dès le prochain épisod
 - **Une histoire qui tourne** : des rebondissements, du mouvement. Sortir du schéma « elle a mal au travail, le travail
   ralentit, le responsable comprend » : famille, proches, amis, soin, hors du bureau.
 
+- **Titre de la première image dans un encart façon Instagram** : `"encart": "blanc"` (texte noir) ou `"noir"` (texte
+  blanc) dans `episode.json`. Vaut pour toutes les vidéos. **Toujours montrer une planche avant de relancer un rendu.**
+
 Épisode modèle : `serie-3/regles.py` (mère et fille, repères des visages dans `serie-3/visages-regles.json`).
 - **Images** : une image de base par lieu à partir des fiches, puis les autres plans du lieu à partir de cette base
   (personnages et décor restent les mêmes).
