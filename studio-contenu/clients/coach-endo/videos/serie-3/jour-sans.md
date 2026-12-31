@@ -11,7 +11,7 @@ Rendu : celui de la version 2 de « dire-ou-taire » (BD légèrement plus vif),
 | 3 | open space | sofia-bureau | Sofia (pensée) | La douleur monte. Je ne tiens plus assise. |
 | 4 | open space | sofia-parle | Sofia | Oui, oui… j'arrive. |
 | 5 | open space | marc-parle | Marc | Tu as mauvaise mine. Ça va ? |
-| 6 | souvenir, chez elle | sofia-maison | Sofia (pensée) | La dernière fois, j'ai tenu. J'ai payé tout le soir. |
+| 6 | souvenir, chez elle | sofia-maison | Sofia (pensée) | La dernière fois, j'ai tenu. Je l'ai payé le soir. |
 | 7 | open space | sofia-bureau | Sofia (pensée) | Cette fois, je demande. Sans donner de détails. |
 | 8 | open space | sofia-parle | Sofia | Marc, j'ai besoin de cinq minutes. Je reviens. |
 | 9 | open space | marc-doux | Marc | Prends-les. On commence par un autre point. |
