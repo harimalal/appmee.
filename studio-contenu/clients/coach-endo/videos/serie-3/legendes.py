@@ -154,6 +154,41 @@ Qu'est-ce qui vous aiderait à oser demander un aménagement ?""",
  yt="""Après deux retards, Marc demande à Léa ce qui se passe. Elle parle de son besoin sans nommer sa maladie et demande à commencer de chez elle."""),
 })
 
+s2.V.update({
+'c-est-pour-quand': dict(titre="« C'est pour quand ? »", pilier='Ce que vivent ces femmes',
+ ig="""« Sofia ! Oh, ce petit ventre… C'est pour quand ? »
+
+Il n'y a pas de bébé. Son ventre gonfle certaines semaines.
+
+En une minute, toute la famille s'emballe : le champagne, les chaussons, le groupe de discussion. Sofia finit par le dire : « Fausse alerte ! Ce n'est pas un bébé, c'est l'endométriose. »
+
+Une question à ne plus poser. Et vous, on vous l'a déjà posée ?""",
+ ig_tags='#endometriose #endobelly #maladieinvisible #famille #ventregonfle',
+ ig_com="La phrase à garder : « Pas de bébé. Mon ventre gonfle certaines semaines. »",
+ fb="""Anniversaire de Mamie au jardin. Un ventre gonflé, et toute la famille annonce une grossesse.
+
+Sauf qu'il n'y a pas de bébé. Sofia a mal, et il faudrait sourire.
+
+Vous avez déjà eu droit à « C'est pour quand ? » alors que vous n'attendiez rien ? Qu'avez-vous répondu ?""",
+ fb_tags='#endometriose #maladieinvisible',
+ li="""« C'est pour quand ? »
+
+Une question posée avec le sourire, et qui peut faire très mal. Au travail comme en famille.
+
+Dans cette histoire, le ventre de Sofia gonfle certaines semaines, à cause de son endométriose. Il n'y a pas de grossesse.
+
+Ce qui aide ensuite, c'est simple :
+→ « Pardon. Cette question, je ne la poserai plus. »
+→ une attention utile, ici une housse tricotée pour sa bouillotte.
+
+Et si on ne commentait plus le ventre de personne ?""",
+ li_tags='#endometriose #santeautravail #inclusion',
+ tt="« C'est pour quand ? » Il n'y a pas de bébé : le ventre de Sofia gonfle certaines semaines.",
+ tt_tags='#endometriose #endobelly #famille #maladieinvisible #endo',
+ yt_titre="« C'est pour quand ? » : ventre gonflé et endométriose #shorts",
+ yt="""À l'anniversaire de Mamie, le ventre gonflé de Sofia est pris pour une grossesse. Elle explique que c'est son endométriose."""),
+})
+
 if __name__ == '__main__':
     F = list(s2.fiches()); md = ['# Légendes de la série 3, par réseau', '', 'Source : `legendes.py`. Validation : Content Factory, page EndoReconversion.', '']
     limites = {'Instagram': 2200, 'Facebook': 2200, 'LinkedIn': 3000, 'TikTok': 2200, 'YouTube': 5000}

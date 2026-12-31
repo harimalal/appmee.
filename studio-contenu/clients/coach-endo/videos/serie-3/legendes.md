@@ -327,3 +327,81 @@ Le kit complet : lien sur la page de la chaîne.
 Informations générales : elles ne remplacent pas un avis médical.
 
 #endometriose #maladieinvisible #travail
+
+## « C'est pour quand ? »
+
+### Instagram
+
+« Sofia ! Oh, ce petit ventre… C'est pour quand ? »
+
+Il n'y a pas de bébé. Son ventre gonfle certaines semaines.
+
+En une minute, toute la famille s'emballe : le champagne, les chaussons, le groupe de discussion. Sofia finit par le dire : « Fausse alerte ! Ce n'est pas un bébé, c'est l'endométriose. »
+
+Une question à ne plus poser. Et vous, on vous l'a déjà posée ?
+
+Le kit complet est en bio, pour mieux gérer l'endométriose au quotidien.
+
+Informations générales : elles ne remplacent pas un avis médical.
+
+#endometriose #endobelly #maladieinvisible #famille #ventregonfle
+
+**Premier commentaire** : La phrase à garder : « Pas de bébé. Mon ventre gonfle certaines semaines. »
+
+### Facebook
+
+Anniversaire de Mamie au jardin. Un ventre gonflé, et toute la famille annonce une grossesse.
+
+Sauf qu'il n'y a pas de bébé. Sofia a mal, et il faudrait sourire.
+
+Vous avez déjà eu droit à « C'est pour quand ? » alors que vous n'attendiez rien ? Qu'avez-vous répondu ?
+
+Le lien du kit complet est dans le premier commentaire.
+
+Informations générales : elles ne remplacent pas un avis médical.
+
+#endometriose #maladieinvisible
+
+**Premier commentaire** : Le kit complet, pour mieux gérer l'endométriose au quotidien : [LIEN DU KIT À METTRE]
+
+### LinkedIn
+
+« C'est pour quand ? »
+
+Une question posée avec le sourire, et qui peut faire très mal. Au travail comme en famille.
+
+Dans cette histoire, le ventre de Sofia gonfle certaines semaines, à cause de son endométriose. Il n'y a pas de grossesse.
+
+Ce qui aide ensuite, c'est simple :
+→ « Pardon. Cette question, je ne la poserai plus. »
+→ une attention utile, ici une housse tricotée pour sa bouillotte.
+
+Et si on ne commentait plus le ventre de personne ?
+
+Le lien du kit complet est dans le premier commentaire.
+
+Informations générales : elles ne remplacent pas un avis médical.
+
+#endometriose #santeautravail #inclusion
+
+**Premier commentaire** : Le kit complet, pour mieux gérer l'endométriose au quotidien : [LIEN DU KIT À METTRE]
+
+### TikTok
+
+« C'est pour quand ? » Il n'y a pas de bébé : le ventre de Sofia gonfle certaines semaines.
+
+Kit complet en bio. Informations générales : elles ne remplacent pas un avis médical.
+
+#endometriose #endobelly #famille #maladieinvisible #endo
+
+### YouTube
+
+**Titre** : « C'est pour quand ? » : ventre gonflé et endométriose #shorts
+
+À l'anniversaire de Mamie, le ventre gonflé de Sofia est pris pour une grossesse. Elle explique que c'est son endométriose.
+
+Le kit complet : lien sur la page de la chaîne.
+
+Informations générales : elles ne remplacent pas un avis médical.
+
+#endometriose #maladieinvisible #travail
