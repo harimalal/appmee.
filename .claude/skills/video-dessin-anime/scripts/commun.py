@@ -35,7 +35,7 @@ class Episode:
         for t, _, mot in self.voix[n]['mots']:
             if nu(mot).startswith(nu(ref)):
                 return self.LEAD[n] + t
-        raise SystemExit(f'plan {n} : mot « {ref} » introuvable dans la réplique')
+        raise ValueError(f'plan {n} : mot « {ref} » introuvable dans la réplique')
 
     def qui(self, n):
         r = self.plans[n]['repliques']

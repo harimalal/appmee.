@@ -56,6 +56,72 @@ DIRE = [
  s2.pense('lea-apaisee', 'soulagée, sincère', "J'ai dit ce qu'il fallait.", 'Pas plus.', **CHAUD),
  s2.CTA]
 
+# ---- Mise en scène BD (Hari, 31/12/2026) : coupes sur les mots, yeux en gros plan, décor éteint, onomatopées dessinées ----
+def mise_en_scene():
+    cam = lambda x, y, a, b=None: [[a, x, y], [b or a*1.06, x, y]]
+    mot = lambda a, texte, xy, **k: dict(genre='mot', a=a, texte=texte, xy=list(xy), **k)
+    obj = lambda a, genre, xy, **k: dict(genre=genre, a=a, xy=list(xy), **k)
+    I2 = 'serie-2/images/plans/'
+    q = lambda a, xy, corps=200, **k: mot(a, '?', xy, coul='jaune', corps=corps, anim='flotte', **k)
+    etoiles = lambda a, *pts: [obj(a, 'etincelle', xy, anim='flotte', coul=c) for xy, c in zip(pts, ('jaune', 'blanc')*3)]
+    return {
+     1: dict(coupes=[dict(a='ou', cam=cam(214, 850, 2.7, 3.05), noir=.75, lignes=[214, 813], choc=True, flash=True)],
+             bd=[q('ou', (165, 620)), q(.95, (915, 540), 150, angle=12), q(1.15, (890, 1130), 120, angle=-14)]),
+     2: dict(cam=cam(396, 660, 1.12, 1.24),
+             coupes=[dict(a='deux', cam=cam(396, 650, 1.45, 1.55), choc=True),
+                     dict(a='Il', img=I2 + 'lea-pensive', cam=cam(378, 700, 2.3, 2.75), noir=.8, lignes=[378, 660], choc=True, flash=True)],
+             bd=[mot(0, 'TOC TOC', (560, 330), coul='blanc', corps=140, anim='tremble', fin='deux'),
+                 obj('deux', 'calendrier', (880, 440), titre='RETARDS', grand='×2', anim='bat', fin='Il', taille_ecran=.9),
+                 mot('Il', 'GLOUPS', (700, 420), coul='bleu', corps=150, angle=9), obj('Il', 'goutte', (940, 700), anim='tombe')]),
+     3: dict(coupes=[dict(a=0, cam=cam(378, 700, 2.4, 3.0), noir=.7, lignes=[378, 660]),
+                     dict(a='il', cam=cam(378, 600, 1.15, 1.18), noir=.75, choc=True, flash=True)],
+             bd=[obj('il', 'pensee', (540, 470), tete=I2 + 'lea-bord-lit', cadre=[215, 420, 545, 900], l=560, h=390, anim='flotte'),
+                 dict(genre='tampon', a='autrement', texte='FRAGILE ?', xy=[760, 690], corps=80),
+                 q('verra', (135, 800), 150)]),
+     4: dict(cam=cam(395, 720, 1.18, 1.25),
+             coupes=[dict(a="c'est", cam=cam(395, 690, 1.6, 1.75), choc=True)],
+             bd=[mot(0, 'HUM…', (300, 390), coul='blanc', corps=112, anim='monte'), obj(.2, 'goutte', (880, 760), anim='tombe'),
+                 obj('transports', 'train', (855, 420), anim='tremble'), q('transports', (170, 700), 130)]),
+     5: dict(cam=cam(396, 660, 1.0, 1.12),
+             coupes=[dict(a='Si', cam=cam(396, 650, 1.55, 1.72), choc=True)],
+             bd=[obj('parler', 'oreille', (850, 430), anim='bat'), mot("t'écoute", '…', (200, 420), coul='blanc', corps=200)]),
+     6: dict(coupes=[dict(a=0, cam=cam(378, 700, 1.15, 1.28), noir=.45, flash=True, fondu=False),
+                     dict(a='une', cam=cam(380, 830, 1.65, 1.85), noir=.6, choc=True),
+                     dict(a='lever', cam=cam(378, 640, 2.7, 3.0), noir=.7, lignes=[378, 610], choc=True, flash=True)],
+             bd=[obj(.1, 'reveil', (860, 420), anim='tremble', fin='lever'),
+                 mot(.15, 'DRIIING', (380, 330), coul='jaune', corps=140, anim='tremble', fin='une'),
+                 mot('une', 'AÏE', (850, 1060), coul='orange', corps=170, fond='blanc', anim='bat', fin='lever'),
+                 dict(genre='tampon', a='lever', texte='+1 H', xy=[800, 430], corps=110)]),
+     7: dict(coupes=[dict(a=0, cam=cam(378, 700, 2.15, 2.6), noir=.8, lignes=[378, 660], flash=True),
+                     dict(a='Juste', cam=cam(378, 690, 1.12, 1.24), choc=True, flash=True)],
+             bd=[obj('nom', 'cadenas', (860, 450), anim='bat', fin='Juste'), mot('nom', 'CLIC', (240, 440), coul='jaune', corps=160, fin='Juste'),
+                 obj('Juste', 'ampoule', (850, 390), anim='bat'), *etoiles('besoin', (130, 400), (90, 720), (980, 720))]),
+     8: dict(cam=cam(389, 640, 1.08, 1.18),
+             coupes=[dict(a='souci', img='serie-3/images/plans/' + NEUF, pull_zone=[0, 0, 400, 1376], trait=2.2, cam=cam(546, 690, 2.7, 3.0), noir=.6, choc=True),
+                     dict(a='qui', cam=cam(389, 610, 1.4, 1.5), choc=True)],
+             bd=[mot(0, 'BOUM', (230, 430), coul='orange', corps=130, anim='bat', fin='souci'),
+                 mot(.35, 'BOUM', (850, 600), coul='orange', corps=110, anim='bat', angle=9, fin='souci'),
+                 q('santé', (900, 430), 160, fin='qui'),
+                 obj('revient', 'calendrier', (855, 430), titre='CHAQUE MOIS', anim='bat', taille_ecran=.95)]),
+     9: dict(coupes=[dict(a=0, cam=cam(389, 540, 2.3, 2.5), noir=.55, lignes=[389, 496]),
+                     dict(a='je', cam=cam(389, 640, 1.15, 1.28), choc=True, flash=True)],
+             bd=[obj('chez', 'maison', (850, 420), anim='flotte'), q('moi', (190, 470), 170)]),
+     10: dict(cam=cam(353, 720, 1.0, 1.08),
+              coupes=[dict(a='Tu', img=I2 + 'lea-apaisee', cam=cam(344, 660, 2.0, 2.3), lignes=[344, 611], noir=.35, choc=True, flash=True),
+                      dict(a='justifier', cam=cam(353, 760, 1.15, 1.22), choc=True)],
+              bd=[mot('essaie', 'OK !', (780, 390), coul='jaune', corps=155, fond='blanc', anim='bat', fin='Tu'),
+                  obj('deux', 'calendrier', (185, 480), titre='MOIS', grand='2', anim='flotte', fin='Tu', taille_ecran=.8),
+                  mot('Tu', '!', (880, 450), coul='jaune', corps=260, anim='bat', fin='justifier'),
+                  *etoiles('justifier', (110, 420), (960, 380), (970, 1150))]),
+     11: dict(cam=cam(353, 740, 1.12, 1.2),
+              coupes=[dict(a='peut', cam=cam(353, 690, 1.5, 1.62), choc=True)],
+              bd=[obj('médecine', 'croix', (855, 430), anim='bat'), *etoiles('aider', (110, 420), (140, 1180))]),
+     12: dict(coupes=[dict(a=0, cam=cam(344, 660, 2.2, 2.5), noir=.6),
+                      dict(a='Pas', cam=cam(360, 700, 1.25, 1.05), flash=True, choc=True)],
+              bd=[mot('Pas', 'OUF !', (540, 360), coul='vert', corps=170, anim='monte'),
+                  *etoiles('Pas', (120, 500), (960, 540), (100, 1000), (980, 1040))]),
+    }
+
 def ecrit_dire():
     ancien = s2.V, s2.I
     s2.V, s2.I = V_DT, 'serie-2/images/plans/'
@@ -63,6 +129,8 @@ def ecrit_dire():
     plans[0]['img'] = 'serie-3/images/plans/' + NEUF
     plans[0]['pull_zone'] = [0, 0, 400, 1376]                  # la cravate de Marc reste bleu marine
     s2.V, s2.I = ancien
+    for i, mise_ in mise_en_scene().items():
+        plans[i-1].update(mise_); plans[i-1]['queue'] = .3 if i == 12 else .12   # moins de temps morts entre les répliques
     d = f'{VIDEOS}/dire-ou-taire'; os.makedirs(d, exist_ok=True)
     ep = {'titre': "Le dire ou non à son chef", 'couleurs': {'fonce': [30, 40, 58], 'accent': [184, 214, 208], 'clair': [246, 243, 238]}, 'images': '..', 'pull': [70, 108, 112], 'trait': 2.5,
           'accroche': "Deux retards ce mois-ci.|Mon chef veut comprendre.", 'modele_voix': 'gemini-3.1-flash-tts-preview', 'tempo': 1.06, 'prises': 11, 'avis': 3, 'sobre': True, 'sous_titres': 'defile', 'vif': 1.0,

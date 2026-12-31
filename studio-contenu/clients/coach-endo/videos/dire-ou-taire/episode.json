@@ -103,7 +103,7 @@
     ]
    ],
    "trait": 2.2,
-   "queue": 0.3,
+   "queue": 0.12,
    "musique": "douleur",
    "amb": "bureau",
    "humeur": {
@@ -114,6 +114,70 @@
     0,
     400,
     1376
+   ],
+   "coupes": [
+    {
+     "a": "ou",
+     "cam": [
+      [
+       2.7,
+       214,
+       850
+      ],
+      [
+       3.05,
+       214,
+       850
+      ]
+     ],
+     "noir": 0.75,
+     "lignes": [
+      214,
+      813
+     ],
+     "choc": true,
+     "flash": true
+    }
+   ],
+   "bd": [
+    {
+     "genre": "mot",
+     "a": "ou",
+     "texte": "?",
+     "xy": [
+      165,
+      620
+     ],
+     "coul": "jaune",
+     "corps": 200,
+     "anim": "flotte"
+    },
+    {
+     "genre": "mot",
+     "a": 0.95,
+     "texte": "?",
+     "xy": [
+      915,
+      540
+     ],
+     "coul": "jaune",
+     "corps": 150,
+     "anim": "flotte",
+     "angle": 12
+    },
+    {
+     "genre": "mot",
+     "a": 1.15,
+     "texte": "?",
+     "xy": [
+      890,
+      1130
+     ],
+     "coul": "jaune",
+     "corps": 120,
+     "anim": "flotte",
+     "angle": -14
+    }
    ]
   },
   {
@@ -128,14 +192,14 @@
    },
    "cam": [
     [
-     1.08,
-     384,
+     1.12,
+     396,
      660
     ],
     [
-     1.18,
+     1.24,
      396,
-     648
+     660
     ]
    ],
    "bouche": {
@@ -175,13 +239,103 @@
      503
     ]
    ],
-   "queue": 0.22,
+   "queue": 0.12,
    "tag": "voit",
    "musique": "tension",
    "amb": "bureau",
    "humeur": {
     "vig": 0.06
-   }
+   },
+   "coupes": [
+    {
+     "a": "deux",
+     "cam": [
+      [
+       1.45,
+       396,
+       650
+      ],
+      [
+       1.55,
+       396,
+       650
+      ]
+     ],
+     "choc": true
+    },
+    {
+     "a": "Il",
+     "img": "serie-2/images/plans/lea-pensive",
+     "cam": [
+      [
+       2.3,
+       378,
+       700
+      ],
+      [
+       2.75,
+       378,
+       700
+      ]
+     ],
+     "noir": 0.8,
+     "lignes": [
+      378,
+      660
+     ],
+     "choc": true,
+     "flash": true
+    }
+   ],
+   "bd": [
+    {
+     "genre": "mot",
+     "a": 0,
+     "texte": "TOC TOC",
+     "xy": [
+      560,
+      330
+     ],
+     "coul": "blanc",
+     "corps": 140,
+     "anim": "tremble",
+     "fin": "deux"
+    },
+    {
+     "genre": "calendrier",
+     "a": "deux",
+     "xy": [
+      880,
+      440
+     ],
+     "titre": "RETARDS",
+     "grand": "×2",
+     "anim": "bat",
+     "fin": "Il",
+     "taille_ecran": 0.9
+    },
+    {
+     "genre": "mot",
+     "a": "Il",
+     "texte": "GLOUPS",
+     "xy": [
+      700,
+      420
+     ],
+     "coul": "bleu",
+     "corps": 150,
+     "angle": 9
+    },
+    {
+     "genre": "goutte",
+     "a": "Il",
+     "xy": [
+      940,
+      700
+     ],
+     "anim": "tombe"
+    }
+   ]
   },
   {
    "img": "serie-2/images/plans/lea-pensive",
@@ -231,13 +385,95 @@
     ]
    ],
    "clin": false,
-   "queue": 0.3,
+   "queue": 0.12,
    "tag": "vis",
    "musique": "douleur",
    "amb": "bureau",
    "humeur": {
     "vig": 0.22
-   }
+   },
+   "coupes": [
+    {
+     "a": 0,
+     "cam": [
+      [
+       2.4,
+       378,
+       700
+      ],
+      [
+       3.0,
+       378,
+       700
+      ]
+     ],
+     "noir": 0.7,
+     "lignes": [
+      378,
+      660
+     ]
+    },
+    {
+     "a": "il",
+     "cam": [
+      [
+       1.15,
+       378,
+       600
+      ],
+      [
+       1.18,
+       378,
+       600
+      ]
+     ],
+     "noir": 0.75,
+     "choc": true,
+     "flash": true
+    }
+   ],
+   "bd": [
+    {
+     "genre": "pensee",
+     "a": "il",
+     "xy": [
+      540,
+      470
+     ],
+     "tete": "serie-2/images/plans/lea-bord-lit",
+     "cadre": [
+      215,
+      420,
+      545,
+      900
+     ],
+     "l": 560,
+     "h": 390,
+     "anim": "flotte"
+    },
+    {
+     "genre": "tampon",
+     "a": "autrement",
+     "texte": "FRAGILE ?",
+     "xy": [
+      760,
+      690
+     ],
+     "corps": 80
+    },
+    {
+     "genre": "mot",
+     "a": "verra",
+     "texte": "?",
+     "xy": [
+      135,
+      800
+     ],
+     "coul": "jaune",
+     "corps": 150,
+     "anim": "flotte"
+    }
+   ]
   },
   {
    "img": "serie-2/images/plans/lea-facade",
@@ -251,14 +487,14 @@
    },
    "cam": [
     [
-     1.08,
-     384,
-     660
-    ],
-    [
      1.18,
      395,
-     690
+     720
+    ],
+    [
+     1.25,
+     395,
+     720
     ]
    ],
    "bouche": {
@@ -298,13 +534,75 @@
      562
     ]
    ],
-   "queue": 0.22,
+   "queue": 0.12,
    "tag": "voit",
    "musique": "tension",
    "amb": "bureau",
    "humeur": {
     "vig": 0.06
-   }
+   },
+   "coupes": [
+    {
+     "a": "c'est",
+     "cam": [
+      [
+       1.6,
+       395,
+       690
+      ],
+      [
+       1.75,
+       395,
+       690
+      ]
+     ],
+     "choc": true
+    }
+   ],
+   "bd": [
+    {
+     "genre": "mot",
+     "a": 0,
+     "texte": "HUM…",
+     "xy": [
+      300,
+      390
+     ],
+     "coul": "blanc",
+     "corps": 112,
+     "anim": "monte"
+    },
+    {
+     "genre": "goutte",
+     "a": 0.2,
+     "xy": [
+      880,
+      760
+     ],
+     "anim": "tombe"
+    },
+    {
+     "genre": "train",
+     "a": "transports",
+     "xy": [
+      855,
+      420
+     ],
+     "anim": "tremble"
+    },
+    {
+     "genre": "mot",
+     "a": "transports",
+     "texte": "?",
+     "xy": [
+      170,
+      700
+     ],
+     "coul": "jaune",
+     "corps": 130,
+     "anim": "flotte"
+    }
+   ]
   },
   {
    "img": "serie-2/images/plans/marc-parle",
@@ -319,13 +617,13 @@
    "cam": [
     [
      1.0,
-     384,
-     688
+     396,
+     660
     ],
     [
-     1.18,
+     1.12,
      396,
-     648
+     660
     ]
    ],
    "bouche": {
@@ -365,13 +663,53 @@
      503
     ]
    ],
-   "queue": 0.22,
+   "queue": 0.12,
    "tag": "voit",
    "musique": "tension",
    "amb": "bureau",
    "humeur": {
     "vig": 0.06
-   }
+   },
+   "coupes": [
+    {
+     "a": "Si",
+     "cam": [
+      [
+       1.55,
+       396,
+       650
+      ],
+      [
+       1.72,
+       396,
+       650
+      ]
+     ],
+     "choc": true
+    }
+   ],
+   "bd": [
+    {
+     "genre": "oreille",
+     "a": "parler",
+     "xy": [
+      850,
+      430
+     ],
+     "anim": "bat"
+    },
+    {
+     "genre": "mot",
+     "a": "t'écoute",
+     "texte": "…",
+     "xy": [
+      200,
+      420
+     ],
+     "coul": "blanc",
+     "corps": 200
+    }
+   ]
   },
   {
    "img": "serie-2/images/plans/lea-bord-lit",
@@ -396,14 +734,122 @@
      688
     ]
    ],
-   "queue": 0.3,
+   "queue": 0.12,
    "tag": "vis",
    "musique": "douleur",
    "amb": "calme",
    "humeur": {
     "vig": 0.3,
     "gris": 0.45
-   }
+   },
+   "coupes": [
+    {
+     "a": 0,
+     "cam": [
+      [
+       1.15,
+       378,
+       700
+      ],
+      [
+       1.28,
+       378,
+       700
+      ]
+     ],
+     "noir": 0.45,
+     "flash": true,
+     "fondu": false
+    },
+    {
+     "a": "une",
+     "cam": [
+      [
+       1.65,
+       380,
+       830
+      ],
+      [
+       1.85,
+       380,
+       830
+      ]
+     ],
+     "noir": 0.6,
+     "choc": true
+    },
+    {
+     "a": "lever",
+     "cam": [
+      [
+       2.7,
+       378,
+       640
+      ],
+      [
+       3.0,
+       378,
+       640
+      ]
+     ],
+     "noir": 0.7,
+     "lignes": [
+      378,
+      610
+     ],
+     "choc": true,
+     "flash": true
+    }
+   ],
+   "bd": [
+    {
+     "genre": "reveil",
+     "a": 0.1,
+     "xy": [
+      860,
+      420
+     ],
+     "anim": "tremble",
+     "fin": "lever"
+    },
+    {
+     "genre": "mot",
+     "a": 0.15,
+     "texte": "DRIIING",
+     "xy": [
+      380,
+      330
+     ],
+     "coul": "jaune",
+     "corps": 140,
+     "anim": "tremble",
+     "fin": "une"
+    },
+    {
+     "genre": "mot",
+     "a": "une",
+     "texte": "AÏE",
+     "xy": [
+      850,
+      1060
+     ],
+     "coul": "orange",
+     "corps": 170,
+     "fond": "blanc",
+     "anim": "bat",
+     "fin": "lever"
+    },
+    {
+     "genre": "tampon",
+     "a": "lever",
+     "texte": "+1 H",
+     "xy": [
+      800,
+      430
+     ],
+     "corps": 110
+    }
+   ]
   },
   {
    "img": "serie-2/images/plans/lea-pensive",
@@ -453,13 +899,116 @@
     ]
    ],
    "clin": false,
-   "queue": 0.3,
+   "queue": 0.12,
    "tag": "vis",
    "musique": "apaise",
    "amb": "bureau",
    "humeur": {
     "vig": 0.06
-   }
+   },
+   "coupes": [
+    {
+     "a": 0,
+     "cam": [
+      [
+       2.15,
+       378,
+       700
+      ],
+      [
+       2.6,
+       378,
+       700
+      ]
+     ],
+     "noir": 0.8,
+     "lignes": [
+      378,
+      660
+     ],
+     "flash": true
+    },
+    {
+     "a": "Juste",
+     "cam": [
+      [
+       1.12,
+       378,
+       690
+      ],
+      [
+       1.24,
+       378,
+       690
+      ]
+     ],
+     "choc": true,
+     "flash": true
+    }
+   ],
+   "bd": [
+    {
+     "genre": "cadenas",
+     "a": "nom",
+     "xy": [
+      860,
+      450
+     ],
+     "anim": "bat",
+     "fin": "Juste"
+    },
+    {
+     "genre": "mot",
+     "a": "nom",
+     "texte": "CLIC",
+     "xy": [
+      240,
+      440
+     ],
+     "coul": "jaune",
+     "corps": 160,
+     "fin": "Juste"
+    },
+    {
+     "genre": "ampoule",
+     "a": "Juste",
+     "xy": [
+      850,
+      390
+     ],
+     "anim": "bat"
+    },
+    {
+     "genre": "etincelle",
+     "a": "besoin",
+     "xy": [
+      130,
+      400
+     ],
+     "anim": "flotte",
+     "coul": "jaune"
+    },
+    {
+     "genre": "etincelle",
+     "a": "besoin",
+     "xy": [
+      90,
+      720
+     ],
+     "anim": "flotte",
+     "coul": "blanc"
+    },
+    {
+     "genre": "etincelle",
+     "a": "besoin",
+     "xy": [
+      980,
+      720
+     ],
+     "anim": "flotte",
+     "coul": "jaune"
+    }
+   ]
   },
   {
    "img": "serie-2/images/plans/lea-parle",
@@ -474,13 +1023,13 @@
    "cam": [
     [
      1.08,
-     384,
-     660
+     389,
+     640
     ],
     [
      1.18,
      389,
-     569
+     640
     ]
    ],
    "bouche": {
@@ -520,12 +1069,108 @@
      439
     ]
    ],
-   "queue": 0.22,
+   "queue": 0.12,
    "musique": "apaise",
    "amb": "calme",
    "humeur": {
     "vig": 0.06
-   }
+   },
+   "coupes": [
+    {
+     "a": "souci",
+     "img": "serie-3/images/plans/lea-bureau-ensemble",
+     "pull_zone": [
+      0,
+      0,
+      400,
+      1376
+     ],
+     "trait": 2.2,
+     "cam": [
+      [
+       2.7,
+       546,
+       690
+      ],
+      [
+       3.0,
+       546,
+       690
+      ]
+     ],
+     "noir": 0.6,
+     "choc": true
+    },
+    {
+     "a": "qui",
+     "cam": [
+      [
+       1.4,
+       389,
+       610
+      ],
+      [
+       1.5,
+       389,
+       610
+      ]
+     ],
+     "choc": true
+    }
+   ],
+   "bd": [
+    {
+     "genre": "mot",
+     "a": 0,
+     "texte": "BOUM",
+     "xy": [
+      230,
+      430
+     ],
+     "coul": "orange",
+     "corps": 130,
+     "anim": "bat",
+     "fin": "souci"
+    },
+    {
+     "genre": "mot",
+     "a": 0.35,
+     "texte": "BOUM",
+     "xy": [
+      850,
+      600
+     ],
+     "coul": "orange",
+     "corps": 110,
+     "anim": "bat",
+     "angle": 9,
+     "fin": "souci"
+    },
+    {
+     "genre": "mot",
+     "a": "santé",
+     "texte": "?",
+     "xy": [
+      900,
+      430
+     ],
+     "coul": "jaune",
+     "corps": 160,
+     "anim": "flotte",
+     "fin": "qui"
+    },
+    {
+     "genre": "calendrier",
+     "a": "revient",
+     "xy": [
+      855,
+      430
+     ],
+     "titre": "CHAQUE MOIS",
+     "anim": "bat",
+     "taille_ecran": 0.95
+    }
+   ]
   },
   {
    "img": "serie-2/images/plans/lea-parle",
@@ -586,12 +1231,74 @@
      439
     ]
    ],
-   "queue": 0.22,
+   "queue": 0.12,
    "musique": "apaise",
    "amb": "calme",
    "humeur": {
     "vig": 0.06
-   }
+   },
+   "coupes": [
+    {
+     "a": 0,
+     "cam": [
+      [
+       2.3,
+       389,
+       540
+      ],
+      [
+       2.5,
+       389,
+       540
+      ]
+     ],
+     "noir": 0.55,
+     "lignes": [
+      389,
+      496
+     ]
+    },
+    {
+     "a": "je",
+     "cam": [
+      [
+       1.15,
+       389,
+       640
+      ],
+      [
+       1.28,
+       389,
+       640
+      ]
+     ],
+     "choc": true,
+     "flash": true
+    }
+   ],
+   "bd": [
+    {
+     "genre": "maison",
+     "a": "chez",
+     "xy": [
+      850,
+      420
+     ],
+     "anim": "flotte"
+    },
+    {
+     "genre": "mot",
+     "a": "moi",
+     "texte": "?",
+     "xy": [
+      190,
+      470
+     ],
+     "coul": "jaune",
+     "corps": 170,
+     "anim": "flotte"
+    }
+   ]
   },
   {
    "img": "serie-2/images/plans/marc-doux",
@@ -605,14 +1312,14 @@
    },
    "cam": [
     [
-     1.08,
-     384,
-     660
+     1.0,
+     353,
+     720
     ],
     [
-     1.18,
+     1.08,
      353,
-     753
+     720
     ]
    ],
    "bouche": {
@@ -652,13 +1359,126 @@
      539
     ]
    ],
-   "queue": 0.22,
+   "queue": 0.12,
    "tag": "voit",
    "musique": "chaud",
    "amb": "calme",
    "humeur": {
     "vig": 0.06
-   }
+   },
+   "coupes": [
+    {
+     "a": "Tu",
+     "img": "serie-2/images/plans/lea-apaisee",
+     "cam": [
+      [
+       2.0,
+       344,
+       660
+      ],
+      [
+       2.3,
+       344,
+       660
+      ]
+     ],
+     "lignes": [
+      344,
+      611
+     ],
+     "noir": 0.35,
+     "choc": true,
+     "flash": true
+    },
+    {
+     "a": "justifier",
+     "cam": [
+      [
+       1.15,
+       353,
+       760
+      ],
+      [
+       1.22,
+       353,
+       760
+      ]
+     ],
+     "choc": true
+    }
+   ],
+   "bd": [
+    {
+     "genre": "mot",
+     "a": "essaie",
+     "texte": "OK !",
+     "xy": [
+      780,
+      390
+     ],
+     "coul": "jaune",
+     "corps": 155,
+     "fond": "blanc",
+     "anim": "bat",
+     "fin": "Tu"
+    },
+    {
+     "genre": "calendrier",
+     "a": "deux",
+     "xy": [
+      185,
+      480
+     ],
+     "titre": "MOIS",
+     "grand": "2",
+     "anim": "flotte",
+     "fin": "Tu",
+     "taille_ecran": 0.8
+    },
+    {
+     "genre": "mot",
+     "a": "Tu",
+     "texte": "!",
+     "xy": [
+      880,
+      450
+     ],
+     "coul": "jaune",
+     "corps": 260,
+     "anim": "bat",
+     "fin": "justifier"
+    },
+    {
+     "genre": "etincelle",
+     "a": "justifier",
+     "xy": [
+      110,
+      420
+     ],
+     "anim": "flotte",
+     "coul": "jaune"
+    },
+    {
+     "genre": "etincelle",
+     "a": "justifier",
+     "xy": [
+      960,
+      380
+     ],
+     "anim": "flotte",
+     "coul": "blanc"
+    },
+    {
+     "genre": "etincelle",
+     "a": "justifier",
+     "xy": [
+      970,
+      1150
+     ],
+     "anim": "flotte",
+     "coul": "jaune"
+    }
+   ]
   },
   {
    "img": "serie-2/images/plans/marc-doux",
@@ -672,14 +1492,14 @@
    },
    "cam": [
     [
-     1.0,
-     384,
-     688
+     1.12,
+     353,
+     740
     ],
     [
-     1.18,
+     1.2,
      353,
-     753
+     740
     ]
    ],
    "bouche": {
@@ -719,13 +1539,62 @@
      539
     ]
    ],
-   "queue": 0.22,
+   "queue": 0.12,
    "tag": "voit",
    "musique": "chaud",
    "amb": "calme",
    "humeur": {
     "vig": 0.06
-   }
+   },
+   "coupes": [
+    {
+     "a": "peut",
+     "cam": [
+      [
+       1.5,
+       353,
+       690
+      ],
+      [
+       1.62,
+       353,
+       690
+      ]
+     ],
+     "choc": true
+    }
+   ],
+   "bd": [
+    {
+     "genre": "croix",
+     "a": "médecine",
+     "xy": [
+      855,
+      430
+     ],
+     "anim": "bat"
+    },
+    {
+     "genre": "etincelle",
+     "a": "aider",
+     "xy": [
+      110,
+      420
+     ],
+     "anim": "flotte",
+     "coul": "jaune"
+    },
+    {
+     "genre": "etincelle",
+     "a": "aider",
+     "xy": [
+      140,
+      1180
+     ],
+     "anim": "flotte",
+     "coul": "blanc"
+    }
+   ]
   },
   {
    "img": "serie-2/images/plans/lea-apaisee",
@@ -780,7 +1649,96 @@
    "amb": "calme",
    "humeur": {
     "vig": 0.06
-   }
+   },
+   "coupes": [
+    {
+     "a": 0,
+     "cam": [
+      [
+       2.2,
+       344,
+       660
+      ],
+      [
+       2.5,
+       344,
+       660
+      ]
+     ],
+     "noir": 0.6
+    },
+    {
+     "a": "Pas",
+     "cam": [
+      [
+       1.25,
+       360,
+       700
+      ],
+      [
+       1.05,
+       360,
+       700
+      ]
+     ],
+     "flash": true,
+     "choc": true
+    }
+   ],
+   "bd": [
+    {
+     "genre": "mot",
+     "a": "Pas",
+     "texte": "OUF !",
+     "xy": [
+      540,
+      360
+     ],
+     "coul": "vert",
+     "corps": 170,
+     "anim": "monte"
+    },
+    {
+     "genre": "etincelle",
+     "a": "Pas",
+     "xy": [
+      120,
+      500
+     ],
+     "anim": "flotte",
+     "coul": "jaune"
+    },
+    {
+     "genre": "etincelle",
+     "a": "Pas",
+     "xy": [
+      960,
+      540
+     ],
+     "anim": "flotte",
+     "coul": "blanc"
+    },
+    {
+     "genre": "etincelle",
+     "a": "Pas",
+     "xy": [
+      100,
+      1000
+     ],
+     "anim": "flotte",
+     "coul": "jaune"
+    },
+    {
+     "genre": "etincelle",
+     "a": "Pas",
+     "xy": [
+      980,
+      1040
+     ],
+     "anim": "flotte",
+     "coul": "blanc"
+    }
+   ]
   },
   {
    "fin": true,

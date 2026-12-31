@@ -7,6 +7,7 @@ from multiprocessing import Pool
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 from commun import Episode, FPS, W, H, K
+import bd
 
 E = None
 INK = (30, 38, 28)
@@ -535,6 +536,76 @@ def carte_fin(n, t):
     if reste < 0.4: fr = Image.fromarray((np.asarray(fr)*max(0, reste/0.4)).astype(np.uint8))
     return fr
 
+def prepare(p):
+    """Image d'un plan à l'échelle de travail : tenue, couleurs, netteté, trait."""
+    src = Image.open(E.image(p['img'])).convert('RGB')
+    if E.ep.get('pull') and os.path.basename(p['img']).startswith(('lea-', 'carnet', 'calendrier')): src = reteinte(src, E.ep['pull'], p.get('pull_marge', 22), masque_pull(p))
+    if E.ep.get('vif'): src = avive(src, masque(p['img']), E.ep['vif'])
+    base = np.array(src.resize((src.width*K, src.height*K), Image.LANCZOS).filter(ImageFilter.UnsharpMask(1.6, 60, 2)))
+    return epaissit(base, p)
+
+# ---------- mise en scène BD (clés `coupes`, `noir`, `bd`) ----------
+def quand(n, ref):
+    """`ref` : secondes depuis le début du plan, ou mot prononcé."""
+    return ref if isinstance(ref, (int, float)) else E.instant(n, ref)
+
+def fond_masque(p):
+    m = masque(p['img'])
+    if m is None: return None
+    from scipy import ndimage
+    return Image.fromarray((ndimage.gaussian_filter((np.asarray(m) > 127).astype(np.float32), 2.0)*255).astype(np.uint8))
+
+def ombre_yeux(fx, fy):
+    """Part d'ombre par pixel : nulle sur la bande des yeux, forte en haut, en bas et sur les côtés."""
+    yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
+    d = np.sqrt(((xx-fx)/560)**2 + ((yy-fy)/400)**2)
+    return np.clip((d - .55)/.85, 0, 1)[..., None]
+
+def objet_bd(it):
+    """Image d'un élément `bd` (mise en cache)."""
+    def make():
+        g = it['genre']
+        if g == 'mot': return bd.mot(it['texte'], font, it.get('coul', 'jaune'), it.get('corps', 150), it.get('fond'), it.get('angle', -6))
+        if g == 'tampon': return bd.tampon(it['texte'], font, it.get('coul', 'orange'), it.get('corps', 86))
+        if g == 'calendrier': return bd.ombre(bd.calendrier(it['titre'], font, it.get('grand', '')))
+        if g == 'etincelle': return bd.ombre(bd.etincelle(it.get('coul', 'jaune'), it.get('taille', 120)))
+        if g == 'pensee':
+            tete = Image.open(E.image(it['tete'])).convert('RGB').crop(tuple(it['cadre']))
+            h = 270; tete = tete.resize((int(tete.width*h/tete.height), h), Image.LANCZOS).convert('RGBA')
+            m = Image.new('L', (tete.width*3, h*3), 0); ImageDraw.Draw(m).ellipse((0, 0, tete.width*3-1, h*3-1), fill=255)
+            tete.putalpha(m.resize(tete.size, Image.LANCZOS))
+            return bd.nuage(it.get('l', 520), it.get('h', 400), tete)
+        if g in ('goutte', 'gribouillis'): return getattr(bd, g)()
+        return bd.ombre(getattr(bd, g)())
+    return cached(('bd',) + tuple(sorted((k, str(v)) for k, v in it.items())), make)
+
+def pose_bd(n, fr, t):
+    for i, it in enumerate(E.plans[n].get('bd', [])):
+        t0 = quand(n, it.get('a', 0)); t1 = quand(n, it['fin']) if 'fin' in it else E.DUR[n]
+        if not t0 <= t < t1: continue
+        im = objet_bd(it); x, y = it['xy']; dt = t - t0
+        if it['genre'] == 'reveil': im = bd.aiguilles(im, dt, it.get('vite', 9.0))
+        anim = it.get('anim')
+        if anim == 'tremble': x += 9*math.sin(t*55); y += 5*math.cos(t*47); im = im.rotate(5*math.sin(t*38), resample=Image.BICUBIC)
+        elif anim == 'monte': y -= 70*ease(dt/1.4)
+        elif anim == 'tombe': y += 90*ease((dt-.15)/1.1)
+        elif anim == 'flotte': y += 14*math.sin(t*3.4 + i*1.7); x += 7*math.cos(t*2.3 + i)
+        elif anim == 'bat': im = im.resize((int(im.width*(1+.09*max(0, math.sin(dt*8))**4)), int(im.height*(1+.09*max(0, math.sin(dt*8))**4))), Image.BICUBIC)
+        z = it.get('taille_ecran', 1.0) * min(1.12, pop(dt, 0, .24) if dt < .24 else 1.0) * (0.45 + 0.55*ease(dt/.11))
+        place(fr, im, x, y, scale=z, alpha=ease(dt/.08))
+
+def segments(n, p, base):
+    """Découpe du plan en coupes franches : (début, image, réglages, masque du décor)."""
+    segs = [(0.0, None, {'cam': p.get('cam'), 'noir': p.get('noir', 0.0)}, fond_masque(p))]
+    for c in p.get('coupes', []):
+        t0 = quand(n, c['a'])
+        q = {**c, 'img': c['img']} if c.get('img') else p
+        autre = prepare(q) if c.get('img') else None
+        seg = (t0, autre, c, fond_masque(q))
+        if t0 <= 0.01: segs[0] = seg
+        else: segs.append(seg)
+    return sorted(segs, key=lambda s: s[0])
+
 # ---------- rendu d'un plan ----------
 def rendu(n):
     total = int(round(E.DUR[n]*FPS)); p = E.plans[n]
@@ -543,11 +614,7 @@ def rendu(n):
     if p.get('fin'):
         for f in range(total): enc.stdin.write(np.asarray(carte_fin(n, f/FPS)).tobytes())
         enc.stdin.close(); enc.wait(); return
-    src = Image.open(E.image(p['img'])).convert('RGB')
-    if E.ep.get('pull') and os.path.basename(p['img']).startswith(('lea-', 'carnet', 'calendrier')): src = reteinte(src, E.ep['pull'], p.get('pull_marge', 22), masque_pull(p))
-    if E.ep.get('vif'): src = avive(src, masque(p['img']), E.ep['vif'])
-    base = np.array(src.resize((src.width*K, src.height*K), Image.LANCZOS).filter(ImageFilter.UnsharpMask(1.6, 60, 2)))
-    base = epaissit(base, p)
+    base = prepare(p)
     if p.get('bouche') and E.ep.get('trait'): p['bouche'] = {**p['bouche'], 'trait': E.ep['trait'], 'er': [v + int(E.ep['trait']+1) for v in p['bouche']['er']]}
     bouche = Bouche(base, p['bouche']) if p.get('bouche') else None
     niv = niveaux(n) if bouche else None
@@ -561,26 +628,59 @@ def rendu(n):
     lab, pensee = E.qui(n)
     subs = (defiles(n, lab, pensee) if E.ep.get('sous_titres', 'defile') == 'defile'
             else [(a, b, subtitle(s, lab, pensee)) for a, b, s in morceaux(n)])
+    segs = segments(n, p, base)
     for f in range(total):
         t = f/FPS
-        arr = base.copy()
-        if bouche: bouche.pose(arr, niv[f])
-        if yeux and any(b <= t < b+0.13 for b in clins):
-            for (x, y, rx, ry), paupiere in zip(yeux, paupieres):
-                R = (max(rx, ry)+9)*K
-                arr[y*K-R:y*K+R, x*K-R:x*K+R] = sans[y*K-R:y*K+R, x*K-R:x*K+R]
-                im = Image.fromarray(arr)
-                im.paste(paupiere, (int(x*K - paupiere.width/2), int((y+2)*K - paupiere.height/2)), paupiere); arr = np.array(im)
-        leve = max(0, math.sin(min(1, max(0, (t-E.LEAD[n])/0.45))*math.pi))       # sourcils au premier mot
-        if leve > 0.02:
-            for x, y in p.get('sourcils', []): sourcil(arr, x, y, 5*leve)
+        k = max(i for i, sg in enumerate(segs) if t >= sg[0] - 1e-6)
+        t0, autre, c, fond = segs[k]; t1 = segs[k+1][0] if k+1 < len(segs) else E.DUR[n]
+        if autre is not None:
+            arr = autre.copy()                       # insert : réaction fixe d'un autre personnage, sans clignement
+        else:
+            arr = base.copy()
+            if bouche: bouche.pose(arr, niv[f])
+            if yeux and any(b <= t < b+0.13 for b in clins):
+                for (x, y, rx, ry), paupiere in zip(yeux, paupieres):
+                    R = (max(rx, ry)+9)*K
+                    arr[y*K-R:y*K+R, x*K-R:x*K+R] = sans[y*K-R:y*K+R, x*K-R:x*K+R]
+                    im = Image.fromarray(arr)
+                    im.paste(paupiere, (int(x*K - paupiere.width/2), int((y+2)*K - paupiere.height/2)), paupiere); arr = np.array(im)
+            leve = max(0, math.sin(min(1, max(0, (t-E.LEAD[n])/0.45))*math.pi))       # sourcils au premier mot
+            if leve > 0.02:
+                for x, y in p.get('sourcils', []): sourcil(arr, x, y, 5*leve)
         img = Image.fromarray(arr)
-        effets(n, img, t)
-        z, cx, cy = camera(n, t)
+        if autre is None: effets(n, img, t)
+        if c.get('cam') and (p.get('coupes') and (k or p['coupes'][0].get('a') == 0)):
+            c0, c1 = c['cam']; q = ease((t-t0)/max(t1-t0, .01))
+            z, cx, cy = [c0[i] + (c1[i]-c0[i])*q for i in range(3)]
+        else:
+            z, cx, cy = camera(n, t)
+        if c.get('choc'):
+            amp = 26*math.exp(-(t-t0)*9)
+            cx += amp*math.sin(t*71)/z; cy += amp*math.cos(t*53)/z
         cw = 768/z; ch = cw*16/9
         x0 = min(max(cx-cw/2, 0), 768-cw); y0 = min(max(cy-ch/2, 0), 1376-ch)
         fr = img.resize((W, H), Image.BICUBIC, box=(x0*K, y0*K, (x0+cw)*K, (y0+ch)*K))
+        noir = c.get('noir', 0.0)
+        if noir and fond is not None:                # le décor s'éteint, le personnage reste éclairé
+            noir *= ease((t-t0)/.18) if c.get('fondu', True) else 1
+            m = np.asarray(fond.resize((W, H), Image.BILINEAR, box=(x0, y0, x0+cw, y0+ch)), np.float32)[..., None]/255
+            a_ = np.asarray(fr, np.float32)
+            sombre = a_*np.array([.26, .29, .46], np.float32)
+            a_ = a_*(1 - noir*(1-m)) + sombre*noir*(1-m)
+            a_ *= 1 - .12*noir*m
+            fr = Image.fromarray(np.clip(a_, 0, 255).astype(np.uint8))
+        if noir and c.get('lignes'):                 # gros plan : l'ombre gagne aussi le visage, les yeux restent éclairés
+            fx, fy = c['lignes']
+            ombre = cached(('ombre', fx, fy, round(x0, 1), round(y0, 1), round(cw)), lambda: ombre_yeux((fx-x0)*W/cw, (fy-y0)*H/ch))
+            a_ = np.asarray(fr, np.float32)
+            fr = Image.fromarray(np.clip(a_*(1 - noir*ombre*np.array([.92, .90, .74], np.float32)), 0, 255).astype(np.uint8))
         fr = Image.fromarray(etalonne(n, np.asarray(fr), t)).convert('RGBA')
+        if c.get('lignes'):
+            fx, fy = c['lignes']
+            fr.alpha_composite(cached(('lignes', fx, fy, round(x0), round(cw), (f//3) % 3), lambda: bd.lignes(W, H, (fx-x0)*W/cw, (fy-y0)*H/ch, (f//3) % 3)))
+        pose_bd(n, fr, t)
+        if c.get('flash') and t - t0 < .16:
+            voile = Image.new('RGBA', (W, H), (255, 255, 255, int(215*(1-(t-t0)/.16)))); fr.alpha_composite(voile)
         habillage(n, fr, t, subs)
         enc.stdin.write(np.asarray(fr.convert('RGB')).tobytes())
     enc.stdin.close(); enc.wait()
