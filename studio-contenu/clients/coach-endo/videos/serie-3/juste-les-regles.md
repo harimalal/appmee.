@@ -1,4 +1,4 @@
-# « C'est juste les règles » (sujet n° 13 de la liste) : texte À VALIDER
+# « C'est juste les règles » (sujet n° 13 de la liste) : version 1 livrée le 31/12/2026, à valider
 
 Héroïne : Léa. Avec : sa mère (nouveau personnage) et Sofia. Plusieurs lieux, personnages ensemble dans le cadre,
 une image neuve par plan. Dessin de la version 2 (BD légèrement plus vif).
@@ -21,3 +21,7 @@ une image neuve par plan. Dessin de la version 2 (BD légèrement plus vif).
 | 13 | chambre | mère prend la main | Mère | Cette fois, on prend rendez-vous. Ensemble. |
 | 14 | salle d'attente | les deux côte à côte | Léa (pensée) | Pour la première fois, je n'y vais pas seule. |
 | 15 | carte de fin | kit | Léa | Le kit complet est en bio, pour mieux gérer l'endométriose au quotidien. |
+
+**Reprise.** Vidéo : `juste-les-regles/juste-les-regles.mp4` (35 s, -15 LUFS), pas publiée. Refaire : `python3 serie-3/regles.py`
+puis `voix.py`, `film.py`, `son.py` (skill `video-dessin-anime`). Visages : `serie-3/visages-regles.json`. Fiche de la mère :
+`serie-3/images/personnages/mere.jpg` (voix Gacrux). Images : 15 crédits. Reste : avis de Hari, puis légendes et couvertures.

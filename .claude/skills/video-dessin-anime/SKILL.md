@@ -26,6 +26,14 @@ Le dessin et la durée courte sont validés. À changer dès le prochain épisod
 - **Une histoire qui tourne** : des rebondissements, du mouvement. Sortir du schéma « elle a mal au travail, le travail
   ralentit, le responsable comprend » : famille, proches, amis, soin, hors du bureau.
 
+Épisode modèle : `serie-3/regles.py` (mère et fille, repères des visages dans `serie-3/visages-regles.json`).
+- **Images** : une image de base par lieu à partir des fiches, puis les autres plans du lieu à partir de cette base
+  (personnages et décor restent les mêmes).
+- **Deux personnages dans l'image** : mode `duo` dans `masques/modes.json` (les autres modes ratent un des deux pulls),
+  et retirer les zones sans personnage (table, ciel). Vérifier le début et la fin de chaque plan.
+- **Voix** : des consignes de jeu neutres dès le premier essai ; « la voix basse, elle a mal » a donné onze prises
+  toutes jouées. Compter 2 à 3 minutes par réplique.
+
 ## Les deux arrêts obligatoires
 1. **Avant toute génération d'image** (demande de Hari) : annoncer le modèle, le coût unitaire (`picsart_preflight`,
    gratuit), le nombre d'images prévu, le total, et une alternative moins chère. Attendre le « go ».

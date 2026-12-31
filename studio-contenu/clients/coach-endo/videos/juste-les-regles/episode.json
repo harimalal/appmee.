@@ -1,0 +1,1019 @@
+{
+ "titre": "C'est juste les règles",
+ "couleurs": {
+  "fonce": [
+   30,
+   40,
+   58
+  ],
+  "accent": [
+   240,
+   208,
+   160
+  ],
+  "clair": [
+   246,
+   243,
+   238
+  ]
+ },
+ "images": "..",
+ "pull": null,
+ "trait": 2.0,
+ "accroche": "« C'est juste les règles. »|Ma mère dit ça depuis toujours.",
+ "modele_voix": "gemini-3.1-flash-tts-preview",
+ "tempo": 1.06,
+ "prises": 11,
+ "avis": 3,
+ "sobre": true,
+ "sous_titres": "defile",
+ "vif": 1.0,
+ "personnages": {
+  "lea": {
+   "nom": "Léa",
+   "voix": "Autonoe",
+   "jeu": "Jeune femme française, ton de conversation ordinaire, voix pleine et claire, sans soupir, sans chuchotement, sans jouer. N'ajoute aucun mot"
+  },
+  "mere": {
+   "nom": "Maman",
+   "voix": "Gacrux",
+   "jeu": "Femme française de 55 ans, la mère, voix posée et chaleureuse, naturel, parlé, débit vif, sans surjouer, sans souffle audible, sans ajouter un mot"
+  },
+  "sofia": {
+   "nom": "Sofia",
+   "voix": "Kore",
+   "jeu": "Amie française de 30 ans, directe et bienveillante, naturel, parlé, débit vif, sans surjouer, sans souffle audible, sans ajouter un mot"
+  }
+ },
+ "carte_fin": {
+  "image": "serie-2/images/plans/kit",
+  "lignes": [
+   "Endométriose",
+   "Kit complet en bio"
+  ],
+  "sous": "Pour mieux gérer au quotidien",
+  "bouton": "Lien en bio"
+ },
+ "plans": [
+  {
+   "img": "serie-3/images/plans/regles-01",
+   "repliques": {
+    "qui": "mere",
+    "jeu": "question simple à table, voix posée et grave",
+    "st": [
+     "Tu ne manges rien ?",
+     "C'est ton plat préféré."
+    ]
+   },
+   "musique": "tension",
+   "amb": "calme",
+   "humeur": {
+    "vig": 0.08
+   },
+   "queue": 0.12,
+   "cam": [
+    [
+     1.0,
+     384,
+     688
+    ],
+    [
+     1.18,
+     384,
+     700
+    ]
+   ],
+   "bouche": {
+    "c": [
+     550,
+     781
+    ],
+    "er": [
+     40,
+     28
+    ],
+    "a": -10,
+    "type": "ouverte"
+   },
+   "yeux": [
+    [
+     477,
+     695,
+     9,
+     14
+    ],
+    [
+     589,
+     686,
+     9,
+     14
+    ]
+   ],
+   "sourcils": [
+    [
+     469,
+     644
+    ],
+    [
+     586,
+     634
+    ]
+   ]
+  },
+  {
+   "img": "serie-3/images/plans/regles-02",
+   "repliques": {
+    "qui": "lea",
+    "jeu": "ton neutre et calme, un simple constat",
+    "st": [
+     "J'ai trop mal au ventre,",
+     "maman."
+    ]
+   },
+   "musique": "douleur",
+   "amb": "calme",
+   "humeur": {
+    "vig": 0.22
+   },
+   "queue": 0.12,
+   "cam": [
+    [
+     1.22,
+     340,
+     660
+    ],
+    [
+     1.02,
+     384,
+     688
+    ],
+    [
+     1.5,
+     290,
+     640
+    ],
+    [
+     1.6,
+     290,
+     640
+    ]
+   ],
+   "bouche": {
+    "c": [
+     286,
+     662
+    ],
+    "er": [
+     28,
+     17
+    ],
+    "a": 0,
+    "type": "ouverte"
+   },
+   "yeux": [
+    [
+     244,
+     567,
+     10,
+     15
+    ],
+    [
+     369,
+     576,
+     10,
+     15
+    ]
+   ],
+   "sourcils": [
+    [
+     244,
+     519
+    ],
+    [
+     382,
+     523
+    ]
+   ],
+   "saut": "mal"
+  },
+  {
+   "img": "serie-3/images/plans/regles-03",
+   "repliques": {
+    "qui": "mere",
+    "jeu": "expéditive, sans méchanceté",
+    "st": [
+     "C'est juste les règles.",
+     "Prends sur toi."
+    ]
+   },
+   "musique": "tension",
+   "amb": "calme",
+   "humeur": {
+    "vig": 0.08
+   },
+   "queue": 0.12,
+   "cam": [
+    [
+     1.0,
+     384,
+     688
+    ],
+    [
+     1.18,
+     430,
+     650
+    ]
+   ],
+   "bouche": {
+    "c": [
+     554,
+     686
+    ],
+    "er": [
+     36,
+     23
+    ],
+    "a": -14,
+    "type": "ouverte"
+   },
+   "yeux": [
+    [
+     477,
+     606,
+     9,
+     14
+    ],
+    [
+     587,
+     595,
+     9,
+     14
+    ]
+   ],
+   "sourcils": [
+    [
+     459,
+     557
+    ],
+    [
+     609,
+     532
+    ]
+   ]
+  },
+  {
+   "img": "serie-3/images/plans/regles-04",
+   "repliques": {
+    "qui": "lea",
+    "jeu": "ton ferme et agacé, plus fort, sans crier",
+    "st": [
+     "Ça fait des années",
+     "que je prends sur moi !"
+    ]
+   },
+   "musique": "douleur",
+   "amb": "calme",
+   "humeur": {
+    "vig": 0.22
+   },
+   "queue": 0.12,
+   "cam": [
+    [
+     1.22,
+     340,
+     610
+    ],
+    [
+     1.02,
+     384,
+     688
+    ],
+    [
+     1.5,
+     320,
+     590
+    ],
+    [
+     1.6,
+     320,
+     590
+    ]
+   ],
+   "bouche": {
+    "c": [
+     305,
+     625
+    ],
+    "er": [
+     58,
+     37
+    ],
+    "a": -20,
+    "type": "ouverte",
+    "marge": 17
+   },
+   "yeux": [
+    [
+     302,
+     533,
+     9,
+     14
+    ],
+    [
+     386,
+     545,
+     9,
+     14
+    ]
+   ],
+   "secousse": true,
+   "saut": "moi"
+  },
+  {
+   "img": "serie-3/images/plans/regles-05",
+   "repliques": {
+    "qui": "mere",
+    "jeu": "elle appelle quelqu’un qui sort de la pièce, ton normal, voix portée",
+    "st": [
+     "Léa, attends !"
+    ]
+   },
+   "musique": "douleur",
+   "amb": "calme",
+   "humeur": {
+    "vig": 0.22
+   },
+   "queue": 0.12,
+   "cam": [
+    [
+     1.0,
+     384,
+     688
+    ],
+    [
+     1.3,
+     400,
+     610
+    ]
+   ],
+   "bouche": {
+    "c": [
+     546,
+     596
+    ],
+    "er": [
+     26,
+     13
+    ],
+    "a": 0,
+    "type": "ouverte"
+   },
+   "yeux": [
+    [
+     507,
+     535,
+     8,
+     12
+    ],
+    [
+     587,
+     537,
+     8,
+     12
+    ]
+   ],
+   "sourcils": [
+    [
+     500,
+     505
+    ],
+    [
+     592,
+     505
+    ]
+   ],
+   "secousse": true
+  },
+  {
+   "img": "serie-3/images/plans/regles-06",
+   "repliques": {
+    "qui": "sofia",
+    "jeu": "question simple entre amies",
+    "st": [
+     "Tous les mois comme ça ?",
+     "Tu en as parlé ?"
+    ]
+   },
+   "musique": "douleur",
+   "amb": "rue",
+   "humeur": {
+    "vig": 0.12
+   },
+   "queue": 0.12,
+   "cam": [
+    [
+     1.28,
+     384,
+     790
+    ],
+    [
+     1.02,
+     384,
+     688
+    ]
+   ],
+   "bouche": {
+    "c": [
+     492,
+     822
+    ],
+    "er": [
+     28,
+     15
+    ],
+    "a": 5,
+    "type": "ouverte"
+   },
+   "yeux": [
+    [
+     454,
+     748,
+     9,
+     14
+    ],
+    [
+     529,
+     760,
+     9,
+     14
+    ]
+   ],
+   "sourcils": [
+    [
+     455,
+     714
+    ],
+    [
+     533,
+     724
+    ]
+   ]
+  },
+  {
+   "img": "serie-3/images/plans/regles-07",
+   "repliques": {
+    "qui": "lea",
+    "jeu": "ton neutre, un simple constat",
+    "st": [
+     "À quoi bon ?",
+     "Chez nous, c'est normal."
+    ]
+   },
+   "musique": "douleur",
+   "amb": "rue",
+   "humeur": {
+    "vig": 0.12
+   },
+   "queue": 0.12,
+   "cam": [
+    [
+     1.0,
+     384,
+     688
+    ],
+    [
+     1.07,
+     320,
+     880
+    ]
+   ],
+   "bouche": {
+    "c": [
+     207,
+     944
+    ],
+    "er": [
+     47,
+     23
+    ],
+    "a": -5,
+    "type": "ouverte"
+   },
+   "yeux": [
+    [
+     143,
+     825,
+     11,
+     18
+    ],
+    [
+     285,
+     813,
+     11,
+     18
+    ]
+   ],
+   "sourcils": [
+    [
+     132,
+     778
+    ],
+    [
+     285,
+     766
+    ]
+   ]
+  },
+  {
+   "img": "serie-3/images/plans/regles-08",
+   "repliques": {
+    "qui": "sofia",
+    "jeu": "conseil simple, ton calme",
+    "st": [
+     "Note les dates.",
+     "Et montre-les à un médecin."
+    ]
+   },
+   "musique": "douleur",
+   "amb": "rue",
+   "humeur": {
+    "vig": 0.12
+   },
+   "queue": 0.12,
+   "cam": [
+    [
+     1.24,
+     384,
+     830
+    ],
+    [
+     1.02,
+     384,
+     688
+    ]
+   ],
+   "bouche": {
+    "c": [
+     494,
+     823
+    ],
+    "er": [
+     37,
+     23
+    ],
+    "a": 5,
+    "type": "ouverte"
+   },
+   "yeux": [
+    [
+     448,
+     747,
+     9,
+     13
+    ],
+    [
+     530,
+     762,
+     9,
+     13
+    ]
+   ],
+   "sourcils": [
+    [
+     448,
+     718
+    ],
+    [
+     532,
+     731
+    ]
+   ]
+  },
+  {
+   "img": "serie-3/images/plans/regles-09",
+   "repliques": {
+    "qui": "mere",
+    "jeu": "ton calme, parlé",
+    "st": [
+     "Tu dors ?",
+     "J'ai retrouvé ça."
+    ]
+   },
+   "musique": "apaise",
+   "amb": "calme",
+   "humeur": {
+    "vig": 0.12
+   },
+   "queue": 0.12,
+   "cam": [
+    [
+     1.0,
+     384,
+     688
+    ],
+    [
+     1.2,
+     384,
+     660
+    ]
+   ],
+   "bouche": {
+    "c": [
+     573,
+     597
+    ],
+    "er": [
+     25,
+     13
+    ],
+    "a": -5,
+    "type": "ouverte"
+   },
+   "yeux": [
+    [
+     524,
+     531,
+     8,
+     12
+    ],
+    [
+     611,
+     529,
+     8,
+     12
+    ]
+   ],
+   "sourcils": [
+    [
+     516,
+     495
+    ],
+    [
+     611,
+     494
+    ]
+   ]
+  },
+  {
+   "img": "serie-3/images/plans/regles-10",
+   "repliques": {
+    "qui": "lea",
+    "jeu": "question simple, ton normal",
+    "st": [
+     "C'est quoi,",
+     "toutes ces croix ?"
+    ]
+   },
+   "musique": "apaise",
+   "amb": "calme",
+   "humeur": {
+    "vig": 0.12
+   },
+   "queue": 0.12,
+   "cam": [
+    [
+     1.22,
+     330,
+     660
+    ],
+    [
+     1.02,
+     384,
+     688
+    ],
+    [
+     1.5,
+     260,
+     690
+    ],
+    [
+     1.6,
+     260,
+     690
+    ]
+   ],
+   "bouche": {
+    "c": [
+     262,
+     728
+    ],
+    "er": [
+     21,
+     15
+    ],
+    "a": -28,
+    "type": "ouverte"
+   },
+   "yeux": [
+    [
+     209,
+     653,
+     8,
+     13
+    ],
+    [
+     285,
+     627,
+     8,
+     13
+    ]
+   ],
+   "sourcils": [
+    [
+     194,
+     621
+    ],
+    [
+     277,
+     597
+    ]
+   ],
+   "saut": "croix"
+  },
+  {
+   "img": "serie-3/images/plans/regles-11",
+   "repliques": {
+    "qui": "mere",
+    "jeu": "ton neutre, un simple constat",
+    "st": [
+     "Mes mauvais jours.",
+     "Tous les mois."
+    ]
+   },
+   "musique": "apaise",
+   "amb": "calme",
+   "humeur": {
+    "vig": 0.12
+   },
+   "queue": 0.12,
+   "cam": [
+    [
+     1.0,
+     384,
+     688
+    ],
+    [
+     1.1,
+     440,
+     560
+    ]
+   ],
+   "bouche": {
+    "c": [
+     534,
+     643
+    ],
+    "er": [
+     38,
+     19
+    ],
+    "a": 0,
+    "type": "ouverte"
+   },
+   "yeux": [
+    [
+     424,
+     517,
+     11,
+     20
+    ],
+    [
+     582,
+     509,
+     11,
+     20
+    ]
+   ],
+   "sourcils": [
+    [
+     399,
+     449
+    ],
+    [
+     572,
+     433
+    ]
+   ]
+  },
+  {
+   "img": "serie-3/images/plans/regles-12",
+   "repliques": {
+    "qui": "mere",
+    "jeu": "ton calme et simple",
+    "st": [
+     "On m'a dit que c'était normal.",
+     "J'ai répété."
+    ]
+   },
+   "musique": "apaise",
+   "amb": "calme",
+   "humeur": {
+    "vig": 0.12
+   },
+   "queue": 0.12,
+   "cam": [
+    [
+     1.1,
+     420,
+     540
+    ],
+    [
+     1.02,
+     384,
+     688
+    ],
+    [
+     1.5,
+     540,
+     540
+    ],
+    [
+     1.6,
+     540,
+     540
+    ]
+   ],
+   "bouche": {
+    "c": [
+     540,
+     593
+    ],
+    "er": [
+     41,
+     20
+    ],
+    "a": 0,
+    "type": "ouverte"
+   },
+   "yeux": [
+    [
+     444,
+     456,
+     13,
+     22
+    ],
+    [
+     614,
+     455,
+     13,
+     22
+    ]
+   ],
+   "sourcils": [
+    [
+     439,
+     389
+    ],
+    [
+     619,
+     385
+    ]
+   ],
+   "saut": "répété"
+  },
+  {
+   "img": "serie-3/images/plans/regles-13",
+   "repliques": {
+    "qui": "mere",
+    "jeu": "ton assuré et chaleureux",
+    "st": [
+     "Cette fois, on prend rendez-vous.",
+     "Ensemble."
+    ]
+   },
+   "musique": "chaud",
+   "amb": "calme",
+   "humeur": {
+    "vig": 0.05
+   },
+   "queue": 0.12,
+   "cam": [
+    [
+     1.0,
+     384,
+     688
+    ],
+    [
+     1.22,
+     380,
+     690
+    ],
+    [
+     1.5,
+     520,
+     670
+    ],
+    [
+     1.6,
+     520,
+     670
+    ]
+   ],
+   "bouche": {
+    "c": [
+     531,
+     702
+    ],
+    "er": [
+     34,
+     20
+    ],
+    "a": -18,
+    "type": "ouverte"
+   },
+   "yeux": [
+    [
+     466,
+     620,
+     8,
+     14
+    ],
+    [
+     569,
+     617,
+     8,
+     14
+    ]
+   ],
+   "sourcils": [
+    [
+     455,
+     575
+    ],
+    [
+     575,
+     567
+    ]
+   ],
+   "saut": "Ensemble"
+  },
+  {
+   "img": "serie-3/images/plans/regles-14",
+   "repliques": {
+    "qui": "lea",
+    "jeu": "ton calme, comme une pensée",
+    "st": [
+     "Pour la première fois,",
+     "je n'y vais pas seule."
+    ],
+    "pensee": true
+   },
+   "musique": "chaud",
+   "amb": "calme",
+   "humeur": {
+    "vig": 0.05
+   },
+   "queue": 0.4,
+   "cam": [
+    [
+     1.22,
+     384,
+     620
+    ],
+    [
+     1.02,
+     384,
+     688
+    ]
+   ],
+   "yeux": [
+    [
+     178,
+     552,
+     9,
+     14
+    ],
+    [
+     282,
+     552,
+     9,
+     14
+    ]
+   ],
+   "sourcils": [
+    [
+     170,
+     515
+    ],
+    [
+     287,
+     517
+    ]
+   ]
+  },
+  {
+   "fin": true,
+   "musique": "chaud",
+   "queue": 1.0,
+   "tempo": 1.12,
+   "repliques": {
+    "qui": "lea",
+    "jeu": "simple et chaleureuse, comme un conseil",
+    "st": [
+     "Le kit complet est en bio,",
+     "pour mieux gérer l'endométriose au quotidien."
+    ]
+   }
+  }
+ ]
+}

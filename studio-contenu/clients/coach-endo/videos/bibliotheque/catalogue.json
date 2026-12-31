@@ -1466,6 +1466,12 @@
   ],
   "url": "https://gcdn.picsart.com/editing-temp/061337a7-aa68-4cd0-af3c-3d74c452cd54.jpeg"
  },
+ "serie-3/images/personnages/mere": {
+  "type": "fiche",
+  "description": "Fiche mère de Léa : carré châtain avec mèche grise, gilet ocre",
+  "utilisee_dans": [],
+  "url": "https://gcdn.picsart.com/editing-temp/d1fb2ce0-fb0b-437d-be19-f104c0d39cae.jpeg"
+ },
  "serie-3/images/plans/hugo-rue": {
   "type": "plan",
   "description": "Hugo devant les bureaux, enthousiaste, il parle",
@@ -1587,6 +1593,601 @@
     469
    ]
   ]
+ },
+ "serie-3/images/plans/regles-01": {
+  "type": "plan",
+  "description": "À table chez la mère : Léa inquiète, sa mère la sert en parlant",
+  "utilisee_dans": [
+   "juste-les-regles"
+  ],
+  "bouche": {
+   "c": [
+    550,
+    781
+   ],
+   "er": [
+    40,
+    28
+   ],
+   "a": -10,
+   "type": "ouverte"
+  },
+  "yeux": [
+   [
+    477,
+    695,
+    9,
+    14
+   ],
+   [
+    589,
+    686,
+    9,
+    14
+   ]
+  ],
+  "sourcils": [
+   [
+    469,
+    644
+   ],
+   [
+    586,
+    634
+   ]
+  ],
+  "url": "https://gcdn.picsart.com/editing-temp/f11e03ef-4f17-4092-9604-55fb17be0e6d.jpeg"
+ },
+ "serie-3/images/plans/regles-02": {
+  "type": "plan",
+  "description": "À table : Léa pliée, main sur le ventre, parle à sa mère",
+  "utilisee_dans": [
+   "juste-les-regles"
+  ],
+  "bouche": {
+   "c": [
+    286,
+    662
+   ],
+   "er": [
+    28,
+    17
+   ],
+   "a": 0,
+   "type": "ouverte"
+  },
+  "yeux": [
+   [
+    244,
+    567,
+    10,
+    15
+   ],
+   [
+    369,
+    576,
+    10,
+    15
+   ]
+  ],
+  "sourcils": [
+   [
+    244,
+    519
+   ],
+   [
+    382,
+    523
+   ]
+  ],
+  "url": "https://gcdn.picsart.com/editing-temp/fe8bcd0b-2a50-48b3-9b19-bcee25c662eb.jpeg"
+ },
+ "serie-3/images/plans/regles-03": {
+  "type": "plan",
+  "description": "La mère debout débarrasse les assiettes en parlant, Léa baisse la tête",
+  "utilisee_dans": [
+   "juste-les-regles"
+  ],
+  "bouche": {
+   "c": [
+    554,
+    686
+   ],
+   "er": [
+    36,
+    23
+   ],
+   "a": -14,
+   "type": "ouverte"
+  },
+  "yeux": [
+   [
+    477,
+    606,
+    9,
+    14
+   ],
+   [
+    587,
+    595,
+    9,
+    14
+   ]
+  ],
+  "sourcils": [
+   [
+    459,
+    557
+   ],
+   [
+    609,
+    532
+   ]
+  ],
+  "url": "https://gcdn.picsart.com/editing-temp/0c1bec0a-3760-45cc-9ac5-523d0ff2b00c.jpeg"
+ },
+ "serie-3/images/plans/regles-04": {
+  "type": "plan",
+  "description": "Léa debout, en colère, mains sur la table, mère assise surprise",
+  "utilisee_dans": [
+   "juste-les-regles"
+  ],
+  "bouche": {
+   "c": [
+    305,
+    625
+   ],
+   "er": [
+    58,
+    37
+   ],
+   "a": -20,
+   "type": "ouverte",
+   "marge": 17
+  },
+  "yeux": [
+   [
+    302,
+    533,
+    9,
+    14
+   ],
+   [
+    386,
+    545,
+    9,
+    14
+   ]
+  ],
+  "url": "https://gcdn.picsart.com/editing-temp/2c8104da-156f-4a18-a519-6aadb08ec1e5.jpeg"
+ },
+ "serie-3/images/plans/regles-05": {
+  "type": "plan",
+  "description": "Entrée : Léa à la porte, sa mère la rappelle",
+  "utilisee_dans": [
+   "juste-les-regles"
+  ],
+  "bouche": {
+   "c": [
+    546,
+    596
+   ],
+   "er": [
+    26,
+    13
+   ],
+   "a": 0,
+   "type": "ouverte"
+  },
+  "yeux": [
+   [
+    507,
+    535,
+    8,
+    12
+   ],
+   [
+    587,
+    537,
+    8,
+    12
+   ]
+  ],
+  "sourcils": [
+   [
+    500,
+    505
+   ],
+   [
+    592,
+    505
+   ]
+  ],
+  "url": "https://gcdn.picsart.com/editing-temp/ea4d0174-4344-4da5-ae41-4a25f3c9d9d1.jpeg"
+ },
+ "serie-3/images/plans/regles-06": {
+  "type": "plan",
+  "description": "Banc au parc, soir : Léa triste, Sofia lui parle",
+  "utilisee_dans": [
+   "juste-les-regles"
+  ],
+  "bouche": {
+   "c": [
+    492,
+    822
+   ],
+   "er": [
+    28,
+    15
+   ],
+   "a": 5,
+   "type": "ouverte"
+  },
+  "yeux": [
+   [
+    454,
+    748,
+    9,
+    14
+   ],
+   [
+    529,
+    760,
+    9,
+    14
+   ]
+  ],
+  "sourcils": [
+   [
+    455,
+    714
+   ],
+   [
+    533,
+    724
+   ]
+  ],
+  "url": "https://gcdn.picsart.com/editing-temp/798eaa21-74be-4afa-93db-65cad88e7882.jpeg"
+ },
+ "serie-3/images/plans/regles-07": {
+  "type": "plan",
+  "description": "Banc, plan rapproché : Léa parle, Sofia écoute",
+  "utilisee_dans": [
+   "juste-les-regles"
+  ],
+  "bouche": {
+   "c": [
+    207,
+    944
+   ],
+   "er": [
+    47,
+    23
+   ],
+   "a": -5,
+   "type": "ouverte"
+  },
+  "yeux": [
+   [
+    143,
+    825,
+    11,
+    18
+   ],
+   [
+    285,
+    813,
+    11,
+    18
+   ]
+  ],
+  "sourcils": [
+   [
+    132,
+    778
+   ],
+   [
+    285,
+    766
+   ]
+  ],
+  "url": "https://gcdn.picsart.com/editing-temp/6a44e7e8-1ed6-469f-8acb-d3f611450bfb.jpeg"
+ },
+ "serie-3/images/plans/regles-08": {
+  "type": "plan",
+  "description": "Banc : Sofia tend un carnet à Léa en parlant",
+  "utilisee_dans": [
+   "juste-les-regles"
+  ],
+  "bouche": {
+   "c": [
+    494,
+    823
+   ],
+   "er": [
+    37,
+    23
+   ],
+   "a": 5,
+   "type": "ouverte"
+  },
+  "yeux": [
+   [
+    448,
+    747,
+    9,
+    13
+   ],
+   [
+    530,
+    762,
+    9,
+    13
+   ]
+  ],
+  "sourcils": [
+   [
+    448,
+    718
+   ],
+   [
+    532,
+    731
+   ]
+  ],
+  "url": "https://gcdn.picsart.com/editing-temp/d559f2ad-41eb-4300-8ac4-1b14a4aa74e0.jpeg"
+ },
+ "serie-3/images/plans/regles-09": {
+  "type": "plan",
+  "description": "Chambre la nuit : la mère à la porte avec une boîte, Léa au lit",
+  "utilisee_dans": [
+   "juste-les-regles"
+  ],
+  "bouche": {
+   "c": [
+    573,
+    597
+   ],
+   "er": [
+    25,
+    13
+   ],
+   "a": -5,
+   "type": "ouverte"
+  },
+  "yeux": [
+   [
+    524,
+    531,
+    8,
+    12
+   ],
+   [
+    611,
+    529,
+    8,
+    12
+   ]
+  ],
+  "sourcils": [
+   [
+    516,
+    495
+   ],
+   [
+    611,
+    494
+   ]
+  ],
+  "url": "https://gcdn.picsart.com/editing-temp/3e3861c0-f0e0-45ba-b84b-bd0b23295b14.jpeg"
+ },
+ "serie-3/images/plans/regles-10": {
+  "type": "plan",
+  "description": "Lit : Léa tient un vieil agenda plein de croix, mère avec la boîte",
+  "utilisee_dans": [
+   "juste-les-regles"
+  ],
+  "bouche": {
+   "c": [
+    262,
+    728
+   ],
+   "er": [
+    21,
+    15
+   ],
+   "a": -28,
+   "type": "ouverte"
+  },
+  "yeux": [
+   [
+    209,
+    653,
+    8,
+    13
+   ],
+   [
+    285,
+    627,
+    8,
+    13
+   ]
+  ],
+  "sourcils": [
+   [
+    194,
+    621
+   ],
+   [
+    277,
+    597
+   ]
+  ],
+  "url": "https://gcdn.picsart.com/editing-temp/d2c20cb2-59dc-4705-981e-27e27969564d.jpeg"
+ },
+ "serie-3/images/plans/regles-11": {
+  "type": "plan",
+  "description": "La mère lit le vieil agenda en parlant, Léa écoute",
+  "utilisee_dans": [
+   "juste-les-regles"
+  ],
+  "bouche": {
+   "c": [
+    534,
+    643
+   ],
+   "er": [
+    38,
+    19
+   ],
+   "a": 0,
+   "type": "ouverte"
+  },
+  "yeux": [
+   [
+    424,
+    517,
+    11,
+    20
+   ],
+   [
+    582,
+    509,
+    11,
+    20
+   ]
+  ],
+  "sourcils": [
+   [
+    399,
+    449
+   ],
+   [
+    572,
+    433
+   ]
+  ],
+  "url": "https://gcdn.picsart.com/editing-temp/8dd83a37-2bcf-4b95-be9f-d84bdaa0d721.jpeg"
+ },
+ "serie-3/images/plans/regles-12": {
+  "type": "plan",
+  "description": "Chambre : mère émue qui parle, Léa de profil",
+  "utilisee_dans": [
+   "juste-les-regles"
+  ],
+  "bouche": {
+   "c": [
+    540,
+    593
+   ],
+   "er": [
+    41,
+    20
+   ],
+   "a": 0,
+   "type": "ouverte"
+  },
+  "yeux": [
+   [
+    444,
+    456,
+    13,
+    22
+   ],
+   [
+    614,
+    455,
+    13,
+    22
+   ]
+  ],
+  "sourcils": [
+   [
+    439,
+    389
+   ],
+   [
+    619,
+    385
+   ]
+  ],
+  "url": "https://gcdn.picsart.com/editing-temp/c241ff39-ac27-4b35-b956-34df63258d2c.jpeg"
+ },
+ "serie-3/images/plans/regles-13": {
+  "type": "plan",
+  "description": "Lit : la mère prend les mains de Léa et parle",
+  "utilisee_dans": [
+   "juste-les-regles"
+  ],
+  "bouche": {
+   "c": [
+    531,
+    702
+   ],
+   "er": [
+    34,
+    20
+   ],
+   "a": -18,
+   "type": "ouverte"
+  },
+  "yeux": [
+   [
+    466,
+    620,
+    8,
+    14
+   ],
+   [
+    569,
+    617,
+    8,
+    14
+   ]
+  ],
+  "sourcils": [
+   [
+    455,
+    575
+   ],
+   [
+    575,
+    567
+   ]
+  ],
+  "url": "https://gcdn.picsart.com/editing-temp/9c98926b-cf79-4446-9710-f57d7d5f15ab.jpeg"
+ },
+ "serie-3/images/plans/regles-14": {
+  "type": "plan",
+  "description": "Salle d’attente : Léa et sa mère côte à côte, apaisées",
+  "utilisee_dans": [
+   "juste-les-regles"
+  ],
+  "yeux": [
+   [
+    178,
+    552,
+    9,
+    14
+   ],
+   [
+    282,
+    552,
+    9,
+    14
+   ]
+  ],
+  "sourcils": [
+   [
+    170,
+    515
+   ],
+   [
+    287,
+    517
+   ]
+  ],
+  "url": "https://gcdn.picsart.com/editing-temp/722d2729-e531-422b-9828-9a01a1fb4427.jpeg"
  },
  "serie-3/images/plans/sofia-bureau-retour": {
   "type": "plan",
