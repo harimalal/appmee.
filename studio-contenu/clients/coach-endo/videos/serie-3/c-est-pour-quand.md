@@ -1,4 +1,4 @@
-# « C'est pour quand ? » (Sofia) : texte À VALIDER
+# « C'est pour quand ? » (Sofia) : version 1 livrée, à valider
 
 Proposé le 31/12/2026. Situation neuve (registre Notion vérifié) : anniversaire de Mamie au jardin, le ventre gonflé de
 Sofia est pris pour une grossesse. Hors travail.
@@ -26,3 +26,9 @@ Rendu : BD légèrement plus vif, une image neuve par plan.
 
 Images : 13 plans + 4 fiches (Josy, Patrick, Mamie, Inès) = 17 images, `seedream-5.0-flash`, 1 crédit pièce (vérifié).
 Version moins chère : sans Patrick ni Inès, 11 plans + 2 fiches = 13 crédits.
+
+## Production (31/12/2026)
+- Texte, images et voix validés par « Oui ». 19 crédits d'images (13 plans, 4 fiches, 2 reprises) + 1 retouche du plan 6 = 20.
+- Voix : Sofia Kore, Josy Aoede, Patrick Achird, Mamie Vindemiatrix, Inès Leda. Le texte entendu est juste partout.
+- Vidéo : `../c-est-pour-quand/c-est-pour-quand.mp4`, 40 s, -14,9 LUFS. Pas publiée.
+- Répliques les plus faibles (jeu un peu appuyé ou soufflé) : 2 et 6 (Josy), 3 (Patrick).

@@ -17,21 +17,21 @@ SOIR = dict(musique='apaise', amb='calme', humeur={'vig': .12})
 # (qui, jeu, ambiance, sous-titres, pensée)
 PLANS = [
  ('sofia', 'pensée, ton calme et simple', EMBALLE, ['Pourvu que personne', 'ne regarde mon ventre.'], True),
- ('josy', 'question simple, ton normal', FETE, ['Sofia ! Oh, ce petit ventre…', "C'est pour quand ?"], False),
- ('patrick', 'ton normal, une annonce simple', FETE, ['Un bébé ! Attendez,', 'je sors le champagne !'], False),
+ ('josy', 'question simple, ton normal ; le prénom est Sofia, qui finit par le son a', FETE, ['Sofia ! Oh, ce petit ventre…', "C'est pour quand ?"], False),
+ ('patrick', 'comme un simple renseignement donné à table, sans crier', FETE, ['Un bébé ! Attendez,', 'je sors le champagne !'], False),
  ('mamie', 'ton neutre, un simple constat', FETE, ['Je le savais.', 'Je commence les chaussons ce soir.'], False),
  ('ines', 'ton neutre, une information simple', FETE, ["J'ai déjà prévenu", 'le groupe de famille !'], False),
- ('josy', 'ton normal, un conseil simple', EMBALLE, ["Chut, ne dis rien !", "C'est encore secret."], False),
+ ('josy', 'ton normal à voix pleine, sans chuchoter', EMBALLE, ["Chut, ne dis rien !", "C'est encore secret."], False),
  ('sofia', 'pensée, ton neutre, un simple constat', BAIN, ['Mal au ventre, gonflée…', 'et il faudrait sourire.'], True),
  ('ines', 'ton neutre, question simple', BAIN, ['Pardon.', "J'ai parlé trop vite, c'est ça ?"], False),
- ('sofia', 'ton calme et simple, une explication à une cousine', AVEU, ['Pas de bébé. Mon ventre', 'gonfle certaines semaines.'], False),
+ ('sofia', 'ton calme et simple, une explication à une cousine ; la réplique commence par les mots Pas de bébé, à bien articuler', AVEU, ['Pas de bébé. Mon ventre', 'gonfle certaines semaines.'], False),
  ('sofia', 'ton normal et assuré, une annonce simple', AVEU, ['Fausse alerte ! Ce n’est pas un bébé,', "c'est l'endométriose."], False),
  ('patrick', 'question simple, ton normal', FETE, ['Et… je fais quoi,', 'du champagne ?'], False),
  ('josy', 'ton neutre et calme', SOIR, ['Pardon. Cette question,', 'je ne la poserai plus.'], False),
- ('mamie', 'ton calme et simple', SOIR, ['Les chaussons ?', 'Ce sera une housse pour ta bouillotte.'], False),
+ ('mamie', 'ton calme et simple, voix grave et posée de grand-mère', SOIR, ['Les chaussons ?', 'Ce sera une housse pour ta bouillotte.'], False),
 ]
 # mot sur lequel la caméra saute au visage (coordonnées du visage qui parle)
-SAUTS = {2: ('quand', (560, 420)), 3: ('bébé', (540, 560)), 6: ('secret', (470, 560)), 7: ('sourire', (390, 560)), 10: ('endométriose', (384, 560))}
+SAUTS = {2: ('quand', (560, 420)), 3: ('bébé', (540, 560)), 6: ('secret', (470, 560)), 7: ('sourire', (390, 560)), 10: ("l'endométriose", (384, 560))}
 
 def plan(i, qui, jeu, amb, st, pensee):
     img = f'cpq-{i:02d}'; v = V.get(img, {})

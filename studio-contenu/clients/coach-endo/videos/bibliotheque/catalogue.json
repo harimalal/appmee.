@@ -1466,11 +1466,611 @@
   ],
   "url": "https://gcdn.picsart.com/editing-temp/061337a7-aa68-4cd0-af3c-3d74c452cd54.jpeg"
  },
+ "serie-3/images/personnages/ines": {
+  "type": "fiche",
+  "description": "Cousine Inès : longues tresses en queue de cheval, débardeur jaune",
+  "utilisee_dans": [
+   "c-est-pour-quand"
+  ],
+  "url": "https://gcdn.picsart.com/editing-temp/5dba2c8d-088f-4151-a75b-5f23b13c2274.jpeg"
+ },
+ "serie-3/images/personnages/josy": {
+  "type": "fiche",
+  "description": "Tante Josy : cheveux blonds miel bouclés, haut vert d’eau",
+  "utilisee_dans": [
+   "c-est-pour-quand"
+  ],
+  "url": "https://gcdn.picsart.com/editing-temp/9056a704-5856-4c6c-9057-1ef611407cba.jpeg"
+ },
+ "serie-3/images/personnages/mamie": {
+  "type": "fiche",
+  "description": "Mamie : chignon blanc, lunettes rondes, gilet lilas",
+  "utilisee_dans": [
+   "c-est-pour-quand"
+  ],
+  "url": "https://gcdn.picsart.com/editing-temp/75bb47d9-226d-41bd-b4c1-4278d521a13c.jpeg"
+ },
  "serie-3/images/personnages/mere": {
   "type": "fiche",
   "description": "Fiche mère de Léa : carré châtain avec mèche grise, gilet ocre",
   "utilisee_dans": [],
   "url": "https://gcdn.picsart.com/editing-temp/d1fb2ce0-fb0b-437d-be19-f104c0d39cae.jpeg"
+ },
+ "serie-3/images/personnages/patrick": {
+  "type": "fiche",
+  "description": "Oncle Patrick : chauve, moustache grise, chemisette bleu ciel",
+  "utilisee_dans": [
+   "c-est-pour-quand"
+  ],
+  "url": "https://gcdn.picsart.com/editing-temp/d301721e-85e1-43ee-a4d1-43b42f6d6d75.jpeg"
+ },
+ "serie-3/images/plans/cpq-01": {
+  "type": "plan",
+  "description": "Anniversaire au jardin : la famille à table avec le gâteau, Sofia inquiète derrière le portail",
+  "utilisee_dans": [
+   "c-est-pour-quand"
+  ],
+  "yeux": [
+   [
+    237,
+    803,
+    9,
+    13
+   ],
+   [
+    322,
+    798,
+    9,
+    13
+   ]
+  ],
+  "sourcils": [
+   [
+    232,
+    772
+   ],
+   [
+    322,
+    767
+   ]
+  ],
+  "url": "https://gcdn.picsart.com/editing-temp/1b0a34f8-94a5-4642-8b78-5b943c456cab.jpeg"
+ },
+ "serie-3/images/plans/cpq-02": {
+  "type": "plan",
+  "description": "Portail du jardin : tante Josy se penche et montre le ventre de Sofia",
+  "utilisee_dans": [
+   "c-est-pour-quand"
+  ],
+  "bouche": {
+   "c": [
+    519,
+    467
+   ],
+   "er": [
+    42,
+    24
+   ],
+   "a": -14,
+   "type": "ouverte",
+   "marge": 17
+  },
+  "yeux": [
+   [
+    450,
+    400,
+    9,
+    14
+   ],
+   [
+    545,
+    388,
+    9,
+    14
+   ]
+  ],
+  "sourcils": [
+   [
+    438,
+    355
+   ],
+   [
+    544,
+    345
+   ]
+  ],
+  "url": "https://gcdn.picsart.com/editing-temp/7006a49f-4e8e-437f-bb10-5bc65b995924.jpeg"
+ },
+ "serie-3/images/plans/cpq-03": {
+  "type": "plan",
+  "description": "Table d’anniversaire : oncle Patrick lève une bouteille, ravi, Sofia gênée",
+  "utilisee_dans": [
+   "c-est-pour-quand"
+  ],
+  "bouche": {
+   "c": [
+    532,
+    679
+   ],
+   "er": [
+    56,
+    25
+   ],
+   "a": 0,
+   "type": "ouverte",
+   "forme": 6,
+   "peau": [
+    253,
+    221,
+    196
+   ],
+   "marge": 17
+  },
+  "yeux": [
+   [
+    491,
+    545,
+    8,
+    14
+   ],
+   [
+    580,
+    553,
+    8,
+    14
+   ]
+  ],
+  "sourcils": [
+   [
+    497,
+    495
+   ],
+   [
+    600,
+    500
+   ]
+  ],
+  "url": "https://gcdn.picsart.com/editing-temp/527a9faa-0c11-415b-9dbb-6a1d3f94b8b0.jpeg"
+ },
+ "serie-3/images/plans/cpq-04": {
+  "type": "plan",
+  "description": "Table d’anniversaire : Mamie tricote un chausson, Sofia gênée",
+  "utilisee_dans": [
+   "c-est-pour-quand"
+  ],
+  "bouche": {
+   "c": [
+    201,
+    898
+   ],
+   "er": [
+    46,
+    28
+   ],
+   "a": -5,
+   "type": "ouverte",
+   "marge": 17
+  },
+  "yeux": [
+   [
+    146,
+    826,
+    9,
+    13
+   ],
+   [
+    258,
+    817,
+    9,
+    13
+   ]
+  ],
+  "sourcils": [
+   [
+    130,
+    773
+   ],
+   [
+    258,
+    765
+   ]
+  ],
+  "url": "https://gcdn.picsart.com/editing-temp/671f569a-4e31-4fc9-8a9f-e72a1bc4ed50.jpeg"
+ },
+ "serie-3/images/plans/cpq-05": {
+  "type": "plan",
+  "description": "Jardin : cousine Inès téléphone en main, Sofia surprise",
+  "utilisee_dans": [
+   "c-est-pour-quand"
+  ],
+  "bouche": {
+   "c": [
+    232,
+    719
+   ],
+   "er": [
+    49,
+    24
+   ],
+   "a": -4,
+   "type": "ouverte",
+   "marge": 17
+  },
+  "yeux": [
+   [
+    172,
+    637,
+    11,
+    16
+   ],
+   [
+    288,
+    633,
+    11,
+    16
+   ]
+  ],
+  "sourcils": [
+   [
+    164,
+    588
+   ],
+   [
+    288,
+    583
+   ]
+  ],
+  "url": "https://gcdn.picsart.com/editing-temp/7234711c-8055-46d0-b20b-14f9bf7aae76.jpeg"
+ },
+ "serie-3/images/plans/cpq-06": {
+  "type": "plan",
+  "description": "Jardin : Patrick, Mamie et Josy penchés vers Sofia, Josy chuchote",
+  "utilisee_dans": [
+   "c-est-pour-quand"
+  ],
+  "bouche": {
+   "c": [
+    618,
+    1056
+   ],
+   "er": [
+    54,
+    36
+   ],
+   "a": -14,
+   "type": "ouverte",
+   "marge": 17
+  },
+  "yeux": [
+   [
+    546,
+    963,
+    11,
+    18
+   ],
+   [
+    662,
+    948,
+    11,
+    18
+   ]
+  ],
+  "sourcils": [
+   [
+    535,
+    907
+   ],
+   [
+    660,
+    890
+   ]
+  ],
+  "url": "https://gcdn.picsart.com/editing-temp/9d61180b-6349-426e-b66f-9d4df5456a2d.jpeg"
+ },
+ "serie-3/images/plans/cpq-07": {
+  "type": "plan",
+  "description": "Salle de bains : Sofia seule, main sur le ventre gonflé",
+  "utilisee_dans": [
+   "c-est-pour-quand"
+  ],
+  "yeux": [
+   [
+    305,
+    680,
+    15,
+    17
+   ],
+   [
+    460,
+    677,
+    15,
+    17
+   ]
+  ],
+  "sourcils": [
+   [
+    297,
+    620
+   ],
+   [
+    460,
+    613
+   ]
+  ],
+  "url": "https://gcdn.picsart.com/editing-temp/b7321cd8-ed1b-4526-9a9c-7fdbab72a987.jpeg"
+ },
+ "serie-3/images/plans/cpq-08": {
+  "type": "plan",
+  "description": "Salle de bains : Sofia de profil, Inès passe la tête par la porte",
+  "utilisee_dans": [
+   "c-est-pour-quand"
+  ],
+  "bouche": {
+   "c": [
+    532,
+    717
+   ],
+   "er": [
+    32,
+    16
+   ],
+   "a": -14,
+   "type": "ouverte"
+  },
+  "yeux": [
+   [
+    470,
+    647,
+    8,
+    14
+   ],
+   [
+    554,
+    640,
+    8,
+    14
+   ]
+  ],
+  "sourcils": [
+   [
+    460,
+    609
+   ],
+   [
+    554,
+    600
+   ]
+  ],
+  "url": "https://gcdn.picsart.com/editing-temp/1b3fb165-e24c-4f3d-991b-9fe71d3da657.jpeg"
+ },
+ "serie-3/images/plans/cpq-09": {
+  "type": "plan",
+  "description": "Salle de bains : Sofia et Inès assises au bord de la baignoire",
+  "utilisee_dans": [
+   "c-est-pour-quand"
+  ],
+  "bouche": {
+   "c": [
+    286,
+    731
+   ],
+   "er": [
+    34,
+    17
+   ],
+   "a": -6,
+   "type": "ouverte",
+   "marge": 17
+  },
+  "yeux": [
+   [
+    239,
+    652,
+    9,
+    16
+   ],
+   [
+    337,
+    644,
+    9,
+    16
+   ]
+  ],
+  "sourcils": [
+   [
+    227,
+    607
+   ],
+   [
+    335,
+    597
+   ]
+  ],
+  "url": "https://gcdn.picsart.com/editing-temp/96bb97a2-361c-4aec-95b5-0abeedfcbc79.jpeg"
+ },
+ "serie-3/images/plans/cpq-10": {
+  "type": "plan",
+  "description": "Table : Sofia debout, verre d’eau levé, toute la famille",
+  "utilisee_dans": [
+   "c-est-pour-quand"
+  ],
+  "bouche": {
+   "c": [
+    370,
+    676
+   ],
+   "er": [
+    45,
+    27
+   ],
+   "a": -5,
+   "type": "ouverte",
+   "marge": 17
+  },
+  "yeux": [
+   [
+    319,
+    609,
+    9,
+    14
+   ],
+   [
+    417,
+    598,
+    9,
+    14
+   ]
+  ],
+  "sourcils": [
+   [
+    307,
+    570
+   ],
+   [
+    418,
+    560
+   ]
+  ],
+  "url": "https://gcdn.picsart.com/editing-temp/c8be076f-9f1e-4fd7-9220-6dec094223a9.jpeg"
+ },
+ "serie-3/images/plans/cpq-11": {
+  "type": "plan",
+  "description": "Table : Patrick sa bouteille à la main, Sofia sourit",
+  "utilisee_dans": [
+   "c-est-pour-quand"
+  ],
+  "bouche": {
+   "c": [
+    251,
+    705
+   ],
+   "er": [
+    50,
+    17
+   ],
+   "a": 0,
+   "type": "ouverte",
+   "forme": 6,
+   "peau": [
+    253,
+    221,
+    196
+   ],
+   "marge": 17
+  },
+  "yeux": [
+   [
+    205,
+    581,
+    10,
+    16
+   ],
+   [
+    304,
+    581,
+    10,
+    16
+   ]
+  ],
+  "sourcils": [
+   [
+    195,
+    523
+   ],
+   [
+    314,
+    523
+   ]
+  ],
+  "url": "https://gcdn.picsart.com/editing-temp/c07fd8fc-158f-4f05-8dab-068adac8e85e.jpeg"
+ },
+ "serie-3/images/plans/cpq-12": {
+  "type": "plan",
+  "description": "Balancelle le soir : tante Josy désolée, main sur le cœur, Sofia",
+  "utilisee_dans": [
+   "c-est-pour-quand"
+  ],
+  "bouche": {
+   "c": [
+    532,
+    674
+   ],
+   "er": [
+    29,
+    13
+   ],
+   "a": 4,
+   "type": "ouverte"
+  },
+  "yeux": [
+   [
+    489,
+    610,
+    7,
+    13
+   ],
+   [
+    570,
+    613,
+    7,
+    13
+   ]
+  ],
+  "sourcils": [
+   [
+    486,
+    575
+   ],
+   [
+    576,
+    579
+   ]
+  ],
+  "url": "https://gcdn.picsart.com/editing-temp/d78e385e-60bc-4766-8301-083b081a84a6.jpeg"
+ },
+ "serie-3/images/plans/cpq-13": {
+  "type": "plan",
+  "description": "Balancelle le soir : Mamie offre une bouillotte tricotée à Sofia",
+  "utilisee_dans": [
+   "c-est-pour-quand"
+  ],
+  "bouche": {
+   "c": [
+    511,
+    689
+   ],
+   "er": [
+    31,
+    13
+   ],
+   "a": 0,
+   "type": "ouverte"
+  },
+  "yeux": [
+   [
+    462,
+    624,
+    7,
+    12
+   ],
+   [
+    548,
+    626,
+    7,
+    12
+   ]
+  ],
+  "sourcils": [
+   [
+    457,
+    575
+   ],
+   [
+    555,
+    580
+   ]
+  ],
+  "url": "https://gcdn.picsart.com/editing-temp/2daaddf5-af55-41b4-a84e-62cdd676b169.jpeg"
  },
  "serie-3/images/plans/hugo-rue": {
   "type": "plan",
