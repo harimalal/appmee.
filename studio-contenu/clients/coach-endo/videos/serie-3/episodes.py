@@ -147,14 +147,14 @@ S = lambda img, jeu, *st, **k: P(img, 'sofia', jeu, *st, tag=k.pop('tag', 'voit'
 T = lambda img, jeu, *st, **k: P(img, 'thomas', jeu, *st, tag=k.pop('tag', 'voit'), **k)
 RETOUR = 'sofia-bureau-retour'
 REPRISE = [
- pense(RETOUR, CALME, 'Est-ce que je vais tenir,', 'ce premier jour ?', **m(DOUL, tag=None, amb='bureau')),
+ pense(RETOUR, CALME + ', voix basse et posée', 'Est-ce que je vais tenir,', 'ce premier jour ?', **m(DOUL, tag=None, amb='bureau')),
  T('thomas-bureau', 'chaleureux, ravi de la revoir', 'Sofia ! Alors, ça y est,', 'tout va mieux ?', **BUR),
  pense('sofia-bureau', CALME, 'Mieux, oui.', 'Guérie, non.', cadre=VISAGE, **m(DOUL, amb='bureau')),
- S('sofia-parle', 'polie, elle minimise', 'Oui, oui…', 'ça va.', **BUR),
+ S('sofia-parle', "d'un ton neutre et posé, voix basse, sans monter dans les aigus", 'Oui, oui…', 'ça va.', **BUR),
  M('marc-parle', 'cordial et content, sans reproche', 'Parfait.', 'Je te rends tes cinq dossiers.', **BUR),
  pense('sofia-maison', CALME, 'Il y a trois jours,', 'je ne quittais pas ma bouillotte.', **SOUVENIR),
  pense('sofia-bureau', CALME, 'Si je dis oui à tout,', 'je ne tiendrai pas.', **m(DOUL, amb='bureau')),
- S('sofia-parle', 'claire et calme', 'Marc, cette semaine,', "j'en reprends deux. Pas cinq.", **m(APAISE, tag=None)),
+ S('sofia-parle', 'claire et calme, en articulant bien chaque syllabe', 'Marc, cette semaine,', "j'en reprends deux. Pas cinq.", **m(APAISE, tag=None)),
  S('sofia-parle', 'simple, une vraie question', 'Et vendredi,', 'on fait le point ensemble ?', cadre=VISAGE, **m(APAISE, tag=None)),
  M('marc-doux', 'simple, arrangeant', 'Ça me va.', 'Lesquels tu gardes ?', **CHAUD),
  T('thomas-bureau', 'serviable et simple', "J'en prends un.", 'Montre-moi où tu en étais.', **CHAUD),

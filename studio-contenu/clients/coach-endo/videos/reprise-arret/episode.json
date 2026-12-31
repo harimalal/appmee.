@@ -59,7 +59,7 @@
    "img": "serie-3/images/plans/sofia-bureau-retour",
    "repliques": {
     "qui": "sofia",
-    "jeu": "d'un ton neutre et calme, comme un simple constat dit à une amie",
+    "jeu": "d'un ton neutre et calme, comme un simple constat dit à une amie, voix basse et posée",
     "st": [
      "Est-ce que je vais tenir,",
      "ce premier jour ?"
@@ -238,7 +238,7 @@
    "img": "serie-2/images/plans/sofia-parle",
    "repliques": {
     "qui": "sofia",
-    "jeu": "polie, elle minimise",
+    "jeu": "d'un ton neutre et posé, voix basse, sans monter dans les aigus",
     "st": [
      "Oui, oui…",
      "ça va."
@@ -483,7 +483,7 @@
    "img": "serie-2/images/plans/sofia-parle",
    "repliques": {
     "qui": "sofia",
-    "jeu": "claire et calme",
+    "jeu": "claire et calme, en articulant bien chaque syllabe",
     "st": [
      "Marc, cette semaine,",
      "j'en reprends deux. Pas cinq."
