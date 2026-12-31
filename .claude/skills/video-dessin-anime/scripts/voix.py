@@ -4,6 +4,7 @@ Usage : python3 voix.py episode.json dossier_travail
 import shutil, difflib, hashlib, json, os, re, subprocess, sys, unicodedata, wave
 import numpy as np
 import gem
+from aligne import aligne
 
 def nu(s):
     s = unicodedata.normalize('NFKD', s.lower()).encode('ascii', 'ignore').decode()
@@ -57,6 +58,9 @@ def minutage(path, texte):
     parle = np.cumsum(e > 0.08*np.percentile(e, 95))
     mots = [m for m in texte.split() if re.search(r'\w', m)]
     poids = np.array([len(nu(m)) + 1.5 for m in mots]); cum = np.concatenate(([0], np.cumsum(poids)))/poids.sum()*parle[-1]
+    cale = aligne(path, mots)                       # instants réels si l'alignement est installé
+    if cale: return cale, len(a)/sr
+    print('  (alignement indisponible : instants des mots estimés)', flush=True)
     t = [float(np.searchsorted(parle, c + 0.5))/100 for c in cum[:-1]] + [len(a)/sr]
     return [[round(t[i], 2), round(max(0.08, t[i+1]-t[i]), 2), m] for i, m in enumerate(mots)], len(a)/sr
 

@@ -107,6 +107,10 @@ devis et « go » pour les images manquantes → `python3 serie-2/episodes.py` (
 - La bouche est le **dessin d'origine** resserré ou ouvert (`type` : `ouverte`, `sourire`, `ligne`), jamais une bouche collée.
 - Police Inter normale, sous-titres sur toute la voix avec le nom de qui parle, étiquettes « Ce que je vis » /
   « Ce qu'ils voient ».
+- **Sous-titres qui défilent** (Hari, 31/12/2026), à mettre sur tout nouvel épisode : `"sous_titres": "defile"`.
+  Une seule ligne, le mot prononcé en jaune avec un petit rebond. Les instants des mots viennent de `aligne.py`
+  (`pip install pocketsphinx`, `apt-get install espeak-ng`) ; si `voix.py` écrit « alignement indisponible », le dire.
+  Morceaux de `st` courts (≤ 35 caractères) pour tenir sur la ligne sans rapetisser.
 
 ## 6. Produire
 ```bash

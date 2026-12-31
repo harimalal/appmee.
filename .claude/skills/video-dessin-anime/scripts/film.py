@@ -1,6 +1,7 @@
 """Image d'un épisode : plans fixes + bouche, yeux, sourcils, caméra, effets, sous-titres.
 Règle : on ne déforme jamais le corps ni le décor ; seul le visage bouge, et la caméra.
 Usage : python3 film.py episode.json dossier_travail [plan...]   (sans numéro : tout, puis muet.mp4)"""
+import re
 import math, os, random, subprocess, sys, wave
 from multiprocessing import Pool
 import numpy as np
@@ -276,6 +277,50 @@ def subtitle(text, lab, pensee):
     im.alpha_composite(p, ((W-p.width)//2, 0))
     return im
 
+JAUNE = (255, 214, 10)
+
+class Defile:
+    """Sous-titre sur une seule ligne, le mot prononcé en jaune (ep['sous_titres'] = 'defile')."""
+    def __init__(self, text, lab, pensee, instants):
+        mots = re.sub(r'« +', '«\u00a0', re.sub(r' +([?!:;»])', '\u00a0\\1', text)).split(' ')
+        corps = 60
+        while True:
+            ft = font('ExtraBold', corps); esp = ft.getlength(' ') + 12
+            large = sum(ft.getlength(m) for m in mots) + esp*(len(mots)-1)
+            if large <= 960 or corps <= 40: break
+            corps -= 2
+        fl = font('SemiBold', 32); bw = int(large) + 56
+        fond = Image.new('RGBA', (W, 164), (0,0,0,0)); d = ImageDraw.Draw(fond)
+        d.rounded_rectangle(((W-bw)//2, 52, (W+bw)//2, 156), radius=22, fill=tuple(int(v*.45) for v in FONCE)+(225,))
+        pi = pill(lab, fl, FONCE, PALE+(255,) if pensee else YELLOW+(255,), 18, 6, 10)
+        fond.alpha_composite(pi, ((W-pi.width)//2, 0))
+        x, self.mots = (W-large)/2, []
+        for m in mots:
+            l = ft.getlength(m); self.mots.append((m, x + l/2)); x += l + esp
+        self.ft, self.fond, self.instants = ft, fond, instants
+
+    def image(self, t):
+        k = max([i for i, t0 in enumerate(self.instants) if t >= t0 - 0.02], default=0)
+        im = self.fond.copy(); d = ImageDraw.Draw(im)
+        for i, (m, cx) in enumerate(self.mots):
+            if i != k: d.text((cx, 104), m, font=self.ft, fill=WHITE, anchor='mm')
+        m, cx = self.mots[k]
+        w, h = int(self.ft.getlength(m)) + 24, 100
+        mot = Image.new('RGBA', (w, h), (0,0,0,0))
+        ImageDraw.Draw(mot).text((w/2, h/2), m, font=self.ft, fill=JAUNE, anchor='mm', stroke_width=2, stroke_fill=(20,20,20))
+        z = 1.0 + 0.12*(1 - ease((t - self.instants[k])/0.14))          # petit rebond à l'arrivée sur le mot
+        mot = mot.resize((int(w*z), int(h*z)), Image.BICUBIC)
+        im.alpha_composite(mot, (int(cx - mot.width/2), int(104 - mot.height/2)))
+        return im
+
+def defiles(n, lab, pensee):
+    v, i, sortie = E.voix[n]['mots'], 0, []
+    for a, b, s in morceaux(n):
+        k = sum(1 for m in s.split() if any(c.isalnum() for c in m))
+        sortie.append((a, b, Defile(s, lab, pensee, [E.LEAD[n] + m[0] for m in v[i:i+k]])))
+        i += k
+    return sortie
+
 def morceaux(n):
     """Sous-titres du plan : (début, fin, texte)."""
     v = E.voix[n]['mots']; debuts, i = [], 0
@@ -440,7 +485,9 @@ def habillage(n, fr, t, subs):
         if t >= t0:
             place(fr, cached(('bulle', n, i), lambda: pill(texte, font('Bold', taille), FONCE, YELLOW+(255,), 34, 18)), x, y, scale=pop(t, t0))
     for a, b, im in subs:
-        if a <= t < b: fr.alpha_composite(im, (0, int(1540 - im.height + 12*(1-ease((t-a)/0.15)))))
+        if a <= t < b:
+            if isinstance(im, Defile): im = im.image(t)
+            fr.alpha_composite(im, (0, int(1540 - im.height + 12*(1-ease((t-a)/0.15)))))
 
 def carte_fin(n, t):
     c = E.ep['carte_fin']; ink = FONCE
@@ -492,7 +539,8 @@ def rendu(n):
     rnd = random.Random(n); clins = []; tb = rnd.uniform(0.4, 1.0)
     while tb < E.DUR[n] and p.get('clin', True): clins.append(tb); tb += rnd.uniform(1.8, 3.0)
     lab, pensee = E.qui(n)
-    subs = [(a, b, subtitle(s, lab, pensee)) for a, b, s in morceaux(n)]
+    subs = (defiles(n, lab, pensee) if E.ep.get('sous_titres') == 'defile'
+            else [(a, b, subtitle(s, lab, pensee)) for a, b, s in morceaux(n)])
     for f in range(total):
         t = f/FPS
         arr = base.copy()

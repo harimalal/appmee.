@@ -21,7 +21,7 @@ CTA = P(None, 'sofia', 'simple et chaleureuse, comme un conseil', 'Le kit comple
 RUE = dict(amb='rue')
 
 PLANS = [
- pense('sofia-bureau', CALME, "J'ai mal au ventre.", 'Et eux partent boire un verre.', **m(DOUL, tag=None, amb='bureau')),
+ pense('sofia-bureau', CALME, 'Quelle excuse je vais', 'encore pouvoir trouver ?', **m(DOUL, tag=None, amb='bureau')),
  dit('thomas-bureau', 'thomas', 'sympathique et enjoué', 'Sofia ! Afterwork à dix-neuf heures.', 'Tu viens, cette fois ?', **BUR),
  pense('sofia-bureau', CALME, '« Cette fois ».', "J'ai déjà dit non deux fois.", cadre=VISAGE, **m(DOUL, amb='bureau')),
  dit('sofia-bureau', 'sofia', 'hésitante, polie', 'Euh…', 'je vais voir.', **BUR),
@@ -38,7 +38,7 @@ PLANS = [
 if __name__ == '__main__':
     d = f'{VIDEOS}/refuser-afterwork'; os.makedirs(d, exist_ok=True)
     ep = {'titre': "Refuser l'afterwork sans s'excuser", 'couleurs': {'fonce': [30, 40, 58], 'accent': [236, 202, 168], 'clair': [246, 243, 238]}, 'images': '..', 'pull': None, 'trait': 2.5,
-          'accroche': "Ils sortent.|J'ai mal au ventre.", 'modele_voix': 'gemini-3.1-flash-tts-preview', 'tempo': 1.06, 'prises': 11, 'avis': 3, 'sobre': True, 'personnages': PERSOS,
+          'accroche': "Ils sortent.|J'ai mal au ventre.", 'modele_voix': 'gemini-3.1-flash-tts-preview', 'tempo': 1.06, 'prises': 11, 'avis': 3, 'sobre': True, 'sous_titres': 'defile', 'personnages': PERSOS,
           'carte_fin': {'image': 'serie-2/images/plans/kit', 'lignes': ['Endométriose', 'Kit complet en bio'], 'sous': 'Pour mieux gérer au quotidien', 'bouton': 'Lien en bio'},
           'plans': [s2.plan(q, i) for i, q in enumerate(PLANS, 1)]}
     json.dump(ep, open(f'{d}/episode.json', 'w'), ensure_ascii=False, indent=1)

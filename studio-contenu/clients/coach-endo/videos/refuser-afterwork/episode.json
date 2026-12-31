@@ -26,6 +26,7 @@
  "prises": 11,
  "avis": 3,
  "sobre": true,
+ "sous_titres": "defile",
  "personnages": {
   "sofia": {
    "nom": "Sofia",
@@ -64,8 +65,8 @@
     "qui": "sofia",
     "jeu": "d'un ton neutre et calme, comme un simple constat dit à une amie",
     "st": [
-     "J'ai mal au ventre.",
-     "Et eux partent boire un verre."
+     "Quelle excuse je vais",
+     "encore pouvoir trouver ?"
     ],
     "pensee": true
    },
