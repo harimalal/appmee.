@@ -119,7 +119,7 @@ class Bouche:
             coupe = max(3, len(x)//25)
             xx, uu = x[coupe:-coupe], u[coupe:-coupe]
             milieu = np.polyval(np.polyfit(xx, ((t + b)/2)[coupe:-coupe], 3), xx)
-            g = m['g']*K*S*niveau*np.sin(np.pi*(uu - uu[0])/(uu[-1] - uu[0]))**0.7
+            g = m["g"]*K*S*niveau*np.clip(np.sin(np.pi*(uu - uu[0])/(uu[-1] - uu[0])), 0, None)**0.7
             trait = int(np.clip(np.median(b - t)*0.8, 7, 12))
             haut = list(zip(xx.tolist(), milieu.tolist())); bas = list(zip(xx.tolist(), (milieu + g).tolist()))
             im = Image.fromarray(out)
