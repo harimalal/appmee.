@@ -68,9 +68,10 @@ Animation, voix et montage de référence, validés « excellent » par Hari le 
   jamais théâtrale, pas enjouée, sans mot ni cri ajouté. Reprendre le `jeu` de `personnages.lea` du rendu de référence.
   Pour les répliques : « inquiète et découragée, sans crier », jamais « paniquée » ni « très enthousiaste ».
 - **Pas de voix surjouée ni de souffle** : écrire `jeu` avec des mots neutres (« d'un ton neutre et calme, comme un simple
-  constat dit à une amie »). « Tendue », « blessée », « soulagée », « touchée » font surjouer. `"prises": 5` génère jusqu'à
-  cinq prises, les fait noter (souffle, surjeu, fidélité au texte) et garde la meilleure ; reformuler une phrase qui
-  reste mauvaise après cinq prises. Si l'ouverture reste jouée, lier les deux phrases par une virgule.
+  constat dit à une amie »). « Tendue », « blessée », « soulagée », « touchée » font surjouer. Réglage : `"prises": 11, "avis": 3, "sobre": true`.
+  Jusqu'à onze prises, chacune notée trois fois (un seul avis varie trop), la meilleure est gardée. `sobre` coupe l'écho des
+  pensées et les bruits d'air du mixage, qui s'entendent comme un souffle. Repère sur les voix seules : souffle ≤ 3 et
+  surjeu ≤ 4 en moyenne ; comparer aussi le mixage à celui d'une vidéo validée. Si l'ouverture reste jouée, reformuler.
 - Sofia Kore, Marc Zubenelgenubi, Karim Charon, médecins Algieba et Gacrux. Autre voix : `voix.py casting <dossier> "<phrase>" Aoede,Autonoe,Leda`.
 - `tempo` 1.06 ; les pauses de plus de 0,4 s sont raccourcies (`pause_max`) ; une réplique qui traîne : `tempo` 1.12 à
   1.22 sur le plan. Lire les durées affichées : plus de 0,5 s par mot = à reprendre.

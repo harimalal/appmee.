@@ -16,11 +16,11 @@ for m in ('isnet-general-use', 'isnet-anime', 'u2net_human_seg'):
 P = Image.new('RGB', (10*200, (len(fs)+9)//10*362), 'white')
 for i, f in enumerate(fs):
     n = os.path.basename(f)[:-4]; r = modes.get(n, 'general'); hors = []
-    if isinstance(r, list): r, hors = r[0], r[1:]                 # ["anime", [x0,y0,x1,y1], ...] : zones à retirer
+    if isinstance(r, list): r, hors = r[0], r[1:]                 # ["anime", [x0,y0,x1,y1], ...] : zones à retirer ; un 5e nombre (1) : zone à ajouter
     G, A, U = (brut[m, f] for m in ('isnet-general-use', 'isnet-anime', 'u2net_human_seg'))
     rempli = lambda m: ndimage.binary_fill_holes(np.pad(ndimage.binary_closing(np.pad(m, 30), iterations=8), ((0, 1), (0, 0)), constant_values=True))[30:-31, 30:-30]
     m = {'general': lambda: rempli(G), 'anime': lambda: A.copy(), 'croise': lambda: rempli(G | U) & A, 'humain': lambda: rempli(U), 'aucun': lambda: G & False}[r]()
-    for x0, y0, x1, y1 in hors: m[y0:y1, x0:x1] = False
+    for x0, y0, x1, y1, *plus in hors: m[y0:y1, x0:x1] = bool(plus)
     Image.fromarray((m*255).astype(np.uint8)).convert('1').save(f'{out}/{n}.png', optimize=True)
     a = np.asarray(Image.open(f).convert('RGB')).astype(float); a[~m] = a[~m]*.25 + np.array([0, 140, 150])*.75
     P.paste(Image.fromarray(a.astype(np.uint8)).resize((196, 351)), ((i % 10)*200, (i//10)*362))

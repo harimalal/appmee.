@@ -27,7 +27,9 @@
  "accroche": "3e médecin.|On va me croire ?",
  "modele_voix": "gemini-3.1-flash-tts-preview",
  "tempo": 1.06,
- "prises": 5,
+ "prises": 11,
+ "avis": 3,
+ "sobre": true,
  "personnages": {
   "lea": {
    "nom": "Léa",

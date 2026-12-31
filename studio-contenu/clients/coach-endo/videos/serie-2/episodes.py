@@ -58,7 +58,7 @@ EPISODES = {
   pense('lea-apaisee', 'soulagée, sincère', 'Le même travail.', 'Juste la bonne semaine.', **CHAUD), CTA]),
 
  'deplacement-pro': dict(titre='Déplacement pro et douleur', accroche="Encore 2 h de train.|J'ai mal.", accent=[226, 200, 164], pull=[168, 134, 98], plans=[
-  pense('lea-train-douleur', 'd\'un ton neutre et calme, comme un simple constat dit à une amie', 'Encore deux heures de train.', "Et j'ai mal.", **m(DOUL, TRAIN, tag=None)),
+  pense('lea-train-douleur', 'd\'un ton neutre et calme, comme un simple constat dit à une amie', 'Il reste deux heures de train,', "et j'ai mal au ventre.", **m(DOUL, TRAIN, tag=None)),
   pense('lea-train-douleur', 'factuelle', 'Je ne trouve', 'aucune position.', cadre=VISAGE, **m(DOUL, TRAIN)),
   dit('marc-parle', 'marc', 'cordial, au téléphone', 'Léa, tu relis le dossier', "avant d'arriver ?", **BUR),
   dit('lea-train-tel', 'lea', 'polie, elle assure', 'Oui,', 'je suis dessus !', **m(BUR, TRAIN)),
@@ -136,7 +136,7 @@ if __name__ == '__main__':
     for nom, e in EPISODES.items():
         d = f'{VIDEOS}/{nom}'; os.makedirs(d, exist_ok=True)
         utiles = {q['qui'] for q in e['plans']}
-        ep = {'titre': e['titre'], 'couleurs': {'fonce': [30, 40, 58], 'accent': e['accent'], 'clair': [246, 243, 238]}, 'images': '..', 'pull': e['pull'], 'trait': 2.5, 'accroche': e['accroche'], 'modele_voix': 'gemini-3.1-flash-tts-preview', 'tempo': 1.06, 'prises': 5,
+        ep = {'titre': e['titre'], 'couleurs': {'fonce': [30, 40, 58], 'accent': e['accent'], 'clair': [246, 243, 238]}, 'images': '..', 'pull': e['pull'], 'trait': 2.5, 'accroche': e['accroche'], 'modele_voix': 'gemini-3.1-flash-tts-preview', 'tempo': 1.06, 'prises': 11, 'avis': 3, 'sobre': True,
               'personnages': {k: v for k, v in PERSOS.items() if k in utiles},
               'carte_fin': {'image': I + 'kit', 'lignes': ['Endométriose', 'Kit complet en bio'], 'sous': 'Pour mieux gérer au quotidien', 'bouton': 'Lien en bio'},
               'plans': [plan(q, i) for i, q in enumerate(e['plans'], 1)]}

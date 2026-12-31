@@ -37,7 +37,16 @@
  ],
  "carnet": "anime",
  "calendrier": "anime",
- "lea-apaisee": "croise",
+ "lea-apaisee": [
+  "croise",
+  [
+   420,
+   1180,
+   740,
+   1376,
+   1
+  ]
+ ],
  "marc-doux": [
   "anime",
   [

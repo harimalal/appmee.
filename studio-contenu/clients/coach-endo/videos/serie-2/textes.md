@@ -6,7 +6,7 @@ Une situation réelle par vidéo. Source : `serie-2/episodes.py`.
 |---|---|---|---|
 | `fatigue` | Léa assise au bord du lit, épaules basses, réveil à côté | 10 h de sommeil. Encore épuisée. | J'ai dormi dix heures, et je suis encore épuisée. |
 | `cycle-planning` | Main sur le ventre, devant le calendrier : la présentation tombe dans la semaine grisée | Pile la mauvaise semaine. | Ma présentation tombe jeudi. Pile la mauvaise semaine. |
-| `deplacement-pro` | Léa pliée dans son siège de train, mains sur le ventre | Encore 2 h de train. J'ai mal. | Encore deux heures de train. Et j'ai mal. |
+| `deplacement-pro` | Léa pliée dans son siège de train, mains sur le ventre | Encore 2 h de train. J'ai mal. | Il reste deux heures de train, et j'ai mal au ventre. |
 | `open-space` | Main sur le ventre à son bureau, des gens tout autour | Mal au ventre. En plein open space. | J'ai mal. Et je suis au milieu de vingt personnes. |
 | `on-ne-me-croit-pas` | Léa seule en salle d'attente, dossier sur les genoux | 3e médecin. On va me croire ? | Troisième médecin. Est-ce qu'on va me croire, cette fois ? |
 
@@ -51,7 +51,7 @@ Une situation réelle par vidéo. Source : `serie-2/episodes.py`.
 
 | # | Image | Qui | Texte |
 |---|---|---|---|
-| 1 | lea-train-douleur | Léa (pensée) | Encore deux heures de train. Et j'ai mal. |
+| 1 | lea-train-douleur | Léa (pensée) | Il reste deux heures de train, et j'ai mal au ventre. |
 | 2 | lea-train-douleur | Léa (pensée) | Je ne trouve aucune position. |
 | 3 | marc-parle | Marc | Léa, tu relis le dossier avant d'arriver ? |
 | 4 | lea-train-tel | Léa | Oui, je suis dessus ! |

@@ -27,7 +27,9 @@
  "accroche": "Encore 2 h de train.|J'ai mal.",
  "modele_voix": "gemini-3.1-flash-tts-preview",
  "tempo": 1.06,
- "prises": 5,
+ "prises": 11,
+ "avis": 3,
+ "sobre": true,
  "personnages": {
   "lea": {
    "nom": "Léa",
@@ -56,8 +58,8 @@
     "qui": "lea",
     "jeu": "d'un ton neutre et calme, comme un simple constat dit à une amie",
     "st": [
-     "Encore deux heures de train.",
-     "Et j'ai mal."
+     "Il reste deux heures de train,",
+     "et j'ai mal au ventre."
     ],
     "pensee": true
    },

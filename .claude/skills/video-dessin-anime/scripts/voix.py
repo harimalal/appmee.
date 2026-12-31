@@ -23,6 +23,10 @@ def raccourcit_pauses(path, maxi):
         i = j + 1
     with wave.open(path, 'wb') as w: w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr); w.writeframes(a[garde].tobytes())
 
+SOBRES = ["{jeu}. Donne une information banale, voix claire et pleine, la phrase d'un trait, sans aucun effet. Ne dis que la réplique : {texte}",
+          "{jeu}. Message vocal ordinaire à une amie, ton du quotidien, voix bien posée, sans dramatiser. Ne dis que la réplique : {texte}",
+          "Lis cette phrase simplement, voix claire de jeune femme française, ton de conversation, débit normal, sans émotion marquée ni souffle : {texte}"]
+
 def nettoie(src, dst, tempo, pause_max=0.4):
     f = 'silenceremove=start_periods=1:start_threshold=-48dB,areverse,silenceremove=start_periods=1:start_threshold=-48dB,areverse'
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', src, '-af', f + f',atempo={tempo}', '-ar', '48000', '-ac', '1', '-c:a', 'pcm_s16le', dst], check=True)
@@ -51,12 +55,14 @@ def main(ep_path, work):
         for k in range(1 if os.path.exists(garde) else ep.get('prises', 1)):           # plusieurs prises : on garde la plus sobre et la plus fidèle
             brut = f'{work}/brut/{n:02d}-{h}' + (f'-{k+1}' if k else '') + '.wav'
             if os.path.exists(garde): brut = garde
-            if not os.path.exists(brut): gem.tts(consigne if k == 0 else sobre, p['voix'], brut, ep['modele_voix'])
+            if not os.path.exists(brut): gem.tts(consigne if k == 0 else sobre if k < 5 else SOBRES[k % 3].format(jeu=p['jeu'], texte=texte), p['voix'], brut, ep['modele_voix'])
             tmp = f'{work}/voix/{n:02d}-{k+1}.tmp.wav'
             nettoie(brut, tmp, plan.get('tempo', ep.get('tempo', 1.0)), plan.get('pause_max', ep.get('pause_max', 0.4)))
-            cle = hashlib.sha1(open(tmp, 'rb').read()).hexdigest()[:10]; note = f'{brut}.{cle}.json'
+            cle = hashlib.sha1(open(tmp, 'rb').read()).hexdigest()[:10]; note = f'{brut}.{cle}.avis.json'
             if not os.path.exists(note):
-                j = gem.juge(tmp); j = j[0] if isinstance(j, list) else j
+                avis = [gem.juge(tmp) for _ in range(ep.get('avis', 1))]      # un seul avis est trop variable : 3 conseillés
+                avis = [j[0] if isinstance(j, list) else j for j in avis]
+                j = {**avis[0], **{c: round(sum(a[c] for a in avis)/len(avis), 1) for c in ('souffle', 'surjeu', 'naturel')}}
                 json.dump({'entendu': gem.heard(tmp), **j}, open(note, 'w'), ensure_ascii=False)
             j = json.load(open(note)); entendu = j['entendu']
             sim = difflib.SequenceMatcher(None, nu(texte), nu(entendu)).ratio()
@@ -65,18 +71,18 @@ def main(ep_path, work):
             lent = max(0, d/max(1, len(texte.split())) - 0.42)*20      # secondes par mot
             note_ = j['souffle'] + 1.2*j['surjeu'] + 30*max(0, 0.95 - sim) + 6*ajout + lent
             prises.append((note_, k, tmp, j, sim, ajout, brut))
-            if j['souffle'] <= 2 and j['surjeu'] <= 3 and sim > 0.93 and not ajout and lent < 1.5: break
+            if j['souffle'] <= 2.7 and j['surjeu'] <= 3 and sim > 0.93 and not ajout and lent < 1.5: break
         note_, k, tmp, j, sim, ajout, brut = min(prises, key=lambda x: x[:2])
         if ep.get('prises', 1) > 1 and brut != garde:
             shutil.copy(brut, garde)
-            json.dump(j, open(f"{garde}.{hashlib.sha1(open(tmp, 'rb').read()).hexdigest()[:10]}.json", 'w'), ensure_ascii=False)
+            json.dump(j, open(f"{garde}.{hashlib.sha1(open(tmp, 'rb').read()).hexdigest()[:10]}.avis.json", 'w'), ensure_ascii=False)
         os.replace(tmp, out); entendu = j['entendu']
         for x in prises:
             if os.path.exists(x[2]): os.remove(x[2])
         if sim < 0.85 or ajout: alertes.append((n, round(sim, 2), entendu))
         mots, dur = minutage(out, texte)
         res.append({'n': n, 'mots': mots, 'duree': round(dur, 2)})
-        if j['souffle'] > 3 or j['surjeu'] > 4: jeu.append((n, j))
+        if j['souffle'] > 3 or j['surjeu'] > 3.5: jeu.append((n, j))
         print(f"{n:02d} prise {k+1}/{len(prises)} {dur:5.2f}s souffle {j['souffle']} surjeu {j['surjeu']} | {entendu}", flush=True)
     json.dump(res, open(f'{work}/voix.json', 'w'), ensure_ascii=False)
     print('ALERTES (texte entendu différent) :', alertes or 'aucune')

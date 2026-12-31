@@ -7,6 +7,7 @@ from commun import Episode
 E = Episode(sys.argv[1], sys.argv[2]); T = E.travail
 SR = 48000; N = int(E.TOTAL*SR) + SR
 rng = np.random.default_rng(5)
+SOBRE = E.ep.get('sobre', False)      # voix sèche, pas de bruit d'air : les ambiances et transitions ne doivent pas passer pour un souffle
 voix, amb, fx, mus = (np.zeros(N, np.float32) for _ in range(4))
 
 def add(bus, sig, t, g=1.0):
@@ -40,7 +41,7 @@ for n, p in E.plans.items():
     x = np.tanh(x*2.2)/2.2
     t = E.START[n]+E.LEAD[n]; add(voix, x, t)
     if p['repliques'].get('pensee'):   # voix intérieure : un peu de halo
-        for d, g in ((0.043, .18), (0.089, .11), (0.151, .06)): add(voix, band(x, 200, 5000), t+d, g)
+        for d, g in ((0.043, .18), (0.089, .11), (0.151, .06)): add(voix, band(x, 200, 5000), t+d, g*(.35 if SOBRE else 1))
 
 # --- ambiances ---
 def oiseaux(t0, d, g):
@@ -73,6 +74,7 @@ for v, t0, d, _ in suites('amb'):
 
 # --- bruitages ---
 def whoosh(t, g=0.035):
+    if SOBRE: return
     add(fx, noise(0.34, 500, 5000)*np.sin(np.pi*tt(0.34)/0.34)**3, t-0.17, g)
 def pop(t, f=620, g=0.09):
     x = tt(0.12); add(fx, np.sin(2*np.pi*(f*x + 2400*x*x))*np.exp(-x*34), t, g)
@@ -134,6 +136,7 @@ for v, t0, d, _ in suites('musique'):
 k = int(0.12*SR)
 c = np.concatenate(([0.0], np.cumsum(np.abs(voix) > 0.015, dtype=np.float64)))
 env = np.clip(((c[np.minimum(np.arange(N)+k, N)] - c[np.maximum(np.arange(N)-k, 0)])/(2*k))*3, 0, 1).astype(np.float32)
+if SOBRE: amb *= .6
 mix = voix + (amb + mus)*(1 - 0.45*env) + fx*(1 - 0.25*env)
 mix = mix[:int(E.TOTAL*SR)]
 mix = np.tanh(mix*1.15)/1.15
