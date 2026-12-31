@@ -1,0 +1,985 @@
+{
+ "titre": "C'est pour quand ?",
+ "couleurs": {
+  "fonce": [
+   38,
+   44,
+   66
+  ],
+  "accent": [
+   168,
+   214,
+   196
+  ],
+  "clair": [
+   246,
+   244,
+   236
+  ]
+ },
+ "images": "..",
+ "pull": null,
+ "trait": 2.0,
+ "accroche": "« C'est pour quand ? »|Je ne suis pas enceinte.",
+ "encart": "noir",
+ "modele_voix": "gemini-3.1-flash-tts-preview",
+ "tempo": 1.06,
+ "prises": 11,
+ "avis": 3,
+ "sobre": true,
+ "sous_titres": "defile",
+ "vif": 1.0,
+ "personnages": {
+  "sofia": {
+   "nom": "Sofia",
+   "voix": "Kore",
+   "jeu": "Jeune femme française, ton de conversation ordinaire, voix pleine et claire, débit vif, sans jouer, sans monter dans l'aigu, sans soupir, sans souffle audible, sans ajouter un mot"
+  },
+  "josy": {
+   "nom": "Tante Josy",
+   "voix": "Aoede",
+   "jeu": "Femme française de 55 ans, voix posée et plutôt grave, ton de conversation ordinaire, voix pleine et claire, débit vif, sans jouer, sans monter dans l'aigu, sans soupir, sans souffle audible, sans ajouter un mot"
+  },
+  "patrick": {
+   "nom": "Oncle Patrick",
+   "voix": "Achird",
+   "jeu": "Homme français de 60 ans, voix grave, ton de conversation ordinaire, voix pleine et claire, débit vif, sans jouer, sans monter dans l'aigu, sans soupir, sans souffle audible, sans ajouter un mot"
+  },
+  "mamie": {
+   "nom": "Mamie",
+   "voix": "Vindemiatrix",
+   "jeu": "Femme française de 80 ans, voix posée et douce, ton de conversation ordinaire, voix pleine et claire, débit vif, sans jouer, sans monter dans l'aigu, sans soupir, sans souffle audible, sans ajouter un mot"
+  },
+  "ines": {
+   "nom": "Inès",
+   "voix": "Leda",
+   "jeu": "Jeune femme française de 24 ans, voix posée, ton de conversation ordinaire, voix pleine et claire, débit vif, sans jouer, sans monter dans l'aigu, sans soupir, sans souffle audible, sans ajouter un mot"
+  }
+ },
+ "carte_fin": {
+  "image": "serie-2/images/plans/kit",
+  "lignes": [
+   "Endométriose",
+   "Kit complet en bio"
+  ],
+  "sous": "Pour mieux gérer au quotidien",
+  "bouton": "Lien en bio"
+ },
+ "plans": [
+  {
+   "img": "serie-3/images/plans/cpq-01",
+   "repliques": {
+    "qui": "sofia",
+    "jeu": "pensée, ton calme et simple",
+    "st": [
+     "Pourvu que personne",
+     "ne regarde mon ventre."
+    ],
+    "pensee": true
+   },
+   "musique": "tension",
+   "amb": "calme",
+   "humeur": {
+    "vig": 0.08
+   },
+   "queue": 0.12,
+   "cam": [
+    [
+     1.0,
+     384,
+     688
+    ],
+    [
+     1.2,
+     290,
+     800
+    ]
+   ],
+   "yeux": [
+    [
+     237,
+     803,
+     9,
+     13
+    ],
+    [
+     322,
+     798,
+     9,
+     13
+    ]
+   ],
+   "sourcils": [
+    [
+     232,
+     772
+    ],
+    [
+     322,
+     767
+    ]
+   ]
+  },
+  {
+   "img": "serie-3/images/plans/cpq-02",
+   "repliques": {
+    "qui": "josy",
+    "jeu": "question simple, ton normal",
+    "st": [
+     "Sofia ! Oh, ce petit ventre…",
+     "C'est pour quand ?"
+    ]
+   },
+   "musique": "chaud",
+   "amb": "calme",
+   "humeur": {
+    "vig": 0.05
+   },
+   "queue": 0.12,
+   "cam": [
+    [
+     1.18,
+     390,
+     580
+    ],
+    [
+     1.02,
+     384,
+     688
+    ],
+    [
+     1.5,
+     560,
+     420
+    ],
+    [
+     1.6,
+     560,
+     420
+    ]
+   ],
+   "bouche": {
+    "c": [
+     519,
+     467
+    ],
+    "er": [
+     42,
+     24
+    ],
+    "a": -14,
+    "type": "ouverte",
+    "marge": 17
+   },
+   "yeux": [
+    [
+     450,
+     400,
+     9,
+     14
+    ],
+    [
+     545,
+     388,
+     9,
+     14
+    ]
+   ],
+   "sourcils": [
+    [
+     438,
+     355
+    ],
+    [
+     544,
+     345
+    ]
+   ],
+   "saut": "quand"
+  },
+  {
+   "img": "serie-3/images/plans/cpq-03",
+   "repliques": {
+    "qui": "patrick",
+    "jeu": "ton normal, une annonce simple",
+    "st": [
+     "Un bébé ! Attendez,",
+     "je sors le champagne !"
+    ]
+   },
+   "musique": "chaud",
+   "amb": "calme",
+   "humeur": {
+    "vig": 0.05
+   },
+   "queue": 0.12,
+   "cam": [
+    [
+     1.0,
+     384,
+     688
+    ],
+    [
+     1.14,
+     400,
+     680
+    ],
+    [
+     1.5,
+     540,
+     560
+    ],
+    [
+     1.6,
+     540,
+     560
+    ]
+   ],
+   "bouche": {
+    "c": [
+     532,
+     679
+    ],
+    "er": [
+     56,
+     25
+    ],
+    "a": 0,
+    "type": "ouverte",
+    "forme": 6,
+    "peau": [
+     253,
+     221,
+     196
+    ],
+    "marge": 17
+   },
+   "yeux": [
+    [
+     491,
+     545,
+     8,
+     14
+    ],
+    [
+     580,
+     553,
+     8,
+     14
+    ]
+   ],
+   "sourcils": [
+    [
+     497,
+     495
+    ],
+    [
+     600,
+     500
+    ]
+   ],
+   "secousse": true,
+   "saut": "bébé"
+  },
+  {
+   "img": "serie-3/images/plans/cpq-04",
+   "repliques": {
+    "qui": "mamie",
+    "jeu": "ton neutre, un simple constat",
+    "st": [
+     "Je le savais.",
+     "Je commence les chaussons ce soir."
+    ]
+   },
+   "musique": "chaud",
+   "amb": "calme",
+   "humeur": {
+    "vig": 0.05
+   },
+   "queue": 0.12,
+   "cam": [
+    [
+     1.16,
+     350,
+     880
+    ],
+    [
+     1.02,
+     384,
+     688
+    ]
+   ],
+   "bouche": {
+    "c": [
+     201,
+     898
+    ],
+    "er": [
+     46,
+     28
+    ],
+    "a": -5,
+    "type": "ouverte",
+    "marge": 17
+   },
+   "yeux": [
+    [
+     146,
+     826,
+     9,
+     13
+    ],
+    [
+     258,
+     817,
+     9,
+     13
+    ]
+   ],
+   "sourcils": [
+    [
+     130,
+     773
+    ],
+    [
+     258,
+     765
+    ]
+   ]
+  },
+  {
+   "img": "serie-3/images/plans/cpq-05",
+   "repliques": {
+    "qui": "ines",
+    "jeu": "ton neutre, une information simple",
+    "st": [
+     "J'ai déjà prévenu",
+     "le groupe de famille !"
+    ]
+   },
+   "musique": "chaud",
+   "amb": "calme",
+   "humeur": {
+    "vig": 0.05
+   },
+   "queue": 0.12,
+   "cam": [
+    [
+     1.0,
+     384,
+     688
+    ],
+    [
+     1.14,
+     370,
+     720
+    ]
+   ],
+   "bouche": {
+    "c": [
+     232,
+     719
+    ],
+    "er": [
+     49,
+     24
+    ],
+    "a": -4,
+    "type": "ouverte",
+    "marge": 17
+   },
+   "yeux": [
+    [
+     172,
+     637,
+     11,
+     16
+    ],
+    [
+     288,
+     633,
+     11,
+     16
+    ]
+   ],
+   "sourcils": [
+    [
+     164,
+     588
+    ],
+    [
+     288,
+     583
+    ]
+   ],
+   "secousse": true
+  },
+  {
+   "img": "serie-3/images/plans/cpq-06",
+   "repliques": {
+    "qui": "josy",
+    "jeu": "ton normal, un conseil simple",
+    "st": [
+     "Chut, ne dis rien !",
+     "C'est encore secret."
+    ]
+   },
+   "musique": "tension",
+   "amb": "calme",
+   "humeur": {
+    "vig": 0.08
+   },
+   "queue": 0.12,
+   "cam": [
+    [
+     1.14,
+     460,
+     900
+    ],
+    [
+     1.02,
+     384,
+     688
+    ],
+    [
+     1.5,
+     560,
+     990
+    ],
+    [
+     1.6,
+     560,
+     990
+    ]
+   ],
+   "bouche": {
+    "c": [
+     618,
+     1056
+    ],
+    "er": [
+     54,
+     36
+    ],
+    "a": -14,
+    "type": "ouverte",
+    "marge": 17
+   },
+   "yeux": [
+    [
+     546,
+     963,
+     11,
+     18
+    ],
+    [
+     662,
+     948,
+     11,
+     18
+    ]
+   ],
+   "sourcils": [
+    [
+     535,
+     907
+    ],
+    [
+     660,
+     890
+    ]
+   ],
+   "sous_y": 1850,
+   "saut": "secret"
+  },
+  {
+   "img": "serie-3/images/plans/cpq-07",
+   "repliques": {
+    "qui": "sofia",
+    "jeu": "pensée, ton neutre, un simple constat",
+    "st": [
+     "Mal au ventre, gonflée…",
+     "et il faudrait sourire."
+    ],
+    "pensee": true
+   },
+   "musique": "douleur",
+   "amb": "calme",
+   "humeur": {
+    "vig": 0.22
+   },
+   "queue": 0.12,
+   "cam": [
+    [
+     1.0,
+     384,
+     688
+    ],
+    [
+     1.2,
+     384,
+     720
+    ],
+    [
+     1.5,
+     390,
+     560
+    ],
+    [
+     1.6,
+     390,
+     560
+    ]
+   ],
+   "yeux": [
+    [
+     305,
+     680,
+     15,
+     17
+    ],
+    [
+     460,
+     677,
+     15,
+     17
+    ]
+   ],
+   "sourcils": [
+    [
+     297,
+     620
+    ],
+    [
+     460,
+     613
+    ]
+   ],
+   "saut": "sourire"
+  },
+  {
+   "img": "serie-3/images/plans/cpq-08",
+   "repliques": {
+    "qui": "ines",
+    "jeu": "ton neutre, question simple",
+    "st": [
+     "Pardon.",
+     "J'ai parlé trop vite, c'est ça ?"
+    ]
+   },
+   "musique": "douleur",
+   "amb": "calme",
+   "humeur": {
+    "vig": 0.22
+   },
+   "queue": 0.12,
+   "cam": [
+    [
+     1.18,
+     390,
+     700
+    ],
+    [
+     1.02,
+     384,
+     688
+    ]
+   ],
+   "bouche": {
+    "c": [
+     532,
+     717
+    ],
+    "er": [
+     32,
+     16
+    ],
+    "a": -14,
+    "type": "ouverte"
+   },
+   "yeux": [
+    [
+     470,
+     647,
+     8,
+     14
+    ],
+    [
+     554,
+     640,
+     8,
+     14
+    ]
+   ],
+   "sourcils": [
+    [
+     460,
+     609
+    ],
+    [
+     554,
+     600
+    ]
+   ]
+  },
+  {
+   "img": "serie-3/images/plans/cpq-09",
+   "repliques": {
+    "qui": "sofia",
+    "jeu": "ton calme et simple, une explication à une cousine",
+    "st": [
+     "Pas de bébé. Mon ventre",
+     "gonfle certaines semaines."
+    ]
+   },
+   "musique": "apaise",
+   "amb": "calme",
+   "humeur": {
+    "vig": 0.1
+   },
+   "queue": 0.12,
+   "cam": [
+    [
+     1.0,
+     384,
+     688
+    ],
+    [
+     1.14,
+     390,
+     760
+    ]
+   ],
+   "bouche": {
+    "c": [
+     286,
+     731
+    ],
+    "er": [
+     34,
+     17
+    ],
+    "a": -6,
+    "type": "ouverte",
+    "marge": 17
+   },
+   "yeux": [
+    [
+     239,
+     652,
+     9,
+     16
+    ],
+    [
+     337,
+     644,
+     9,
+     16
+    ]
+   ],
+   "sourcils": [
+    [
+     227,
+     607
+    ],
+    [
+     335,
+     597
+    ]
+   ]
+  },
+  {
+   "img": "serie-3/images/plans/cpq-10",
+   "repliques": {
+    "qui": "sofia",
+    "jeu": "ton normal et assuré, une annonce simple",
+    "st": [
+     "Fausse alerte ! Ce n’est pas un bébé,",
+     "c'est l'endométriose."
+    ]
+   },
+   "musique": "apaise",
+   "amb": "calme",
+   "humeur": {
+    "vig": 0.1
+   },
+   "queue": 0.12,
+   "cam": [
+    [
+     1.18,
+     400,
+     680
+    ],
+    [
+     1.02,
+     384,
+     688
+    ],
+    [
+     1.5,
+     384,
+     560
+    ],
+    [
+     1.6,
+     384,
+     560
+    ]
+   ],
+   "bouche": {
+    "c": [
+     370,
+     676
+    ],
+    "er": [
+     45,
+     27
+    ],
+    "a": -5,
+    "type": "ouverte",
+    "marge": 17
+   },
+   "yeux": [
+    [
+     319,
+     609,
+     9,
+     14
+    ],
+    [
+     417,
+     598,
+     9,
+     14
+    ]
+   ],
+   "sourcils": [
+    [
+     307,
+     570
+    ],
+    [
+     418,
+     560
+    ]
+   ],
+   "saut": "endométriose"
+  },
+  {
+   "img": "serie-3/images/plans/cpq-11",
+   "repliques": {
+    "qui": "patrick",
+    "jeu": "question simple, ton normal",
+    "st": [
+     "Et… je fais quoi,",
+     "du champagne ?"
+    ]
+   },
+   "musique": "chaud",
+   "amb": "calme",
+   "humeur": {
+    "vig": 0.05
+   },
+   "queue": 0.12,
+   "cam": [
+    [
+     1.0,
+     384,
+     688
+    ],
+    [
+     1.14,
+     360,
+     700
+    ]
+   ],
+   "bouche": {
+    "c": [
+     251,
+     705
+    ],
+    "er": [
+     50,
+     17
+    ],
+    "a": 0,
+    "type": "ouverte",
+    "forme": 6,
+    "peau": [
+     253,
+     221,
+     196
+    ],
+    "marge": 17
+   },
+   "yeux": [
+    [
+     205,
+     581,
+     10,
+     16
+    ],
+    [
+     304,
+     581,
+     10,
+     16
+    ]
+   ],
+   "sourcils": [
+    [
+     195,
+     523
+    ],
+    [
+     314,
+     523
+    ]
+   ]
+  },
+  {
+   "img": "serie-3/images/plans/cpq-12",
+   "repliques": {
+    "qui": "josy",
+    "jeu": "ton neutre et calme",
+    "st": [
+     "Pardon. Cette question,",
+     "je ne la poserai plus."
+    ]
+   },
+   "musique": "apaise",
+   "amb": "calme",
+   "humeur": {
+    "vig": 0.12
+   },
+   "queue": 0.12,
+   "cam": [
+    [
+     1.18,
+     390,
+     740
+    ],
+    [
+     1.02,
+     384,
+     688
+    ]
+   ],
+   "bouche": {
+    "c": [
+     532,
+     674
+    ],
+    "er": [
+     29,
+     13
+    ],
+    "a": 4,
+    "type": "ouverte"
+   },
+   "yeux": [
+    [
+     489,
+     610,
+     7,
+     13
+    ],
+    [
+     570,
+     613,
+     7,
+     13
+    ]
+   ],
+   "sourcils": [
+    [
+     486,
+     575
+    ],
+    [
+     576,
+     579
+    ]
+   ]
+  },
+  {
+   "img": "serie-3/images/plans/cpq-13",
+   "repliques": {
+    "qui": "mamie",
+    "jeu": "ton calme et simple",
+    "st": [
+     "Les chaussons ?",
+     "Ce sera une housse pour ta bouillotte."
+    ]
+   },
+   "musique": "apaise",
+   "amb": "calme",
+   "humeur": {
+    "vig": 0.12
+   },
+   "queue": 0.12,
+   "cam": [
+    [
+     1.0,
+     384,
+     688
+    ],
+    [
+     1.18,
+     390,
+     750
+    ]
+   ],
+   "bouche": {
+    "c": [
+     511,
+     689
+    ],
+    "er": [
+     31,
+     13
+    ],
+    "a": 0,
+    "type": "ouverte"
+   },
+   "yeux": [
+    [
+     462,
+     624,
+     7,
+     12
+    ],
+    [
+     548,
+     626,
+     7,
+     12
+    ]
+   ],
+   "sourcils": [
+    [
+     457,
+     575
+    ],
+    [
+     555,
+     580
+    ]
+   ]
+  },
+  {
+   "fin": true,
+   "musique": "chaud",
+   "queue": 1.0,
+   "tempo": 1.12,
+   "repliques": {
+    "qui": "sofia",
+    "jeu": "simple et chaleureuse, comme un conseil",
+    "st": [
+     "Le kit complet est en bio,",
+     "pour mieux gérer l'endométriose au quotidien."
+    ]
+   }
+  }
+ ]
+}
