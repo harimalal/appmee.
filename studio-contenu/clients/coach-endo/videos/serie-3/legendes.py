@@ -189,6 +189,40 @@ Et si on ne commentait plus le ventre de personne ?""",
  yt="""À l'anniversaire de Mamie, le ventre gonflé de Sofia est pris pour une grossesse. Elle explique que c'est son endométriose."""),
 })
 
+s2.V.update({
+'promotion-manquee': dict(titre="La promotion, c'est pour Hugo", pilier='Ce que vivent ces femmes',
+ ig="""Deux ans à attendre ce poste. Et le nouveau chef d'équipe, c'est Hugo.
+
+Léa demande pourquoi. « Tu as souvent été absente. » Elle avait pourtant fini le dossier Durand depuis son canapé.
+
+Ce jour-là, elle choisit de le dire : elle a une endométriose. Puis elle demande à être jugée sur son travail, avec des critères écrits et une date.
+
+Et vous, on vous a déjà reproché vos absences ?""",
+ ig_tags='#endometriose #endometrioseautravail #promotion #viedebureau #maladieinvisible',
+ ig_com="La phrase à garder : « Jugez mon travail. Les critères par écrit, et une date ? »",
+ fb="""Une promotion qui passe sous le nez, et une raison : « trop absente ».
+
+Léa applaudit son collègue, puis pousse la porte du bureau. Elle repart avec des critères promis pour vendredi et un nouveau rendez-vous en mars.
+
+Parler de sa maladie au travail reste un choix personnel. Vous l'auriez dit, à sa place ?""",
+ fb_tags='#endometriose #travail',
+ li="""« Tu as souvent été absente. »
+
+Une promotion refusée sur une impression de présence, pendant que le travail, lui, était rendu.
+
+Dans cette histoire, Léa choisit de parler de son endométriose. Rien ne l'y oblige. Ce qu'elle demande ensuite peut servir à tout le monde :
+→ « Jugez mon travail. »
+→ « Les critères par écrit. »
+→ « Et une date pour en reparler. »
+
+Managers : vos critères de promotion sont-ils écrits quelque part ?""",
+ li_tags='#endometriose #santeautravail #management',
+ tt="Deux ans à attendre ce poste. Résultat : « trop absente ». Voilà ce que Léa demande.",
+ tt_tags='#endometriose #travail #promotion #maladieinvisible #endo',
+ yt_titre="Promotion refusée : « trop absente » #shorts",
+ yt="""Le poste va à Hugo et Léa est jugée trop absente. Elle parle de son endométriose et demande des critères écrits et une date."""),
+})
+
 if __name__ == '__main__':
     F = list(s2.fiches()); md = ['# Légendes de la série 3, par réseau', '', 'Source : `legendes.py`. Validation : Content Factory, page EndoReconversion.', '']
     limites = {'Instagram': 2200, 'Facebook': 2200, 'LinkedIn': 3000, 'TikTok': 2200, 'YouTube': 5000}
