@@ -52,7 +52,7 @@ DIRE = [
  L('lea-parle', 'claire et calme', "Marc, j'ai un souci de santé", 'qui revient chaque mois.', **m(APAISE, tag=None)),
  L('lea-parle', 'simple, une vraie question', 'Ces matins-là,', 'je peux commencer de chez moi ?', cadre=VISAGE, **m(APAISE, tag=None)),
  M('marc-doux', 'simple, arrangeant', 'On essaie deux mois.', "Tu n'as pas à te justifier.", **CHAUD),
- M('marc-doux', 'simple, rassurant', 'Et la médecine du travail', 'peut nous aider.', cadre=VISAGE, **CHAUD),
+ M('marc-doux', 'comme une affirmation tranquille, la voix descend en fin de phrase, pas une question', 'Et la médecine du travail', 'peut nous aider.', cadre=VISAGE, **CHAUD),
  s2.pense('lea-apaisee', 'soulagée, sincère', "J'ai dit ce qu'il fallait.", 'Pas plus.', **CHAUD),
  s2.CTA]
 
