@@ -1,5 +1,6 @@
 """Légendes de la série 3, une par réseau, sur le modèle de la série 2 (mêmes mentions, mêmes fiches Content Factory).
-Usage : python3 legendes.py [medias.json dossier_sortie]"""
+Usage : python3 legendes.py [medias.json dossier_sortie]
+Ajouter un épisode dans s2.V ; medias.json donne [vidéo, couverture] par épisode."""
 import importlib.util, json, os, sys
 ICI = os.path.dirname(os.path.abspath(__file__))
 spec = importlib.util.spec_from_file_location('s2', f'{ICI}/../serie-2/legendes.py')
@@ -47,6 +48,111 @@ Dans votre équipe, peut-on dire « pas ce soir » sans se justifier ?""",
  yt_titre="Refuser l'afterwork sans s'excuser : endométriose au travail #shorts",
  yt="""Sofia a mal au ventre et ses collègues l'invitent à 19 h. Au lieu d'une excuse inventée, elle refuse en une phrase et propose un déjeuner jeudi."""),
 }
+
+s2.V.update({
+'juste-les-regles': dict(titre="« C'est juste les règles »", pilier='Ce que vivent ces femmes',
+ ig="""« C'est juste les règles. Prends sur toi. »
+
+Léa entend ça depuis toujours. Ce soir-là, elle quitte la table.
+
+Puis sa mère retrouve un vieil agenda, plein de croix. Ses mauvais jours, à elle. On lui avait dit que c'était normal. Elle a répété.
+
+Cette fois, elles prennent rendez-vous. Ensemble.
+
+Et chez vous, qu'est-ce qu'on disait des règles ?""",
+ ig_tags='#endometriose #regles #mereetfille #maladieinvisible #santedesfemmes',
+ ig_com="Envoyez cette vidéo à la personne avec qui vous aimeriez en reparler.",
+ fb="""« Tu ne manges rien ? C'est ton plat préféré. »
+« J'ai trop mal au ventre, maman. »
+« C'est juste les règles. »
+
+Beaucoup de mères ont répété ce qu'on leur avait dit. Celle de Léa aussi, jusqu'au soir où elle ressort son vieil agenda.
+
+À votre mère, à votre fille, vous diriez quoi aujourd'hui ?""",
+ fb_tags='#endometriose #maladieinvisible',
+ li="""« C'est juste les règles. »
+
+Une phrase dite à table, sans méchanceté. Et une fille qui finit par ne plus rien dire.
+
+Dans cette histoire, deux gestes changent la suite :
+→ une amie : « Note les dates. Et montre-les à un médecin. » ;
+→ une mère : « Cette fois, on prend rendez-vous. Ensemble. »
+
+Des dates notées donnent quelque chose de concret à présenter en consultation.
+
+Quelle phrase sur les règles avez-vous le plus entendue ?""",
+ li_tags='#endometriose #santedesfemmes #sensibilisation',
+ tt="« C'est juste les règles. » Jusqu'au soir où sa mère retrouve son vieil agenda, plein de croix.",
+ tt_tags='#endometriose #regles #mereetfille #maladieinvisible #endo',
+ yt_titre="« C'est juste les règles » : ce que sa mère n'avait jamais dit #shorts",
+ yt="""Léa a mal, sa mère répond que ce sont juste les règles. Le soir même, un vieil agenda change la conversation."""),
+'reprise-arret': dict(titre="Reprendre après un arrêt maladie", pilier='Ce que vivent ces femmes',
+ ig="""« Sofia ! Alors, ça y est, tout va mieux ? »
+
+Mieux, oui. Guérie, non.
+
+Premier jour de reprise, cinq dossiers sur le bureau. Au lieu de dire oui à tout, Sofia propose : « J'en reprends deux. Pas cinq. Et vendredi, on fait le point ensemble ? »
+
+Une reprise, ça peut se faire une marche à la fois.
+
+Et vous, comment s'est passé votre premier jour de retour ?""",
+ ig_tags='#endometriose #arretmaladie #reprisedutravail #maladieinvisible #femmesautravail',
+ ig_com="La phrase à garder : « J'en reprends deux. Et vendredi, on fait le point ensemble ? »",
+ fb="""Après un arrêt, tout le monde vous croit guérie.
+
+Sofia répond « oui, oui, ça va ». Puis cinq dossiers reviennent d'un coup. Cette fois, elle dit ce qu'elle peut reprendre, et propose un point le vendredi. Un collègue en prend un.
+
+On vous a déjà accueillie comme si tout était réglé ? Racontez-nous.""",
+ fb_tags='#endometriose #maladieinvisible',
+ li="""Jour de reprise. « Parfait. Je te rends tes cinq dossiers. »
+
+Vu de l'extérieur : de retour, donc disponible.
+Vu de l'intérieur : mieux, mais pas guérie.
+
+Ce que Sofia propose :
+→ un nombre précis : « cette semaine, j'en reprends deux » ;
+→ un rendez-vous court : « vendredi, on fait le point ensemble ? »
+
+La médecine du travail peut aussi aider à préparer une reprise, avec une visite demandée avant ou après le retour.
+
+Dans votre équipe, comment prépare-t-on un retour ?""",
+ li_tags='#endometriose #santeautravail #qvct',
+ tt="« Alors, tout va mieux ? » Mieux, oui. Guérie, non. Au retour d'arrêt : « J'en reprends deux. Pas cinq. »",
+ tt_tags='#endometriose #arretmaladie #viedebureau #maladieinvisible #endo',
+ yt_titre="Retour d'arrêt maladie : « Mieux, oui. Guérie, non. » #shorts",
+ yt="""Au premier jour de reprise, Sofia retrouve cinq dossiers. Elle propose d'en reprendre deux et de faire le point le vendredi."""),
+'dire-ou-taire': dict(titre="Le dire ou non à son chef", pilier='Ce que vivent ces femmes',
+ ig="""« Deux retards ce mois-ci. Il se passe quelque chose ? »
+
+Premier réflexe de Léa : « C'est les transports. »
+
+Ensuite, elle choisit de ne pas donner de nom, seulement son besoin : « J'ai un souci de santé qui revient chaque mois. Ces matins-là, je peux commencer de chez moi ? »
+
+Dire ce qu'il faut. Pas plus.
+
+Et vous, vous l'avez dit à votre responsable ?""",
+ ig_tags='#endometriose #maladieinvisible #viedebureau #teletravail #femmesautravail',
+ ig_com="La phrase à garder : « J'ai un souci de santé qui revient chaque mois. »",
+ fb="""Deux retards dans le mois, et le chef qui demande ce qui se passe.
+
+Se taire, tout raconter, ou autre chose ? Léa choisit de parler de son besoin sans donner le nom de sa maladie.
+
+Vous auriez fait quoi à sa place ?""",
+ fb_tags='#endometriose #maladieinvisible',
+ li="""« Je lui dis, ou je me tais ? »
+
+Dans cette histoire, la responsable ou le responsable n'a pas besoin du diagnostic pour agir :
+→ Léa dit que le souci revient chaque mois ;
+→ elle demande une chose précise : commencer de chez elle ces matins-là ;
+→ en face : « On essaie deux mois », et la médecine du travail en appui.
+
+Qu'est-ce qui vous aiderait à oser demander un aménagement ?""",
+ li_tags='#endometriose #santeautravail #qvct #management',
+ tt="Deux retards, et ton chef demande ce qui se passe. Léa ne donne pas de nom, juste son besoin.",
+ tt_tags='#endometriose #viedebureau #teletravail #maladieinvisible #endo',
+ yt_titre="Le dire ou non à son chef ? Endométriose au travail #shorts",
+ yt="""Après deux retards, Marc demande à Léa ce qui se passe. Elle parle de son besoin sans nommer sa maladie et demande à commencer de chez elle."""),
+})
 
 if __name__ == '__main__':
     F = list(s2.fiches()); md = ['# Légendes de la série 3, par réseau', '', 'Source : `legendes.py`. Validation : Content Factory, page EndoReconversion.', '']

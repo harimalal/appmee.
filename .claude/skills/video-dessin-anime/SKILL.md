@@ -28,6 +28,8 @@ Le dessin et la durée courte sont validés. À changer dès le prochain épisod
 
 - **Titre de la première image dans un encart façon Instagram** : `"encart": "blanc"` (texte noir) ou `"noir"` (texte
   blanc) dans `episode.json`. Vaut pour toutes les vidéos. **Toujours montrer une planche avant de relancer un rendu.**
+  Hari (31/12/2026) : pas de nouveau rendu des vidéos déjà faites, l'encart sert de **couverture** dans la Content
+  Factory (fond noir par défaut, `crop=1080:1350:0:190` sur la première image).
 
 Épisode modèle : `serie-3/regles.py` (mère et fille, repères des visages dans `serie-3/visages-regles.json`).
 - **Images** : une image de base par lieu à partir des fiches, puis les autres plans du lieu à partir de cette base
