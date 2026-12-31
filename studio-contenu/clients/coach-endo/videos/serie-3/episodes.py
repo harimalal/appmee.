@@ -1,4 +1,4 @@
-"""Écrit refuser-afterwork/episode.json, avec le constructeur de plans de la série 2.
+"""Écrit les episode.json de la série 3 (refuser-afterwork, dire-ou-taire), avec le constructeur de plans de la série 2.
 Usage : python3 serie-3/episodes.py   (depuis videos/)"""
 import importlib.util, json, os
 ICI = os.path.dirname(os.path.abspath(__file__)); VIDEOS = os.path.dirname(ICI)
@@ -35,6 +35,42 @@ PLANS = [
  pense('sofia-maison', 'soulagée, sincère', "J'ai dit non.", "Et personne ne m'en veut.", **CHAUD),
  CTA]
 
+# ---- Épisode « Le dire ou non à son chef » (Léa et Marc, open space, un souvenir à la maison) ----
+V_DT = {**json.load(open(f'{VIDEOS}/serie-2/visages.json')), **(json.load(open(f'{ICI}/visages.json')) if os.path.exists(f'{ICI}/visages.json') else {})}
+SOUVENIR = dict(musique='douleur', amb='calme', humeur={'vig': .3, 'gris': .45})
+L = lambda img, jeu, *st, **k: P(img, 'lea', jeu, *st, tag=k.pop('tag', 'voit'), **k)
+M = lambda img, jeu, *st, **k: P(img, 'marc', jeu, *st, tag=k.pop('tag', 'voit'), **k)
+NEUF = 'lea-bureau-ensemble'
+DIRE = [
+ pense(NEUF, CALME, 'Je lui dis,', 'ou je me tais ?', **m(DOUL, tag=None, amb='bureau')),
+ M('marc-parle', 'cordial, sans reproche', 'Léa, deux retards ce mois-ci.', 'Il se passe quelque chose ?', **BUR),
+ pense('lea-pensive', CALME, 'Si je dis tout,', 'il me verra autrement ?', cadre=VISAGE, **m(DOUL, amb='bureau')),
+ L('lea-facade', 'polie, elle minimise', 'Non, non…', "c'est les transports.", **BUR),
+ M('marc-parle', 'posé et ouvert', "D'accord.", "Si tu veux en parler, je t'écoute.", **BUR),
+ pense('lea-bord-lit', CALME, "Lundi, j'ai mis une heure", 'à me lever.', **SOUVENIR),
+ pense('lea-pensive', 'décidée, posée', "Je n'ai pas à donner un nom.", 'Juste mon besoin.', **m(APAISE, amb='bureau')),
+ L('lea-parle', 'claire et calme', "Marc, j'ai un souci de santé", 'qui revient chaque mois.', **m(APAISE, tag=None)),
+ L('lea-parle', 'simple, une vraie question', 'Ces matins-là,', 'je peux commencer de chez moi ?', cadre=VISAGE, **m(APAISE, tag=None)),
+ M('marc-doux', 'simple, arrangeant', 'On essaie deux mois.', "Tu n'as pas à te justifier.", **CHAUD),
+ M('marc-doux', 'simple, rassurant', 'Et la médecine du travail', 'peut nous aider.', cadre=VISAGE, **CHAUD),
+ pense('lea-apaisee', 'soulagée, sincère', "J'ai dit ce qu'il fallait.", 'Pas plus.', **CHAUD),
+ CTA]
+
+def ecrit_dire():
+    ancien = s2.V, s2.I
+    s2.V, s2.I = V_DT, 'serie-2/images/plans/'
+    plans = [s2.plan(q, i) for i, q in enumerate(DIRE, 1)]
+    plans[0]['img'] = 'serie-3/images/plans/' + NEUF
+    s2.V, s2.I = ancien
+    d = f'{VIDEOS}/dire-ou-taire'; os.makedirs(d, exist_ok=True)
+    ep = {'titre': "Le dire ou non à son chef", 'couleurs': {'fonce': [30, 40, 58], 'accent': [184, 214, 208], 'clair': [246, 243, 238]}, 'images': '..', 'pull': [70, 108, 112], 'trait': 2.5,
+          'accroche': "Deux retards ce mois-ci.|Mon chef veut comprendre.", 'modele_voix': 'gemini-3.1-flash-tts-preview', 'tempo': 1.06, 'prises': 11, 'avis': 3, 'sobre': True, 'sous_titres': 'defile',
+          'personnages': {k: s2.PERSOS[k] for k in ('lea', 'marc')},
+          'carte_fin': {'image': 'serie-2/images/plans/kit', 'lignes': ['Endométriose', 'Kit complet en bio'], 'sous': 'Pour mieux gérer au quotidien', 'bouton': 'Lien en bio'},
+          'plans': plans}
+    json.dump(ep, open(f'{d}/episode.json', 'w'), ensure_ascii=False, indent=1)
+    print(len(plans), 'plans (dire-ou-taire)')
+
 if __name__ == '__main__':
     d = f'{VIDEOS}/refuser-afterwork'; os.makedirs(d, exist_ok=True)
     ep = {'titre': "Refuser l'afterwork sans s'excuser", 'couleurs': {'fonce': [30, 40, 58], 'accent': [236, 202, 168], 'clair': [246, 243, 238]}, 'images': '..', 'pull': None, 'trait': 2.5,
@@ -43,3 +79,4 @@ if __name__ == '__main__':
           'plans': [s2.plan(q, i) for i, q in enumerate(PLANS, 1)]}
     json.dump(ep, open(f'{d}/episode.json', 'w'), ensure_ascii=False, indent=1)
     print(len(ep['plans']), 'plans')
+    ecrit_dire()

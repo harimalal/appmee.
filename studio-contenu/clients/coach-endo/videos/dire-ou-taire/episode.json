@@ -1,0 +1,768 @@
+{
+ "titre": "Le dire ou non à son chef",
+ "couleurs": {
+  "fonce": [
+   30,
+   40,
+   58
+  ],
+  "accent": [
+   184,
+   214,
+   208
+  ],
+  "clair": [
+   246,
+   243,
+   238
+  ]
+ },
+ "images": "..",
+ "pull": [
+  70,
+  108,
+  112
+ ],
+ "trait": 2.5,
+ "accroche": "Deux retards ce mois-ci.|Mon chef veut comprendre.",
+ "modele_voix": "gemini-3.1-flash-tts-preview",
+ "tempo": 1.06,
+ "prises": 11,
+ "avis": 3,
+ "sobre": true,
+ "sous_titres": "defile",
+ "personnages": {
+  "lea": {
+   "nom": "Léa",
+   "voix": "Autonoe",
+   "jeu": "Jeune femme française qui raconte sa journée à une personne proche. Voix claire, bien timbrée, naturelle et sincère, intonations vivantes, émotion juste et retenue, jamais théâtrale, jamais surjouée. Débit naturel et allant. Pas de soupir, pas de souffle audible, pas de chuchotement. N'ajoute aucun mot, ni cri, ni rire"
+  },
+  "marc": {
+   "nom": "Marc",
+   "voix": "Zubenelgenubi",
+   "jeu": "Responsable français, posé, sympathique, naturel, débit vif, sans surjouer, sans souffle audible"
+  }
+ },
+ "carte_fin": {
+  "image": "serie-2/images/plans/kit",
+  "lignes": [
+   "Endométriose",
+   "Kit complet en bio"
+  ],
+  "sous": "Pour mieux gérer au quotidien",
+  "bouton": "Lien en bio"
+ },
+ "plans": [
+  {
+   "img": "serie-3/images/plans/lea-bureau-ensemble",
+   "repliques": {
+    "qui": "sofia",
+    "jeu": "d'un ton neutre et calme, comme un simple constat dit à une amie",
+    "st": [
+     "Je lui dis,",
+     "ou je me tais ?"
+    ],
+    "pensee": true
+   },
+   "cam": [
+    [
+     1.0,
+     384,
+     688
+    ],
+    [
+     1.2825,
+     384,
+     560
+    ]
+   ],
+   "lead": 0.1,
+   "queue": 0.22,
+   "musique": "douleur",
+   "amb": "bureau",
+   "humeur": {
+    "vig": 0.22
+   }
+  },
+  {
+   "img": "serie-2/images/plans/marc-parle",
+   "repliques": {
+    "qui": "marc",
+    "jeu": "cordial, sans reproche",
+    "st": [
+     "Léa, deux retards ce mois-ci.",
+     "Il se passe quelque chose ?"
+    ]
+   },
+   "cam": [
+    [
+     1.08,
+     384,
+     660
+    ],
+    [
+     1.18,
+     396,
+     648
+    ]
+   ],
+   "bouche": {
+    "c": [
+     400,
+     701
+    ],
+    "er": [
+     80,
+     49
+    ],
+    "a": -1,
+    "type": "ouverte",
+    "marge": 27
+   },
+   "yeux": [
+    [
+     310,
+     572,
+     16,
+     25
+    ],
+    [
+     483,
+     570,
+     16,
+     25
+    ]
+   ],
+   "sourcils": [
+    [
+     297,
+     507
+    ],
+    [
+     489,
+     503
+    ]
+   ],
+   "queue": 0.22,
+   "tag": "voit",
+   "musique": "tension",
+   "amb": "bureau",
+   "humeur": {
+    "vig": 0.06
+   }
+  },
+  {
+   "img": "serie-2/images/plans/lea-pensive",
+   "repliques": {
+    "qui": "sofia",
+    "jeu": "d'un ton neutre et calme, comme un simple constat dit à une amie",
+    "st": [
+     "Si je dis tout,",
+     "il me verra autrement ?"
+    ],
+    "pensee": true
+   },
+   "cam": [
+    [
+     1.3216,
+     378,
+     753
+    ],
+    [
+     1.5576,
+     378,
+     753
+    ]
+   ],
+   "yeux": [
+    [
+     274,
+     660,
+     26,
+     28
+    ],
+    [
+     483,
+     659,
+     27,
+     29
+    ]
+   ],
+   "sourcils": [
+    [
+     271,
+     596
+    ],
+    [
+     489,
+     595
+    ]
+   ],
+   "clin": false,
+   "queue": 0.22,
+   "tag": "vis",
+   "musique": "douleur",
+   "amb": "bureau",
+   "humeur": {
+    "vig": 0.22
+   }
+  },
+  {
+   "img": "serie-2/images/plans/lea-facade",
+   "repliques": {
+    "qui": "lea",
+    "jeu": "polie, elle minimise",
+    "st": [
+     "Non, non…",
+     "c'est les transports."
+    ]
+   },
+   "cam": [
+    [
+     1.08,
+     384,
+     660
+    ],
+    [
+     1.18,
+     395,
+     690
+    ]
+   ],
+   "bouche": {
+    "c": [
+     396,
+     724
+    ],
+    "er": [
+     53,
+     31
+    ],
+    "a": -1,
+    "type": "ouverte",
+    "marge": 21
+   },
+   "yeux": [
+    [
+     314,
+     618,
+     14,
+     21
+    ],
+    [
+     477,
+     616,
+     14,
+     21
+    ]
+   ],
+   "sourcils": [
+    [
+     303,
+     564
+    ],
+    [
+     487,
+     562
+    ]
+   ],
+   "queue": 0.22,
+   "tag": "voit",
+   "musique": "tension",
+   "amb": "bureau",
+   "humeur": {
+    "vig": 0.06
+   }
+  },
+  {
+   "img": "serie-2/images/plans/marc-parle",
+   "repliques": {
+    "qui": "marc",
+    "jeu": "posé et ouvert",
+    "st": [
+     "D'accord.",
+     "Si tu veux en parler, je t'écoute."
+    ]
+   },
+   "cam": [
+    [
+     1.0,
+     384,
+     688
+    ],
+    [
+     1.18,
+     396,
+     648
+    ]
+   ],
+   "bouche": {
+    "c": [
+     400,
+     701
+    ],
+    "er": [
+     80,
+     49
+    ],
+    "a": -1,
+    "type": "ouverte",
+    "marge": 27
+   },
+   "yeux": [
+    [
+     310,
+     572,
+     16,
+     25
+    ],
+    [
+     483,
+     570,
+     16,
+     25
+    ]
+   ],
+   "sourcils": [
+    [
+     297,
+     507
+    ],
+    [
+     489,
+     503
+    ]
+   ],
+   "queue": 0.22,
+   "tag": "voit",
+   "musique": "tension",
+   "amb": "bureau",
+   "humeur": {
+    "vig": 0.06
+   }
+  },
+  {
+   "img": "serie-2/images/plans/lea-bord-lit",
+   "repliques": {
+    "qui": "sofia",
+    "jeu": "d'un ton neutre et calme, comme un simple constat dit à une amie",
+    "st": [
+     "Lundi, j'ai mis une heure",
+     "à me lever."
+    ],
+    "pensee": true
+   },
+   "cam": [
+    [
+     1.323,
+     384,
+     560
+    ],
+    [
+     1.04,
+     384,
+     688
+    ]
+   ],
+   "queue": 0.22,
+   "tag": "vis",
+   "musique": "douleur",
+   "amb": "calme",
+   "humeur": {
+    "vig": 0.3,
+    "gris": 0.45
+   }
+  },
+  {
+   "img": "serie-2/images/plans/lea-pensive",
+   "repliques": {
+    "qui": "sofia",
+    "jeu": "décidée, posée",
+    "st": [
+     "Je n'ai pas à donner un nom.",
+     "Juste mon besoin."
+    ],
+    "pensee": true
+   },
+   "cam": [
+    [
+     1.0,
+     384,
+     688
+    ],
+    [
+     1.18,
+     378,
+     753
+    ]
+   ],
+   "yeux": [
+    [
+     274,
+     660,
+     26,
+     28
+    ],
+    [
+     483,
+     659,
+     27,
+     29
+    ]
+   ],
+   "sourcils": [
+    [
+     271,
+     596
+    ],
+    [
+     489,
+     595
+    ]
+   ],
+   "clin": false,
+   "queue": 0.22,
+   "tag": "vis",
+   "musique": "apaise",
+   "amb": "bureau",
+   "humeur": {
+    "vig": 0.06
+   }
+  },
+  {
+   "img": "serie-2/images/plans/lea-parle",
+   "repliques": {
+    "qui": "lea",
+    "jeu": "claire et calme",
+    "st": [
+     "Marc, j'ai un souci de santé",
+     "qui revient chaque mois."
+    ]
+   },
+   "cam": [
+    [
+     1.08,
+     384,
+     660
+    ],
+    [
+     1.18,
+     389,
+     569
+    ]
+   ],
+   "bouche": {
+    "c": [
+     387,
+     613
+    ],
+    "er": [
+     49,
+     27
+    ],
+    "a": 0,
+    "type": "ouverte",
+    "marge": 21
+   },
+   "yeux": [
+    [
+     306,
+     496,
+     14,
+     22
+    ],
+    [
+     472,
+     495,
+     14,
+     22
+    ]
+   ],
+   "sourcils": [
+    [
+     294,
+     442
+    ],
+    [
+     484,
+     439
+    ]
+   ],
+   "queue": 0.22,
+   "musique": "apaise",
+   "amb": "calme",
+   "humeur": {
+    "vig": 0.06
+   }
+  },
+  {
+   "img": "serie-2/images/plans/lea-parle",
+   "repliques": {
+    "qui": "lea",
+    "jeu": "simple, une vraie question",
+    "st": [
+     "Ces matins-là,",
+     "je peux commencer de chez moi ?"
+    ]
+   },
+   "cam": [
+    [
+     1.3216,
+     389,
+     569
+    ],
+    [
+     1.5576,
+     389,
+     569
+    ]
+   ],
+   "bouche": {
+    "c": [
+     387,
+     613
+    ],
+    "er": [
+     49,
+     27
+    ],
+    "a": 0,
+    "type": "ouverte",
+    "marge": 21
+   },
+   "yeux": [
+    [
+     306,
+     496,
+     14,
+     22
+    ],
+    [
+     472,
+     495,
+     14,
+     22
+    ]
+   ],
+   "sourcils": [
+    [
+     294,
+     442
+    ],
+    [
+     484,
+     439
+    ]
+   ],
+   "queue": 0.22,
+   "musique": "apaise",
+   "amb": "calme",
+   "humeur": {
+    "vig": 0.06
+   }
+  },
+  {
+   "img": "serie-2/images/plans/marc-doux",
+   "repliques": {
+    "qui": "marc",
+    "jeu": "simple, arrangeant",
+    "st": [
+     "On essaie deux mois.",
+     "Tu n'as pas à te justifier."
+    ]
+   },
+   "cam": [
+    [
+     1.08,
+     384,
+     660
+    ],
+    [
+     1.18,
+     353,
+     753
+    ]
+   ],
+   "bouche": {
+    "c": [
+     371,
+     833
+    ],
+    "er": [
+     106,
+     54
+    ],
+    "a": 0,
+    "type": "ouverte",
+    "marge": 27
+   },
+   "yeux": [
+    [
+     228,
+     645,
+     27,
+     38
+    ],
+    [
+     478,
+     643,
+     28,
+     38
+    ]
+   ],
+   "sourcils": [
+    [
+     215,
+     546
+    ],
+    [
+     487,
+     539
+    ]
+   ],
+   "queue": 0.22,
+   "tag": "voit",
+   "musique": "chaud",
+   "amb": "calme",
+   "humeur": {
+    "vig": 0.06
+   }
+  },
+  {
+   "img": "serie-2/images/plans/marc-doux",
+   "repliques": {
+    "qui": "marc",
+    "jeu": "simple, rassurant",
+    "st": [
+     "Et la médecine du travail",
+     "peut nous aider."
+    ]
+   },
+   "cam": [
+    [
+     1.3216,
+     353,
+     753
+    ],
+    [
+     1.5576,
+     353,
+     753
+    ]
+   ],
+   "bouche": {
+    "c": [
+     371,
+     833
+    ],
+    "er": [
+     106,
+     54
+    ],
+    "a": 0,
+    "type": "ouverte",
+    "marge": 27
+   },
+   "yeux": [
+    [
+     228,
+     645,
+     27,
+     38
+    ],
+    [
+     478,
+     643,
+     28,
+     38
+    ]
+   ],
+   "sourcils": [
+    [
+     215,
+     546
+    ],
+    [
+     487,
+     539
+    ]
+   ],
+   "queue": 0.22,
+   "tag": "voit",
+   "musique": "chaud",
+   "amb": "calme",
+   "humeur": {
+    "vig": 0.06
+   }
+  },
+  {
+   "img": "serie-2/images/plans/lea-apaisee",
+   "repliques": {
+    "qui": "sofia",
+    "jeu": "soulagée, sincère",
+    "st": [
+     "J'ai dit ce qu'il fallait.",
+     "Pas plus."
+    ],
+    "pensee": true
+   },
+   "cam": [
+    [
+     1.1563999999999999,
+     344,
+     704
+    ],
+    [
+     1.04,
+     384,
+     688
+    ]
+   ],
+   "yeux": [
+    [
+     240,
+     618,
+     16,
+     28
+    ],
+    [
+     448,
+     604,
+     17,
+     29
+    ]
+   ],
+   "sourcils": [
+    [
+     223,
+     542
+    ],
+    [
+     453,
+     527
+    ]
+   ],
+   "queue": 0.22,
+   "tag": "vis",
+   "musique": "chaud",
+   "amb": "calme",
+   "humeur": {
+    "vig": 0.06
+   }
+  },
+  {
+   "fin": true,
+   "musique": "chaud",
+   "queue": 1.0,
+   "tempo": 1.12,
+   "repliques": {
+    "qui": "sofia",
+    "jeu": "simple et chaleureuse, comme un conseil",
+    "st": [
+     "Le kit complet est en bio,",
+     "pour mieux gérer l'endométriose au quotidien."
+    ]
+   }
+  }
+ ]
+}
