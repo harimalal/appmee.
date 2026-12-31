@@ -56,7 +56,7 @@
   {
    "img": "serie-3/images/plans/lea-bureau-ensemble",
    "repliques": {
-    "qui": "sofia",
+    "qui": "lea",
     "jeu": "d'un ton neutre et calme, comme un simple constat dit à une amie",
     "st": [
      "Je lui dis,",
@@ -77,7 +77,7 @@
     ]
    ],
    "lead": 0.1,
-   "queue": 0.22,
+   "queue": 0.3,
    "musique": "douleur",
    "amb": "bureau",
    "humeur": {
@@ -154,7 +154,7 @@
   {
    "img": "serie-2/images/plans/lea-pensive",
    "repliques": {
-    "qui": "sofia",
+    "qui": "lea",
     "jeu": "d'un ton neutre et calme, comme un simple constat dit à une amie",
     "st": [
      "Si je dis tout,",
@@ -199,7 +199,7 @@
     ]
    ],
    "clin": false,
-   "queue": 0.22,
+   "queue": 0.3,
    "tag": "vis",
    "musique": "douleur",
    "amb": "bureau",
@@ -344,7 +344,7 @@
   {
    "img": "serie-2/images/plans/lea-bord-lit",
    "repliques": {
-    "qui": "sofia",
+    "qui": "lea",
     "jeu": "d'un ton neutre et calme, comme un simple constat dit à une amie",
     "st": [
      "Lundi, j'ai mis une heure",
@@ -364,7 +364,7 @@
      688
     ]
    ],
-   "queue": 0.22,
+   "queue": 0.3,
    "tag": "vis",
    "musique": "douleur",
    "amb": "calme",
@@ -376,7 +376,7 @@
   {
    "img": "serie-2/images/plans/lea-pensive",
    "repliques": {
-    "qui": "sofia",
+    "qui": "lea",
     "jeu": "décidée, posée",
     "st": [
      "Je n'ai pas à donner un nom.",
@@ -421,7 +421,7 @@
     ]
    ],
    "clin": false,
-   "queue": 0.22,
+   "queue": 0.3,
    "tag": "vis",
    "musique": "apaise",
    "amb": "bureau",
@@ -698,7 +698,7 @@
   {
    "img": "serie-2/images/plans/lea-apaisee",
    "repliques": {
-    "qui": "sofia",
+    "qui": "lea",
     "jeu": "soulagée, sincère",
     "st": [
      "J'ai dit ce qu'il fallait.",
@@ -742,7 +742,7 @@
      527
     ]
    ],
-   "queue": 0.22,
+   "queue": 0.3,
    "tag": "vis",
    "musique": "chaud",
    "amb": "calme",
@@ -756,7 +756,7 @@
    "queue": 1.0,
    "tempo": 1.12,
    "repliques": {
-    "qui": "sofia",
+    "qui": "lea",
     "jeu": "simple et chaleureuse, comme un conseil",
     "st": [
      "Le kit complet est en bio,",

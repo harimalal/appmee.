@@ -42,19 +42,19 @@ L = lambda img, jeu, *st, **k: P(img, 'lea', jeu, *st, tag=k.pop('tag', 'voit'),
 M = lambda img, jeu, *st, **k: P(img, 'marc', jeu, *st, tag=k.pop('tag', 'voit'), **k)
 NEUF = 'lea-bureau-ensemble'
 DIRE = [
- pense(NEUF, CALME, 'Je lui dis,', 'ou je me tais ?', **m(DOUL, tag=None, amb='bureau')),
+ s2.pense(NEUF, CALME, 'Je lui dis,', 'ou je me tais ?', **m(DOUL, tag=None, amb='bureau')),
  M('marc-parle', 'cordial, sans reproche', 'Léa, deux retards ce mois-ci.', 'Il se passe quelque chose ?', **BUR),
- pense('lea-pensive', CALME, 'Si je dis tout,', 'il me verra autrement ?', cadre=VISAGE, **m(DOUL, amb='bureau')),
+ s2.pense('lea-pensive', CALME, 'Si je dis tout,', 'il me verra autrement ?', cadre=VISAGE, **m(DOUL, amb='bureau')),
  L('lea-facade', 'polie, elle minimise', 'Non, non…', "c'est les transports.", **BUR),
  M('marc-parle', 'posé et ouvert', "D'accord.", "Si tu veux en parler, je t'écoute.", **BUR),
- pense('lea-bord-lit', CALME, "Lundi, j'ai mis une heure", 'à me lever.', **SOUVENIR),
- pense('lea-pensive', 'décidée, posée', "Je n'ai pas à donner un nom.", 'Juste mon besoin.', **m(APAISE, amb='bureau')),
+ s2.pense('lea-bord-lit', CALME, "Lundi, j'ai mis une heure", 'à me lever.', **SOUVENIR),
+ s2.pense('lea-pensive', 'décidée, posée', "Je n'ai pas à donner un nom.", 'Juste mon besoin.', **m(APAISE, amb='bureau')),
  L('lea-parle', 'claire et calme', "Marc, j'ai un souci de santé", 'qui revient chaque mois.', **m(APAISE, tag=None)),
  L('lea-parle', 'simple, une vraie question', 'Ces matins-là,', 'je peux commencer de chez moi ?', cadre=VISAGE, **m(APAISE, tag=None)),
  M('marc-doux', 'simple, arrangeant', 'On essaie deux mois.', "Tu n'as pas à te justifier.", **CHAUD),
  M('marc-doux', 'simple, rassurant', 'Et la médecine du travail', 'peut nous aider.', cadre=VISAGE, **CHAUD),
- pense('lea-apaisee', 'soulagée, sincère', "J'ai dit ce qu'il fallait.", 'Pas plus.', **CHAUD),
- CTA]
+ s2.pense('lea-apaisee', 'soulagée, sincère', "J'ai dit ce qu'il fallait.", 'Pas plus.', **CHAUD),
+ s2.CTA]
 
 def ecrit_dire():
     ancien = s2.V, s2.I
