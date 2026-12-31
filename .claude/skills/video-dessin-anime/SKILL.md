@@ -59,6 +59,10 @@ devis et « go » pour les images manquantes → `python3 serie-2/episodes.py` (
 - **Un lieu par épisode** (Hari, 31/12/2026) : tous les personnages sont dans le même espace, y évoluent et s'y
   répondent. Pas une réplique au bureau et la réponse dehors. Changer de lieu seulement si tout le monde se déplace
   ensemble, et que ça se voit (plan d'ensemble).
+  **Exception** : les souvenirs et les pensées du personnage principal peuvent montrer un autre lieu où il ou elle a vécu
+  la situation ; ça doit se lire comme un souvenir (voix en pensée, habillage différent).
+- **Tout le script d'abord** (Hari, 31/12/2026) : écrire en entier, plan par plan (lieu, qui est là, réplique, souvenir ou
+  présent), et le faire valider avant de générer la moindre image.
 - Une émotion par réplique, 12 mots au plus, du parlé, pas de phrase descriptive.
 - **Planter le décor avec tout le monde** (Hari, 31/12/2026) : au début, et à chaque nouveau lieu, un **plan d'ensemble**
   avec toutes les personnes qui interviennent (qui est là, où, comment c'est disposé : bureau, sortie dans la rue,
