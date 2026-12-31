@@ -39,4 +39,5 @@ class Episode:
 
     def qui(self, n):
         r = self.plans[n]['repliques']
-        return ('Léa (pensée)' if r.get('pensee') else self.ep['personnages'][r['qui']]['nom']), r.get('pensee', False)
+        nom = self.ep['personnages'][r['qui']]['nom']
+        return (nom + ' (pensée)' if r.get('pensee') else nom), r.get('pensee', False)

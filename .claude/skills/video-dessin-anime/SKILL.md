@@ -28,6 +28,11 @@ devis et « go » pour les images manquantes → `python3 serie-2/episodes.py` (
 - **Trait épais sur les personnages** (demande de Hari), décor au trait fin : `"trait": 2.5`. Avant le rendu :
   `python3 $S/masques.py <dossier>/images/plans`, regarder `masques/planche.jpg`, corriger `masques/modes.json`.
   Personnage vu de loin : `trait` plus petit sur le plan (1.6 à 2.1). Gratuit, aucune image à regénérer.
+- **Contour des personnages large** (Hari, 31/12/2026) : le demander dès la consigne d'image (`bold thick outlines on the
+  character`, jamais `fine outlines`) et le garder au rendu (`"trait": 2.5` au moins).
+- **Corps refusé le 31/12/2026** : torse grand et détaillé, proportions réalistes (boutons, maille, épaules marquées), y
+  compris Sofia. Les visages conviennent, variés compris. **Aucune nouvelle image tant que Hari n'a pas choisi le corps**,
+  puis valider sur une seule image avant toute série.
 - **Trois accroches ensemble dès la première image** : ce qu'on voit (plan large, la main sur le ventre, le calendrier),
   le texte à l'écran, la voix. Le premier plan part du plan large et avance vers le visage. `accroche` : `|` coupe la ligne.
 - Réglages des visages (bouche, yeux, sourcils, zoom) : `serie-2/visages.json`.

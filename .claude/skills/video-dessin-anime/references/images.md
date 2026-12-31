@@ -19,7 +19,7 @@ Refaire le devis à chaque épisode : les prix changent. Premier épisode : 34 i
 ## Style actuel (série 2) : naturel, pas vif
 Référence n° 1 = une image de Léa de `serie-2/images/plans/` (lien dans le catalogue). Consigne :
 ```
-Same animated series as IMAGE 1: exact same character LEA (face, hair, navy sweater), same fine outlines, same natural
+Same animated series as IMAGE 1: exact same character LEA (face, hair, navy sweater), same bold thick outlines on the character, same natural
 muted colors. Vertical 9:16. SCENE: <a real everyday situation, what she does, where her hands are>. <Face: eyebrows,
 eyes, mouth>. Restrained and natural, no sweat drop, clean skin. Only ONE character. No text, no letters, no numbers.
 No pink, no red, no blush, no halftone, no saturated colors.

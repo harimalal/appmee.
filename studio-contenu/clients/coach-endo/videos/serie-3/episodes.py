@@ -1,0 +1,45 @@
+"""Écrit refuser-afterwork/episode.json, avec le constructeur de plans de la série 2.
+Usage : python3 serie-3/episodes.py   (depuis videos/)"""
+import importlib.util, json, os
+ICI = os.path.dirname(os.path.abspath(__file__)); VIDEOS = os.path.dirname(ICI)
+spec = importlib.util.spec_from_file_location('s2', f'{VIDEOS}/serie-2/episodes.py'); s2 = importlib.util.module_from_spec(spec); spec.loader.exec_module(s2)
+s2.V = json.load(open(f'{ICI}/visages.json')) if os.path.exists(f'{ICI}/visages.json') else {}
+s2.I = 'serie-3/images/plans/'
+P, m, DOUL, BUR, APAISE, CHAUD, VISAGE = s2.P, s2.m, s2.DOUL, s2.BUR, s2.APAISE, s2.CHAUD, s2.VISAGE
+
+CALME = "d'un ton neutre et calme, comme un simple constat dit à une amie"
+NAT = "naturel, débit vif, sans surjouer, sans souffle audible, sans ajouter un mot"
+PERSOS = {
+ 'sofia': {'nom': 'Sofia', 'voix': 'Kore', 'jeu': "Jeune femme française qui raconte sa journée à une personne proche. Voix claire, naturelle et sincère, émotion juste et retenue, jamais théâtrale. Pas de soupir, pas de souffle audible, pas de chuchotement. N'ajoute aucun mot"},
+ 'thomas': {'nom': 'Thomas', 'voix': 'Puck', 'jeu': "Collègue français de 28 ans, commercial, chaleureux et insistant sans lourdeur, " + NAT},
+ 'hugo': {'nom': 'Hugo', 'voix': 'Orus', 'jeu': "Chef d'équipe français de 40 ans, enthousiaste, un peu maladroit, " + NAT},
+ 'nadia': {'nom': 'Nadia', 'voix': 'Sulafat', 'jeu': "Femme française de 52 ans, comptable, posée et bienveillante, " + NAT},
+}
+def pense(img, jeu, *st, **k): return P(img, 'sofia', jeu, *st, pensee=True, tag=k.pop('tag', 'vis'), **k)
+def dit(img, qui, jeu, *st, **k): return P(img, qui, jeu, *st, tag=k.pop('tag', 'voit'), **k)
+CTA = P(None, 'sofia', 'simple et chaleureuse, comme un conseil', 'Le kit complet est en bio,', "pour mieux gérer l'endométriose au quotidien.")
+RUE = dict(amb='rue')
+
+PLANS = [
+ pense('sofia-bureau', CALME, "J'ai mal au ventre.", 'Et eux partent boire un verre.', **m(DOUL, tag=None, amb='bureau')),
+ dit('thomas-bureau', 'thomas', 'sympathique et enjoué', 'Sofia ! Afterwork à dix-neuf heures.', 'Tu viens, cette fois ?', **BUR),
+ pense('sofia-bureau', CALME, '« Cette fois ».', "J'ai déjà dit non deux fois.", cadre=VISAGE, **m(DOUL, amb='bureau')),
+ dit('sofia-bureau', 'sofia', 'hésitante, polie', 'Euh…', 'je vais voir.', **BUR),
+ dit('hugo-rue', 'hugo', 'entraînant', 'Allez, un verre !', 'Ça soude une équipe.', **m(BUR, RUE)),
+ dit('thomas-rue', 'thomas', 'étonné, sans reproche', "T'es jamais dispo,", 'en ce moment.', **m(BUR, RUE)),
+ pense('sofia-rue', CALME, 'Ils croient que je les évite.', "J'ai juste mal.", **m(DOUL, RUE)),
+ pense('sofia-rue', 'décidée, posée', "Cette fois, pas d'excuse inventée.", "Une phrase, c'est tout.", cadre=VISAGE, **m(APAISE, RUE)),
+ dit('sofia-rue-decidee', 'sofia', 'claire, calme et souriante', 'Pas ce soir, merci.', 'Jeudi midi, je déjeune avec vous.', **m(APAISE, RUE, tag=None)),
+ dit('nadia-rue', 'nadia', 'douce, sans poser de question', "D'accord.", 'Rentre bien, et prends soin de toi.', **m(CHAUD, RUE)),
+ dit('thomas-bar', 'thomas', 'content, convivial', "Jeudi midi, c'est noté.", 'Je réserve pour quatre !', **CHAUD),
+ pense('sofia-maison', 'soulagée, sincère', "J'ai dit non.", "Et personne ne m'en veut.", **CHAUD),
+ CTA]
+
+if __name__ == '__main__':
+    d = f'{VIDEOS}/refuser-afterwork'; os.makedirs(d, exist_ok=True)
+    ep = {'titre': "Refuser l'afterwork sans s'excuser", 'couleurs': {'fonce': [30, 40, 58], 'accent': [236, 202, 168], 'clair': [246, 243, 238]}, 'images': '..', 'pull': None, 'trait': 2.5,
+          'accroche': "Ils sortent.|J'ai mal au ventre.", 'modele_voix': 'gemini-3.1-flash-tts-preview', 'tempo': 1.06, 'prises': 11, 'avis': 3, 'sobre': True, 'personnages': PERSOS,
+          'carte_fin': {'image': 'serie-2/images/plans/kit', 'lignes': ['Endométriose', 'Kit complet en bio'], 'sous': 'Pour mieux gérer au quotidien', 'bouton': 'Lien en bio'},
+          'plans': [s2.plan(q, i) for i, q in enumerate(PLANS, 1)]}
+    json.dump(ep, open(f'{d}/episode.json', 'w'), ensure_ascii=False, indent=1)
+    print(len(ep['plans']), 'plans')

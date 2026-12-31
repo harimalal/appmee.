@@ -1,0 +1,820 @@
+{
+ "titre": "Refuser l'afterwork sans s'excuser",
+ "couleurs": {
+  "fonce": [
+   30,
+   40,
+   58
+  ],
+  "accent": [
+   236,
+   202,
+   168
+  ],
+  "clair": [
+   246,
+   243,
+   238
+  ]
+ },
+ "images": "..",
+ "pull": null,
+ "trait": 2.5,
+ "accroche": "Ils sortent.|J'ai mal au ventre.",
+ "modele_voix": "gemini-3.1-flash-tts-preview",
+ "tempo": 1.06,
+ "prises": 11,
+ "avis": 3,
+ "sobre": true,
+ "personnages": {
+  "sofia": {
+   "nom": "Sofia",
+   "voix": "Kore",
+   "jeu": "Jeune femme française qui raconte sa journée à une personne proche. Voix claire, naturelle et sincère, émotion juste et retenue, jamais théâtrale. Pas de soupir, pas de souffle audible, pas de chuchotement. N'ajoute aucun mot"
+  },
+  "thomas": {
+   "nom": "Thomas",
+   "voix": "Puck",
+   "jeu": "Collègue français de 28 ans, commercial, chaleureux et insistant sans lourdeur, naturel, débit vif, sans surjouer, sans souffle audible, sans ajouter un mot"
+  },
+  "hugo": {
+   "nom": "Hugo",
+   "voix": "Orus",
+   "jeu": "Chef d'équipe français de 40 ans, enthousiaste, un peu maladroit, naturel, débit vif, sans surjouer, sans souffle audible, sans ajouter un mot"
+  },
+  "nadia": {
+   "nom": "Nadia",
+   "voix": "Sulafat",
+   "jeu": "Femme française de 52 ans, comptable, posée et bienveillante, naturel, débit vif, sans surjouer, sans souffle audible, sans ajouter un mot"
+  }
+ },
+ "carte_fin": {
+  "image": "serie-2/images/plans/kit",
+  "lignes": [
+   "Endométriose",
+   "Kit complet en bio"
+  ],
+  "sous": "Pour mieux gérer au quotidien",
+  "bouton": "Lien en bio"
+ },
+ "plans": [
+  {
+   "img": "serie-3/images/plans/sofia-bureau",
+   "repliques": {
+    "qui": "sofia",
+    "jeu": "d'un ton neutre et calme, comme un simple constat dit à une amie",
+    "st": [
+     "J'ai mal au ventre.",
+     "Et eux partent boire un verre."
+    ],
+    "pensee": true
+   },
+   "cam": [
+    [
+     1.0,
+     384,
+     688
+    ],
+    [
+     1.121,
+     368,
+     650
+    ]
+   ],
+   "lead": 0.1,
+   "yeux": [
+    [
+     288,
+     618,
+     16,
+     23
+    ],
+    [
+     445,
+     616,
+     16,
+     23
+    ]
+   ],
+   "sourcils": [
+    [
+     277,
+     559
+    ],
+    [
+     445,
+     557
+    ]
+   ],
+   "queue": 0.22,
+   "musique": "douleur",
+   "amb": "bureau",
+   "humeur": {
+    "vig": 0.22
+   }
+  },
+  {
+   "img": "serie-3/images/plans/thomas-bureau",
+   "repliques": {
+    "qui": "thomas",
+    "jeu": "sympathique et enjoué",
+    "st": [
+     "Sofia ! Afterwork à dix-neuf heures.",
+     "Tu viens, cette fois ?"
+    ]
+   },
+   "cam": [
+    [
+     1.08,
+     384,
+     660
+    ],
+    [
+     1.18,
+     398,
+     600
+    ]
+   ],
+   "bouche": {
+    "c": [
+     399,
+     686
+    ],
+    "er": [
+     53,
+     24
+    ],
+    "a": 0,
+    "type": "ouverte",
+    "marge": 23
+   },
+   "yeux": [
+    [
+     324,
+     553,
+     11,
+     20
+    ],
+    [
+     465,
+     552,
+     11,
+     20
+    ]
+   ],
+   "sourcils": [
+    [
+     312,
+     501
+    ],
+    [
+     473,
+     500
+    ]
+   ],
+   "queue": 0.22,
+   "tag": "voit",
+   "musique": "tension",
+   "amb": "bureau",
+   "humeur": {
+    "vig": 0.06
+   }
+  },
+  {
+   "img": "serie-3/images/plans/sofia-bureau",
+   "repliques": {
+    "qui": "sofia",
+    "jeu": "d'un ton neutre et calme, comme un simple constat dit à une amie",
+    "st": [
+     "« Cette fois ».",
+     "J'ai déjà dit non deux fois."
+    ],
+    "pensee": true
+   },
+   "cam": [
+    [
+     1.3216,
+     368,
+     650
+    ],
+    [
+     1.5576,
+     368,
+     650
+    ]
+   ],
+   "yeux": [
+    [
+     288,
+     618,
+     16,
+     23
+    ],
+    [
+     445,
+     616,
+     16,
+     23
+    ]
+   ],
+   "sourcils": [
+    [
+     277,
+     559
+    ],
+    [
+     445,
+     557
+    ]
+   ],
+   "queue": 0.22,
+   "tag": "vis",
+   "musique": "douleur",
+   "amb": "bureau",
+   "humeur": {
+    "vig": 0.22
+   }
+  },
+  {
+   "img": "serie-3/images/plans/sofia-bureau",
+   "repliques": {
+    "qui": "sofia",
+    "jeu": "hésitante, polie",
+    "st": [
+     "Euh…",
+     "je vais voir."
+    ]
+   },
+   "cam": [
+    [
+     1.08,
+     384,
+     660
+    ],
+    [
+     1.18,
+     368,
+     650
+    ]
+   ],
+   "bouche": {
+    "c": [
+     371,
+     728
+    ],
+    "er": [
+     39,
+     8
+    ],
+    "a": 0,
+    "type": "ligne",
+    "g": 20,
+    "marge": 15
+   },
+   "yeux": [
+    [
+     288,
+     618,
+     16,
+     23
+    ],
+    [
+     445,
+     616,
+     16,
+     23
+    ]
+   ],
+   "sourcils": [
+    [
+     277,
+     559
+    ],
+    [
+     445,
+     557
+    ]
+   ],
+   "queue": 0.22,
+   "tag": "voit",
+   "musique": "tension",
+   "amb": "bureau",
+   "humeur": {
+    "vig": 0.06
+   }
+  },
+  {
+   "img": "serie-3/images/plans/hugo-rue",
+   "repliques": {
+    "qui": "hugo",
+    "jeu": "entraînant",
+    "st": [
+     "Allez, un verre !",
+     "Ça soude une équipe."
+    ]
+   },
+   "cam": [
+    [
+     1.0,
+     384,
+     688
+    ],
+    [
+     1.18,
+     391,
+     525
+    ]
+   ],
+   "bouche": {
+    "c": [
+     391,
+     625
+    ],
+    "er": [
+     72,
+     37
+    ],
+    "a": 0,
+    "type": "ouverte",
+    "marge": 23
+   },
+   "yeux": [
+    [
+     317,
+     475,
+     12,
+     21
+    ],
+    [
+     458,
+     473,
+     12,
+     21
+    ]
+   ],
+   "sourcils": [
+    [
+     298,
+     415
+    ],
+    [
+     470,
+     410
+    ]
+   ],
+   "queue": 0.22,
+   "tag": "voit",
+   "musique": "tension",
+   "amb": "rue",
+   "humeur": {
+    "vig": 0.06
+   }
+  },
+  {
+   "img": "serie-3/images/plans/thomas-rue",
+   "repliques": {
+    "qui": "thomas",
+    "jeu": "étonné, sans reproche",
+    "st": [
+     "T'es jamais dispo,",
+     "en ce moment."
+    ]
+   },
+   "cam": [
+    [
+     1.08,
+     384,
+     660
+    ],
+    [
+     1.18,
+     415,
+     500
+    ]
+   ],
+   "bouche": {
+    "c": [
+     421,
+     574
+    ],
+    "er": [
+     48,
+     23
+    ],
+    "a": 0,
+    "type": "ouverte",
+    "marge": 23
+   },
+   "yeux": [
+    [
+     348,
+     455,
+     11,
+     18
+    ],
+    [
+     477,
+     440,
+     11,
+     18
+    ]
+   ],
+   "sourcils": [
+    [
+     333,
+     410
+    ],
+    [
+     479,
+     388
+    ]
+   ],
+   "queue": 0.22,
+   "tag": "voit",
+   "musique": "tension",
+   "amb": "rue",
+   "humeur": {
+    "vig": 0.06
+   }
+  },
+  {
+   "img": "serie-3/images/plans/sofia-rue",
+   "repliques": {
+    "qui": "sofia",
+    "jeu": "d'un ton neutre et calme, comme un simple constat dit à une amie",
+    "st": [
+     "Ils croient que je les évite.",
+     "J'ai juste mal."
+    ],
+    "pensee": true
+   },
+   "cam": [
+    [
+     1.0,
+     384,
+     688
+    ],
+    [
+     1.18,
+     382,
+     640
+    ]
+   ],
+   "yeux": [
+    [
+     305,
+     602,
+     17,
+     23
+    ],
+    [
+     459,
+     604,
+     17,
+     23
+    ]
+   ],
+   "sourcils": [
+    [
+     298,
+     545
+    ],
+    [
+     466,
+     545
+    ]
+   ],
+   "queue": 0.22,
+   "tag": "vis",
+   "musique": "douleur",
+   "amb": "rue",
+   "humeur": {
+    "vig": 0.22
+   }
+  },
+  {
+   "img": "serie-3/images/plans/sofia-rue",
+   "repliques": {
+    "qui": "sofia",
+    "jeu": "décidée, posée",
+    "st": [
+     "Cette fois, pas d'excuse inventée.",
+     "Une phrase, c'est tout."
+    ],
+    "pensee": true
+   },
+   "cam": [
+    [
+     1.3216,
+     382,
+     640
+    ],
+    [
+     1.5576,
+     382,
+     640
+    ]
+   ],
+   "yeux": [
+    [
+     305,
+     602,
+     17,
+     23
+    ],
+    [
+     459,
+     604,
+     17,
+     23
+    ]
+   ],
+   "sourcils": [
+    [
+     298,
+     545
+    ],
+    [
+     466,
+     545
+    ]
+   ],
+   "queue": 0.22,
+   "tag": "vis",
+   "musique": "apaise",
+   "amb": "rue",
+   "humeur": {
+    "vig": 0.06
+   }
+  },
+  {
+   "img": "serie-3/images/plans/sofia-rue-decidee",
+   "repliques": {
+    "qui": "sofia",
+    "jeu": "claire, calme et souriante",
+    "st": [
+     "Pas ce soir, merci.",
+     "Jeudi midi, je déjeune avec vous."
+    ]
+   },
+   "cam": [
+    [
+     1.0,
+     384,
+     688
+    ],
+    [
+     1.18,
+     395,
+     610
+    ]
+   ],
+   "bouche": {
+    "c": [
+     401,
+     684
+    ],
+    "er": [
+     60,
+     27
+    ],
+    "a": 0,
+    "type": "ouverte",
+    "marge": 23
+   },
+   "yeux": [
+    [
+     317,
+     560,
+     16,
+     25
+    ],
+    [
+     472,
+     566,
+     16,
+     25
+    ]
+   ],
+   "sourcils": [
+    [
+     309,
+     499
+    ],
+    [
+     488,
+     508
+    ]
+   ],
+   "queue": 0.22,
+   "musique": "apaise",
+   "amb": "rue",
+   "humeur": {
+    "vig": 0.06
+   }
+  },
+  {
+   "img": "serie-3/images/plans/nadia-rue",
+   "repliques": {
+    "qui": "nadia",
+    "jeu": "douce, sans poser de question",
+    "st": [
+     "D'accord.",
+     "Rentre bien, et prends soin de toi."
+    ]
+   },
+   "cam": [
+    [
+     1.08,
+     384,
+     660
+    ],
+    [
+     1.18,
+     408,
+     560
+    ]
+   ],
+   "bouche": {
+    "c": [
+     408,
+     649
+    ],
+    "er": [
+     49,
+     21
+    ],
+    "a": 0,
+    "type": "ouverte",
+    "marge": 23
+   },
+   "yeux": [
+    [
+     327,
+     509,
+     12,
+     20
+    ],
+    [
+     490,
+     505,
+     12,
+     20
+    ]
+   ],
+   "sourcils": [
+    [
+     317,
+     454
+    ],
+    [
+     495,
+     444
+    ]
+   ],
+   "queue": 0.22,
+   "tag": "voit",
+   "musique": "chaud",
+   "amb": "rue",
+   "humeur": {
+    "vig": 0.06
+   }
+  },
+  {
+   "img": "serie-3/images/plans/thomas-bar",
+   "repliques": {
+    "qui": "thomas",
+    "jeu": "content, convivial",
+    "st": [
+     "Jeudi midi, c'est noté.",
+     "Je réserve pour quatre !"
+    ]
+   },
+   "cam": [
+    [
+     1.0,
+     384,
+     688
+    ],
+    [
+     1.18,
+     415,
+     460
+    ]
+   ],
+   "bouche": {
+    "c": [
+     407,
+     541
+    ],
+    "er": [
+     53,
+     22
+    ],
+    "a": 0,
+    "type": "ouverte",
+    "marge": 23
+   },
+   "yeux": [
+    [
+     348,
+     416,
+     10,
+     18
+    ],
+    [
+     471,
+     414,
+     10,
+     18
+    ]
+   ],
+   "sourcils": [
+    [
+     338,
+     366
+    ],
+    [
+     478,
+     364
+    ]
+   ],
+   "queue": 0.22,
+   "tag": "voit",
+   "musique": "chaud",
+   "amb": "calme",
+   "humeur": {
+    "vig": 0.06
+   }
+  },
+  {
+   "img": "serie-3/images/plans/sofia-maison",
+   "repliques": {
+    "qui": "sofia",
+    "jeu": "soulagée, sincère",
+    "st": [
+     "J'ai dit non.",
+     "Et personne ne m'en veut."
+    ],
+    "pensee": true
+   },
+   "cam": [
+    [
+     1.1563999999999999,
+     380,
+     590
+    ],
+    [
+     1.04,
+     384,
+     688
+    ]
+   ],
+   "yeux": [
+    [
+     307,
+     561,
+     16,
+     23
+    ],
+    [
+     454,
+     557,
+     16,
+     23
+    ]
+   ],
+   "sourcils": [
+    [
+     297,
+     502
+    ],
+    [
+     457,
+     497
+    ]
+   ],
+   "queue": 0.22,
+   "tag": "vis",
+   "musique": "chaud",
+   "amb": "calme",
+   "humeur": {
+    "vig": 0.06
+   }
+  },
+  {
+   "fin": true,
+   "musique": "chaud",
+   "queue": 1.0,
+   "tempo": 1.12,
+   "repliques": {
+    "qui": "sofia",
+    "jeu": "simple et chaleureuse, comme un conseil",
+    "st": [
+     "Le kit complet est en bio,",
+     "pour mieux gérer l'endométriose au quotidien."
+    ]
+   }
+  }
+ ]
+}
