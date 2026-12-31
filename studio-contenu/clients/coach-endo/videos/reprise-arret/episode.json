@@ -109,7 +109,9 @@
    "amb": "bureau",
    "humeur": {
     "vig": 0.22
-   }
+   },
+   "clin": false,
+   "sous_y": 1700
   },
   {
    "img": "serie-3/images/plans/thomas-bureau",
@@ -422,7 +424,8 @@
    "humeur": {
     "vig": 0.3,
     "gris": 0.45
-   }
+   },
+   "trait": 1.2
   },
   {
    "img": "serie-3/images/plans/sofia-bureau",

@@ -169,6 +169,9 @@ def ecrit_reprise():
     for p_ in plans:                                            # image de la série 3 si elle existe, sinon de la série 2
         if 'img' in p_:
             p_['img'] = ('serie-3' if os.path.exists(f"{VIDEOS}/serie-3/images/plans/{p_['img']}.jpg") else 'serie-2') + '/images/plans/' + p_['img']
+    plans[0]['clin'] = False                                  # couverture : yeux ouverts
+    plans[0]['sous_y'] = 1700                                 # le visage est bas : le sous-titre passe sous le menton
+    plans[5]['trait'] = 1.2                                   # la maille de la bouillotte noircit avec un trait épais
     plans[11]['bouche'] = V_DT['sofia-parle']['bouche']; plans[11]['bouche_fermee'] = True   # pensée : bouche close
     d = f'{VIDEOS}/reprise-arret'; os.makedirs(d, exist_ok=True)
     ep = {'titre': "Reprendre après un arrêt maladie", 'couleurs': {'fonce': [30, 40, 58], 'accent': [198, 204, 234], 'clair': [246, 243, 238]}, 'images': '..', 'pull': None, 'trait': 2.5,

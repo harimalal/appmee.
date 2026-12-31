@@ -506,7 +506,7 @@ def habillage(n, fr, t, subs):
     for a, b, im in subs:
         if a <= t < b:
             if isinstance(im, Defile): im = im.image(t)
-            fr.alpha_composite(im, (0, int(1540 - im.height + 12*(1-ease((t-a)/0.15)))))
+            fr.alpha_composite(im, (0, int(p.get('sous_y', 1540) - im.height + 12*(1-ease((t-a)/0.15)))))
 
 def carte_fin(n, t):
     c = E.ep['carte_fin']; ink = FONCE

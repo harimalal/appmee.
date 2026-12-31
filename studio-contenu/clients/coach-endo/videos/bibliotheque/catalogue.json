@@ -1,73 +1,1913 @@
 {
- "douleur-au-travail/v2-gemini/decors/couloir": {"type": "decor", "description": "Couloir de bureau en perspective, porte au fond", "utilisee_dans": [], "url": "https://gcdn.picsart.com/pipeline-output/b4d2c022-3556-4c1c-86ed-0d272a4f9e1f.jpeg"},
- "douleur-au-travail/v2-gemini/decors/exterieur": {"type": "decor", "description": "Façade de bureaux, rue, matin", "utilisee_dans": [], "url": "https://gcdn.picsart.com/pipeline-output/57c635f7-1dc9-48e1-8096-123d54b3ee59.jpeg"},
- "douleur-au-travail/v2-gemini/decors/open-space": {"type": "decor", "description": "Open space : poste en premier plan, salle vitrée, horloge", "utilisee_dans": [], "url": "https://gcdn.picsart.com/pipeline-output/3f756976-fe46-4006-a8d1-4a455211c05b.jpeg"},
- "douleur-au-travail/v2-gemini/decors/salle-calme": {"type": "decor", "description": "Salle de repos : fauteuil vert, stores, table basse", "utilisee_dans": [], "url": "https://gcdn.picsart.com/pipeline-output/a83c8967-619c-49a7-bc30-4eb16af414fe.jpeg"},
- "douleur-au-travail/v2-gemini/personnages/karim": {"type": "fiche", "description": "Fiche Karim : barbe courte, pull moutarde", "utilisee_dans": [], "url": "https://gcdn.picsart.com/pipeline-output/1c717b45-0860-4547-b0d5-f2c5a771135f.jpeg"},
- "douleur-au-travail/v2-gemini/personnages/lea": {"type": "fiche", "description": "Fiche Léa : cheveux bruns longs, haut vert foncé", "utilisee_dans": [], "url": "https://gcdn.picsart.com/pipeline-output/30dc5e11-a89f-4179-a1d6-f8427abcb6ad.jpeg"},
- "douleur-au-travail/v2-gemini/personnages/marc": {"type": "fiche", "description": "Fiche Marc : responsable, chemise blanche, cravate verte", "utilisee_dans": [], "url": "https://gcdn.picsart.com/pipeline-output/f4686ecd-fa8c-4e58-a7b7-36b1b7ad49c0.jpeg"},
- "douleur-au-travail/v2-gemini/personnages/sofia": {"type": "fiche", "description": "Fiche Sofia : cheveux noirs bouclés, haut menthe", "utilisee_dans": [], "url": "https://gcdn.picsart.com/pipeline-output/84660355-ddac-4d31-a345-34e2b6eb3f6f.jpeg"},
- "douleur-au-travail/v2-gemini/plans/P01": {"type": "plan", "description": "Extérieur des bureaux, matin, sans personnage", "utilisee_dans": ["douleur-au-travail/v3"], "url": "https://gcdn.picsart.com/pipeline-output/57c635f7-1dc9-48e1-8096-123d54b3ee59.jpeg"},
- "douleur-au-travail/v2-gemini/plans/P02": {"type": "plan", "description": "Léa assise à son poste, plan large, petit sourire", "utilisee_dans": ["douleur-au-travail/v3"], "url": "https://gcdn.picsart.com/pipeline-output/dea47cba-c537-4e86-9933-3cedb9548bb2.jpeg"},
- "douleur-au-travail/v2-gemini/plans/P04": {"type": "plan", "description": "Léa, gros plan de douleur, yeux fermés, dents serrées", "utilisee_dans": ["douleur-au-travail/v3", "excuses-douleur"], "url": "https://gcdn.picsart.com/pipeline-output/133095d8-3515-4495-8de4-f2e09c807f5a.jpeg"},
- "douleur-au-travail/v2-gemini/plans/P05": {"type": "plan", "description": "Insert sous le bureau : main crispée sur le ventre, sombre", "utilisee_dans": ["douleur-au-travail/v3"]},
- "douleur-au-travail/v2-gemini/plans/P06": {"type": "plan", "description": "Sofia avec sa tasse, inquiète, parle (bureau)", "utilisee_dans": ["douleur-au-travail/v3"], "bouche": {"c": [396, 729], "er": [38, 23], "a": -19, "type": "ouverte"}, "sourcils": [[300, 625], [410, 603]], "url": "https://gcdn.picsart.com/pipeline-output/91b1e607-e7df-4e98-980c-d6d1e37b3df8.jpeg"},
- "douleur-au-travail/v2-gemini/plans/P07": {"type": "plan", "description": "Léa assise, sourire de façade, fait signe (bureau)", "utilisee_dans": ["douleur-au-travail/v3", "excuses-douleur"], "bouche": {"c": [446, 727], "er": [27, 12], "a": -4, "type": "sourire", "min": 0.6, "max": 1.7}, "yeux": [[407, 686, 18, 11], [469, 684, 19, 11]], "url": "https://gcdn.picsart.com/pipeline-output/ce4f7c09-08a6-4a15-a5ec-d6f8f676a692.jpeg"},
- "douleur-au-travail/v2-gemini/plans/P08": {"type": "plan", "description": "Léa, gros plan las, regard de côté, sombre", "utilisee_dans": ["douleur-au-travail/v3", "excuses-douleur"], "url": "https://gcdn.picsart.com/pipeline-output/1bc19f16-9cff-42b2-bf87-54c7f1ecd058.jpeg"},
- "douleur-au-travail/v2-gemini/plans/P09": {"type": "plan", "description": "Marc avec sa tablette, parle (bureau)", "utilisee_dans": ["douleur-au-travail/v3", "excuses-douleur"], "bouche": {"c": [401, 661], "er": [38, 19], "a": 2, "type": "ouverte"}, "yeux": [[365, 595, 11, 14], [452, 597, 11, 14]], "sourcils": [[352, 562], [468, 565]], "url": "https://gcdn.picsart.com/pipeline-output/f3218a0a-921f-4609-9a92-3f94e1967619.jpeg"},
- "douleur-au-travail/v2-gemini/plans/P10": {"type": "plan", "description": "Léa à son poste, grand sourire forcé, pouce levé", "utilisee_dans": ["douleur-au-travail/v3"], "bouche": {"c": [407, 651], "er": [52, 21], "a": -3, "type": "sourire", "min": 0.75, "max": 1.2}, "yeux": [[372, 598, 22, 14], [442, 598, 22, 14]], "url": "https://gcdn.picsart.com/pipeline-output/17c5f50b-ce16-4388-909b-d302f7364252.jpeg"},
- "douleur-au-travail/v2-gemini/plans/P11": {"type": "plan", "description": "Léa de dos devant l'open space, horloge", "utilisee_dans": ["douleur-au-travail/v3", "excuses-douleur"], "url": "https://gcdn.picsart.com/pipeline-output/920aefd5-745e-4bba-825b-359b3faba595.jpeg"},
- "douleur-au-travail/v2-gemini/plans/P12": {"type": "plan", "description": "Tiroir ouvert : le kit de poche, une main", "utilisee_dans": ["douleur-au-travail/v3"], "url": "https://gcdn.picsart.com/pipeline-output/55cac96d-2698-4b60-92ea-41a18b544ce5.jpeg"},
- "douleur-au-travail/v2-gemini/plans/P13": {"type": "plan", "description": "Karim assis, gobelet, sourcil levé (bureau)", "utilisee_dans": ["douleur-au-travail/v3", "excuses-douleur"], "bouche": {"c": [420, 816], "er": [33, 9], "a": -4, "type": "ligne", "g": 12}, "sourcils": [[405, 718], [480, 718]], "url": "https://gcdn.picsart.com/pipeline-output/3f2304c0-2852-4de6-881e-7292e5d4b289.jpeg"},
- "douleur-au-travail/v2-gemini/plans/P14": {"type": "plan", "description": "Léa debout à son poste, main levée, sourit en parlant", "utilisee_dans": ["douleur-au-travail/v3"], "bouche": {"c": [457, 650], "er": [35, 22], "a": -7, "type": "ouverte"}, "yeux": [[423, 600, 8, 11], [481, 600, 8, 11]], "url": "https://gcdn.picsart.com/pipeline-output/76e95ffe-e354-4e0a-ad99-2e0fbb136fe7.jpeg"},
- "douleur-au-travail/v2-gemini/plans/P15": {"type": "plan", "description": "Léa de dos dans le couloir", "utilisee_dans": ["douleur-au-travail/v3", "excuses-douleur"]},
- "douleur-au-travail/v2-gemini/plans/P16": {"type": "plan", "description": "Léa recroquevillée dans le fauteuil (salle calme)", "utilisee_dans": ["douleur-au-travail/v3", "excuses-douleur"], "url": "https://gcdn.picsart.com/pipeline-output/8a666417-b49c-4037-ba29-b07bd471f73e.jpeg"},
- "douleur-au-travail/v2-gemini/plans/P17": {"type": "plan", "description": "Léa assise au calme, demi-sourire (salle calme)", "utilisee_dans": ["douleur-au-travail/v3", "excuses-douleur"], "yeux": [[382, 638, 10, 20], [481, 641, 11, 21]], "sourcils": [[379, 600], [480, 600]], "url": "https://gcdn.picsart.com/pipeline-output/f8a6e6b1-881d-4644-a6d5-802289e231e2.jpeg"},
- "douleur-au-travail/v2-gemini/plans/P18": {"type": "plan", "description": "Léa debout, main sur la poitrine, parle (bureau)", "utilisee_dans": ["douleur-au-travail/v3"], "bouche": {"c": [385, 708], "er": [31, 17], "a": 0, "type": "ouverte"}, "yeux": [[338, 638, 11, 15], [430, 638, 11, 15]], "sourcils": [[322, 612], [440, 612]], "url": "https://gcdn.picsart.com/pipeline-output/a0ec6667-9415-48c1-a6ce-d1136bb419f8.jpeg"},
- "douleur-au-travail/v2-gemini/plans/P19": {"type": "plan", "description": "Marc, plan rapproché, sourire doux", "utilisee_dans": ["douleur-au-travail/v3"], "bouche": {"c": [389, 800], "er": [52, 15], "a": -6, "type": "ligne", "g": 18}, "yeux": [[314, 701, 13, 18], [436, 695, 14, 18]], "url": "https://gcdn.picsart.com/pipeline-output/beb53d15-5788-4527-8242-77420f26a6fb.jpeg"},
- "douleur-au-travail/v2-gemini/plans/P20": {"type": "plan", "description": "Léa apaisée, yeux fermés, lumière dorée", "utilisee_dans": ["douleur-au-travail/v3", "excuses-douleur"], "url": "https://gcdn.picsart.com/pipeline-output/851ef3ca-63d0-4f2c-9382-a6a4554abd21.jpeg"},
- "douleur-au-travail/v2-gemini/plans/P21": {"type": "plan", "description": "Léa debout dans la rue, soir doré", "utilisee_dans": ["douleur-au-travail/v3"], "bouche": {"c": [383, 809], "er": [17, 7], "a": 0, "type": "ligne", "g": 9}, "yeux": [[363, 784, 5, 7], [401, 783, 5, 7]], "url": "https://gcdn.picsart.com/pipeline-output/71740784-d097-4a94-8d00-9f793a33f54b.jpeg"},
- "excuses-douleur/decors/coin-cafe": {"type": "decor", "description": "Coin café : table ronde, chaises vertes, cuisine en bois, fenêtre", "utilisee_dans": [], "url": "https://gcdn.picsart.com/editing-temp/903b1789-d5bf-42c2-afa6-e98fe1fadda5.jpeg"},
- "excuses-douleur/plans/lea-seule-cafe": {"type": "plan", "description": "Léa assise seule au coin café, inquiète, bouche fermée, mains jointes, tasse", "utilisee_dans": ["excuses-douleur"], "yeux": [[301, 686, 10, 13], [391, 686, 10, 13]], "bouche": {"c": [346, 747], "er": [27, 10], "a": 0, "type": "ligne", "g": 13}, "sourcils": [[297, 655], [397, 655]], "url": "https://gcdn.picsart.com/editing-temp/7248ce02-d553-4edc-ba6b-8bb97f56c829.jpeg"},
- "excuses-douleur/plans/sofia-cafe": {"type": "plan", "description": "Sofia debout au coin café avec sa tasse, sourire bienveillant, parle", "utilisee_dans": ["excuses-douleur"], "bouche": {"c": [413, 692], "er": [40, 25], "a": -14, "type": "ouverte", "marge": 25}, "sourcils": [[353, 601], [443, 590]], "url": "https://gcdn.picsart.com/editing-temp/b20a196e-f47f-4875-bebb-1fb2dded854c.jpeg"},
- "serie-2/images/plans/calendrier": {"type": "plan", "description": "Gros plan calendrier, main qui dessine une étoile", "utilisee_dans": ["cycle-planning"], "url": "https://gcdn.picsart.com/editing-temp/c6b33881-2ab8-4a06-9f29-ebb4ffffbc9a.jpeg"},
- "serie-2/images/plans/carnet": {"type": "plan", "description": "Gros plan carnet, jours marqués en bleu", "utilisee_dans": ["fatigue", "on-ne-me-croit-pas"], "url": "https://gcdn.picsart.com/editing-temp/5907c89c-591c-43ea-b24c-b3c3437a3866.jpeg"},
- "serie-2/images/plans/docteur-doute": {"type": "plan", "description": "Médecin âgé à lunettes, sceptique, il parle", "utilisee_dans": ["on-ne-me-croit-pas"], "bouche": {"c": [392, 732], "er": [66, 34], "a": -1, "type": "ouverte", "marge": 21}, "yeux": [[302, 580, 14, 21], [470, 578, 14, 22]], "sourcils": [[286, 519], [479, 495]], "url": "https://gcdn.picsart.com/editing-temp/95bcfbc0-f454-438c-9191-a7a225ee77e4.jpeg"},
- "serie-2/images/plans/docteur-ecoute": {"type": "plan", "description": "Médecin brune, attentive, elle parle", "utilisee_dans": ["on-ne-me-croit-pas"], "bouche": {"c": [360, 667], "er": [53, 38], "a": -13, "type": "ouverte", "marge": 21}, "yeux": [[253, 560, 16, 24], [412, 522, 16, 24]], "sourcils": [[228, 499], [406, 451]], "url": "https://gcdn.picsart.com/editing-temp/92d0888b-22b4-43da-ade2-8b6dd9a6f626.jpeg"},
- "serie-2/images/plans/karim-parle": {"type": "plan", "description": "Karim, chemise bleu ardoise, amical, il parle", "utilisee_dans": ["cycle-planning", "fatigue", "on-ne-me-croit-pas"], "bouche": {"c": [398, 690], "er": [63, 27], "a": 0, "type": "ouverte", "marge": 13, "peau": [251, 230, 214], "forme": 6}, "yeux": [[308, 564, 16, 25], [482, 563, 16, 25]], "sourcils": [[296, 499], [489, 497]], "url": "https://gcdn.picsart.com/editing-temp/6445a485-4287-4d7d-b793-6b86ff4dc933.jpeg"},
- "serie-2/images/plans/kit": {"type": "plan", "description": "Trousse posée : bouillotte, gourde, carnet, écharpe, amandes", "utilisee_dans": ["deplacement-pro"], "url": "https://gcdn.picsart.com/editing-temp/39f116cf-7dd4-4c40-8aea-90799468ea1a.jpeg"},
- "serie-2/images/plans/lea-agenda": {"type": "plan", "description": "Léa main sur le ventre, grand calendrier au mur (semaine grisée, étoile)", "utilisee_dans": ["cycle-planning"], "yeux": [[276, 602, 9, 16], [383, 596, 9, 15]], "sourcils": [[263, 561], [385, 550]], "url": "https://gcdn.picsart.com/editing-temp/0cad50fb-d3f3-4c08-a28b-597eebd2a56c.jpeg"},
- "serie-2/images/plans/lea-apaisee": {"type": "plan", "description": "Léa près de la fenêtre, léger sourire", "utilisee_dans": ["cycle-planning", "dire-ou-taire", "fatigue", "on-ne-me-croit-pas", "open-space"], "yeux": [[240, 618, 16, 28], [448, 604, 17, 29]], "sourcils": [[223, 542], [453, 527]], "url": "https://gcdn.picsart.com/editing-temp/b4a1bf31-0fd7-42ef-a5bb-0b07fc16f55b.jpeg"},
- "serie-2/images/plans/lea-attente": {"type": "plan", "description": "Léa en salle d'attente, dossier sur les genoux", "utilisee_dans": ["on-ne-me-croit-pas"], "yeux": [[322, 552, 11, 18], [462, 552, 12, 17]], "sourcils": [[312, 506], [469, 506]], "url": "https://gcdn.picsart.com/editing-temp/3ff96869-2acc-4813-8cbb-8403b76742f6.jpeg"},
- "serie-2/images/plans/lea-bord-lit": {"type": "plan", "description": "Léa en tee-shirt gris, assise au bord du lit, épaules basses, réveil", "utilisee_dans": ["dire-ou-taire", "fatigue"], "url": "https://gcdn.picsart.com/editing-temp/55ffdada-8eb8-4163-87cf-6331d8fd1db2.jpeg"},
- "serie-2/images/plans/lea-bruit": {"type": "plan", "description": "Léa à son bureau, yeux fermés, doigt sur la tempe", "utilisee_dans": ["open-space"], "url": "https://gcdn.picsart.com/editing-temp/a43ca9a0-259d-4942-9bc2-3c43ca432fcb.jpeg"},
- "serie-2/images/plans/lea-cabinet": {"type": "plan", "description": "Léa au cabinet, carnet ouvert, elle parle", "utilisee_dans": ["fatigue", "on-ne-me-croit-pas"], "bouche": {"c": [388, 639], "er": [52, 30], "a": -1, "type": "ouverte", "marge": 21}, "yeux": [[296, 517, 15, 24], [480, 514, 15, 23]], "sourcils": [[279, 456], [494, 453]], "url": "https://gcdn.picsart.com/editing-temp/76a4fda3-1a37-44fe-b238-85416cf1720d.jpeg"},
- "serie-2/images/plans/lea-canape": {"type": "plan", "description": "Léa endormie sur le canapé avec son manteau, soir", "utilisee_dans": ["fatigue"], "url": "https://gcdn.picsart.com/editing-temp/9968f820-44d1-4b33-bc76-adc1681c2cce.jpeg"},
- "serie-2/images/plans/lea-ecrit": {"type": "plan", "description": "Léa dans sa cuisine, elle écrit dans un carnet", "utilisee_dans": ["fatigue", "on-ne-me-croit-pas"], "yeux": [[326, 627, 12, 18], [478, 628, 12, 18]], "sourcils": [[312, 574], [491, 576]], "url": "https://gcdn.picsart.com/editing-temp/f17cee64-2875-44d4-b360-63c9d6a1cb58.jpeg"},
- "serie-2/images/plans/lea-escalier": {"type": "plan", "description": "Léa assise dans l'escalier de service", "utilisee_dans": ["open-space"], "yeux": [[345, 647, 8, 11], [440, 644, 7, 10]], "url": "https://gcdn.picsart.com/editing-temp/6c7c14ca-10da-44bc-a704-956f78fd78f1.jpeg"},
- "serie-2/images/plans/lea-facade": {"type": "plan", "description": "Léa au bureau, sourire de façade, elle parle", "utilisee_dans": ["cycle-planning", "dire-ou-taire", "fatigue", "on-ne-me-croit-pas", "open-space"], "bouche": {"c": [396, 724], "er": [53, 31], "a": -1, "type": "ouverte", "marge": 21}, "yeux": [[314, 618, 14, 21], [477, 616, 14, 21]], "sourcils": [[303, 564], [487, 562]], "url": "https://gcdn.picsart.com/editing-temp/b16c4345-3d9c-4b36-bc1b-0294de6333f4.jpeg"},
- "serie-2/images/plans/lea-gare": {"type": "plan", "description": "Léa sur le quai de la gare, manteau beige", "utilisee_dans": ["deplacement-pro"], "yeux": [[332, 502, 11, 17], [474, 500, 11, 17]], "sourcils": [[322, 453], [484, 452]], "url": "https://gcdn.picsart.com/editing-temp/325dbef1-1a22-479f-a6a2-4b26828b6107.jpeg"},
- "serie-2/images/plans/lea-open-space": {"type": "plan", "description": "Léa à son poste, main sur le ventre, collègues autour", "utilisee_dans": ["open-space"], "url": "https://gcdn.picsart.com/editing-temp/d97bfea2-89fd-49fc-80d9-2e66b272acf8.jpeg"},
- "serie-2/images/plans/lea-parle": {"type": "plan", "description": "Léa debout au bureau, elle parle calmement", "utilisee_dans": ["cycle-planning", "deplacement-pro", "dire-ou-taire", "on-ne-me-croit-pas", "open-space"], "bouche": {"c": [387, 613], "er": [49, 27], "a": 0, "type": "ouverte", "marge": 21}, "yeux": [[306, 496, 14, 22], [472, 495, 14, 22]], "sourcils": [[294, 442], [484, 439]], "url": "https://gcdn.picsart.com/editing-temp/18a598e2-77c3-48b5-8e9b-49588182c3ad.jpeg"},
- "serie-2/images/plans/lea-pensive": {"type": "plan", "description": "Léa au bureau, pensive, bouche fermée", "utilisee_dans": ["cycle-planning", "dire-ou-taire", "fatigue", "on-ne-me-croit-pas", "open-space"], "yeux": [[274, 660, 26, 28], [483, 659, 27, 29]], "sourcils": [[271, 596], [489, 595]], "url": "https://gcdn.picsart.com/editing-temp/6d4fc100-1b39-4496-883b-9beb09b92dec.jpeg"},
- "serie-2/images/plans/lea-petite-salle": {"type": "plan", "description": "Léa au calme dans une petite salle, ordinateur", "utilisee_dans": ["open-space"], "yeux": [[343, 639, 10, 15], [460, 638, 10, 15]], "sourcils": [[327, 599], [475, 599]], "url": "https://gcdn.picsart.com/editing-temp/b967f33c-553b-43f5-b964-79e80bd0be2c.jpeg"},
- "serie-2/images/plans/lea-presente": {"type": "plan", "description": "Léa présente en salle de réunion, main sur la table et sur le ventre", "utilisee_dans": ["cycle-planning"], "yeux": [[320, 471, 14, 20], [481, 471, 14, 21]], "sourcils": [[308, 419], [490, 419]], "url": "https://gcdn.picsart.com/editing-temp/2dea576e-7223-4ab8-a070-39886454fe3a.jpeg"},
- "serie-2/images/plans/lea-reunion": {"type": "plan", "description": "Léa en réunion, tête sur la main, yeux mi-clos", "utilisee_dans": ["fatigue"], "url": "https://gcdn.picsart.com/editing-temp/001fb337-1364-43ca-a94c-89c2fc20625b.jpeg"},
- "serie-2/images/plans/lea-train-couloir": {"type": "plan", "description": "Léa debout entre deux voitures du train, téléphone en main", "utilisee_dans": ["deplacement-pro"], "yeux": [[343, 454, 6, 9], [414, 452, 6, 9]], "url": "https://gcdn.picsart.com/editing-temp/ca31f296-b875-4343-9baf-e8a7681432a5.jpeg"},
- "serie-2/images/plans/lea-train-douleur": {"type": "plan", "description": "Léa pliée dans le train, mains sur le ventre", "utilisee_dans": ["deplacement-pro"], "url": "https://gcdn.picsart.com/editing-temp/4db2ddde-9ffb-40dd-a416-7e43e1b5cb01.jpeg"},
- "serie-2/images/plans/lea-train-serein": {"type": "plan", "description": "Léa dans le train, bouillotte, léger sourire", "utilisee_dans": ["deplacement-pro"], "yeux": [[300, 528, 11, 18], [445, 521, 11, 18]], "sourcils": [[289, 482], [451, 473]], "url": "https://gcdn.picsart.com/editing-temp/eda5f175-207f-4a3a-b280-8b34a099d30d.jpeg"},
- "serie-2/images/plans/lea-train-tel": {"type": "plan", "description": "Léa au téléphone dans le train, elle parle", "utilisee_dans": ["deplacement-pro"], "bouche": {"c": [399, 713], "er": [50, 28], "a": 2, "type": "ouverte", "marge": 21}, "yeux": [[334, 602, 12, 19], [480, 606, 12, 19]], "sourcils": [[320, 552], [487, 553]], "url": "https://gcdn.picsart.com/editing-temp/755bb895-c793-4587-b726-ec8a0609e9e5.jpeg"},
- "serie-2/images/plans/marc-doux": {"type": "plan", "description": "Marc en gros plan, bienveillant, il parle", "utilisee_dans": ["cycle-planning", "deplacement-pro", "dire-ou-taire", "open-space"], "bouche": {"c": [371, 833], "er": [106, 54], "a": 0, "type": "ouverte", "marge": 27}, "yeux": [[228, 645, 27, 38], [478, 643, 28, 38]], "sourcils": [[215, 546], [487, 539]], "url": "https://gcdn.picsart.com/editing-temp/cd2e89b6-ff3b-4f55-be80-bef3988bef92.jpeg"},
- "serie-2/images/plans/marc-parle": {"type": "plan", "description": "Marc au bureau, chemise blanche, il parle", "utilisee_dans": ["cycle-planning", "deplacement-pro", "dire-ou-taire", "fatigue", "open-space"], "bouche": {"c": [400, 701], "er": [80, 49], "a": -1, "type": "ouverte", "marge": 27}, "yeux": [[310, 572, 16, 25], [483, 570, 16, 25]], "sourcils": [[297, 507], [489, 503]], "url": "https://gcdn.picsart.com/editing-temp/43058259-8da0-482e-b1c7-635a9afe920f.jpeg"},
- "serie-2/images/plans/sofia-parle": {"type": "plan", "description": "Sofia au bureau, pull crème, elle parle", "utilisee_dans": ["open-space"], "bouche": {"c": [388, 696], "er": [57, 33], "a": -2, "type": "ouverte", "marge": 21}, "yeux": [[306, 603, 21, 22], [450, 598, 21, 23]], "sourcils": [[302, 552], [446, 546]], "url": "https://gcdn.picsart.com/editing-temp/061337a7-aa68-4cd0-af3c-3d74c452cd54.jpeg"},
- "serie-3/images/plans/hugo-rue": {"type": "plan", "description": "Hugo devant les bureaux, enthousiaste, il parle", "utilisee_dans": ["refuser-afterwork"], "bouche": {"c": [397, 684], "er": [102, 56], "a": 0, "type": "ouverte", "marge": 27, "forme": 4}, "yeux": [[306, 550, 16, 25], [479, 549, 16, 25]], "sourcils": [[292, 489], [492, 488]]},
- "serie-3/images/plans/lea-bureau-ensemble": {"type": "plan", "description": "Plan d’ensemble open space : Léa assise à son poste, inquiète, Marc debout avec sa tablette", "utilisee_dans": ["dire-ou-taire"], "yeux": [[169, 813, 10, 14], [259, 813, 10, 14]], "sourcils": [[164, 785], [265, 784]], "url": "https://gcdn.picsart.com/editing-temp/244d4fb2-167b-4bd9-87f5-b7c911a0ad5e.jpeg"},
- "serie-3/images/plans/nadia-rue": {"type": "plan", "description": "Nadia dans la rue, bienveillante, elle parle", "utilisee_dans": ["refuser-afterwork"], "bouche": {"c": [353, 666], "er": [50, 23], "a": -20, "type": "ouverte", "marge": 27, "forme": 4}, "yeux": [[249, 564, 13, 20], [399, 528, 13, 20]], "sourcils": [[227, 512], [392, 469]]},
- "serie-3/images/plans/sofia-bureau": {"type": "plan", "description": "Sofia à son poste, main sur le ventre, inquiète", "utilisee_dans": ["refuser-afterwork"], "yeux": [[314, 589, 16, 22], [451, 589, 16, 22]], "sourcils": [[306, 543], [457, 543]], "bouche": {"c": [387, 688], "er": [37, 8], "a": 0, "type": "ligne", "g": 20, "marge": 15}},
- "serie-3/images/plans/sofia-maison": {"type": "plan", "description": "Sofia chez elle avec une bouillotte, apaisée", "utilisee_dans": ["refuser-afterwork"], "yeux": [[300, 537, 15, 22], [440, 526, 15, 22]], "sourcils": [[287, 486], [443, 474]]},
- "serie-3/images/plans/sofia-rue-decidee": {"type": "plan", "description": "Sofia dans la rue, décidée et souriante, elle parle", "utilisee_dans": ["refuser-afterwork"], "bouche": {"c": [390, 635], "er": [53, 25], "a": -7, "type": "ouverte", "marge": 27, "forme": 4}, "yeux": [[306, 523, 16, 24], [462, 521, 16, 24]], "sourcils": [[295, 464], [465, 461]]},
- "serie-3/images/plans/sofia-rue": {"type": "plan", "description": "Sofia dans la rue, inquiète", "utilisee_dans": ["refuser-afterwork"], "yeux": [[291, 687, 17, 27], [460, 681, 17, 27]], "sourcils": [[281, 625], [462, 618]]},
- "serie-3/images/plans/thomas-bar": {"type": "plan", "description": "Thomas en terrasse, téléphone et verre d’eau, il parle", "utilisee_dans": ["refuser-afterwork"], "bouche": {"c": [401, 701], "er": [84, 54], "a": 0, "type": "ouverte", "marge": 27, "forme": 4}, "yeux": [[313, 570, 15, 24], [481, 569, 15, 24]], "sourcils": [[302, 506], [489, 505]]},
- "serie-3/images/plans/thomas-bureau": {"type": "plan", "description": "Thomas au bureau avec sa tablette, il parle", "utilisee_dans": ["refuser-afterwork"], "bouche": {"c": [400, 702], "er": [84, 54], "a": 0, "type": "ouverte", "marge": 27, "forme": 4}, "yeux": [[310, 570, 15, 24], [481, 570, 15, 24]], "sourcils": [[300, 506], [489, 505]]},
- "serie-3/images/plans/thomas-rue": {"type": "plan", "description": "Thomas dans la rue, il parle", "utilisee_dans": ["refuser-afterwork"], "bouche": {"c": [397, 712], "er": [68, 38], "a": 0, "type": "ouverte", "marge": 27, "forme": 4}, "yeux": [[305, 576, 15, 24], [477, 575, 15, 24]], "sourcils": [[295, 506], [484, 504]]}
+ "douleur-au-travail/v2-gemini/decors/couloir": {
+  "type": "decor",
+  "description": "Couloir de bureau en perspective, porte au fond",
+  "utilisee_dans": [],
+  "url": "https://gcdn.picsart.com/pipeline-output/b4d2c022-3556-4c1c-86ed-0d272a4f9e1f.jpeg"
+ },
+ "douleur-au-travail/v2-gemini/decors/exterieur": {
+  "type": "decor",
+  "description": "Façade de bureaux, rue, matin",
+  "utilisee_dans": [],
+  "url": "https://gcdn.picsart.com/pipeline-output/57c635f7-1dc9-48e1-8096-123d54b3ee59.jpeg"
+ },
+ "douleur-au-travail/v2-gemini/decors/open-space": {
+  "type": "decor",
+  "description": "Open space : poste en premier plan, salle vitrée, horloge",
+  "utilisee_dans": [],
+  "url": "https://gcdn.picsart.com/pipeline-output/3f756976-fe46-4006-a8d1-4a455211c05b.jpeg"
+ },
+ "douleur-au-travail/v2-gemini/decors/salle-calme": {
+  "type": "decor",
+  "description": "Salle de repos : fauteuil vert, stores, table basse",
+  "utilisee_dans": [],
+  "url": "https://gcdn.picsart.com/pipeline-output/a83c8967-619c-49a7-bc30-4eb16af414fe.jpeg"
+ },
+ "douleur-au-travail/v2-gemini/personnages/karim": {
+  "type": "fiche",
+  "description": "Fiche Karim : barbe courte, pull moutarde",
+  "utilisee_dans": [],
+  "url": "https://gcdn.picsart.com/pipeline-output/1c717b45-0860-4547-b0d5-f2c5a771135f.jpeg"
+ },
+ "douleur-au-travail/v2-gemini/personnages/lea": {
+  "type": "fiche",
+  "description": "Fiche Léa : cheveux bruns longs, haut vert foncé",
+  "utilisee_dans": [],
+  "url": "https://gcdn.picsart.com/pipeline-output/30dc5e11-a89f-4179-a1d6-f8427abcb6ad.jpeg"
+ },
+ "douleur-au-travail/v2-gemini/personnages/marc": {
+  "type": "fiche",
+  "description": "Fiche Marc : responsable, chemise blanche, cravate verte",
+  "utilisee_dans": [],
+  "url": "https://gcdn.picsart.com/pipeline-output/f4686ecd-fa8c-4e58-a7b7-36b1b7ad49c0.jpeg"
+ },
+ "douleur-au-travail/v2-gemini/personnages/sofia": {
+  "type": "fiche",
+  "description": "Fiche Sofia : cheveux noirs bouclés, haut menthe",
+  "utilisee_dans": [],
+  "url": "https://gcdn.picsart.com/pipeline-output/84660355-ddac-4d31-a345-34e2b6eb3f6f.jpeg"
+ },
+ "douleur-au-travail/v2-gemini/plans/P01": {
+  "type": "plan",
+  "description": "Extérieur des bureaux, matin, sans personnage",
+  "utilisee_dans": [
+   "douleur-au-travail/v3"
+  ],
+  "url": "https://gcdn.picsart.com/pipeline-output/57c635f7-1dc9-48e1-8096-123d54b3ee59.jpeg"
+ },
+ "douleur-au-travail/v2-gemini/plans/P02": {
+  "type": "plan",
+  "description": "Léa assise à son poste, plan large, petit sourire",
+  "utilisee_dans": [
+   "douleur-au-travail/v3"
+  ],
+  "url": "https://gcdn.picsart.com/pipeline-output/dea47cba-c537-4e86-9933-3cedb9548bb2.jpeg"
+ },
+ "douleur-au-travail/v2-gemini/plans/P04": {
+  "type": "plan",
+  "description": "Léa, gros plan de douleur, yeux fermés, dents serrées",
+  "utilisee_dans": [
+   "douleur-au-travail/v3",
+   "excuses-douleur"
+  ],
+  "url": "https://gcdn.picsart.com/pipeline-output/133095d8-3515-4495-8de4-f2e09c807f5a.jpeg"
+ },
+ "douleur-au-travail/v2-gemini/plans/P05": {
+  "type": "plan",
+  "description": "Insert sous le bureau : main crispée sur le ventre, sombre",
+  "utilisee_dans": [
+   "douleur-au-travail/v3"
+  ]
+ },
+ "douleur-au-travail/v2-gemini/plans/P06": {
+  "type": "plan",
+  "description": "Sofia avec sa tasse, inquiète, parle (bureau)",
+  "utilisee_dans": [
+   "douleur-au-travail/v3"
+  ],
+  "bouche": {
+   "c": [
+    396,
+    729
+   ],
+   "er": [
+    38,
+    23
+   ],
+   "a": -19,
+   "type": "ouverte"
+  },
+  "sourcils": [
+   [
+    300,
+    625
+   ],
+   [
+    410,
+    603
+   ]
+  ],
+  "url": "https://gcdn.picsart.com/pipeline-output/91b1e607-e7df-4e98-980c-d6d1e37b3df8.jpeg"
+ },
+ "douleur-au-travail/v2-gemini/plans/P07": {
+  "type": "plan",
+  "description": "Léa assise, sourire de façade, fait signe (bureau)",
+  "utilisee_dans": [
+   "douleur-au-travail/v3",
+   "excuses-douleur"
+  ],
+  "bouche": {
+   "c": [
+    446,
+    727
+   ],
+   "er": [
+    27,
+    12
+   ],
+   "a": -4,
+   "type": "sourire",
+   "min": 0.6,
+   "max": 1.7
+  },
+  "yeux": [
+   [
+    407,
+    686,
+    18,
+    11
+   ],
+   [
+    469,
+    684,
+    19,
+    11
+   ]
+  ],
+  "url": "https://gcdn.picsart.com/pipeline-output/ce4f7c09-08a6-4a15-a5ec-d6f8f676a692.jpeg"
+ },
+ "douleur-au-travail/v2-gemini/plans/P08": {
+  "type": "plan",
+  "description": "Léa, gros plan las, regard de côté, sombre",
+  "utilisee_dans": [
+   "douleur-au-travail/v3",
+   "excuses-douleur"
+  ],
+  "url": "https://gcdn.picsart.com/pipeline-output/1bc19f16-9cff-42b2-bf87-54c7f1ecd058.jpeg"
+ },
+ "douleur-au-travail/v2-gemini/plans/P09": {
+  "type": "plan",
+  "description": "Marc avec sa tablette, parle (bureau)",
+  "utilisee_dans": [
+   "douleur-au-travail/v3",
+   "excuses-douleur"
+  ],
+  "bouche": {
+   "c": [
+    401,
+    661
+   ],
+   "er": [
+    38,
+    19
+   ],
+   "a": 2,
+   "type": "ouverte"
+  },
+  "yeux": [
+   [
+    365,
+    595,
+    11,
+    14
+   ],
+   [
+    452,
+    597,
+    11,
+    14
+   ]
+  ],
+  "sourcils": [
+   [
+    352,
+    562
+   ],
+   [
+    468,
+    565
+   ]
+  ],
+  "url": "https://gcdn.picsart.com/pipeline-output/f3218a0a-921f-4609-9a92-3f94e1967619.jpeg"
+ },
+ "douleur-au-travail/v2-gemini/plans/P10": {
+  "type": "plan",
+  "description": "Léa à son poste, grand sourire forcé, pouce levé",
+  "utilisee_dans": [
+   "douleur-au-travail/v3"
+  ],
+  "bouche": {
+   "c": [
+    407,
+    651
+   ],
+   "er": [
+    52,
+    21
+   ],
+   "a": -3,
+   "type": "sourire",
+   "min": 0.75,
+   "max": 1.2
+  },
+  "yeux": [
+   [
+    372,
+    598,
+    22,
+    14
+   ],
+   [
+    442,
+    598,
+    22,
+    14
+   ]
+  ],
+  "url": "https://gcdn.picsart.com/pipeline-output/17c5f50b-ce16-4388-909b-d302f7364252.jpeg"
+ },
+ "douleur-au-travail/v2-gemini/plans/P11": {
+  "type": "plan",
+  "description": "Léa de dos devant l'open space, horloge",
+  "utilisee_dans": [
+   "douleur-au-travail/v3",
+   "excuses-douleur"
+  ],
+  "url": "https://gcdn.picsart.com/pipeline-output/920aefd5-745e-4bba-825b-359b3faba595.jpeg"
+ },
+ "douleur-au-travail/v2-gemini/plans/P12": {
+  "type": "plan",
+  "description": "Tiroir ouvert : le kit de poche, une main",
+  "utilisee_dans": [
+   "douleur-au-travail/v3"
+  ],
+  "url": "https://gcdn.picsart.com/pipeline-output/55cac96d-2698-4b60-92ea-41a18b544ce5.jpeg"
+ },
+ "douleur-au-travail/v2-gemini/plans/P13": {
+  "type": "plan",
+  "description": "Karim assis, gobelet, sourcil levé (bureau)",
+  "utilisee_dans": [
+   "douleur-au-travail/v3",
+   "excuses-douleur"
+  ],
+  "bouche": {
+   "c": [
+    420,
+    816
+   ],
+   "er": [
+    33,
+    9
+   ],
+   "a": -4,
+   "type": "ligne",
+   "g": 12
+  },
+  "sourcils": [
+   [
+    405,
+    718
+   ],
+   [
+    480,
+    718
+   ]
+  ],
+  "url": "https://gcdn.picsart.com/pipeline-output/3f2304c0-2852-4de6-881e-7292e5d4b289.jpeg"
+ },
+ "douleur-au-travail/v2-gemini/plans/P14": {
+  "type": "plan",
+  "description": "Léa debout à son poste, main levée, sourit en parlant",
+  "utilisee_dans": [
+   "douleur-au-travail/v3"
+  ],
+  "bouche": {
+   "c": [
+    457,
+    650
+   ],
+   "er": [
+    35,
+    22
+   ],
+   "a": -7,
+   "type": "ouverte"
+  },
+  "yeux": [
+   [
+    423,
+    600,
+    8,
+    11
+   ],
+   [
+    481,
+    600,
+    8,
+    11
+   ]
+  ],
+  "url": "https://gcdn.picsart.com/pipeline-output/76e95ffe-e354-4e0a-ad99-2e0fbb136fe7.jpeg"
+ },
+ "douleur-au-travail/v2-gemini/plans/P15": {
+  "type": "plan",
+  "description": "Léa de dos dans le couloir",
+  "utilisee_dans": [
+   "douleur-au-travail/v3",
+   "excuses-douleur"
+  ]
+ },
+ "douleur-au-travail/v2-gemini/plans/P16": {
+  "type": "plan",
+  "description": "Léa recroquevillée dans le fauteuil (salle calme)",
+  "utilisee_dans": [
+   "douleur-au-travail/v3",
+   "excuses-douleur"
+  ],
+  "url": "https://gcdn.picsart.com/pipeline-output/8a666417-b49c-4037-ba29-b07bd471f73e.jpeg"
+ },
+ "douleur-au-travail/v2-gemini/plans/P17": {
+  "type": "plan",
+  "description": "Léa assise au calme, demi-sourire (salle calme)",
+  "utilisee_dans": [
+   "douleur-au-travail/v3",
+   "excuses-douleur"
+  ],
+  "yeux": [
+   [
+    382,
+    638,
+    10,
+    20
+   ],
+   [
+    481,
+    641,
+    11,
+    21
+   ]
+  ],
+  "sourcils": [
+   [
+    379,
+    600
+   ],
+   [
+    480,
+    600
+   ]
+  ],
+  "url": "https://gcdn.picsart.com/pipeline-output/f8a6e6b1-881d-4644-a6d5-802289e231e2.jpeg"
+ },
+ "douleur-au-travail/v2-gemini/plans/P18": {
+  "type": "plan",
+  "description": "Léa debout, main sur la poitrine, parle (bureau)",
+  "utilisee_dans": [
+   "douleur-au-travail/v3"
+  ],
+  "bouche": {
+   "c": [
+    385,
+    708
+   ],
+   "er": [
+    31,
+    17
+   ],
+   "a": 0,
+   "type": "ouverte"
+  },
+  "yeux": [
+   [
+    338,
+    638,
+    11,
+    15
+   ],
+   [
+    430,
+    638,
+    11,
+    15
+   ]
+  ],
+  "sourcils": [
+   [
+    322,
+    612
+   ],
+   [
+    440,
+    612
+   ]
+  ],
+  "url": "https://gcdn.picsart.com/pipeline-output/a0ec6667-9415-48c1-a6ce-d1136bb419f8.jpeg"
+ },
+ "douleur-au-travail/v2-gemini/plans/P19": {
+  "type": "plan",
+  "description": "Marc, plan rapproché, sourire doux",
+  "utilisee_dans": [
+   "douleur-au-travail/v3"
+  ],
+  "bouche": {
+   "c": [
+    389,
+    800
+   ],
+   "er": [
+    52,
+    15
+   ],
+   "a": -6,
+   "type": "ligne",
+   "g": 18
+  },
+  "yeux": [
+   [
+    314,
+    701,
+    13,
+    18
+   ],
+   [
+    436,
+    695,
+    14,
+    18
+   ]
+  ],
+  "url": "https://gcdn.picsart.com/pipeline-output/beb53d15-5788-4527-8242-77420f26a6fb.jpeg"
+ },
+ "douleur-au-travail/v2-gemini/plans/P20": {
+  "type": "plan",
+  "description": "Léa apaisée, yeux fermés, lumière dorée",
+  "utilisee_dans": [
+   "douleur-au-travail/v3",
+   "excuses-douleur"
+  ],
+  "url": "https://gcdn.picsart.com/pipeline-output/851ef3ca-63d0-4f2c-9382-a6a4554abd21.jpeg"
+ },
+ "douleur-au-travail/v2-gemini/plans/P21": {
+  "type": "plan",
+  "description": "Léa debout dans la rue, soir doré",
+  "utilisee_dans": [
+   "douleur-au-travail/v3"
+  ],
+  "bouche": {
+   "c": [
+    383,
+    809
+   ],
+   "er": [
+    17,
+    7
+   ],
+   "a": 0,
+   "type": "ligne",
+   "g": 9
+  },
+  "yeux": [
+   [
+    363,
+    784,
+    5,
+    7
+   ],
+   [
+    401,
+    783,
+    5,
+    7
+   ]
+  ],
+  "url": "https://gcdn.picsart.com/pipeline-output/71740784-d097-4a94-8d00-9f793a33f54b.jpeg"
+ },
+ "excuses-douleur/decors/coin-cafe": {
+  "type": "decor",
+  "description": "Coin café : table ronde, chaises vertes, cuisine en bois, fenêtre",
+  "utilisee_dans": [],
+  "url": "https://gcdn.picsart.com/editing-temp/903b1789-d5bf-42c2-afa6-e98fe1fadda5.jpeg"
+ },
+ "excuses-douleur/plans/lea-seule-cafe": {
+  "type": "plan",
+  "description": "Léa assise seule au coin café, inquiète, bouche fermée, mains jointes, tasse",
+  "utilisee_dans": [
+   "excuses-douleur"
+  ],
+  "yeux": [
+   [
+    301,
+    686,
+    10,
+    13
+   ],
+   [
+    391,
+    686,
+    10,
+    13
+   ]
+  ],
+  "bouche": {
+   "c": [
+    346,
+    747
+   ],
+   "er": [
+    27,
+    10
+   ],
+   "a": 0,
+   "type": "ligne",
+   "g": 13
+  },
+  "sourcils": [
+   [
+    297,
+    655
+   ],
+   [
+    397,
+    655
+   ]
+  ],
+  "url": "https://gcdn.picsart.com/editing-temp/7248ce02-d553-4edc-ba6b-8bb97f56c829.jpeg"
+ },
+ "excuses-douleur/plans/sofia-cafe": {
+  "type": "plan",
+  "description": "Sofia debout au coin café avec sa tasse, sourire bienveillant, parle",
+  "utilisee_dans": [
+   "excuses-douleur"
+  ],
+  "bouche": {
+   "c": [
+    413,
+    692
+   ],
+   "er": [
+    40,
+    25
+   ],
+   "a": -14,
+   "type": "ouverte",
+   "marge": 25
+  },
+  "sourcils": [
+   [
+    353,
+    601
+   ],
+   [
+    443,
+    590
+   ]
+  ],
+  "url": "https://gcdn.picsart.com/editing-temp/b20a196e-f47f-4875-bebb-1fb2dded854c.jpeg"
+ },
+ "serie-2/images/plans/calendrier": {
+  "type": "plan",
+  "description": "Gros plan calendrier, main qui dessine une étoile",
+  "utilisee_dans": [
+   "cycle-planning"
+  ],
+  "url": "https://gcdn.picsart.com/editing-temp/c6b33881-2ab8-4a06-9f29-ebb4ffffbc9a.jpeg"
+ },
+ "serie-2/images/plans/carnet": {
+  "type": "plan",
+  "description": "Gros plan carnet, jours marqués en bleu",
+  "utilisee_dans": [
+   "fatigue",
+   "on-ne-me-croit-pas"
+  ],
+  "url": "https://gcdn.picsart.com/editing-temp/5907c89c-591c-43ea-b24c-b3c3437a3866.jpeg"
+ },
+ "serie-2/images/plans/docteur-doute": {
+  "type": "plan",
+  "description": "Médecin âgé à lunettes, sceptique, il parle",
+  "utilisee_dans": [
+   "on-ne-me-croit-pas"
+  ],
+  "bouche": {
+   "c": [
+    392,
+    732
+   ],
+   "er": [
+    66,
+    34
+   ],
+   "a": -1,
+   "type": "ouverte",
+   "marge": 21
+  },
+  "yeux": [
+   [
+    302,
+    580,
+    14,
+    21
+   ],
+   [
+    470,
+    578,
+    14,
+    22
+   ]
+  ],
+  "sourcils": [
+   [
+    286,
+    519
+   ],
+   [
+    479,
+    495
+   ]
+  ],
+  "url": "https://gcdn.picsart.com/editing-temp/95bcfbc0-f454-438c-9191-a7a225ee77e4.jpeg"
+ },
+ "serie-2/images/plans/docteur-ecoute": {
+  "type": "plan",
+  "description": "Médecin brune, attentive, elle parle",
+  "utilisee_dans": [
+   "on-ne-me-croit-pas"
+  ],
+  "bouche": {
+   "c": [
+    360,
+    667
+   ],
+   "er": [
+    53,
+    38
+   ],
+   "a": -13,
+   "type": "ouverte",
+   "marge": 21
+  },
+  "yeux": [
+   [
+    253,
+    560,
+    16,
+    24
+   ],
+   [
+    412,
+    522,
+    16,
+    24
+   ]
+  ],
+  "sourcils": [
+   [
+    228,
+    499
+   ],
+   [
+    406,
+    451
+   ]
+  ],
+  "url": "https://gcdn.picsart.com/editing-temp/92d0888b-22b4-43da-ade2-8b6dd9a6f626.jpeg"
+ },
+ "serie-2/images/plans/karim-parle": {
+  "type": "plan",
+  "description": "Karim, chemise bleu ardoise, amical, il parle",
+  "utilisee_dans": [
+   "cycle-planning",
+   "fatigue",
+   "on-ne-me-croit-pas"
+  ],
+  "bouche": {
+   "c": [
+    398,
+    690
+   ],
+   "er": [
+    63,
+    27
+   ],
+   "a": 0,
+   "type": "ouverte",
+   "marge": 13,
+   "peau": [
+    251,
+    230,
+    214
+   ],
+   "forme": 6
+  },
+  "yeux": [
+   [
+    308,
+    564,
+    16,
+    25
+   ],
+   [
+    482,
+    563,
+    16,
+    25
+   ]
+  ],
+  "sourcils": [
+   [
+    296,
+    499
+   ],
+   [
+    489,
+    497
+   ]
+  ],
+  "url": "https://gcdn.picsart.com/editing-temp/6445a485-4287-4d7d-b793-6b86ff4dc933.jpeg"
+ },
+ "serie-2/images/plans/kit": {
+  "type": "plan",
+  "description": "Trousse posée : bouillotte, gourde, carnet, écharpe, amandes",
+  "utilisee_dans": [
+   "deplacement-pro"
+  ],
+  "url": "https://gcdn.picsart.com/editing-temp/39f116cf-7dd4-4c40-8aea-90799468ea1a.jpeg"
+ },
+ "serie-2/images/plans/lea-agenda": {
+  "type": "plan",
+  "description": "Léa main sur le ventre, grand calendrier au mur (semaine grisée, étoile)",
+  "utilisee_dans": [
+   "cycle-planning"
+  ],
+  "yeux": [
+   [
+    276,
+    602,
+    9,
+    16
+   ],
+   [
+    383,
+    596,
+    9,
+    15
+   ]
+  ],
+  "sourcils": [
+   [
+    263,
+    561
+   ],
+   [
+    385,
+    550
+   ]
+  ],
+  "url": "https://gcdn.picsart.com/editing-temp/0cad50fb-d3f3-4c08-a28b-597eebd2a56c.jpeg"
+ },
+ "serie-2/images/plans/lea-apaisee": {
+  "type": "plan",
+  "description": "Léa près de la fenêtre, léger sourire",
+  "utilisee_dans": [
+   "cycle-planning",
+   "dire-ou-taire",
+   "fatigue",
+   "on-ne-me-croit-pas",
+   "open-space"
+  ],
+  "yeux": [
+   [
+    240,
+    618,
+    16,
+    28
+   ],
+   [
+    448,
+    604,
+    17,
+    29
+   ]
+  ],
+  "sourcils": [
+   [
+    223,
+    542
+   ],
+   [
+    453,
+    527
+   ]
+  ],
+  "url": "https://gcdn.picsart.com/editing-temp/b4a1bf31-0fd7-42ef-a5bb-0b07fc16f55b.jpeg"
+ },
+ "serie-2/images/plans/lea-attente": {
+  "type": "plan",
+  "description": "Léa en salle d'attente, dossier sur les genoux",
+  "utilisee_dans": [
+   "on-ne-me-croit-pas"
+  ],
+  "yeux": [
+   [
+    322,
+    552,
+    11,
+    18
+   ],
+   [
+    462,
+    552,
+    12,
+    17
+   ]
+  ],
+  "sourcils": [
+   [
+    312,
+    506
+   ],
+   [
+    469,
+    506
+   ]
+  ],
+  "url": "https://gcdn.picsart.com/editing-temp/3ff96869-2acc-4813-8cbb-8403b76742f6.jpeg"
+ },
+ "serie-2/images/plans/lea-bord-lit": {
+  "type": "plan",
+  "description": "Léa en tee-shirt gris, assise au bord du lit, épaules basses, réveil",
+  "utilisee_dans": [
+   "dire-ou-taire",
+   "fatigue"
+  ],
+  "url": "https://gcdn.picsart.com/editing-temp/55ffdada-8eb8-4163-87cf-6331d8fd1db2.jpeg"
+ },
+ "serie-2/images/plans/lea-bruit": {
+  "type": "plan",
+  "description": "Léa à son bureau, yeux fermés, doigt sur la tempe",
+  "utilisee_dans": [
+   "open-space"
+  ],
+  "url": "https://gcdn.picsart.com/editing-temp/a43ca9a0-259d-4942-9bc2-3c43ca432fcb.jpeg"
+ },
+ "serie-2/images/plans/lea-cabinet": {
+  "type": "plan",
+  "description": "Léa au cabinet, carnet ouvert, elle parle",
+  "utilisee_dans": [
+   "fatigue",
+   "on-ne-me-croit-pas"
+  ],
+  "bouche": {
+   "c": [
+    388,
+    639
+   ],
+   "er": [
+    52,
+    30
+   ],
+   "a": -1,
+   "type": "ouverte",
+   "marge": 21
+  },
+  "yeux": [
+   [
+    296,
+    517,
+    15,
+    24
+   ],
+   [
+    480,
+    514,
+    15,
+    23
+   ]
+  ],
+  "sourcils": [
+   [
+    279,
+    456
+   ],
+   [
+    494,
+    453
+   ]
+  ],
+  "url": "https://gcdn.picsart.com/editing-temp/76a4fda3-1a37-44fe-b238-85416cf1720d.jpeg"
+ },
+ "serie-2/images/plans/lea-canape": {
+  "type": "plan",
+  "description": "Léa endormie sur le canapé avec son manteau, soir",
+  "utilisee_dans": [
+   "fatigue"
+  ],
+  "url": "https://gcdn.picsart.com/editing-temp/9968f820-44d1-4b33-bc76-adc1681c2cce.jpeg"
+ },
+ "serie-2/images/plans/lea-ecrit": {
+  "type": "plan",
+  "description": "Léa dans sa cuisine, elle écrit dans un carnet",
+  "utilisee_dans": [
+   "fatigue",
+   "on-ne-me-croit-pas"
+  ],
+  "yeux": [
+   [
+    326,
+    627,
+    12,
+    18
+   ],
+   [
+    478,
+    628,
+    12,
+    18
+   ]
+  ],
+  "sourcils": [
+   [
+    312,
+    574
+   ],
+   [
+    491,
+    576
+   ]
+  ],
+  "url": "https://gcdn.picsart.com/editing-temp/f17cee64-2875-44d4-b360-63c9d6a1cb58.jpeg"
+ },
+ "serie-2/images/plans/lea-escalier": {
+  "type": "plan",
+  "description": "Léa assise dans l'escalier de service",
+  "utilisee_dans": [
+   "open-space"
+  ],
+  "yeux": [
+   [
+    345,
+    647,
+    8,
+    11
+   ],
+   [
+    440,
+    644,
+    7,
+    10
+   ]
+  ],
+  "url": "https://gcdn.picsart.com/editing-temp/6c7c14ca-10da-44bc-a704-956f78fd78f1.jpeg"
+ },
+ "serie-2/images/plans/lea-facade": {
+  "type": "plan",
+  "description": "Léa au bureau, sourire de façade, elle parle",
+  "utilisee_dans": [
+   "cycle-planning",
+   "dire-ou-taire",
+   "fatigue",
+   "on-ne-me-croit-pas",
+   "open-space"
+  ],
+  "bouche": {
+   "c": [
+    396,
+    724
+   ],
+   "er": [
+    53,
+    31
+   ],
+   "a": -1,
+   "type": "ouverte",
+   "marge": 21
+  },
+  "yeux": [
+   [
+    314,
+    618,
+    14,
+    21
+   ],
+   [
+    477,
+    616,
+    14,
+    21
+   ]
+  ],
+  "sourcils": [
+   [
+    303,
+    564
+   ],
+   [
+    487,
+    562
+   ]
+  ],
+  "url": "https://gcdn.picsart.com/editing-temp/b16c4345-3d9c-4b36-bc1b-0294de6333f4.jpeg"
+ },
+ "serie-2/images/plans/lea-gare": {
+  "type": "plan",
+  "description": "Léa sur le quai de la gare, manteau beige",
+  "utilisee_dans": [
+   "deplacement-pro"
+  ],
+  "yeux": [
+   [
+    332,
+    502,
+    11,
+    17
+   ],
+   [
+    474,
+    500,
+    11,
+    17
+   ]
+  ],
+  "sourcils": [
+   [
+    322,
+    453
+   ],
+   [
+    484,
+    452
+   ]
+  ],
+  "url": "https://gcdn.picsart.com/editing-temp/325dbef1-1a22-479f-a6a2-4b26828b6107.jpeg"
+ },
+ "serie-2/images/plans/lea-open-space": {
+  "type": "plan",
+  "description": "Léa à son poste, main sur le ventre, collègues autour",
+  "utilisee_dans": [
+   "open-space"
+  ],
+  "url": "https://gcdn.picsart.com/editing-temp/d97bfea2-89fd-49fc-80d9-2e66b272acf8.jpeg"
+ },
+ "serie-2/images/plans/lea-parle": {
+  "type": "plan",
+  "description": "Léa debout au bureau, elle parle calmement",
+  "utilisee_dans": [
+   "cycle-planning",
+   "deplacement-pro",
+   "dire-ou-taire",
+   "on-ne-me-croit-pas",
+   "open-space"
+  ],
+  "bouche": {
+   "c": [
+    387,
+    613
+   ],
+   "er": [
+    49,
+    27
+   ],
+   "a": 0,
+   "type": "ouverte",
+   "marge": 21
+  },
+  "yeux": [
+   [
+    306,
+    496,
+    14,
+    22
+   ],
+   [
+    472,
+    495,
+    14,
+    22
+   ]
+  ],
+  "sourcils": [
+   [
+    294,
+    442
+   ],
+   [
+    484,
+    439
+   ]
+  ],
+  "url": "https://gcdn.picsart.com/editing-temp/18a598e2-77c3-48b5-8e9b-49588182c3ad.jpeg"
+ },
+ "serie-2/images/plans/lea-pensive": {
+  "type": "plan",
+  "description": "Léa au bureau, pensive, bouche fermée",
+  "utilisee_dans": [
+   "cycle-planning",
+   "dire-ou-taire",
+   "fatigue",
+   "on-ne-me-croit-pas",
+   "open-space"
+  ],
+  "yeux": [
+   [
+    274,
+    660,
+    26,
+    28
+   ],
+   [
+    483,
+    659,
+    27,
+    29
+   ]
+  ],
+  "sourcils": [
+   [
+    271,
+    596
+   ],
+   [
+    489,
+    595
+   ]
+  ],
+  "url": "https://gcdn.picsart.com/editing-temp/6d4fc100-1b39-4496-883b-9beb09b92dec.jpeg"
+ },
+ "serie-2/images/plans/lea-petite-salle": {
+  "type": "plan",
+  "description": "Léa au calme dans une petite salle, ordinateur",
+  "utilisee_dans": [
+   "open-space"
+  ],
+  "yeux": [
+   [
+    343,
+    639,
+    10,
+    15
+   ],
+   [
+    460,
+    638,
+    10,
+    15
+   ]
+  ],
+  "sourcils": [
+   [
+    327,
+    599
+   ],
+   [
+    475,
+    599
+   ]
+  ],
+  "url": "https://gcdn.picsart.com/editing-temp/b967f33c-553b-43f5-b964-79e80bd0be2c.jpeg"
+ },
+ "serie-2/images/plans/lea-presente": {
+  "type": "plan",
+  "description": "Léa présente en salle de réunion, main sur la table et sur le ventre",
+  "utilisee_dans": [
+   "cycle-planning"
+  ],
+  "yeux": [
+   [
+    320,
+    471,
+    14,
+    20
+   ],
+   [
+    481,
+    471,
+    14,
+    21
+   ]
+  ],
+  "sourcils": [
+   [
+    308,
+    419
+   ],
+   [
+    490,
+    419
+   ]
+  ],
+  "url": "https://gcdn.picsart.com/editing-temp/2dea576e-7223-4ab8-a070-39886454fe3a.jpeg"
+ },
+ "serie-2/images/plans/lea-reunion": {
+  "type": "plan",
+  "description": "Léa en réunion, tête sur la main, yeux mi-clos",
+  "utilisee_dans": [
+   "fatigue"
+  ],
+  "url": "https://gcdn.picsart.com/editing-temp/001fb337-1364-43ca-a94c-89c2fc20625b.jpeg"
+ },
+ "serie-2/images/plans/lea-train-couloir": {
+  "type": "plan",
+  "description": "Léa debout entre deux voitures du train, téléphone en main",
+  "utilisee_dans": [
+   "deplacement-pro"
+  ],
+  "yeux": [
+   [
+    343,
+    454,
+    6,
+    9
+   ],
+   [
+    414,
+    452,
+    6,
+    9
+   ]
+  ],
+  "url": "https://gcdn.picsart.com/editing-temp/ca31f296-b875-4343-9baf-e8a7681432a5.jpeg"
+ },
+ "serie-2/images/plans/lea-train-douleur": {
+  "type": "plan",
+  "description": "Léa pliée dans le train, mains sur le ventre",
+  "utilisee_dans": [
+   "deplacement-pro"
+  ],
+  "url": "https://gcdn.picsart.com/editing-temp/4db2ddde-9ffb-40dd-a416-7e43e1b5cb01.jpeg"
+ },
+ "serie-2/images/plans/lea-train-serein": {
+  "type": "plan",
+  "description": "Léa dans le train, bouillotte, léger sourire",
+  "utilisee_dans": [
+   "deplacement-pro"
+  ],
+  "yeux": [
+   [
+    300,
+    528,
+    11,
+    18
+   ],
+   [
+    445,
+    521,
+    11,
+    18
+   ]
+  ],
+  "sourcils": [
+   [
+    289,
+    482
+   ],
+   [
+    451,
+    473
+   ]
+  ],
+  "url": "https://gcdn.picsart.com/editing-temp/eda5f175-207f-4a3a-b280-8b34a099d30d.jpeg"
+ },
+ "serie-2/images/plans/lea-train-tel": {
+  "type": "plan",
+  "description": "Léa au téléphone dans le train, elle parle",
+  "utilisee_dans": [
+   "deplacement-pro"
+  ],
+  "bouche": {
+   "c": [
+    399,
+    713
+   ],
+   "er": [
+    50,
+    28
+   ],
+   "a": 2,
+   "type": "ouverte",
+   "marge": 21
+  },
+  "yeux": [
+   [
+    334,
+    602,
+    12,
+    19
+   ],
+   [
+    480,
+    606,
+    12,
+    19
+   ]
+  ],
+  "sourcils": [
+   [
+    320,
+    552
+   ],
+   [
+    487,
+    553
+   ]
+  ],
+  "url": "https://gcdn.picsart.com/editing-temp/755bb895-c793-4587-b726-ec8a0609e9e5.jpeg"
+ },
+ "serie-2/images/plans/marc-doux": {
+  "type": "plan",
+  "description": "Marc en gros plan, bienveillant, il parle",
+  "utilisee_dans": [
+   "cycle-planning",
+   "deplacement-pro",
+   "dire-ou-taire",
+   "open-space",
+   "reprise-arret"
+  ],
+  "bouche": {
+   "c": [
+    371,
+    833
+   ],
+   "er": [
+    106,
+    54
+   ],
+   "a": 0,
+   "type": "ouverte",
+   "marge": 27
+  },
+  "yeux": [
+   [
+    228,
+    645,
+    27,
+    38
+   ],
+   [
+    478,
+    643,
+    28,
+    38
+   ]
+  ],
+  "sourcils": [
+   [
+    215,
+    546
+   ],
+   [
+    487,
+    539
+   ]
+  ],
+  "url": "https://gcdn.picsart.com/editing-temp/cd2e89b6-ff3b-4f55-be80-bef3988bef92.jpeg"
+ },
+ "serie-2/images/plans/marc-parle": {
+  "type": "plan",
+  "description": "Marc au bureau, chemise blanche, il parle",
+  "utilisee_dans": [
+   "cycle-planning",
+   "deplacement-pro",
+   "dire-ou-taire",
+   "fatigue",
+   "open-space",
+   "reprise-arret"
+  ],
+  "bouche": {
+   "c": [
+    400,
+    701
+   ],
+   "er": [
+    80,
+    49
+   ],
+   "a": -1,
+   "type": "ouverte",
+   "marge": 27
+  },
+  "yeux": [
+   [
+    310,
+    572,
+    16,
+    25
+   ],
+   [
+    483,
+    570,
+    16,
+    25
+   ]
+  ],
+  "sourcils": [
+   [
+    297,
+    507
+   ],
+   [
+    489,
+    503
+   ]
+  ],
+  "url": "https://gcdn.picsart.com/editing-temp/43058259-8da0-482e-b1c7-635a9afe920f.jpeg"
+ },
+ "serie-2/images/plans/sofia-parle": {
+  "type": "plan",
+  "description": "Sofia au bureau, pull crème, elle parle",
+  "utilisee_dans": [
+   "open-space",
+   "reprise-arret"
+  ],
+  "bouche": {
+   "c": [
+    388,
+    696
+   ],
+   "er": [
+    57,
+    33
+   ],
+   "a": -2,
+   "type": "ouverte",
+   "marge": 21
+  },
+  "yeux": [
+   [
+    306,
+    603,
+    21,
+    22
+   ],
+   [
+    450,
+    598,
+    21,
+    23
+   ]
+  ],
+  "sourcils": [
+   [
+    302,
+    552
+   ],
+   [
+    446,
+    546
+   ]
+  ],
+  "url": "https://gcdn.picsart.com/editing-temp/061337a7-aa68-4cd0-af3c-3d74c452cd54.jpeg"
+ },
+ "serie-3/images/plans/hugo-rue": {
+  "type": "plan",
+  "description": "Hugo devant les bureaux, enthousiaste, il parle",
+  "utilisee_dans": [
+   "refuser-afterwork"
+  ],
+  "bouche": {
+   "c": [
+    397,
+    684
+   ],
+   "er": [
+    102,
+    56
+   ],
+   "a": 0,
+   "type": "ouverte",
+   "marge": 27,
+   "forme": 4
+  },
+  "yeux": [
+   [
+    306,
+    550,
+    16,
+    25
+   ],
+   [
+    479,
+    549,
+    16,
+    25
+   ]
+  ],
+  "sourcils": [
+   [
+    292,
+    489
+   ],
+   [
+    492,
+    488
+   ]
+  ]
+ },
+ "serie-3/images/plans/lea-bureau-ensemble": {
+  "type": "plan",
+  "description": "Plan d’ensemble open space : Léa assise à son poste, inquiète, Marc debout avec sa tablette",
+  "utilisee_dans": [
+   "dire-ou-taire"
+  ],
+  "yeux": [
+   [
+    169,
+    813,
+    10,
+    14
+   ],
+   [
+    259,
+    813,
+    10,
+    14
+   ]
+  ],
+  "sourcils": [
+   [
+    164,
+    785
+   ],
+   [
+    265,
+    784
+   ]
+  ],
+  "url": "https://gcdn.picsart.com/editing-temp/244d4fb2-167b-4bd9-87f5-b7c911a0ad5e.jpeg"
+ },
+ "serie-3/images/plans/nadia-rue": {
+  "type": "plan",
+  "description": "Nadia dans la rue, bienveillante, elle parle",
+  "utilisee_dans": [
+   "refuser-afterwork"
+  ],
+  "bouche": {
+   "c": [
+    353,
+    666
+   ],
+   "er": [
+    50,
+    23
+   ],
+   "a": -20,
+   "type": "ouverte",
+   "marge": 27,
+   "forme": 4
+  },
+  "yeux": [
+   [
+    249,
+    564,
+    13,
+    20
+   ],
+   [
+    399,
+    528,
+    13,
+    20
+   ]
+  ],
+  "sourcils": [
+   [
+    227,
+    512
+   ],
+   [
+    392,
+    469
+   ]
+  ]
+ },
+ "serie-3/images/plans/sofia-bureau-retour": {
+  "type": "plan",
+  "description": "Plan d'ensemble open space : Sofia arrive avec son sac, inquiète ; Thomas la salue ; Marc porte une pile de dossiers",
+  "utilisee_dans": [
+   "reprise-arret"
+  ],
+  "yeux": [
+   [
+    172,
+    973,
+    10,
+    14
+   ],
+   [
+    262,
+    971,
+    10,
+    14
+   ]
+  ],
+  "sourcils": [
+   [
+    166,
+    936
+   ],
+   [
+    264,
+    934
+   ]
+  ],
+  "url": "https://gcdn.picsart.com/editing-temp/e0aa9529-5506-4347-9a07-3ded2dc40402.jpeg"
+ },
+ "serie-3/images/plans/sofia-bureau": {
+  "type": "plan",
+  "description": "Sofia à son poste, main sur le ventre, inquiète",
+  "utilisee_dans": [
+   "refuser-afterwork",
+   "reprise-arret"
+  ],
+  "yeux": [
+   [
+    314,
+    589,
+    16,
+    22
+   ],
+   [
+    451,
+    589,
+    16,
+    22
+   ]
+  ],
+  "sourcils": [
+   [
+    306,
+    543
+   ],
+   [
+    457,
+    543
+   ]
+  ],
+  "bouche": {
+   "c": [
+    387,
+    688
+   ],
+   "er": [
+    37,
+    8
+   ],
+   "a": 0,
+   "type": "ligne",
+   "g": 20,
+   "marge": 15
+  }
+ },
+ "serie-3/images/plans/sofia-maison": {
+  "type": "plan",
+  "description": "Sofia chez elle avec une bouillotte, apaisée",
+  "utilisee_dans": [
+   "refuser-afterwork",
+   "reprise-arret"
+  ],
+  "yeux": [
+   [
+    300,
+    537,
+    15,
+    22
+   ],
+   [
+    440,
+    526,
+    15,
+    22
+   ]
+  ],
+  "sourcils": [
+   [
+    287,
+    486
+   ],
+   [
+    443,
+    474
+   ]
+  ]
+ },
+ "serie-3/images/plans/sofia-rue-decidee": {
+  "type": "plan",
+  "description": "Sofia dans la rue, décidée et souriante, elle parle",
+  "utilisee_dans": [
+   "refuser-afterwork"
+  ],
+  "bouche": {
+   "c": [
+    390,
+    635
+   ],
+   "er": [
+    53,
+    25
+   ],
+   "a": -7,
+   "type": "ouverte",
+   "marge": 27,
+   "forme": 4
+  },
+  "yeux": [
+   [
+    306,
+    523,
+    16,
+    24
+   ],
+   [
+    462,
+    521,
+    16,
+    24
+   ]
+  ],
+  "sourcils": [
+   [
+    295,
+    464
+   ],
+   [
+    465,
+    461
+   ]
+  ]
+ },
+ "serie-3/images/plans/sofia-rue": {
+  "type": "plan",
+  "description": "Sofia dans la rue, inquiète",
+  "utilisee_dans": [
+   "refuser-afterwork"
+  ],
+  "yeux": [
+   [
+    291,
+    687,
+    17,
+    27
+   ],
+   [
+    460,
+    681,
+    17,
+    27
+   ]
+  ],
+  "sourcils": [
+   [
+    281,
+    625
+   ],
+   [
+    462,
+    618
+   ]
+  ]
+ },
+ "serie-3/images/plans/thomas-bar": {
+  "type": "plan",
+  "description": "Thomas en terrasse, téléphone et verre d’eau, il parle",
+  "utilisee_dans": [
+   "refuser-afterwork"
+  ],
+  "bouche": {
+   "c": [
+    401,
+    701
+   ],
+   "er": [
+    84,
+    54
+   ],
+   "a": 0,
+   "type": "ouverte",
+   "marge": 27,
+   "forme": 4
+  },
+  "yeux": [
+   [
+    313,
+    570,
+    15,
+    24
+   ],
+   [
+    481,
+    569,
+    15,
+    24
+   ]
+  ],
+  "sourcils": [
+   [
+    302,
+    506
+   ],
+   [
+    489,
+    505
+   ]
+  ]
+ },
+ "serie-3/images/plans/thomas-bureau": {
+  "type": "plan",
+  "description": "Thomas au bureau avec sa tablette, il parle",
+  "utilisee_dans": [
+   "refuser-afterwork",
+   "reprise-arret"
+  ],
+  "bouche": {
+   "c": [
+    400,
+    702
+   ],
+   "er": [
+    84,
+    54
+   ],
+   "a": 0,
+   "type": "ouverte",
+   "marge": 27,
+   "forme": 4
+  },
+  "yeux": [
+   [
+    310,
+    570,
+    15,
+    24
+   ],
+   [
+    481,
+    570,
+    15,
+    24
+   ]
+  ],
+  "sourcils": [
+   [
+    300,
+    506
+   ],
+   [
+    489,
+    505
+   ]
+  ]
+ },
+ "serie-3/images/plans/thomas-rue": {
+  "type": "plan",
+  "description": "Thomas dans la rue, il parle",
+  "utilisee_dans": [
+   "refuser-afterwork"
+  ],
+  "bouche": {
+   "c": [
+    397,
+    712
+   ],
+   "er": [
+    68,
+    38
+   ],
+   "a": 0,
+   "type": "ouverte",
+   "marge": 27,
+   "forme": 4
+  },
+  "yeux": [
+   [
+    305,
+    576,
+    15,
+    24
+   ],
+   [
+    477,
+    575,
+    15,
+    24
+   ]
+  ],
+  "sourcils": [
+   [
+    295,
+    506
+   ],
+   [
+    484,
+    504
+   ]
+  ]
+ }
 }

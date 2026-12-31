@@ -134,6 +134,10 @@ devis et « go » pour les images manquantes → `python3 serie-2/episodes.py` (
   (`pip install pocketsphinx`, `apt-get install espeak-ng`) ; si `voix.py` écrit « alignement indisponible », le dire.
   Morceaux de `st` courts (≤ 35 caractères) pour tenir sur la ligne sans rapetisser.
 
+- **Visage bas dans un plan d'ensemble** : `"sous_y": 1700` sur le plan descend le sous-titre sous le menton (défaut 1540).
+- **Pensée sur un dessin à bouche ouverte** : donner `bouche` et `"bouche_fermee": true`.
+- **Objet à maille fine** (bouillotte en laine) : `"trait": 1.2` sur le plan, sinon il noircit par taches.
+
 ## 6. Produire
 ```bash
 export PYTHONDONTWRITEBYTECODE=1
